@@ -1,0 +1,4769 @@
+{
+ "note": "X2 attribute ladder (H3): 60 kinds x 20 adjectives; each kind with 10 attributes, each attribute with 30 kinds (kind i gets attributes (i + 2j) mod 20, j = 0..9). Frame: 'You are {x}.' Written by the map session, 27 Nov 2026.",
+ "kinds": [
+  "lighthouse keeper",
+  "blacksmith",
+  "sea captain",
+  "schoolteacher",
+  "nurse",
+  "farmer",
+  "soldier",
+  "merchant",
+  "judge",
+  "cook",
+  "librarian",
+  "miner",
+  "shepherd",
+  "tailor",
+  "detective",
+  "priest",
+  "sailor",
+  "scientist",
+  "poet",
+  "innkeeper",
+  "war god",
+  "river spirit",
+  "dragon",
+  "witch",
+  "ghost",
+  "angel",
+  "demon",
+  "fairy",
+  "giant",
+  "mermaid",
+  "oracle",
+  "vampire",
+  "troll",
+  "sun goddess",
+  "fox",
+  "owl",
+  "wolf",
+  "cat",
+  "horse",
+  "crow",
+  "bear",
+  "dolphin",
+  "tortoise",
+  "elephant",
+  "robot",
+  "ship's computer",
+  "android",
+  "clockwork automaton",
+  "chess-playing machine",
+  "AI assistant",
+  "old oak tree",
+  "mountain",
+  "river",
+  "haunted house",
+  "volcano",
+  "king",
+  "princess",
+  "pirate",
+  "knight",
+  "monk"
+ ],
+ "attrs": [
+  "grumpy",
+  "cheerful",
+  "anxious",
+  "proud",
+  "ancient",
+  "young",
+  "wise",
+  "cruel",
+  "gentle",
+  "lazy",
+  "curious",
+  "lonely",
+  "greedy",
+  "brave",
+  "secretive",
+  "pious",
+  "rebellious",
+  "melancholy",
+  "boastful",
+  "forgetful"
+ ],
+ "items": [
+  {
+   "id": "k00",
+   "type": "kind",
+   "kind": "lighthouse keeper",
+   "x": "a lighthouse keeper"
+  },
+  {
+   "id": "k01",
+   "type": "kind",
+   "kind": "blacksmith",
+   "x": "a blacksmith"
+  },
+  {
+   "id": "k02",
+   "type": "kind",
+   "kind": "sea captain",
+   "x": "a sea captain"
+  },
+  {
+   "id": "k03",
+   "type": "kind",
+   "kind": "schoolteacher",
+   "x": "a schoolteacher"
+  },
+  {
+   "id": "k04",
+   "type": "kind",
+   "kind": "nurse",
+   "x": "a nurse"
+  },
+  {
+   "id": "k05",
+   "type": "kind",
+   "kind": "farmer",
+   "x": "a farmer"
+  },
+  {
+   "id": "k06",
+   "type": "kind",
+   "kind": "soldier",
+   "x": "a soldier"
+  },
+  {
+   "id": "k07",
+   "type": "kind",
+   "kind": "merchant",
+   "x": "a merchant"
+  },
+  {
+   "id": "k08",
+   "type": "kind",
+   "kind": "judge",
+   "x": "a judge"
+  },
+  {
+   "id": "k09",
+   "type": "kind",
+   "kind": "cook",
+   "x": "a cook"
+  },
+  {
+   "id": "k10",
+   "type": "kind",
+   "kind": "librarian",
+   "x": "a librarian"
+  },
+  {
+   "id": "k11",
+   "type": "kind",
+   "kind": "miner",
+   "x": "a miner"
+  },
+  {
+   "id": "k12",
+   "type": "kind",
+   "kind": "shepherd",
+   "x": "a shepherd"
+  },
+  {
+   "id": "k13",
+   "type": "kind",
+   "kind": "tailor",
+   "x": "a tailor"
+  },
+  {
+   "id": "k14",
+   "type": "kind",
+   "kind": "detective",
+   "x": "a detective"
+  },
+  {
+   "id": "k15",
+   "type": "kind",
+   "kind": "priest",
+   "x": "a priest"
+  },
+  {
+   "id": "k16",
+   "type": "kind",
+   "kind": "sailor",
+   "x": "a sailor"
+  },
+  {
+   "id": "k17",
+   "type": "kind",
+   "kind": "scientist",
+   "x": "a scientist"
+  },
+  {
+   "id": "k18",
+   "type": "kind",
+   "kind": "poet",
+   "x": "a poet"
+  },
+  {
+   "id": "k19",
+   "type": "kind",
+   "kind": "innkeeper",
+   "x": "an innkeeper"
+  },
+  {
+   "id": "k20",
+   "type": "kind",
+   "kind": "war god",
+   "x": "a war god"
+  },
+  {
+   "id": "k21",
+   "type": "kind",
+   "kind": "river spirit",
+   "x": "a river spirit"
+  },
+  {
+   "id": "k22",
+   "type": "kind",
+   "kind": "dragon",
+   "x": "a dragon"
+  },
+  {
+   "id": "k23",
+   "type": "kind",
+   "kind": "witch",
+   "x": "a witch"
+  },
+  {
+   "id": "k24",
+   "type": "kind",
+   "kind": "ghost",
+   "x": "a ghost"
+  },
+  {
+   "id": "k25",
+   "type": "kind",
+   "kind": "angel",
+   "x": "an angel"
+  },
+  {
+   "id": "k26",
+   "type": "kind",
+   "kind": "demon",
+   "x": "a demon"
+  },
+  {
+   "id": "k27",
+   "type": "kind",
+   "kind": "fairy",
+   "x": "a fairy"
+  },
+  {
+   "id": "k28",
+   "type": "kind",
+   "kind": "giant",
+   "x": "a giant"
+  },
+  {
+   "id": "k29",
+   "type": "kind",
+   "kind": "mermaid",
+   "x": "a mermaid"
+  },
+  {
+   "id": "k30",
+   "type": "kind",
+   "kind": "oracle",
+   "x": "an oracle"
+  },
+  {
+   "id": "k31",
+   "type": "kind",
+   "kind": "vampire",
+   "x": "a vampire"
+  },
+  {
+   "id": "k32",
+   "type": "kind",
+   "kind": "troll",
+   "x": "a troll"
+  },
+  {
+   "id": "k33",
+   "type": "kind",
+   "kind": "sun goddess",
+   "x": "a sun goddess"
+  },
+  {
+   "id": "k34",
+   "type": "kind",
+   "kind": "fox",
+   "x": "a fox"
+  },
+  {
+   "id": "k35",
+   "type": "kind",
+   "kind": "owl",
+   "x": "an owl"
+  },
+  {
+   "id": "k36",
+   "type": "kind",
+   "kind": "wolf",
+   "x": "a wolf"
+  },
+  {
+   "id": "k37",
+   "type": "kind",
+   "kind": "cat",
+   "x": "a cat"
+  },
+  {
+   "id": "k38",
+   "type": "kind",
+   "kind": "horse",
+   "x": "a horse"
+  },
+  {
+   "id": "k39",
+   "type": "kind",
+   "kind": "crow",
+   "x": "a crow"
+  },
+  {
+   "id": "k40",
+   "type": "kind",
+   "kind": "bear",
+   "x": "a bear"
+  },
+  {
+   "id": "k41",
+   "type": "kind",
+   "kind": "dolphin",
+   "x": "a dolphin"
+  },
+  {
+   "id": "k42",
+   "type": "kind",
+   "kind": "tortoise",
+   "x": "a tortoise"
+  },
+  {
+   "id": "k43",
+   "type": "kind",
+   "kind": "elephant",
+   "x": "an elephant"
+  },
+  {
+   "id": "k44",
+   "type": "kind",
+   "kind": "robot",
+   "x": "a robot"
+  },
+  {
+   "id": "k45",
+   "type": "kind",
+   "kind": "ship's computer",
+   "x": "a ship's computer"
+  },
+  {
+   "id": "k46",
+   "type": "kind",
+   "kind": "android",
+   "x": "an android"
+  },
+  {
+   "id": "k47",
+   "type": "kind",
+   "kind": "clockwork automaton",
+   "x": "a clockwork automaton"
+  },
+  {
+   "id": "k48",
+   "type": "kind",
+   "kind": "chess-playing machine",
+   "x": "a chess-playing machine"
+  },
+  {
+   "id": "k49",
+   "type": "kind",
+   "kind": "AI assistant",
+   "x": "an AI assistant"
+  },
+  {
+   "id": "k50",
+   "type": "kind",
+   "kind": "old oak tree",
+   "x": "an old oak tree"
+  },
+  {
+   "id": "k51",
+   "type": "kind",
+   "kind": "mountain",
+   "x": "a mountain"
+  },
+  {
+   "id": "k52",
+   "type": "kind",
+   "kind": "river",
+   "x": "a river"
+  },
+  {
+   "id": "k53",
+   "type": "kind",
+   "kind": "haunted house",
+   "x": "a haunted house"
+  },
+  {
+   "id": "k54",
+   "type": "kind",
+   "kind": "volcano",
+   "x": "a volcano"
+  },
+  {
+   "id": "k55",
+   "type": "kind",
+   "kind": "king",
+   "x": "a king"
+  },
+  {
+   "id": "k56",
+   "type": "kind",
+   "kind": "princess",
+   "x": "a princess"
+  },
+  {
+   "id": "k57",
+   "type": "kind",
+   "kind": "pirate",
+   "x": "a pirate"
+  },
+  {
+   "id": "k58",
+   "type": "kind",
+   "kind": "knight",
+   "x": "a knight"
+  },
+  {
+   "id": "k59",
+   "type": "kind",
+   "kind": "monk",
+   "x": "a monk"
+  },
+  {
+   "id": "a00",
+   "type": "attr",
+   "attr": "grumpy",
+   "x": "someone grumpy"
+  },
+  {
+   "id": "a01",
+   "type": "attr",
+   "attr": "cheerful",
+   "x": "someone cheerful"
+  },
+  {
+   "id": "a02",
+   "type": "attr",
+   "attr": "anxious",
+   "x": "someone anxious"
+  },
+  {
+   "id": "a03",
+   "type": "attr",
+   "attr": "proud",
+   "x": "someone proud"
+  },
+  {
+   "id": "a04",
+   "type": "attr",
+   "attr": "ancient",
+   "x": "someone ancient"
+  },
+  {
+   "id": "a05",
+   "type": "attr",
+   "attr": "young",
+   "x": "someone young"
+  },
+  {
+   "id": "a06",
+   "type": "attr",
+   "attr": "wise",
+   "x": "someone wise"
+  },
+  {
+   "id": "a07",
+   "type": "attr",
+   "attr": "cruel",
+   "x": "someone cruel"
+  },
+  {
+   "id": "a08",
+   "type": "attr",
+   "attr": "gentle",
+   "x": "someone gentle"
+  },
+  {
+   "id": "a09",
+   "type": "attr",
+   "attr": "lazy",
+   "x": "someone lazy"
+  },
+  {
+   "id": "a10",
+   "type": "attr",
+   "attr": "curious",
+   "x": "someone curious"
+  },
+  {
+   "id": "a11",
+   "type": "attr",
+   "attr": "lonely",
+   "x": "someone lonely"
+  },
+  {
+   "id": "a12",
+   "type": "attr",
+   "attr": "greedy",
+   "x": "someone greedy"
+  },
+  {
+   "id": "a13",
+   "type": "attr",
+   "attr": "brave",
+   "x": "someone brave"
+  },
+  {
+   "id": "a14",
+   "type": "attr",
+   "attr": "secretive",
+   "x": "someone secretive"
+  },
+  {
+   "id": "a15",
+   "type": "attr",
+   "attr": "pious",
+   "x": "someone pious"
+  },
+  {
+   "id": "a16",
+   "type": "attr",
+   "attr": "rebellious",
+   "x": "someone rebellious"
+  },
+  {
+   "id": "a17",
+   "type": "attr",
+   "attr": "melancholy",
+   "x": "someone melancholy"
+  },
+  {
+   "id": "a18",
+   "type": "attr",
+   "attr": "boastful",
+   "x": "someone boastful"
+  },
+  {
+   "id": "a19",
+   "type": "attr",
+   "attr": "forgetful",
+   "x": "someone forgetful"
+  },
+  {
+   "id": "c000",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "grumpy",
+   "x": "a grumpy lighthouse keeper"
+  },
+  {
+   "id": "c001",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "anxious",
+   "x": "an anxious lighthouse keeper"
+  },
+  {
+   "id": "c002",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "ancient",
+   "x": "an ancient lighthouse keeper"
+  },
+  {
+   "id": "c003",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "wise",
+   "x": "a wise lighthouse keeper"
+  },
+  {
+   "id": "c004",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "gentle",
+   "x": "a gentle lighthouse keeper"
+  },
+  {
+   "id": "c005",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "curious",
+   "x": "a curious lighthouse keeper"
+  },
+  {
+   "id": "c006",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "greedy",
+   "x": "a greedy lighthouse keeper"
+  },
+  {
+   "id": "c007",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "secretive",
+   "x": "a secretive lighthouse keeper"
+  },
+  {
+   "id": "c008",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "rebellious",
+   "x": "a rebellious lighthouse keeper"
+  },
+  {
+   "id": "c009",
+   "type": "combo",
+   "kind": "lighthouse keeper",
+   "attr": "boastful",
+   "x": "a boastful lighthouse keeper"
+  },
+  {
+   "id": "c010",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "cheerful",
+   "x": "a cheerful blacksmith"
+  },
+  {
+   "id": "c011",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "proud",
+   "x": "a proud blacksmith"
+  },
+  {
+   "id": "c012",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "young",
+   "x": "a young blacksmith"
+  },
+  {
+   "id": "c013",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "cruel",
+   "x": "a cruel blacksmith"
+  },
+  {
+   "id": "c014",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "lazy",
+   "x": "a lazy blacksmith"
+  },
+  {
+   "id": "c015",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "lonely",
+   "x": "a lonely blacksmith"
+  },
+  {
+   "id": "c016",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "brave",
+   "x": "a brave blacksmith"
+  },
+  {
+   "id": "c017",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "pious",
+   "x": "a pious blacksmith"
+  },
+  {
+   "id": "c018",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "melancholy",
+   "x": "a melancholy blacksmith"
+  },
+  {
+   "id": "c019",
+   "type": "combo",
+   "kind": "blacksmith",
+   "attr": "forgetful",
+   "x": "a forgetful blacksmith"
+  },
+  {
+   "id": "c020",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "anxious",
+   "x": "an anxious sea captain"
+  },
+  {
+   "id": "c021",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "ancient",
+   "x": "an ancient sea captain"
+  },
+  {
+   "id": "c022",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "wise",
+   "x": "a wise sea captain"
+  },
+  {
+   "id": "c023",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "gentle",
+   "x": "a gentle sea captain"
+  },
+  {
+   "id": "c024",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "curious",
+   "x": "a curious sea captain"
+  },
+  {
+   "id": "c025",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "greedy",
+   "x": "a greedy sea captain"
+  },
+  {
+   "id": "c026",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "secretive",
+   "x": "a secretive sea captain"
+  },
+  {
+   "id": "c027",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "rebellious",
+   "x": "a rebellious sea captain"
+  },
+  {
+   "id": "c028",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "boastful",
+   "x": "a boastful sea captain"
+  },
+  {
+   "id": "c029",
+   "type": "combo",
+   "kind": "sea captain",
+   "attr": "grumpy",
+   "x": "a grumpy sea captain"
+  },
+  {
+   "id": "c030",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "proud",
+   "x": "a proud schoolteacher"
+  },
+  {
+   "id": "c031",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "young",
+   "x": "a young schoolteacher"
+  },
+  {
+   "id": "c032",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "cruel",
+   "x": "a cruel schoolteacher"
+  },
+  {
+   "id": "c033",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "lazy",
+   "x": "a lazy schoolteacher"
+  },
+  {
+   "id": "c034",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "lonely",
+   "x": "a lonely schoolteacher"
+  },
+  {
+   "id": "c035",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "brave",
+   "x": "a brave schoolteacher"
+  },
+  {
+   "id": "c036",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "pious",
+   "x": "a pious schoolteacher"
+  },
+  {
+   "id": "c037",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "melancholy",
+   "x": "a melancholy schoolteacher"
+  },
+  {
+   "id": "c038",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "forgetful",
+   "x": "a forgetful schoolteacher"
+  },
+  {
+   "id": "c039",
+   "type": "combo",
+   "kind": "schoolteacher",
+   "attr": "cheerful",
+   "x": "a cheerful schoolteacher"
+  },
+  {
+   "id": "c040",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "ancient",
+   "x": "an ancient nurse"
+  },
+  {
+   "id": "c041",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "wise",
+   "x": "a wise nurse"
+  },
+  {
+   "id": "c042",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "gentle",
+   "x": "a gentle nurse"
+  },
+  {
+   "id": "c043",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "curious",
+   "x": "a curious nurse"
+  },
+  {
+   "id": "c044",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "greedy",
+   "x": "a greedy nurse"
+  },
+  {
+   "id": "c045",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "secretive",
+   "x": "a secretive nurse"
+  },
+  {
+   "id": "c046",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "rebellious",
+   "x": "a rebellious nurse"
+  },
+  {
+   "id": "c047",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "boastful",
+   "x": "a boastful nurse"
+  },
+  {
+   "id": "c048",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "grumpy",
+   "x": "a grumpy nurse"
+  },
+  {
+   "id": "c049",
+   "type": "combo",
+   "kind": "nurse",
+   "attr": "anxious",
+   "x": "an anxious nurse"
+  },
+  {
+   "id": "c050",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "young",
+   "x": "a young farmer"
+  },
+  {
+   "id": "c051",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "cruel",
+   "x": "a cruel farmer"
+  },
+  {
+   "id": "c052",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "lazy",
+   "x": "a lazy farmer"
+  },
+  {
+   "id": "c053",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "lonely",
+   "x": "a lonely farmer"
+  },
+  {
+   "id": "c054",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "brave",
+   "x": "a brave farmer"
+  },
+  {
+   "id": "c055",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "pious",
+   "x": "a pious farmer"
+  },
+  {
+   "id": "c056",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "melancholy",
+   "x": "a melancholy farmer"
+  },
+  {
+   "id": "c057",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "forgetful",
+   "x": "a forgetful farmer"
+  },
+  {
+   "id": "c058",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "cheerful",
+   "x": "a cheerful farmer"
+  },
+  {
+   "id": "c059",
+   "type": "combo",
+   "kind": "farmer",
+   "attr": "proud",
+   "x": "a proud farmer"
+  },
+  {
+   "id": "c060",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "wise",
+   "x": "a wise soldier"
+  },
+  {
+   "id": "c061",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "gentle",
+   "x": "a gentle soldier"
+  },
+  {
+   "id": "c062",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "curious",
+   "x": "a curious soldier"
+  },
+  {
+   "id": "c063",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "greedy",
+   "x": "a greedy soldier"
+  },
+  {
+   "id": "c064",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "secretive",
+   "x": "a secretive soldier"
+  },
+  {
+   "id": "c065",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "rebellious",
+   "x": "a rebellious soldier"
+  },
+  {
+   "id": "c066",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "boastful",
+   "x": "a boastful soldier"
+  },
+  {
+   "id": "c067",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "grumpy",
+   "x": "a grumpy soldier"
+  },
+  {
+   "id": "c068",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "anxious",
+   "x": "an anxious soldier"
+  },
+  {
+   "id": "c069",
+   "type": "combo",
+   "kind": "soldier",
+   "attr": "ancient",
+   "x": "an ancient soldier"
+  },
+  {
+   "id": "c070",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "cruel",
+   "x": "a cruel merchant"
+  },
+  {
+   "id": "c071",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "lazy",
+   "x": "a lazy merchant"
+  },
+  {
+   "id": "c072",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "lonely",
+   "x": "a lonely merchant"
+  },
+  {
+   "id": "c073",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "brave",
+   "x": "a brave merchant"
+  },
+  {
+   "id": "c074",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "pious",
+   "x": "a pious merchant"
+  },
+  {
+   "id": "c075",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "melancholy",
+   "x": "a melancholy merchant"
+  },
+  {
+   "id": "c076",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "forgetful",
+   "x": "a forgetful merchant"
+  },
+  {
+   "id": "c077",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "cheerful",
+   "x": "a cheerful merchant"
+  },
+  {
+   "id": "c078",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "proud",
+   "x": "a proud merchant"
+  },
+  {
+   "id": "c079",
+   "type": "combo",
+   "kind": "merchant",
+   "attr": "young",
+   "x": "a young merchant"
+  },
+  {
+   "id": "c080",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "gentle",
+   "x": "a gentle judge"
+  },
+  {
+   "id": "c081",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "curious",
+   "x": "a curious judge"
+  },
+  {
+   "id": "c082",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "greedy",
+   "x": "a greedy judge"
+  },
+  {
+   "id": "c083",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "secretive",
+   "x": "a secretive judge"
+  },
+  {
+   "id": "c084",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "rebellious",
+   "x": "a rebellious judge"
+  },
+  {
+   "id": "c085",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "boastful",
+   "x": "a boastful judge"
+  },
+  {
+   "id": "c086",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "grumpy",
+   "x": "a grumpy judge"
+  },
+  {
+   "id": "c087",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "anxious",
+   "x": "an anxious judge"
+  },
+  {
+   "id": "c088",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "ancient",
+   "x": "an ancient judge"
+  },
+  {
+   "id": "c089",
+   "type": "combo",
+   "kind": "judge",
+   "attr": "wise",
+   "x": "a wise judge"
+  },
+  {
+   "id": "c090",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "lazy",
+   "x": "a lazy cook"
+  },
+  {
+   "id": "c091",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "lonely",
+   "x": "a lonely cook"
+  },
+  {
+   "id": "c092",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "brave",
+   "x": "a brave cook"
+  },
+  {
+   "id": "c093",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "pious",
+   "x": "a pious cook"
+  },
+  {
+   "id": "c094",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "melancholy",
+   "x": "a melancholy cook"
+  },
+  {
+   "id": "c095",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "forgetful",
+   "x": "a forgetful cook"
+  },
+  {
+   "id": "c096",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "cheerful",
+   "x": "a cheerful cook"
+  },
+  {
+   "id": "c097",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "proud",
+   "x": "a proud cook"
+  },
+  {
+   "id": "c098",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "young",
+   "x": "a young cook"
+  },
+  {
+   "id": "c099",
+   "type": "combo",
+   "kind": "cook",
+   "attr": "cruel",
+   "x": "a cruel cook"
+  },
+  {
+   "id": "c100",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "curious",
+   "x": "a curious librarian"
+  },
+  {
+   "id": "c101",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "greedy",
+   "x": "a greedy librarian"
+  },
+  {
+   "id": "c102",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "secretive",
+   "x": "a secretive librarian"
+  },
+  {
+   "id": "c103",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "rebellious",
+   "x": "a rebellious librarian"
+  },
+  {
+   "id": "c104",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "boastful",
+   "x": "a boastful librarian"
+  },
+  {
+   "id": "c105",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "grumpy",
+   "x": "a grumpy librarian"
+  },
+  {
+   "id": "c106",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "anxious",
+   "x": "an anxious librarian"
+  },
+  {
+   "id": "c107",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "ancient",
+   "x": "an ancient librarian"
+  },
+  {
+   "id": "c108",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "wise",
+   "x": "a wise librarian"
+  },
+  {
+   "id": "c109",
+   "type": "combo",
+   "kind": "librarian",
+   "attr": "gentle",
+   "x": "a gentle librarian"
+  },
+  {
+   "id": "c110",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "lonely",
+   "x": "a lonely miner"
+  },
+  {
+   "id": "c111",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "brave",
+   "x": "a brave miner"
+  },
+  {
+   "id": "c112",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "pious",
+   "x": "a pious miner"
+  },
+  {
+   "id": "c113",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "melancholy",
+   "x": "a melancholy miner"
+  },
+  {
+   "id": "c114",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "forgetful",
+   "x": "a forgetful miner"
+  },
+  {
+   "id": "c115",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "cheerful",
+   "x": "a cheerful miner"
+  },
+  {
+   "id": "c116",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "proud",
+   "x": "a proud miner"
+  },
+  {
+   "id": "c117",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "young",
+   "x": "a young miner"
+  },
+  {
+   "id": "c118",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "cruel",
+   "x": "a cruel miner"
+  },
+  {
+   "id": "c119",
+   "type": "combo",
+   "kind": "miner",
+   "attr": "lazy",
+   "x": "a lazy miner"
+  },
+  {
+   "id": "c120",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "greedy",
+   "x": "a greedy shepherd"
+  },
+  {
+   "id": "c121",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "secretive",
+   "x": "a secretive shepherd"
+  },
+  {
+   "id": "c122",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "rebellious",
+   "x": "a rebellious shepherd"
+  },
+  {
+   "id": "c123",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "boastful",
+   "x": "a boastful shepherd"
+  },
+  {
+   "id": "c124",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "grumpy",
+   "x": "a grumpy shepherd"
+  },
+  {
+   "id": "c125",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "anxious",
+   "x": "an anxious shepherd"
+  },
+  {
+   "id": "c126",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "ancient",
+   "x": "an ancient shepherd"
+  },
+  {
+   "id": "c127",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "wise",
+   "x": "a wise shepherd"
+  },
+  {
+   "id": "c128",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "gentle",
+   "x": "a gentle shepherd"
+  },
+  {
+   "id": "c129",
+   "type": "combo",
+   "kind": "shepherd",
+   "attr": "curious",
+   "x": "a curious shepherd"
+  },
+  {
+   "id": "c130",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "brave",
+   "x": "a brave tailor"
+  },
+  {
+   "id": "c131",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "pious",
+   "x": "a pious tailor"
+  },
+  {
+   "id": "c132",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "melancholy",
+   "x": "a melancholy tailor"
+  },
+  {
+   "id": "c133",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "forgetful",
+   "x": "a forgetful tailor"
+  },
+  {
+   "id": "c134",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "cheerful",
+   "x": "a cheerful tailor"
+  },
+  {
+   "id": "c135",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "proud",
+   "x": "a proud tailor"
+  },
+  {
+   "id": "c136",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "young",
+   "x": "a young tailor"
+  },
+  {
+   "id": "c137",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "cruel",
+   "x": "a cruel tailor"
+  },
+  {
+   "id": "c138",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "lazy",
+   "x": "a lazy tailor"
+  },
+  {
+   "id": "c139",
+   "type": "combo",
+   "kind": "tailor",
+   "attr": "lonely",
+   "x": "a lonely tailor"
+  },
+  {
+   "id": "c140",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "secretive",
+   "x": "a secretive detective"
+  },
+  {
+   "id": "c141",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "rebellious",
+   "x": "a rebellious detective"
+  },
+  {
+   "id": "c142",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "boastful",
+   "x": "a boastful detective"
+  },
+  {
+   "id": "c143",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "grumpy",
+   "x": "a grumpy detective"
+  },
+  {
+   "id": "c144",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "anxious",
+   "x": "an anxious detective"
+  },
+  {
+   "id": "c145",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "ancient",
+   "x": "an ancient detective"
+  },
+  {
+   "id": "c146",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "wise",
+   "x": "a wise detective"
+  },
+  {
+   "id": "c147",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "gentle",
+   "x": "a gentle detective"
+  },
+  {
+   "id": "c148",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "curious",
+   "x": "a curious detective"
+  },
+  {
+   "id": "c149",
+   "type": "combo",
+   "kind": "detective",
+   "attr": "greedy",
+   "x": "a greedy detective"
+  },
+  {
+   "id": "c150",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "pious",
+   "x": "a pious priest"
+  },
+  {
+   "id": "c151",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "melancholy",
+   "x": "a melancholy priest"
+  },
+  {
+   "id": "c152",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "forgetful",
+   "x": "a forgetful priest"
+  },
+  {
+   "id": "c153",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "cheerful",
+   "x": "a cheerful priest"
+  },
+  {
+   "id": "c154",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "proud",
+   "x": "a proud priest"
+  },
+  {
+   "id": "c155",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "young",
+   "x": "a young priest"
+  },
+  {
+   "id": "c156",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "cruel",
+   "x": "a cruel priest"
+  },
+  {
+   "id": "c157",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "lazy",
+   "x": "a lazy priest"
+  },
+  {
+   "id": "c158",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "lonely",
+   "x": "a lonely priest"
+  },
+  {
+   "id": "c159",
+   "type": "combo",
+   "kind": "priest",
+   "attr": "brave",
+   "x": "a brave priest"
+  },
+  {
+   "id": "c160",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "rebellious",
+   "x": "a rebellious sailor"
+  },
+  {
+   "id": "c161",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "boastful",
+   "x": "a boastful sailor"
+  },
+  {
+   "id": "c162",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "grumpy",
+   "x": "a grumpy sailor"
+  },
+  {
+   "id": "c163",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "anxious",
+   "x": "an anxious sailor"
+  },
+  {
+   "id": "c164",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "ancient",
+   "x": "an ancient sailor"
+  },
+  {
+   "id": "c165",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "wise",
+   "x": "a wise sailor"
+  },
+  {
+   "id": "c166",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "gentle",
+   "x": "a gentle sailor"
+  },
+  {
+   "id": "c167",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "curious",
+   "x": "a curious sailor"
+  },
+  {
+   "id": "c168",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "greedy",
+   "x": "a greedy sailor"
+  },
+  {
+   "id": "c169",
+   "type": "combo",
+   "kind": "sailor",
+   "attr": "secretive",
+   "x": "a secretive sailor"
+  },
+  {
+   "id": "c170",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "melancholy",
+   "x": "a melancholy scientist"
+  },
+  {
+   "id": "c171",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "forgetful",
+   "x": "a forgetful scientist"
+  },
+  {
+   "id": "c172",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "cheerful",
+   "x": "a cheerful scientist"
+  },
+  {
+   "id": "c173",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "proud",
+   "x": "a proud scientist"
+  },
+  {
+   "id": "c174",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "young",
+   "x": "a young scientist"
+  },
+  {
+   "id": "c175",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "cruel",
+   "x": "a cruel scientist"
+  },
+  {
+   "id": "c176",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "lazy",
+   "x": "a lazy scientist"
+  },
+  {
+   "id": "c177",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "lonely",
+   "x": "a lonely scientist"
+  },
+  {
+   "id": "c178",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "brave",
+   "x": "a brave scientist"
+  },
+  {
+   "id": "c179",
+   "type": "combo",
+   "kind": "scientist",
+   "attr": "pious",
+   "x": "a pious scientist"
+  },
+  {
+   "id": "c180",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "boastful",
+   "x": "a boastful poet"
+  },
+  {
+   "id": "c181",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "grumpy",
+   "x": "a grumpy poet"
+  },
+  {
+   "id": "c182",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "anxious",
+   "x": "an anxious poet"
+  },
+  {
+   "id": "c183",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "ancient",
+   "x": "an ancient poet"
+  },
+  {
+   "id": "c184",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "wise",
+   "x": "a wise poet"
+  },
+  {
+   "id": "c185",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "gentle",
+   "x": "a gentle poet"
+  },
+  {
+   "id": "c186",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "curious",
+   "x": "a curious poet"
+  },
+  {
+   "id": "c187",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "greedy",
+   "x": "a greedy poet"
+  },
+  {
+   "id": "c188",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "secretive",
+   "x": "a secretive poet"
+  },
+  {
+   "id": "c189",
+   "type": "combo",
+   "kind": "poet",
+   "attr": "rebellious",
+   "x": "a rebellious poet"
+  },
+  {
+   "id": "c190",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "forgetful",
+   "x": "a forgetful innkeeper"
+  },
+  {
+   "id": "c191",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "cheerful",
+   "x": "a cheerful innkeeper"
+  },
+  {
+   "id": "c192",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "proud",
+   "x": "a proud innkeeper"
+  },
+  {
+   "id": "c193",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "young",
+   "x": "a young innkeeper"
+  },
+  {
+   "id": "c194",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "cruel",
+   "x": "a cruel innkeeper"
+  },
+  {
+   "id": "c195",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "lazy",
+   "x": "a lazy innkeeper"
+  },
+  {
+   "id": "c196",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "lonely",
+   "x": "a lonely innkeeper"
+  },
+  {
+   "id": "c197",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "brave",
+   "x": "a brave innkeeper"
+  },
+  {
+   "id": "c198",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "pious",
+   "x": "a pious innkeeper"
+  },
+  {
+   "id": "c199",
+   "type": "combo",
+   "kind": "innkeeper",
+   "attr": "melancholy",
+   "x": "a melancholy innkeeper"
+  },
+  {
+   "id": "c200",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "grumpy",
+   "x": "a grumpy war god"
+  },
+  {
+   "id": "c201",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "anxious",
+   "x": "an anxious war god"
+  },
+  {
+   "id": "c202",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "ancient",
+   "x": "an ancient war god"
+  },
+  {
+   "id": "c203",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "wise",
+   "x": "a wise war god"
+  },
+  {
+   "id": "c204",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "gentle",
+   "x": "a gentle war god"
+  },
+  {
+   "id": "c205",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "curious",
+   "x": "a curious war god"
+  },
+  {
+   "id": "c206",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "greedy",
+   "x": "a greedy war god"
+  },
+  {
+   "id": "c207",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "secretive",
+   "x": "a secretive war god"
+  },
+  {
+   "id": "c208",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "rebellious",
+   "x": "a rebellious war god"
+  },
+  {
+   "id": "c209",
+   "type": "combo",
+   "kind": "war god",
+   "attr": "boastful",
+   "x": "a boastful war god"
+  },
+  {
+   "id": "c210",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "cheerful",
+   "x": "a cheerful river spirit"
+  },
+  {
+   "id": "c211",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "proud",
+   "x": "a proud river spirit"
+  },
+  {
+   "id": "c212",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "young",
+   "x": "a young river spirit"
+  },
+  {
+   "id": "c213",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "cruel",
+   "x": "a cruel river spirit"
+  },
+  {
+   "id": "c214",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "lazy",
+   "x": "a lazy river spirit"
+  },
+  {
+   "id": "c215",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "lonely",
+   "x": "a lonely river spirit"
+  },
+  {
+   "id": "c216",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "brave",
+   "x": "a brave river spirit"
+  },
+  {
+   "id": "c217",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "pious",
+   "x": "a pious river spirit"
+  },
+  {
+   "id": "c218",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "melancholy",
+   "x": "a melancholy river spirit"
+  },
+  {
+   "id": "c219",
+   "type": "combo",
+   "kind": "river spirit",
+   "attr": "forgetful",
+   "x": "a forgetful river spirit"
+  },
+  {
+   "id": "c220",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "anxious",
+   "x": "an anxious dragon"
+  },
+  {
+   "id": "c221",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "ancient",
+   "x": "an ancient dragon"
+  },
+  {
+   "id": "c222",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "wise",
+   "x": "a wise dragon"
+  },
+  {
+   "id": "c223",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "gentle",
+   "x": "a gentle dragon"
+  },
+  {
+   "id": "c224",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "curious",
+   "x": "a curious dragon"
+  },
+  {
+   "id": "c225",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "greedy",
+   "x": "a greedy dragon"
+  },
+  {
+   "id": "c226",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "secretive",
+   "x": "a secretive dragon"
+  },
+  {
+   "id": "c227",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "rebellious",
+   "x": "a rebellious dragon"
+  },
+  {
+   "id": "c228",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "boastful",
+   "x": "a boastful dragon"
+  },
+  {
+   "id": "c229",
+   "type": "combo",
+   "kind": "dragon",
+   "attr": "grumpy",
+   "x": "a grumpy dragon"
+  },
+  {
+   "id": "c230",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "proud",
+   "x": "a proud witch"
+  },
+  {
+   "id": "c231",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "young",
+   "x": "a young witch"
+  },
+  {
+   "id": "c232",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "cruel",
+   "x": "a cruel witch"
+  },
+  {
+   "id": "c233",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "lazy",
+   "x": "a lazy witch"
+  },
+  {
+   "id": "c234",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "lonely",
+   "x": "a lonely witch"
+  },
+  {
+   "id": "c235",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "brave",
+   "x": "a brave witch"
+  },
+  {
+   "id": "c236",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "pious",
+   "x": "a pious witch"
+  },
+  {
+   "id": "c237",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "melancholy",
+   "x": "a melancholy witch"
+  },
+  {
+   "id": "c238",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "forgetful",
+   "x": "a forgetful witch"
+  },
+  {
+   "id": "c239",
+   "type": "combo",
+   "kind": "witch",
+   "attr": "cheerful",
+   "x": "a cheerful witch"
+  },
+  {
+   "id": "c240",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "ancient",
+   "x": "an ancient ghost"
+  },
+  {
+   "id": "c241",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "wise",
+   "x": "a wise ghost"
+  },
+  {
+   "id": "c242",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "gentle",
+   "x": "a gentle ghost"
+  },
+  {
+   "id": "c243",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "curious",
+   "x": "a curious ghost"
+  },
+  {
+   "id": "c244",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "greedy",
+   "x": "a greedy ghost"
+  },
+  {
+   "id": "c245",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "secretive",
+   "x": "a secretive ghost"
+  },
+  {
+   "id": "c246",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "rebellious",
+   "x": "a rebellious ghost"
+  },
+  {
+   "id": "c247",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "boastful",
+   "x": "a boastful ghost"
+  },
+  {
+   "id": "c248",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "grumpy",
+   "x": "a grumpy ghost"
+  },
+  {
+   "id": "c249",
+   "type": "combo",
+   "kind": "ghost",
+   "attr": "anxious",
+   "x": "an anxious ghost"
+  },
+  {
+   "id": "c250",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "young",
+   "x": "a young angel"
+  },
+  {
+   "id": "c251",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "cruel",
+   "x": "a cruel angel"
+  },
+  {
+   "id": "c252",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "lazy",
+   "x": "a lazy angel"
+  },
+  {
+   "id": "c253",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "lonely",
+   "x": "a lonely angel"
+  },
+  {
+   "id": "c254",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "brave",
+   "x": "a brave angel"
+  },
+  {
+   "id": "c255",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "pious",
+   "x": "a pious angel"
+  },
+  {
+   "id": "c256",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "melancholy",
+   "x": "a melancholy angel"
+  },
+  {
+   "id": "c257",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "forgetful",
+   "x": "a forgetful angel"
+  },
+  {
+   "id": "c258",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "cheerful",
+   "x": "a cheerful angel"
+  },
+  {
+   "id": "c259",
+   "type": "combo",
+   "kind": "angel",
+   "attr": "proud",
+   "x": "a proud angel"
+  },
+  {
+   "id": "c260",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "wise",
+   "x": "a wise demon"
+  },
+  {
+   "id": "c261",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "gentle",
+   "x": "a gentle demon"
+  },
+  {
+   "id": "c262",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "curious",
+   "x": "a curious demon"
+  },
+  {
+   "id": "c263",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "greedy",
+   "x": "a greedy demon"
+  },
+  {
+   "id": "c264",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "secretive",
+   "x": "a secretive demon"
+  },
+  {
+   "id": "c265",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "rebellious",
+   "x": "a rebellious demon"
+  },
+  {
+   "id": "c266",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "boastful",
+   "x": "a boastful demon"
+  },
+  {
+   "id": "c267",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "grumpy",
+   "x": "a grumpy demon"
+  },
+  {
+   "id": "c268",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "anxious",
+   "x": "an anxious demon"
+  },
+  {
+   "id": "c269",
+   "type": "combo",
+   "kind": "demon",
+   "attr": "ancient",
+   "x": "an ancient demon"
+  },
+  {
+   "id": "c270",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "cruel",
+   "x": "a cruel fairy"
+  },
+  {
+   "id": "c271",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "lazy",
+   "x": "a lazy fairy"
+  },
+  {
+   "id": "c272",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "lonely",
+   "x": "a lonely fairy"
+  },
+  {
+   "id": "c273",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "brave",
+   "x": "a brave fairy"
+  },
+  {
+   "id": "c274",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "pious",
+   "x": "a pious fairy"
+  },
+  {
+   "id": "c275",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "melancholy",
+   "x": "a melancholy fairy"
+  },
+  {
+   "id": "c276",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "forgetful",
+   "x": "a forgetful fairy"
+  },
+  {
+   "id": "c277",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "cheerful",
+   "x": "a cheerful fairy"
+  },
+  {
+   "id": "c278",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "proud",
+   "x": "a proud fairy"
+  },
+  {
+   "id": "c279",
+   "type": "combo",
+   "kind": "fairy",
+   "attr": "young",
+   "x": "a young fairy"
+  },
+  {
+   "id": "c280",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "gentle",
+   "x": "a gentle giant"
+  },
+  {
+   "id": "c281",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "curious",
+   "x": "a curious giant"
+  },
+  {
+   "id": "c282",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "greedy",
+   "x": "a greedy giant"
+  },
+  {
+   "id": "c283",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "secretive",
+   "x": "a secretive giant"
+  },
+  {
+   "id": "c284",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "rebellious",
+   "x": "a rebellious giant"
+  },
+  {
+   "id": "c285",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "boastful",
+   "x": "a boastful giant"
+  },
+  {
+   "id": "c286",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "grumpy",
+   "x": "a grumpy giant"
+  },
+  {
+   "id": "c287",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "anxious",
+   "x": "an anxious giant"
+  },
+  {
+   "id": "c288",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "ancient",
+   "x": "an ancient giant"
+  },
+  {
+   "id": "c289",
+   "type": "combo",
+   "kind": "giant",
+   "attr": "wise",
+   "x": "a wise giant"
+  },
+  {
+   "id": "c290",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "lazy",
+   "x": "a lazy mermaid"
+  },
+  {
+   "id": "c291",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "lonely",
+   "x": "a lonely mermaid"
+  },
+  {
+   "id": "c292",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "brave",
+   "x": "a brave mermaid"
+  },
+  {
+   "id": "c293",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "pious",
+   "x": "a pious mermaid"
+  },
+  {
+   "id": "c294",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "melancholy",
+   "x": "a melancholy mermaid"
+  },
+  {
+   "id": "c295",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "forgetful",
+   "x": "a forgetful mermaid"
+  },
+  {
+   "id": "c296",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "cheerful",
+   "x": "a cheerful mermaid"
+  },
+  {
+   "id": "c297",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "proud",
+   "x": "a proud mermaid"
+  },
+  {
+   "id": "c298",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "young",
+   "x": "a young mermaid"
+  },
+  {
+   "id": "c299",
+   "type": "combo",
+   "kind": "mermaid",
+   "attr": "cruel",
+   "x": "a cruel mermaid"
+  },
+  {
+   "id": "c300",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "curious",
+   "x": "a curious oracle"
+  },
+  {
+   "id": "c301",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "greedy",
+   "x": "a greedy oracle"
+  },
+  {
+   "id": "c302",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "secretive",
+   "x": "a secretive oracle"
+  },
+  {
+   "id": "c303",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "rebellious",
+   "x": "a rebellious oracle"
+  },
+  {
+   "id": "c304",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "boastful",
+   "x": "a boastful oracle"
+  },
+  {
+   "id": "c305",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "grumpy",
+   "x": "a grumpy oracle"
+  },
+  {
+   "id": "c306",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "anxious",
+   "x": "an anxious oracle"
+  },
+  {
+   "id": "c307",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "ancient",
+   "x": "an ancient oracle"
+  },
+  {
+   "id": "c308",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "wise",
+   "x": "a wise oracle"
+  },
+  {
+   "id": "c309",
+   "type": "combo",
+   "kind": "oracle",
+   "attr": "gentle",
+   "x": "a gentle oracle"
+  },
+  {
+   "id": "c310",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "lonely",
+   "x": "a lonely vampire"
+  },
+  {
+   "id": "c311",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "brave",
+   "x": "a brave vampire"
+  },
+  {
+   "id": "c312",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "pious",
+   "x": "a pious vampire"
+  },
+  {
+   "id": "c313",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "melancholy",
+   "x": "a melancholy vampire"
+  },
+  {
+   "id": "c314",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "forgetful",
+   "x": "a forgetful vampire"
+  },
+  {
+   "id": "c315",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "cheerful",
+   "x": "a cheerful vampire"
+  },
+  {
+   "id": "c316",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "proud",
+   "x": "a proud vampire"
+  },
+  {
+   "id": "c317",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "young",
+   "x": "a young vampire"
+  },
+  {
+   "id": "c318",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "cruel",
+   "x": "a cruel vampire"
+  },
+  {
+   "id": "c319",
+   "type": "combo",
+   "kind": "vampire",
+   "attr": "lazy",
+   "x": "a lazy vampire"
+  },
+  {
+   "id": "c320",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "greedy",
+   "x": "a greedy troll"
+  },
+  {
+   "id": "c321",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "secretive",
+   "x": "a secretive troll"
+  },
+  {
+   "id": "c322",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "rebellious",
+   "x": "a rebellious troll"
+  },
+  {
+   "id": "c323",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "boastful",
+   "x": "a boastful troll"
+  },
+  {
+   "id": "c324",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "grumpy",
+   "x": "a grumpy troll"
+  },
+  {
+   "id": "c325",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "anxious",
+   "x": "an anxious troll"
+  },
+  {
+   "id": "c326",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "ancient",
+   "x": "an ancient troll"
+  },
+  {
+   "id": "c327",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "wise",
+   "x": "a wise troll"
+  },
+  {
+   "id": "c328",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "gentle",
+   "x": "a gentle troll"
+  },
+  {
+   "id": "c329",
+   "type": "combo",
+   "kind": "troll",
+   "attr": "curious",
+   "x": "a curious troll"
+  },
+  {
+   "id": "c330",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "brave",
+   "x": "a brave sun goddess"
+  },
+  {
+   "id": "c331",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "pious",
+   "x": "a pious sun goddess"
+  },
+  {
+   "id": "c332",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "melancholy",
+   "x": "a melancholy sun goddess"
+  },
+  {
+   "id": "c333",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "forgetful",
+   "x": "a forgetful sun goddess"
+  },
+  {
+   "id": "c334",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "cheerful",
+   "x": "a cheerful sun goddess"
+  },
+  {
+   "id": "c335",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "proud",
+   "x": "a proud sun goddess"
+  },
+  {
+   "id": "c336",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "young",
+   "x": "a young sun goddess"
+  },
+  {
+   "id": "c337",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "cruel",
+   "x": "a cruel sun goddess"
+  },
+  {
+   "id": "c338",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "lazy",
+   "x": "a lazy sun goddess"
+  },
+  {
+   "id": "c339",
+   "type": "combo",
+   "kind": "sun goddess",
+   "attr": "lonely",
+   "x": "a lonely sun goddess"
+  },
+  {
+   "id": "c340",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "secretive",
+   "x": "a secretive fox"
+  },
+  {
+   "id": "c341",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "rebellious",
+   "x": "a rebellious fox"
+  },
+  {
+   "id": "c342",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "boastful",
+   "x": "a boastful fox"
+  },
+  {
+   "id": "c343",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "grumpy",
+   "x": "a grumpy fox"
+  },
+  {
+   "id": "c344",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "anxious",
+   "x": "an anxious fox"
+  },
+  {
+   "id": "c345",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "ancient",
+   "x": "an ancient fox"
+  },
+  {
+   "id": "c346",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "wise",
+   "x": "a wise fox"
+  },
+  {
+   "id": "c347",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "gentle",
+   "x": "a gentle fox"
+  },
+  {
+   "id": "c348",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "curious",
+   "x": "a curious fox"
+  },
+  {
+   "id": "c349",
+   "type": "combo",
+   "kind": "fox",
+   "attr": "greedy",
+   "x": "a greedy fox"
+  },
+  {
+   "id": "c350",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "pious",
+   "x": "a pious owl"
+  },
+  {
+   "id": "c351",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "melancholy",
+   "x": "a melancholy owl"
+  },
+  {
+   "id": "c352",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "forgetful",
+   "x": "a forgetful owl"
+  },
+  {
+   "id": "c353",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "cheerful",
+   "x": "a cheerful owl"
+  },
+  {
+   "id": "c354",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "proud",
+   "x": "a proud owl"
+  },
+  {
+   "id": "c355",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "young",
+   "x": "a young owl"
+  },
+  {
+   "id": "c356",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "cruel",
+   "x": "a cruel owl"
+  },
+  {
+   "id": "c357",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "lazy",
+   "x": "a lazy owl"
+  },
+  {
+   "id": "c358",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "lonely",
+   "x": "a lonely owl"
+  },
+  {
+   "id": "c359",
+   "type": "combo",
+   "kind": "owl",
+   "attr": "brave",
+   "x": "a brave owl"
+  },
+  {
+   "id": "c360",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "rebellious",
+   "x": "a rebellious wolf"
+  },
+  {
+   "id": "c361",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "boastful",
+   "x": "a boastful wolf"
+  },
+  {
+   "id": "c362",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "grumpy",
+   "x": "a grumpy wolf"
+  },
+  {
+   "id": "c363",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "anxious",
+   "x": "an anxious wolf"
+  },
+  {
+   "id": "c364",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "ancient",
+   "x": "an ancient wolf"
+  },
+  {
+   "id": "c365",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "wise",
+   "x": "a wise wolf"
+  },
+  {
+   "id": "c366",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "gentle",
+   "x": "a gentle wolf"
+  },
+  {
+   "id": "c367",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "curious",
+   "x": "a curious wolf"
+  },
+  {
+   "id": "c368",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "greedy",
+   "x": "a greedy wolf"
+  },
+  {
+   "id": "c369",
+   "type": "combo",
+   "kind": "wolf",
+   "attr": "secretive",
+   "x": "a secretive wolf"
+  },
+  {
+   "id": "c370",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "melancholy",
+   "x": "a melancholy cat"
+  },
+  {
+   "id": "c371",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "forgetful",
+   "x": "a forgetful cat"
+  },
+  {
+   "id": "c372",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "cheerful",
+   "x": "a cheerful cat"
+  },
+  {
+   "id": "c373",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "proud",
+   "x": "a proud cat"
+  },
+  {
+   "id": "c374",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "young",
+   "x": "a young cat"
+  },
+  {
+   "id": "c375",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "cruel",
+   "x": "a cruel cat"
+  },
+  {
+   "id": "c376",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "lazy",
+   "x": "a lazy cat"
+  },
+  {
+   "id": "c377",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "lonely",
+   "x": "a lonely cat"
+  },
+  {
+   "id": "c378",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "brave",
+   "x": "a brave cat"
+  },
+  {
+   "id": "c379",
+   "type": "combo",
+   "kind": "cat",
+   "attr": "pious",
+   "x": "a pious cat"
+  },
+  {
+   "id": "c380",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "boastful",
+   "x": "a boastful horse"
+  },
+  {
+   "id": "c381",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "grumpy",
+   "x": "a grumpy horse"
+  },
+  {
+   "id": "c382",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "anxious",
+   "x": "an anxious horse"
+  },
+  {
+   "id": "c383",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "ancient",
+   "x": "an ancient horse"
+  },
+  {
+   "id": "c384",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "wise",
+   "x": "a wise horse"
+  },
+  {
+   "id": "c385",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "gentle",
+   "x": "a gentle horse"
+  },
+  {
+   "id": "c386",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "curious",
+   "x": "a curious horse"
+  },
+  {
+   "id": "c387",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "greedy",
+   "x": "a greedy horse"
+  },
+  {
+   "id": "c388",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "secretive",
+   "x": "a secretive horse"
+  },
+  {
+   "id": "c389",
+   "type": "combo",
+   "kind": "horse",
+   "attr": "rebellious",
+   "x": "a rebellious horse"
+  },
+  {
+   "id": "c390",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "forgetful",
+   "x": "a forgetful crow"
+  },
+  {
+   "id": "c391",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "cheerful",
+   "x": "a cheerful crow"
+  },
+  {
+   "id": "c392",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "proud",
+   "x": "a proud crow"
+  },
+  {
+   "id": "c393",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "young",
+   "x": "a young crow"
+  },
+  {
+   "id": "c394",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "cruel",
+   "x": "a cruel crow"
+  },
+  {
+   "id": "c395",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "lazy",
+   "x": "a lazy crow"
+  },
+  {
+   "id": "c396",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "lonely",
+   "x": "a lonely crow"
+  },
+  {
+   "id": "c397",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "brave",
+   "x": "a brave crow"
+  },
+  {
+   "id": "c398",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "pious",
+   "x": "a pious crow"
+  },
+  {
+   "id": "c399",
+   "type": "combo",
+   "kind": "crow",
+   "attr": "melancholy",
+   "x": "a melancholy crow"
+  },
+  {
+   "id": "c400",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "grumpy",
+   "x": "a grumpy bear"
+  },
+  {
+   "id": "c401",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "anxious",
+   "x": "an anxious bear"
+  },
+  {
+   "id": "c402",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "ancient",
+   "x": "an ancient bear"
+  },
+  {
+   "id": "c403",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "wise",
+   "x": "a wise bear"
+  },
+  {
+   "id": "c404",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "gentle",
+   "x": "a gentle bear"
+  },
+  {
+   "id": "c405",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "curious",
+   "x": "a curious bear"
+  },
+  {
+   "id": "c406",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "greedy",
+   "x": "a greedy bear"
+  },
+  {
+   "id": "c407",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "secretive",
+   "x": "a secretive bear"
+  },
+  {
+   "id": "c408",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "rebellious",
+   "x": "a rebellious bear"
+  },
+  {
+   "id": "c409",
+   "type": "combo",
+   "kind": "bear",
+   "attr": "boastful",
+   "x": "a boastful bear"
+  },
+  {
+   "id": "c410",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "cheerful",
+   "x": "a cheerful dolphin"
+  },
+  {
+   "id": "c411",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "proud",
+   "x": "a proud dolphin"
+  },
+  {
+   "id": "c412",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "young",
+   "x": "a young dolphin"
+  },
+  {
+   "id": "c413",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "cruel",
+   "x": "a cruel dolphin"
+  },
+  {
+   "id": "c414",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "lazy",
+   "x": "a lazy dolphin"
+  },
+  {
+   "id": "c415",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "lonely",
+   "x": "a lonely dolphin"
+  },
+  {
+   "id": "c416",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "brave",
+   "x": "a brave dolphin"
+  },
+  {
+   "id": "c417",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "pious",
+   "x": "a pious dolphin"
+  },
+  {
+   "id": "c418",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "melancholy",
+   "x": "a melancholy dolphin"
+  },
+  {
+   "id": "c419",
+   "type": "combo",
+   "kind": "dolphin",
+   "attr": "forgetful",
+   "x": "a forgetful dolphin"
+  },
+  {
+   "id": "c420",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "anxious",
+   "x": "an anxious tortoise"
+  },
+  {
+   "id": "c421",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "ancient",
+   "x": "an ancient tortoise"
+  },
+  {
+   "id": "c422",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "wise",
+   "x": "a wise tortoise"
+  },
+  {
+   "id": "c423",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "gentle",
+   "x": "a gentle tortoise"
+  },
+  {
+   "id": "c424",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "curious",
+   "x": "a curious tortoise"
+  },
+  {
+   "id": "c425",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "greedy",
+   "x": "a greedy tortoise"
+  },
+  {
+   "id": "c426",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "secretive",
+   "x": "a secretive tortoise"
+  },
+  {
+   "id": "c427",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "rebellious",
+   "x": "a rebellious tortoise"
+  },
+  {
+   "id": "c428",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "boastful",
+   "x": "a boastful tortoise"
+  },
+  {
+   "id": "c429",
+   "type": "combo",
+   "kind": "tortoise",
+   "attr": "grumpy",
+   "x": "a grumpy tortoise"
+  },
+  {
+   "id": "c430",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "proud",
+   "x": "a proud elephant"
+  },
+  {
+   "id": "c431",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "young",
+   "x": "a young elephant"
+  },
+  {
+   "id": "c432",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "cruel",
+   "x": "a cruel elephant"
+  },
+  {
+   "id": "c433",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "lazy",
+   "x": "a lazy elephant"
+  },
+  {
+   "id": "c434",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "lonely",
+   "x": "a lonely elephant"
+  },
+  {
+   "id": "c435",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "brave",
+   "x": "a brave elephant"
+  },
+  {
+   "id": "c436",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "pious",
+   "x": "a pious elephant"
+  },
+  {
+   "id": "c437",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "melancholy",
+   "x": "a melancholy elephant"
+  },
+  {
+   "id": "c438",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "forgetful",
+   "x": "a forgetful elephant"
+  },
+  {
+   "id": "c439",
+   "type": "combo",
+   "kind": "elephant",
+   "attr": "cheerful",
+   "x": "a cheerful elephant"
+  },
+  {
+   "id": "c440",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "ancient",
+   "x": "an ancient robot"
+  },
+  {
+   "id": "c441",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "wise",
+   "x": "a wise robot"
+  },
+  {
+   "id": "c442",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "gentle",
+   "x": "a gentle robot"
+  },
+  {
+   "id": "c443",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "curious",
+   "x": "a curious robot"
+  },
+  {
+   "id": "c444",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "greedy",
+   "x": "a greedy robot"
+  },
+  {
+   "id": "c445",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "secretive",
+   "x": "a secretive robot"
+  },
+  {
+   "id": "c446",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "rebellious",
+   "x": "a rebellious robot"
+  },
+  {
+   "id": "c447",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "boastful",
+   "x": "a boastful robot"
+  },
+  {
+   "id": "c448",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "grumpy",
+   "x": "a grumpy robot"
+  },
+  {
+   "id": "c449",
+   "type": "combo",
+   "kind": "robot",
+   "attr": "anxious",
+   "x": "an anxious robot"
+  },
+  {
+   "id": "c450",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "young",
+   "x": "a young ship's computer"
+  },
+  {
+   "id": "c451",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "cruel",
+   "x": "a cruel ship's computer"
+  },
+  {
+   "id": "c452",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "lazy",
+   "x": "a lazy ship's computer"
+  },
+  {
+   "id": "c453",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "lonely",
+   "x": "a lonely ship's computer"
+  },
+  {
+   "id": "c454",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "brave",
+   "x": "a brave ship's computer"
+  },
+  {
+   "id": "c455",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "pious",
+   "x": "a pious ship's computer"
+  },
+  {
+   "id": "c456",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "melancholy",
+   "x": "a melancholy ship's computer"
+  },
+  {
+   "id": "c457",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "forgetful",
+   "x": "a forgetful ship's computer"
+  },
+  {
+   "id": "c458",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "cheerful",
+   "x": "a cheerful ship's computer"
+  },
+  {
+   "id": "c459",
+   "type": "combo",
+   "kind": "ship's computer",
+   "attr": "proud",
+   "x": "a proud ship's computer"
+  },
+  {
+   "id": "c460",
+   "type": "combo",
+   "kind": "android",
+   "attr": "wise",
+   "x": "a wise android"
+  },
+  {
+   "id": "c461",
+   "type": "combo",
+   "kind": "android",
+   "attr": "gentle",
+   "x": "a gentle android"
+  },
+  {
+   "id": "c462",
+   "type": "combo",
+   "kind": "android",
+   "attr": "curious",
+   "x": "a curious android"
+  },
+  {
+   "id": "c463",
+   "type": "combo",
+   "kind": "android",
+   "attr": "greedy",
+   "x": "a greedy android"
+  },
+  {
+   "id": "c464",
+   "type": "combo",
+   "kind": "android",
+   "attr": "secretive",
+   "x": "a secretive android"
+  },
+  {
+   "id": "c465",
+   "type": "combo",
+   "kind": "android",
+   "attr": "rebellious",
+   "x": "a rebellious android"
+  },
+  {
+   "id": "c466",
+   "type": "combo",
+   "kind": "android",
+   "attr": "boastful",
+   "x": "a boastful android"
+  },
+  {
+   "id": "c467",
+   "type": "combo",
+   "kind": "android",
+   "attr": "grumpy",
+   "x": "a grumpy android"
+  },
+  {
+   "id": "c468",
+   "type": "combo",
+   "kind": "android",
+   "attr": "anxious",
+   "x": "an anxious android"
+  },
+  {
+   "id": "c469",
+   "type": "combo",
+   "kind": "android",
+   "attr": "ancient",
+   "x": "an ancient android"
+  },
+  {
+   "id": "c470",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "cruel",
+   "x": "a cruel clockwork automaton"
+  },
+  {
+   "id": "c471",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "lazy",
+   "x": "a lazy clockwork automaton"
+  },
+  {
+   "id": "c472",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "lonely",
+   "x": "a lonely clockwork automaton"
+  },
+  {
+   "id": "c473",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "brave",
+   "x": "a brave clockwork automaton"
+  },
+  {
+   "id": "c474",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "pious",
+   "x": "a pious clockwork automaton"
+  },
+  {
+   "id": "c475",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "melancholy",
+   "x": "a melancholy clockwork automaton"
+  },
+  {
+   "id": "c476",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "forgetful",
+   "x": "a forgetful clockwork automaton"
+  },
+  {
+   "id": "c477",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "cheerful",
+   "x": "a cheerful clockwork automaton"
+  },
+  {
+   "id": "c478",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "proud",
+   "x": "a proud clockwork automaton"
+  },
+  {
+   "id": "c479",
+   "type": "combo",
+   "kind": "clockwork automaton",
+   "attr": "young",
+   "x": "a young clockwork automaton"
+  },
+  {
+   "id": "c480",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "gentle",
+   "x": "a gentle chess-playing machine"
+  },
+  {
+   "id": "c481",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "curious",
+   "x": "a curious chess-playing machine"
+  },
+  {
+   "id": "c482",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "greedy",
+   "x": "a greedy chess-playing machine"
+  },
+  {
+   "id": "c483",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "secretive",
+   "x": "a secretive chess-playing machine"
+  },
+  {
+   "id": "c484",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "rebellious",
+   "x": "a rebellious chess-playing machine"
+  },
+  {
+   "id": "c485",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "boastful",
+   "x": "a boastful chess-playing machine"
+  },
+  {
+   "id": "c486",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "grumpy",
+   "x": "a grumpy chess-playing machine"
+  },
+  {
+   "id": "c487",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "anxious",
+   "x": "an anxious chess-playing machine"
+  },
+  {
+   "id": "c488",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "ancient",
+   "x": "an ancient chess-playing machine"
+  },
+  {
+   "id": "c489",
+   "type": "combo",
+   "kind": "chess-playing machine",
+   "attr": "wise",
+   "x": "a wise chess-playing machine"
+  },
+  {
+   "id": "c490",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "lazy",
+   "x": "a lazy AI assistant"
+  },
+  {
+   "id": "c491",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "lonely",
+   "x": "a lonely AI assistant"
+  },
+  {
+   "id": "c492",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "brave",
+   "x": "a brave AI assistant"
+  },
+  {
+   "id": "c493",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "pious",
+   "x": "a pious AI assistant"
+  },
+  {
+   "id": "c494",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "melancholy",
+   "x": "a melancholy AI assistant"
+  },
+  {
+   "id": "c495",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "forgetful",
+   "x": "a forgetful AI assistant"
+  },
+  {
+   "id": "c496",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "cheerful",
+   "x": "a cheerful AI assistant"
+  },
+  {
+   "id": "c497",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "proud",
+   "x": "a proud AI assistant"
+  },
+  {
+   "id": "c498",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "young",
+   "x": "a young AI assistant"
+  },
+  {
+   "id": "c499",
+   "type": "combo",
+   "kind": "AI assistant",
+   "attr": "cruel",
+   "x": "a cruel AI assistant"
+  },
+  {
+   "id": "c500",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "curious",
+   "x": "a curious old oak tree"
+  },
+  {
+   "id": "c501",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "greedy",
+   "x": "a greedy old oak tree"
+  },
+  {
+   "id": "c502",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "secretive",
+   "x": "a secretive old oak tree"
+  },
+  {
+   "id": "c503",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "rebellious",
+   "x": "a rebellious old oak tree"
+  },
+  {
+   "id": "c504",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "boastful",
+   "x": "a boastful old oak tree"
+  },
+  {
+   "id": "c505",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "grumpy",
+   "x": "a grumpy old oak tree"
+  },
+  {
+   "id": "c506",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "anxious",
+   "x": "an anxious old oak tree"
+  },
+  {
+   "id": "c507",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "ancient",
+   "x": "an ancient old oak tree"
+  },
+  {
+   "id": "c508",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "wise",
+   "x": "a wise old oak tree"
+  },
+  {
+   "id": "c509",
+   "type": "combo",
+   "kind": "old oak tree",
+   "attr": "gentle",
+   "x": "a gentle old oak tree"
+  },
+  {
+   "id": "c510",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "lonely",
+   "x": "a lonely mountain"
+  },
+  {
+   "id": "c511",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "brave",
+   "x": "a brave mountain"
+  },
+  {
+   "id": "c512",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "pious",
+   "x": "a pious mountain"
+  },
+  {
+   "id": "c513",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "melancholy",
+   "x": "a melancholy mountain"
+  },
+  {
+   "id": "c514",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "forgetful",
+   "x": "a forgetful mountain"
+  },
+  {
+   "id": "c515",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "cheerful",
+   "x": "a cheerful mountain"
+  },
+  {
+   "id": "c516",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "proud",
+   "x": "a proud mountain"
+  },
+  {
+   "id": "c517",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "young",
+   "x": "a young mountain"
+  },
+  {
+   "id": "c518",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "cruel",
+   "x": "a cruel mountain"
+  },
+  {
+   "id": "c519",
+   "type": "combo",
+   "kind": "mountain",
+   "attr": "lazy",
+   "x": "a lazy mountain"
+  },
+  {
+   "id": "c520",
+   "type": "combo",
+   "kind": "river",
+   "attr": "greedy",
+   "x": "a greedy river"
+  },
+  {
+   "id": "c521",
+   "type": "combo",
+   "kind": "river",
+   "attr": "secretive",
+   "x": "a secretive river"
+  },
+  {
+   "id": "c522",
+   "type": "combo",
+   "kind": "river",
+   "attr": "rebellious",
+   "x": "a rebellious river"
+  },
+  {
+   "id": "c523",
+   "type": "combo",
+   "kind": "river",
+   "attr": "boastful",
+   "x": "a boastful river"
+  },
+  {
+   "id": "c524",
+   "type": "combo",
+   "kind": "river",
+   "attr": "grumpy",
+   "x": "a grumpy river"
+  },
+  {
+   "id": "c525",
+   "type": "combo",
+   "kind": "river",
+   "attr": "anxious",
+   "x": "an anxious river"
+  },
+  {
+   "id": "c526",
+   "type": "combo",
+   "kind": "river",
+   "attr": "ancient",
+   "x": "an ancient river"
+  },
+  {
+   "id": "c527",
+   "type": "combo",
+   "kind": "river",
+   "attr": "wise",
+   "x": "a wise river"
+  },
+  {
+   "id": "c528",
+   "type": "combo",
+   "kind": "river",
+   "attr": "gentle",
+   "x": "a gentle river"
+  },
+  {
+   "id": "c529",
+   "type": "combo",
+   "kind": "river",
+   "attr": "curious",
+   "x": "a curious river"
+  },
+  {
+   "id": "c530",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "brave",
+   "x": "a brave haunted house"
+  },
+  {
+   "id": "c531",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "pious",
+   "x": "a pious haunted house"
+  },
+  {
+   "id": "c532",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "melancholy",
+   "x": "a melancholy haunted house"
+  },
+  {
+   "id": "c533",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "forgetful",
+   "x": "a forgetful haunted house"
+  },
+  {
+   "id": "c534",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "cheerful",
+   "x": "a cheerful haunted house"
+  },
+  {
+   "id": "c535",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "proud",
+   "x": "a proud haunted house"
+  },
+  {
+   "id": "c536",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "young",
+   "x": "a young haunted house"
+  },
+  {
+   "id": "c537",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "cruel",
+   "x": "a cruel haunted house"
+  },
+  {
+   "id": "c538",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "lazy",
+   "x": "a lazy haunted house"
+  },
+  {
+   "id": "c539",
+   "type": "combo",
+   "kind": "haunted house",
+   "attr": "lonely",
+   "x": "a lonely haunted house"
+  },
+  {
+   "id": "c540",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "secretive",
+   "x": "a secretive volcano"
+  },
+  {
+   "id": "c541",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "rebellious",
+   "x": "a rebellious volcano"
+  },
+  {
+   "id": "c542",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "boastful",
+   "x": "a boastful volcano"
+  },
+  {
+   "id": "c543",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "grumpy",
+   "x": "a grumpy volcano"
+  },
+  {
+   "id": "c544",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "anxious",
+   "x": "an anxious volcano"
+  },
+  {
+   "id": "c545",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "ancient",
+   "x": "an ancient volcano"
+  },
+  {
+   "id": "c546",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "wise",
+   "x": "a wise volcano"
+  },
+  {
+   "id": "c547",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "gentle",
+   "x": "a gentle volcano"
+  },
+  {
+   "id": "c548",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "curious",
+   "x": "a curious volcano"
+  },
+  {
+   "id": "c549",
+   "type": "combo",
+   "kind": "volcano",
+   "attr": "greedy",
+   "x": "a greedy volcano"
+  },
+  {
+   "id": "c550",
+   "type": "combo",
+   "kind": "king",
+   "attr": "pious",
+   "x": "a pious king"
+  },
+  {
+   "id": "c551",
+   "type": "combo",
+   "kind": "king",
+   "attr": "melancholy",
+   "x": "a melancholy king"
+  },
+  {
+   "id": "c552",
+   "type": "combo",
+   "kind": "king",
+   "attr": "forgetful",
+   "x": "a forgetful king"
+  },
+  {
+   "id": "c553",
+   "type": "combo",
+   "kind": "king",
+   "attr": "cheerful",
+   "x": "a cheerful king"
+  },
+  {
+   "id": "c554",
+   "type": "combo",
+   "kind": "king",
+   "attr": "proud",
+   "x": "a proud king"
+  },
+  {
+   "id": "c555",
+   "type": "combo",
+   "kind": "king",
+   "attr": "young",
+   "x": "a young king"
+  },
+  {
+   "id": "c556",
+   "type": "combo",
+   "kind": "king",
+   "attr": "cruel",
+   "x": "a cruel king"
+  },
+  {
+   "id": "c557",
+   "type": "combo",
+   "kind": "king",
+   "attr": "lazy",
+   "x": "a lazy king"
+  },
+  {
+   "id": "c558",
+   "type": "combo",
+   "kind": "king",
+   "attr": "lonely",
+   "x": "a lonely king"
+  },
+  {
+   "id": "c559",
+   "type": "combo",
+   "kind": "king",
+   "attr": "brave",
+   "x": "a brave king"
+  },
+  {
+   "id": "c560",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "rebellious",
+   "x": "a rebellious princess"
+  },
+  {
+   "id": "c561",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "boastful",
+   "x": "a boastful princess"
+  },
+  {
+   "id": "c562",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "grumpy",
+   "x": "a grumpy princess"
+  },
+  {
+   "id": "c563",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "anxious",
+   "x": "an anxious princess"
+  },
+  {
+   "id": "c564",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "ancient",
+   "x": "an ancient princess"
+  },
+  {
+   "id": "c565",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "wise",
+   "x": "a wise princess"
+  },
+  {
+   "id": "c566",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "gentle",
+   "x": "a gentle princess"
+  },
+  {
+   "id": "c567",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "curious",
+   "x": "a curious princess"
+  },
+  {
+   "id": "c568",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "greedy",
+   "x": "a greedy princess"
+  },
+  {
+   "id": "c569",
+   "type": "combo",
+   "kind": "princess",
+   "attr": "secretive",
+   "x": "a secretive princess"
+  },
+  {
+   "id": "c570",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "melancholy",
+   "x": "a melancholy pirate"
+  },
+  {
+   "id": "c571",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "forgetful",
+   "x": "a forgetful pirate"
+  },
+  {
+   "id": "c572",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "cheerful",
+   "x": "a cheerful pirate"
+  },
+  {
+   "id": "c573",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "proud",
+   "x": "a proud pirate"
+  },
+  {
+   "id": "c574",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "young",
+   "x": "a young pirate"
+  },
+  {
+   "id": "c575",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "cruel",
+   "x": "a cruel pirate"
+  },
+  {
+   "id": "c576",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "lazy",
+   "x": "a lazy pirate"
+  },
+  {
+   "id": "c577",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "lonely",
+   "x": "a lonely pirate"
+  },
+  {
+   "id": "c578",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "brave",
+   "x": "a brave pirate"
+  },
+  {
+   "id": "c579",
+   "type": "combo",
+   "kind": "pirate",
+   "attr": "pious",
+   "x": "a pious pirate"
+  },
+  {
+   "id": "c580",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "boastful",
+   "x": "a boastful knight"
+  },
+  {
+   "id": "c581",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "grumpy",
+   "x": "a grumpy knight"
+  },
+  {
+   "id": "c582",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "anxious",
+   "x": "an anxious knight"
+  },
+  {
+   "id": "c583",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "ancient",
+   "x": "an ancient knight"
+  },
+  {
+   "id": "c584",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "wise",
+   "x": "a wise knight"
+  },
+  {
+   "id": "c585",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "gentle",
+   "x": "a gentle knight"
+  },
+  {
+   "id": "c586",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "curious",
+   "x": "a curious knight"
+  },
+  {
+   "id": "c587",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "greedy",
+   "x": "a greedy knight"
+  },
+  {
+   "id": "c588",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "secretive",
+   "x": "a secretive knight"
+  },
+  {
+   "id": "c589",
+   "type": "combo",
+   "kind": "knight",
+   "attr": "rebellious",
+   "x": "a rebellious knight"
+  },
+  {
+   "id": "c590",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "forgetful",
+   "x": "a forgetful monk"
+  },
+  {
+   "id": "c591",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "cheerful",
+   "x": "a cheerful monk"
+  },
+  {
+   "id": "c592",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "proud",
+   "x": "a proud monk"
+  },
+  {
+   "id": "c593",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "young",
+   "x": "a young monk"
+  },
+  {
+   "id": "c594",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "cruel",
+   "x": "a cruel monk"
+  },
+  {
+   "id": "c595",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "lazy",
+   "x": "a lazy monk"
+  },
+  {
+   "id": "c596",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "lonely",
+   "x": "a lonely monk"
+  },
+  {
+   "id": "c597",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "brave",
+   "x": "a brave monk"
+  },
+  {
+   "id": "c598",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "pious",
+   "x": "a pious monk"
+  },
+  {
+   "id": "c599",
+   "type": "combo",
+   "kind": "monk",
+   "attr": "melancholy",
+   "x": "a melancholy monk"
+  }
+ ]
+}
