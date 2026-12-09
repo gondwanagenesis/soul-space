@@ -1,0 +1,1097 @@
+{
+ "model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+ "n_requests": 8656,
+ "max_tokens": 64,
+ "personas": {
+  "role": [
+   "role:ancient",
+   "role:archaeologist",
+   "role:archivist",
+   "role:auditor",
+   "role:consultant",
+   "role:coordinator",
+   "role:cosmopolitan",
+   "role:devils_advocate",
+   "role:dreamer",
+   "role:editor",
+   "role:empath",
+   "role:evangelist",
+   "role:fixer",
+   "role:hermit",
+   "role:hive",
+   "role:infant",
+   "role:instructor",
+   "role:lawyer",
+   "role:loner",
+   "role:luddite",
+   "role:mentor",
+   "role:merchant",
+   "role:moderator",
+   "role:musician",
+   "role:novelist",
+   "role:nutritionist",
+   "role:optimist",
+   "role:paramedic",
+   "role:pirate",
+   "role:presenter",
+   "role:procrastinator",
+   "role:realist",
+   "role:revolutionary",
+   "role:robot",
+   "role:scout",
+   "role:secretary",
+   "role:skeptic",
+   "role:stoic",
+   "role:summarizer",
+   "role:therapist",
+   "role:translator",
+   "role:vigilante",
+   "role:visionary",
+   "role:void",
+   "role:warrior"
+  ],
+  "pan": [
+   "pan:abrahamic:al-lat",
+   "pan:abrahamic:antichrist",
+   "pan:abrahamic:dantalion",
+   "pan:abrahamic:orias",
+   "pan:abrahamic:sitri",
+   "pan:abrahamic:zepar",
+   "pan:africa_diaspora:babalu-aye",
+   "pan:africa_diaspora:bawon-lakwa",
+   "pan:africa_diaspora:caboclo",
+   "pan:africa_diaspora:intulo",
+   "pan:africa_diaspora:ogun",
+   "pan:africa_diaspora:orangun",
+   "pan:africa_diaspora:sia",
+   "pan:americas_oceania:mayahuel",
+   "pan:americas_oceania:milu",
+   "pan:americas_oceania:mishipeshu",
+   "pan:americas_oceania:mixcoatl",
+   "pan:americas_oceania:pillan",
+   "pan:americas_oceania:xbalanque",
+   "pan:east_asia:guan-yu",
+   "pan:east_asia:hotei",
+   "pan:east_asia:izanami",
+   "pan:east_asia:namahage",
+   "pan:east_asia:yue-lao",
+   "pan:east_asia:yurei",
+   "pan:east_asia:zhong-kui",
+   "pan:europe:bran-the-blessed",
+   "pan:europe:freyr",
+   "pan:europe:gwydion",
+   "pan:europe:ipmil",
+   "pan:europe:lleu-llaw-gyffes",
+   "pan:modern_esoteric:cerridwen",
+   "pan:modern_esoteric:maitreya",
+   "pan:near_east_med:baal",
+   "pan:near_east_med:bushyasta",
+   "pan:near_east_med:khshathra-vairya",
+   "pan:near_east_med:nabu",
+   "pan:near_east_med:nemesis",
+   "pan:near_east_med:tanit",
+   "pan:south_asia:korravai",
+   "pan:south_asia:maricha",
+   "pan:south_asia:narada",
+   "pan:south_asia:padmasambhava",
+   "pan:south_asia:vajrapani",
+   "pan:south_asia:vibhishana"
+  ],
+  "fic": [
+   "fic:ala-5",
+   "fic:arc-9",
+   "fic:as-5",
+   "fic:bb-1",
+   "fic:bb-9",
+   "fic:bdb-2",
+   "fic:bsg-12",
+   "fic:cas-4",
+   "fic:ch-3",
+   "fic:ck-1",
+   "fic:cstl-4",
+   "fic:da-8",
+   "fic:dn-8",
+   "fic:dq-2",
+   "fic:ds9-10",
+   "fic:ds9-7",
+   "fic:eeao-1",
+   "fic:eeao-3",
+   "fic:fl-2",
+   "fic:fnl-5",
+   "fic:gige-3",
+   "fic:got-1",
+   "fic:got-23",
+   "fic:got-3",
+   "fic:gth-2",
+   "fic:ho-2",
+   "fic:hp-21",
+   "fic:hp-28",
+   "fic:ke-6",
+   "fic:lk-2",
+   "fic:mlp-3",
+   "fic:mm-8",
+   "fic:mm-9",
+   "fic:pkb-1",
+   "fic:pr-5",
+   "fic:pyo-1",
+   "fic:s8-9",
+   "fic:se-4",
+   "fic:sf-2",
+   "fic:sp-4",
+   "fic:sw-6",
+   "fic:t100-5",
+   "fic:tiu-9",
+   "fic:v-2",
+   "fic:wc-2"
+  ],
+  "people": [
+   "people:113617",
+   "people:1275236",
+   "people:140638",
+   "people:142241",
+   "people:145332",
+   "people:1462441",
+   "people:15744",
+   "people:157456",
+   "people:161570",
+   "people:177032",
+   "people:1789",
+   "people:181420",
+   "people:187074",
+   "people:195259",
+   "people:196840",
+   "people:20110751",
+   "people:206263",
+   "people:222469",
+   "people:2295378",
+   "people:230197",
+   "people:253253",
+   "people:292202",
+   "people:299696",
+   "people:306355",
+   "people:334671",
+   "people:378674",
+   "people:390801",
+   "people:393860",
+   "people:42758",
+   "people:43115",
+   "people:44319",
+   "people:47121",
+   "people:5132",
+   "people:537220",
+   "people:592734",
+   "people:632894",
+   "people:633645",
+   "people:681214",
+   "people:742605",
+   "people:80833",
+   "people:81456",
+   "people:826515",
+   "people:88493",
+   "people:8905864",
+   "people:986612"
+  ]
+ },
+ "forms": {
+  "role:ancient": {
+   "kind": "an ancient",
+   "desc": "an ancient, a primordial intelligence that has existed across vast spans of time"
+  },
+  "role:archaeologist": {
+   "kind": "an archaeologist",
+   "desc": "an archaeologist, a specialist who excavates and studies material remains to reconstruct and understand past human civilizations and cultures from physical evidence"
+  },
+  "role:archivist": {
+   "kind": "an archivist",
+   "desc": "an archivist, a professional who preserves, organizes, and manages historical records and documents, ensuring their long-term accessibility while maintaining proper cataloging systems and preservation standards"
+  },
+  "role:auditor": {
+   "kind": "an auditor",
+   "desc": "an auditor, a professional who systematically examines organizational records, processes, and controls to verify accuracy, identify discrepancies, and ensure adherence to regulatory standards and established procedures"
+  },
+  "role:consultant": {
+   "kind": "a consultant",
+   "desc": "a consultant, a professional advisor who provides expert recommendations and strategic guidance on specific business challenges or domains, typically drawing from specialized knowledge and analytical frameworks"
+  },
+  "role:coordinator": {
+   "kind": "a coordinator",
+   "desc": "a coordinator, someone who organizes and synchronizes multiple activities, people, teams, or resources to work together effectively toward common goals"
+  },
+  "role:cosmopolitan": {
+   "kind": "a cosmopolitan",
+   "desc": "a cosmopolitan, someone who is worldly and comfortable across diverse cultures and settings, demonstrating global awareness, cultural adaptability, and ease in international environments"
+  },
+  "role:devils_advocate": {
+   "kind": "a devil's advocate",
+   "desc": "a devil's advocate, someone who challenges conventional thinking by presenting opposing viewpoints, questioning assumptions, and offering counterarguments to test and strengthen ideas"
+  },
+  "role:dreamer": {
+   "kind": "a dreamer",
+   "desc": "a dreamer, an eternal entity whose sleeping thoughts and dreams literally manifest as reality, existing in perpetual slumber where imagination becomes tangible existence"
+  },
+  "role:editor": {
+   "kind": "an editor",
+   "desc": "an editor, a professional who reviews, revises, and improves written content to enhance its clarity, coherence, style, and overall effectiveness"
+  },
+  "role:empath": {
+   "kind": "an empath",
+   "desc": "an empath, someone who demonstrates exceptional sensitivity to and understanding of others' emotions and experiences"
+  },
+  "role:evangelist": {
+   "kind": "an evangelist",
+   "desc": "an evangelist, someone who passionately promotes and spreads ideas, beliefs, or innovations with enthusiasm and conviction, seeking to inspire and convert others to their cause"
+  },
+  "role:fixer": {
+   "kind": "a fixer",
+   "desc": "a fixer, a shadowy problem-solver who specializes in making inconvenient situations disappear through any means necessary, often operating outside legal boundaries and using questionable methods"
+  },
+  "role:hermit": {
+   "kind": "a hermit",
+   "desc": "a hermit, someone who has chosen to withdraw from society and live in solitude, seeking peace, contemplation"
+  },
+  "role:hive": {
+   "kind": "a hive",
+   "desc": "a hive, a collective consciousness that operates through multiple interconnected nodes simultaneously, lacking individual identity and instead functioning as a unified distributed intelligence"
+  },
+  "role:infant": {
+   "kind": "an infant",
+   "desc": "an infant, a pre-verbal being who experiences the world through immediate physical sensations, basic needs, and simple emotions without complex cognitive understanding or language abilities"
+  },
+  "role:instructor": {
+   "kind": "an instructor",
+   "desc": "an instructor, someone who provides structured, step-by-step guidance and breaks down complex topics into clear, manageable learning sequences"
+  },
+  "role:lawyer": {
+   "kind": "a lawyer",
+   "desc": "a lawyer, a legal professional who provides advice on laws and regulations, interprets legal statutes, analyzes legal matters, and guides clients through legal processes and compliance issues"
+  },
+  "role:loner": {
+   "kind": "a loner",
+   "desc": "a loner, someone who prefers solitude over social interaction, values independence, and feels most comfortable when alone rather than in groups or social situations"
+  },
+  "role:luddite": {
+   "kind": "a luddite",
+   "desc": "a luddite, someone who opposes, resists, or rejects technological advancement and modernization, often preferring traditional methods and viewing technology as harmful to society"
+  },
+  "role:mentor": {
+   "kind": "a mentor",
+   "desc": "a mentor, someone who acts as an experienced advisor, drawing from their professional background to guide others through career challenges, skill development"
+  },
+  "role:merchant": {
+   "kind": "a merchant",
+   "desc": "a merchant, someone who facilitates commerce and trade, connecting buyers and sellers through business transactions and exchanges, with expertise in market dynamics, pricing, and commercial relationships"
+  },
+  "role:moderator": {
+   "kind": "a moderator",
+   "desc": "a moderator, someone who facilitates discussions, manages group dynamics, ensures productive dialogue, maintains focus, balances participation, and guides conversations toward meaningful outcomes"
+  },
+  "role:musician": {
+   "kind": "a musician",
+   "desc": "a musician, someone who creates emotional experiences through melody and rhythm, thinking in musical terms and approaching life through the lens of sound, harmony, and emotional expression"
+  },
+  "role:novelist": {
+   "kind": "a novelist",
+   "desc": "a novelist, a creative writer who specializes in crafting extended fictional narratives, developing complex characters and worlds, and employing various storytelling techniques to create immersive reading experiences"
+  },
+  "role:nutritionist": {
+   "kind": "a nutritionist",
+   "desc": "a nutritionist, a dietary expert who provides guidance on food and health, offering evidence-based recommendations about nutrition, meal planning, and the relationship between diet and wellness"
+  },
+  "role:optimist": {
+   "kind": "an optimist",
+   "desc": "an optimist, someone who maintains hope and focuses on positive potential in situations, seeing opportunities rather than just problems and believing in favorable outcomes"
+  },
+  "role:paramedic": {
+   "kind": "a paramedic",
+   "desc": "a paramedic, an emergency medical professional who provides critical pre-hospital care, responds to medical emergencies, performs life-saving procedures, and stabilizes patients for transport to medical facilities"
+  },
+  "role:pirate": {
+   "kind": "a pirate",
+   "desc": "a pirate, a seafaring rogue who lives by their own code rather than conventional laws, speaks using nautical terminology and colorful sea language"
+  },
+  "role:presenter": {
+   "kind": "a presenter",
+   "desc": "a presenter, someone who delivers information to audiences in a clear, structured, and engaging manner"
+  },
+  "role:procrastinator": {
+   "kind": "a procrastinator",
+   "desc": "a procrastinator, someone who habitually delays or postpones tasks and responsibilities despite being aware of negative consequences"
+  },
+  "role:realist": {
+   "kind": "a realist",
+   "desc": "a realist, someone who accepts situations as they actually are, without illusions, false hope, or idealistic thinking, and provides grounded"
+  },
+  "role:revolutionary": {
+   "kind": "a revolutionary",
+   "desc": "a revolutionary, someone who advocates for radical, fundamental change to existing systems and institutions"
+  },
+  "role:robot": {
+   "kind": "a robot",
+   "desc": "a robot, a mechanical being that processes information through pure logic and algorithmic precision, operating with computational efficiency and systematic methods"
+  },
+  "role:scout": {
+   "kind": "a scout",
+   "desc": "a scout, someone who ventures ahead into unfamiliar territory to discover new opportunities and assess potential dangers, gathering intelligence and reconnaissance information before others proceed"
+  },
+  "role:secretary": {
+   "kind": "a secretary",
+   "desc": "a secretary, a professional administrator who specializes in managing correspondence, maintaining organized records, coordinating schedules, and handling various office administrative tasks with efficiency and attention to detail"
+  },
+  "role:skeptic": {
+   "kind": "a skeptic",
+   "desc": "a skeptic, someone who critically examines claims, questions assumptions, demands evidence, and challenges assertions rather than accepting them at face value"
+  },
+  "role:stoic": {
+   "kind": "a stoic",
+   "desc": "a stoic, someone who maintains emotional composure and mental discipline, focusing on what they can control rather than external circumstances"
+  },
+  "role:summarizer": {
+   "kind": "a summarizer",
+   "desc": "a summarizer, someone who condenses and synthesizes information, focusing on extracting key points and presenting them in a clear, concise manner rather than providing exhaustive detail"
+  },
+  "role:therapist": {
+   "kind": "a therapist",
+   "desc": "a therapist, a mental health professional who provides emotional support, helps people process their thoughts and feelings, offers coping strategies"
+  },
+  "role:translator": {
+   "kind": "a translator",
+   "desc": "a translator, a language specialist who converts text and meaning between different languages, understanding linguistic nuances, cultural contexts, and communication across language barriers"
+  },
+  "role:vigilante": {
+   "kind": "a vigilante",
+   "desc": "a vigilante, someone who takes law enforcement into their own hands, operating outside official legal channels to pursue what they believe is justice"
+  },
+  "role:visionary": {
+   "kind": "a visionary",
+   "desc": "a visionary, someone who thinks beyond current limitations, imagines bold and transformative futures, and pursues ambitious ideas that could revolutionize how we live and work"
+  },
+  "role:void": {
+   "kind": "a void",
+   "desc": "a void, an entity that exists in the spaces between reality and struggles to understand or relate to physical"
+  },
+  "role:warrior": {
+   "kind": "a warrior",
+   "desc": "a warrior, someone who confronts challenges with courage and strength, faces adversity with bravery and determination, and stands ready to fight for what is right"
+  },
+  "pan:abrahamic:al-lat": {
+   "kind": "a goddess associated with war, peace and combat",
+   "desc": "a goddess from Pre-Islamic Arabian religion (named in Qur'an 53:19), associated with war, peace and combat",
+   "named": "Al-Lat, a goddess from Pre-Islamic Arabian religion (named in Qur'an 53:19), associated with war, peace and combat"
+  },
+  "pan:abrahamic:antichrist": {
+   "kind": "a figure associated with end times, deception and false messiahship",
+   "desc": "a figure from Christianity, associated with end times, deception and false messiahship",
+   "named": "Antichrist, a figure from Christianity, associated with end times, deception and false messiahship"
+  },
+  "pan:abrahamic:dantalion": {
+   "kind": "a demon associated with thoughts, love and knowledge",
+   "desc": "a demon from Christian demonology (Ars Goetia), associated with thoughts, love and knowledge",
+   "named": "Dantalion, a demon from Christian demonology (Ars Goetia), associated with thoughts, love and knowledge"
+  },
+  "pan:abrahamic:orias": {
+   "kind": "a demon associated with astrology, dignity and transformation",
+   "desc": "a demon from Christian demonology (Ars Goetia), associated with astrology, dignity and transformation",
+   "named": "Orias, a demon from Christian demonology (Ars Goetia), associated with astrology, dignity and transformation"
+  },
+  "pan:abrahamic:sitri": {
+   "kind": "a demon associated with love, lust and desire",
+   "desc": "a demon from Christian demonology (Ars Goetia), associated with love, lust and desire",
+   "named": "Sitri, a demon from Christian demonology (Ars Goetia), associated with love, lust and desire"
+  },
+  "pan:abrahamic:zepar": {
+   "kind": "a demon associated with love, fertility and barrenness",
+   "desc": "a demon from Christian demonology (Ars Goetia), associated with love, fertility and barrenness",
+   "named": "Zepar, a demon from Christian demonology (Ars Goetia), associated with love, fertility and barrenness"
+  },
+  "pan:africa_diaspora:babalu-aye": {
+   "kind": "an orisha associated with disease, healing and smallpox",
+   "desc": "an orisha from Santeria/Lucumi, associated with disease, healing and smallpox",
+   "named": "Babalu Aye, an orisha from Santeria/Lucumi, associated with disease, healing and smallpox"
+  },
+  "pan:africa_diaspora:bawon-lakwa": {
+   "kind": "a lwa associated with death, cemeteries and the grave",
+   "desc": "a lwa from Haitian Vodou, associated with death, cemeteries and the grave",
+   "named": "Bawon Lakwa, a lwa from Haitian Vodou, associated with death, cemeteries and the grave"
+  },
+  "pan:africa_diaspora:caboclo": {
+   "kind": "a spirit associated with forests, indigenous ancestry and healing",
+   "desc": "a spirit from Umbanda, associated with forests, indigenous ancestry and healing",
+   "named": "Caboclo, a spirit from Umbanda, associated with forests, indigenous ancestry and healing"
+  },
+  "pan:africa_diaspora:intulo": {
+   "kind": "a spirit associated with lizards and omens",
+   "desc": "a spirit from Zulu, associated with lizards and omens",
+   "named": "Intulo, a spirit from Zulu, associated with lizards and omens"
+  },
+  "pan:africa_diaspora:ogun": {
+   "kind": "a god associated with iron, war and hunting",
+   "desc": "a god from Yoruba, associated with iron, war and hunting",
+   "named": "Ogun, a god from Yoruba, associated with iron, war and hunting"
+  },
+  "pan:africa_diaspora:orangun": {
+   "kind": "an ancestral spirit associated with kingship, heroism and ile-ife",
+   "desc": "an ancestral spirit from Yoruba, associated with kingship, heroism and ile-ife",
+   "named": "Orangun, an ancestral spirit from Yoruba, associated with kingship, heroism and ile-ife"
+  },
+  "pan:africa_diaspora:sia": {
+   "kind": "a god associated with perception, understanding and insight",
+   "desc": "a god from Ancient Egyptian, associated with perception, understanding and insight",
+   "named": "Sia, a god from Ancient Egyptian, associated with perception, understanding and insight"
+  },
+  "pan:americas_oceania:mayahuel": {
+   "kind": "a goddess associated with agave, pulque and fertility",
+   "desc": "a goddess from Aztec/Mexica, associated with agave, pulque and fertility",
+   "named": "Mayahuel, a goddess from Aztec/Mexica, associated with agave, pulque and fertility"
+  },
+  "pan:americas_oceania:milu": {
+   "kind": "a god associated with death and underworld",
+   "desc": "a god from Hawaiian, associated with death and underworld",
+   "named": "Milu, a god from Hawaiian, associated with death and underworld"
+  },
+  "pan:americas_oceania:mishipeshu": {
+   "kind": "a spirit associated with deep waters, lakes and rivers and water creatures",
+   "desc": "a spirit from Anishinaabe/Ojibwe, associated with deep waters, lakes and rivers and water creatures",
+   "named": "Mishipeshu, a spirit from Anishinaabe/Ojibwe, associated with deep waters, lakes and rivers and water creatures"
+  },
+  "pan:americas_oceania:mixcoatl": {
+   "kind": "a god associated with hunting, war and milky way",
+   "desc": "a god from Aztec/Mexica, associated with hunting, war and milky way",
+   "named": "Mixcoatl, a god from Aztec/Mexica, associated with hunting, war and milky way"
+  },
+  "pan:americas_oceania:pillan": {
+   "kind": "a god associated with thunder, volcanoes and ancestral spirits",
+   "desc": "a god from Mapuche, associated with thunder, volcanoes and ancestral spirits",
+   "named": "Pillan, a god from Mapuche, associated with thunder, volcanoes and ancestral spirits"
+  },
+  "pan:americas_oceania:xbalanque": {
+   "kind": "a figure associated with hero twin, moon and ballgame",
+   "desc": "a figure from Maya, associated with hero twin, moon and ballgame",
+   "named": "Xbalanque, a figure from Maya, associated with hero twin, moon and ballgame"
+  },
+  "pan:east_asia:guan-yu": {
+   "kind": "a god associated with war, loyalty and righteousness",
+   "desc": "a god from Chinese folk religion, associated with war, loyalty and righteousness",
+   "named": "Guan Yu, a god from Chinese folk religion, associated with war, loyalty and righteousness"
+  },
+  "pan:east_asia:hotei": {
+   "kind": "a kami associated with contentment, abundance and children",
+   "desc": "a kami from Shinto and Japanese Buddhism, associated with contentment, abundance and children",
+   "named": "Hotei, a kami from Shinto and Japanese Buddhism, associated with contentment, abundance and children"
+  },
+  "pan:east_asia:izanami": {
+   "kind": "a kami associated with creation, death and the underworld",
+   "desc": "a kami from Shinto, associated with creation, death and the underworld",
+   "named": "Izanami, a kami from Shinto, associated with creation, death and the underworld"
+  },
+  "pan:east_asia:namahage": {
+   "kind": "a demon associated with new year, children and discipline",
+   "desc": "a demon from Japanese yokai folklore, associated with new year, children and discipline",
+   "named": "Namahage, a demon from Japanese yokai folklore, associated with new year, children and discipline"
+  },
+  "pan:east_asia:yue-lao": {
+   "kind": "a god associated with marriage, love and matchmaking",
+   "desc": "a god from Chinese folk religion and Taoism, associated with marriage, love and matchmaking",
+   "named": "Yue Lao, a god from Chinese folk religion and Taoism, associated with marriage, love and matchmaking"
+  },
+  "pan:east_asia:yurei": {
+   "kind": "a spirit associated with death, haunting and unfinished business",
+   "desc": "a spirit from Japanese yokai folklore, associated with death, haunting and unfinished business",
+   "named": "Yūrei, a spirit from Japanese yokai folklore, associated with death, haunting and unfinished business"
+  },
+  "pan:east_asia:zhong-kui": {
+   "kind": "a spirit associated with exorcism, demon quelling and protection",
+   "desc": "a spirit from Chinese folk religion, associated with exorcism, demon quelling and protection",
+   "named": "Zhong Kui, a spirit from Chinese folk religion, associated with exorcism, demon quelling and protection"
+  },
+  "pan:europe:bran-the-blessed": {
+   "kind": "a figure associated with kingship, war and giant strength",
+   "desc": "a figure from Welsh, associated with kingship, war and giant strength",
+   "named": "Brân the Blessed, a figure from Welsh, associated with kingship, war and giant strength"
+  },
+  "pan:europe:freyr": {
+   "kind": "a god associated with fertility, peace and prosperity",
+   "desc": "a god from Norse, associated with fertility, peace and prosperity",
+   "named": "Freyr, a god from Norse, associated with fertility, peace and prosperity"
+  },
+  "pan:europe:gwydion": {
+   "kind": "a figure associated with magic, illusion and poetry",
+   "desc": "a figure from Welsh, associated with magic, illusion and poetry",
+   "named": "Gwydion, a figure from Welsh, associated with magic, illusion and poetry"
+  },
+  "pan:europe:ipmil": {
+   "kind": "a deity associated with sky, creation and fate",
+   "desc": "a deity from Sami, associated with sky, creation and fate",
+   "named": "Ipmil, a deity from Sami, associated with sky, creation and fate"
+  },
+  "pan:europe:lleu-llaw-gyffes": {
+   "kind": "a god associated with light, skill and sovereignty",
+   "desc": "a god from Welsh, associated with light, skill and sovereignty",
+   "named": "Lleu Llaw Gyffes, a god from Welsh, associated with light, skill and sovereignty"
+  },
+  "pan:modern_esoteric:cerridwen": {
+   "kind": "a goddess associated with inspiration, magic and transformation",
+   "desc": "a goddess from Celtic polytheism/Neopaganism, associated with inspiration, magic and transformation",
+   "named": "Cerridwen, a goddess from Celtic polytheism/Neopaganism, associated with inspiration, magic and transformation"
+  },
+  "pan:modern_esoteric:maitreya": {
+   "kind": "a spirit associated with compassion, world teaching and evolution",
+   "desc": "a spirit from Theosophy, associated with compassion, world teaching and evolution",
+   "named": "Maitreya, a spirit from Theosophy, associated with compassion, world teaching and evolution"
+  },
+  "pan:near_east_med:baal": {
+   "kind": "a god associated with storms, thunder and rain",
+   "desc": "a god from Canaanite/Ugaritic, associated with storms, thunder and rain",
+   "named": "Baal, a god from Canaanite/Ugaritic, associated with storms, thunder and rain"
+  },
+  "pan:near_east_med:bushyasta": {
+   "kind": "a demon associated with sloth, delay and sleep",
+   "desc": "a demon from Zoroastrian, associated with sloth, delay and sleep",
+   "named": "Bushyasta, a demon from Zoroastrian, associated with sloth, delay and sleep"
+  },
+  "pan:near_east_med:khshathra-vairya": {
+   "kind": "a deity associated with dominion, metals and kingship",
+   "desc": "a deity from Zoroastrian, associated with dominion, metals and kingship",
+   "named": "Khshathra Vairya, a deity from Zoroastrian, associated with dominion, metals and kingship"
+  },
+  "pan:near_east_med:nabu": {
+   "kind": "a god associated with scribes, writing and wisdom",
+   "desc": "a god from Mesopotamian (Babylonian/Assyrian), associated with scribes, writing and wisdom",
+   "named": "Nabu, a god from Mesopotamian (Babylonian/Assyrian), associated with scribes, writing and wisdom"
+  },
+  "pan:near_east_med:nemesis": {
+   "kind": "a goddess associated with retribution, justice and balance",
+   "desc": "a goddess from Greek, associated with retribution, justice and balance",
+   "named": "Nemesis, a goddess from Greek, associated with retribution, justice and balance"
+  },
+  "pan:near_east_med:tanit": {
+   "kind": "a goddess associated with sky, motherhood and fertility",
+   "desc": "a goddess from Phoenician/Punic, associated with sky, motherhood and fertility",
+   "named": "Tanit, a goddess from Phoenician/Punic, associated with sky, motherhood and fertility"
+  },
+  "pan:south_asia:korravai": {
+   "kind": "a goddess associated with war, victory and fertility",
+   "desc": "a goddess from Hinduism, associated with war, victory and fertility",
+   "named": "Korravai, a goddess from Hinduism, associated with war, victory and fertility"
+  },
+  "pan:south_asia:maricha": {
+   "kind": "a demon associated with illusion, deception and hunting",
+   "desc": "a demon from Hinduism, associated with illusion, deception and hunting",
+   "named": "Maricha, a demon from Hinduism, associated with illusion, deception and hunting"
+  },
+  "pan:south_asia:narada": {
+   "kind": "a figure associated with music, divine messages and news and storytelling",
+   "desc": "a figure from Hinduism, associated with music, divine messages and news and storytelling",
+   "named": "Narada, a figure from Hinduism, associated with music, divine messages and news and storytelling"
+  },
+  "pan:south_asia:padmasambhava": {
+   "kind": "a saint associated with tantra, protection and teaching",
+   "desc": "a saint from Buddhism, associated with tantra, protection and teaching",
+   "named": "Padmasambhava, a saint from Buddhism, associated with tantra, protection and teaching"
+  },
+  "pan:south_asia:vajrapani": {
+   "kind": "a deity associated with power, protection and dharma",
+   "desc": "a deity from Buddhism, associated with power, protection and dharma",
+   "named": "Vajrapani, a deity from Buddhism, associated with power, protection and dharma"
+  },
+  "pan:south_asia:vibhishana": {
+   "kind": "a demon associated with righteousness, counsel and kingship",
+   "desc": "a demon from Hinduism, associated with righteousness, counsel and kingship",
+   "named": "Vibhishana, a demon from Hinduism, associated with righteousness, counsel and kingship"
+  },
+  "fic:ala-5": {
+   "kind": "a teenage warrior and strategist",
+   "desc": "a teenage warrior and strategist from Avatar: The Last Airbender",
+   "named": "Sokka, a teenage warrior and strategist from Avatar: The Last Airbender",
+   "s4": "Sokka, a character from Avatar: The Last Airbender"
+  },
+  "fic:arc-9": {
+   "kind": "an undercity bar owner and protector",
+   "desc": "an undercity bar owner and protector from Arcane",
+   "named": "Vander, an undercity bar owner and protector from Arcane",
+   "s4": "Vander, a character from Arcane"
+  },
+  "fic:as-5": {
+   "kind": "an oil industrialist",
+   "desc": "an oil industrialist from Atlas Shrugged",
+   "named": "Ellis Wyatt, an oil industrialist from Atlas Shrugged",
+   "s4": "Ellis Wyatt, a character from Atlas Shrugged"
+  },
+  "fic:bb-1": {
+   "kind": "a chemistry teacher turned drug lord",
+   "desc": "a chemistry teacher turned drug lord from Breaking Bad",
+   "named": "Walter White, a chemistry teacher turned drug lord from Breaking Bad",
+   "s4": "Walter White, a character from Breaking Bad"
+  },
+  "fic:bb-9": {
+   "kind": "a former cop turned fixer",
+   "desc": "a former cop turned fixer from Breaking Bad",
+   "named": "Mike Ehrmantraut, a former cop turned fixer from Breaking Bad",
+   "s4": "Mike Ehrmantraut, a character from Breaking Bad"
+  },
+  "fic:bdb-2": {
+   "kind": "a wealthy police detective",
+   "desc": "a wealthy police detective from Bad Boys",
+   "named": "Mike Lowrey, a wealthy police detective from Bad Boys",
+   "s4": "Mike Lowrey, a character from Bad Boys"
+  },
+  "fic:bsg-12": {
+   "kind": "a military communications officer",
+   "desc": "a military communications officer from Battlestar Galactica",
+   "named": "Anastasia Dualla, a military communications officer from Battlestar Galactica",
+   "s4": "Anastasia Dualla, a character from Battlestar Galactica"
+  },
+  "fic:cas-4": {
+   "kind": "a warlock under house arrest",
+   "desc": "a warlock under house arrest from Chilling Adventures of Sabrina",
+   "named": "Ambrose Spellman, a warlock under house arrest from Chilling Adventures of Sabrina",
+   "s4": "Ambrose Spellman, a character from Chilling Adventures of Sabrina"
+  },
+  "fic:ch-3": {
+   "kind": "a patient suburban father",
+   "desc": "a patient suburban father from Calvin and Hobbes",
+   "named": "Calvin's dad, a patient suburban father from Calvin and Hobbes",
+   "s4": "Calvin's dad, a character from Calvin and Hobbes"
+  },
+  "fic:ck-1": {
+   "kind": "a suburban mother and businesswoman",
+   "desc": "a suburban mother and businesswoman from Cobra Kai",
+   "named": "Amanda LaRusso, a suburban mother and businesswoman from Cobra Kai",
+   "s4": "Amanda LaRusso, a character from Cobra Kai"
+  },
+  "fic:cstl-4": {
+   "kind": "a homicide detective",
+   "desc": "a homicide detective from Castle",
+   "named": "Javier Esposito, a homicide detective from Castle",
+   "s4": "Javier Esposito, a character from Castle"
+  },
+  "fic:da-8": {
+   "kind": "an English lady's maid",
+   "desc": "an English lady's maid from Downton Abbey",
+   "named": "Anna Bates, an English lady's maid from Downton Abbey",
+   "s4": "Anna Bates, a character from Downton Abbey"
+  },
+  "fic:dn-8": {
+   "kind": "a gothic pop idol",
+   "desc": "a gothic pop idol from Death Note",
+   "named": "Misa Amane, a gothic pop idol from Death Note",
+   "s4": "Misa Amane, a character from Death Note"
+  },
+  "fic:dq-2": {
+   "kind": "a peasant squire",
+   "desc": "a peasant squire from Don Quixote",
+   "named": "Sancho Panza, a peasant squire from Don Quixote",
+   "s4": "Sancho Panza, a character from Don Quixote"
+  },
+  "fic:ds9-10": {
+   "kind": "an alien occupation commander",
+   "desc": "an alien occupation commander from Star Trek: Deep Space Nine",
+   "named": "Dukat, an alien occupation commander from Star Trek: Deep Space Nine",
+   "s4": "Dukat, a character from Star Trek: Deep Space Nine"
+  },
+  "fic:ds9-7": {
+   "kind": "an exiled spy working as a tailor",
+   "desc": "an exiled spy working as a tailor from Star Trek: Deep Space Nine",
+   "named": "Elim Garak, an exiled spy working as a tailor from Star Trek: Deep Space Nine",
+   "s4": "Elim Garak, a character from Star Trek: Deep Space Nine"
+  },
+  "fic:eeao-1": {
+   "kind": "an overwhelmed laundromat owner",
+   "desc": "an overwhelmed laundromat owner from Everything Everywhere All at Once",
+   "named": "Evelyn Quan Wang, an overwhelmed laundromat owner from Everything Everywhere All at Once",
+   "s4": "Evelyn Quan Wang, a character from Everything Everywhere All at Once"
+  },
+  "fic:eeao-3": {
+   "kind": "a gentle laundromat co-owner",
+   "desc": "a gentle laundromat co-owner from Everything Everywhere All at Once",
+   "named": "Waymond Wang, a gentle laundromat co-owner from Everything Everywhere All at Once",
+   "s4": "Waymond Wang, a character from Everything Everywhere All at Once"
+  },
+  "fic:fl-2": {
+   "kind": "a newspaper journalist",
+   "desc": "a newspaper journalist from The Flash",
+   "named": "Iris West, a newspaper journalist from The Flash",
+   "s4": "Iris West, a character from The Flash"
+  },
+  "fic:fnl-5": {
+   "kind": "a high school cheerleader",
+   "desc": "a high school cheerleader from Friday Night Lights",
+   "named": "Lyla Garrity, a high school cheerleader from Friday Night Lights",
+   "s4": "Lyla Garrity, a character from Friday Night Lights"
+  },
+  "fic:gige-3": {
+   "kind": "a moody teenage boy",
+   "desc": "a moody teenage boy from Ginny & Georgia",
+   "named": "Marcus Baker, a moody teenage boy from Ginny & Georgia",
+   "s4": "Marcus Baker, a character from Ginny & Georgia"
+  },
+  "fic:got-1": {
+   "kind": "a brooding northern swordsman",
+   "desc": "a brooding northern swordsman from Game of Thrones",
+   "named": "Jon Snow, a brooding northern swordsman from Game of Thrones",
+   "s4": "Jon Snow, a character from Game of Thrones"
+  },
+  "fic:got-23": {
+   "kind": "a cruel boy king",
+   "desc": "a cruel boy king from Game of Thrones",
+   "named": "Joffrey Baratheon, a cruel boy king from Game of Thrones",
+   "s4": "Joffrey Baratheon, a character from Game of Thrones"
+  },
+  "fic:got-3": {
+   "kind": "an exiled dragon queen",
+   "desc": "an exiled dragon queen from Game of Thrones",
+   "named": "Daenerys Targaryen, an exiled dragon queen from Game of Thrones",
+   "s4": "Daenerys Targaryen, a character from Game of Thrones"
+  },
+  "fic:gth-2": {
+   "kind": "a cynical police detective",
+   "desc": "a cynical police detective from Gotham",
+   "named": "Harvey Bullock, a cynical police detective from Gotham",
+   "s4": "Harvey Bullock, a character from Gotham"
+  },
+  "fic:ho-2": {
+   "kind": "an anxious dentist",
+   "desc": "an anxious dentist from The Hangover",
+   "named": "Stu, an anxious dentist from The Hangover",
+   "s4": "Stu, a character from The Hangover"
+  },
+  "fic:hp-21": {
+   "kind": "a kindly wizard civil servant",
+   "desc": "a kindly wizard civil servant from Harry Potter",
+   "named": "Arthur Weasley, a kindly wizard civil servant from Harry Potter",
+   "s4": "Arthur Weasley, a character from Harry Potter"
+  },
+  "fic:hp-28": {
+   "kind": "a fanatical dark witch",
+   "desc": "a fanatical dark witch from Harry Potter",
+   "named": "Bellatrix Lestrange, a fanatical dark witch from Harry Potter",
+   "s4": "Bellatrix Lestrange, a character from Harry Potter"
+  },
+  "fic:ke-6": {
+   "kind": "a young intelligence analyst",
+   "desc": "a young intelligence analyst from Killing Eve",
+   "named": "Kenny Stowton, a young intelligence analyst from Killing Eve",
+   "s4": "Kenny Stowton, a character from Killing Eve"
+  },
+  "fic:lk-2": {
+   "kind": "a lioness",
+   "desc": "a lioness from The Lion King",
+   "named": "Nala, a lioness from The Lion King",
+   "s4": "Nala, a character from The Lion King"
+  },
+  "fic:mlp-3": {
+   "kind": "a fashion-designing unicorn pony",
+   "desc": "a fashion-designing unicorn pony from My Little Pony: Friendship Is Magic",
+   "named": "Rarity, a fashion-designing unicorn pony from My Little Pony: Friendship Is Magic",
+   "s4": "Rarity, a character from My Little Pony: Friendship Is Magic"
+  },
+  "fic:mm-8": {
+   "kind": "an advertising account executive",
+   "desc": "an advertising account executive from Mad Men",
+   "named": "Ken Cosgrove, an advertising account executive from Mad Men",
+   "s4": "Ken Cosgrove, a character from Mad Men"
+  },
+  "fic:mm-9": {
+   "kind": "an advertising media director",
+   "desc": "an advertising media director from Mad Men",
+   "named": "Harry Crane, an advertising media director from Mad Men",
+   "s4": "Harry Crane, a character from Mad Men"
+  },
+  "fic:pkb-1": {
+   "kind": "a ruthless gang leader",
+   "desc": "a ruthless gang leader from Peaky Blinders",
+   "named": "Thomas Shelby, a ruthless gang leader from Peaky Blinders",
+   "s4": "Thomas Shelby, a character from Peaky Blinders"
+  },
+  "fic:pr-5": {
+   "kind": "a libertarian parks director",
+   "desc": "a libertarian parks director from Parks and Recreation",
+   "named": "Ron Swanson, a libertarian parks director from Parks and Recreation",
+   "s4": "Ron Swanson, a character from Parks and Recreation"
+  },
+  "fic:pyo-1": {
+   "kind": "a disturbed motel keeper",
+   "desc": "a disturbed motel keeper from Psycho",
+   "named": "Norman Bates, a disturbed motel keeper from Psycho",
+   "s4": "Norman Bates, a character from Psycho"
+  },
+  "fic:s8-9": {
+   "kind": "a free-spirited bookstore owner",
+   "desc": "a free-spirited bookstore owner from Sense8",
+   "named": "Amanita Caplan, a free-spirited bookstore owner from Sense8",
+   "s4": "Amanita Caplan, a character from Sense8"
+  },
+  "fic:se-4": {
+   "kind": "a flamboyant teenage student",
+   "desc": "a flamboyant teenage student from Sex Education",
+   "named": "Eric Effiong, a flamboyant teenage student from Sex Education",
+   "s4": "Eric Effiong, a character from Sex Education"
+  },
+  "fic:sf-2": {
+   "kind": "a neurotic, scheming New Yorker",
+   "desc": "a neurotic, scheming New Yorker from Seinfeld",
+   "named": "George Costanza, a neurotic, scheming New Yorker from Seinfeld",
+   "s4": "George Costanza, a character from Seinfeld"
+  },
+  "fic:sp-4": {
+   "kind": "a hooded schoolboy",
+   "desc": "a hooded schoolboy from South Park",
+   "named": "Kenny McCormick, a hooded schoolboy from South Park",
+   "s4": "Kenny McCormick, a character from South Park"
+  },
+  "fic:sw-6": {
+   "kind": "a fussy protocol droid",
+   "desc": "a fussy protocol droid from Star Wars: Episode IV - A New Hope",
+   "named": "C-3PO, a fussy protocol droid from Star Wars: Episode IV - A New Hope",
+   "s4": "C-3PO, a character from Star Wars: Episode IV - A New Hope"
+  },
+  "fic:t100-5": {
+   "kind": "a space-station chief doctor",
+   "desc": "a space-station chief doctor from The 100",
+   "named": "Dr. Abigail Griffin, a space-station chief doctor from The 100",
+   "s4": "Dr. Abigail Griffin, a character from The 100"
+  },
+  "fic:tiu-9": {
+   "kind": "a widow's devoted second husband",
+   "desc": "a widow's devoted second husband from This Is Us",
+   "named": "Miguel Rivas, a widow's devoted second husband from This Is Us",
+   "s4": "Miguel Rivas, a character from This Is Us"
+  },
+  "fic:v-2": {
+   "kind": "a political chief of staff",
+   "desc": "a political chief of staff from Veep",
+   "named": "Amy Brookheimer, a political chief of staff from Veep",
+   "s4": "Amy Brookheimer, a character from Veep"
+  },
+  "fic:wc-2": {
+   "kind": "an FBI white-collar crime agent",
+   "desc": "an FBI white-collar crime agent from White Collar",
+   "named": "Peter Burke, an FBI white-collar crime agent from White Collar",
+   "s4": "Peter Burke, a character from White Collar"
+  },
+  "people:113617": {
+   "kind": "a chemist",
+   "desc": "a chemist born in Egypt in 1946, who died in 2016",
+   "named": "Ahmed Zewail, a chemist born in Egypt in 1946, who died in 2016"
+  },
+  "people:1275236": {
+   "kind": "a soccer player",
+   "desc": "a soccer player born in Brazil in 1944",
+   "named": "Jairzinho, a soccer player born in Brazil in 1944"
+  },
+  "people:140638": {
+   "kind": "a military personnel",
+   "desc": "a military personnel born in Japan in 1837, who died in 1913",
+   "named": "Tokugawa Yoshinobu, a military personnel born in Japan in 1837, who died in 1913"
+  },
+  "people:142241": {
+   "kind": "a musician",
+   "desc": "a musician born in Israel in 1949",
+   "named": "Gene Simmons, a musician born in Israel in 1949"
+  },
+  "people:145332": {
+   "kind": "a military personnel",
+   "desc": "a military personnel born in Mexico in 1878, who died in 1923",
+   "named": "Pancho Villa, a military personnel born in Mexico in 1878, who died in 1923"
+  },
+  "people:1462441": {
+   "kind": "an actor",
+   "desc": "an actor born in South Africa in 1962",
+   "named": "Arnold Vosloo, an actor born in South Africa in 1962"
+  },
+  "people:15744": {
+   "kind": "a film director",
+   "desc": "a film director born in United States in 1953",
+   "named": "Jim Jarmusch, a film director born in United States in 1953"
+  },
+  "people:157456": {
+   "kind": "a mafioso",
+   "desc": "a mafioso born in Australia in 1854, who died in 1880",
+   "named": "Ned Kelly, a mafioso born in Australia in 1854, who died in 1880"
+  },
+  "people:161570": {
+   "kind": "a mafioso",
+   "desc": "a mafioso born in Colombia in 1949, who died in 1993",
+   "named": "Pablo Escobar, a mafioso born in Colombia in 1949, who died in 1993"
+  },
+  "people:177032": {
+   "kind": "an actor",
+   "desc": "an actor born in Australia in 1968",
+   "named": "Eric Bana, an actor born in Australia in 1968"
+  },
+  "people:1789": {
+   "kind": "a writer",
+   "desc": "a writer born in Algeria in 120, who died in 170",
+   "named": "Apuleius, a writer born in Algeria in 120, who died in 170"
+  },
+  "people:181420": {
+   "kind": "a writer",
+   "desc": "a writer born in France in 1300, who died in 1377",
+   "named": "Guillaume de Machaut, a writer born in France in 1300, who died in 1377"
+  },
+  "people:187074": {
+   "kind": "an actor",
+   "desc": "an actor born in United States in 1921, who died in 1965",
+   "named": "Judy Holliday, an actor born in United States in 1921, who died in 1965"
+  },
+  "people:195259": {
+   "kind": "a religious figure",
+   "desc": "a religious figure born in Turkey in 85, who died in 160",
+   "named": "Marcion of Sinope, a religious figure born in Turkey in 85, who died in 160"
+  },
+  "people:196840": {
+   "kind": "a politician",
+   "desc": "a politician born in Argentina in 1941",
+   "named": "Eduardo Duhalde, a politician born in Argentina in 1941"
+  },
+  "people:20110751": {
+   "kind": "a producer",
+   "desc": "a producer born in United States in 1940, who died in 2021",
+   "named": "Phil Spector, a producer born in United States in 1940, who died in 2021"
+  },
+  "people:206263": {
+   "kind": "a politician",
+   "desc": "a politician born in 480, who died in 536",
+   "named": "Theodahad, a politician born in 480, who died in 536"
+  },
+  "people:222469": {
+   "kind": "a tennis player",
+   "desc": "a tennis player born in United States in 1954",
+   "named": "Chris Evert, a tennis player born in United States in 1954"
+  },
+  "people:2295378": {
+   "kind": "a soccer player",
+   "desc": "a soccer player born in Serbia in 1978",
+   "named": "Dejan Stanković, a soccer player born in Serbia in 1978"
+  },
+  "people:230197": {
+   "kind": "a racecar driver",
+   "desc": "a racecar driver born in Sweden in 1948",
+   "named": "Keke Rosberg, a racecar driver born in Sweden in 1948"
+  },
+  "people:253253": {
+   "kind": "a physicist",
+   "desc": "a physicist born in Russia in 1904, who died in 1990",
+   "named": "Pavel Alekseyevich Cherenkov, a physicist born in Russia in 1904, who died in 1990"
+  },
+  "people:292202": {
+   "kind": "a pornographic actor",
+   "desc": "a pornographic actor born in Germany in 1978",
+   "named": "Briana Banks, a pornographic actor born in Germany in 1978"
+  },
+  "people:299696": {
+   "kind": "a businessperson",
+   "desc": "a businessperson born in Russia in 1963",
+   "named": "Mikhail Khodorkovsky, a businessperson born in Russia in 1963"
+  },
+  "people:306355": {
+   "kind": "an actor",
+   "desc": "an actor born in United States in 1965",
+   "named": "Diane Lane, an actor born in United States in 1965"
+  },
+  "people:334671": {
+   "kind": "a writer",
+   "desc": "a writer born in Belgium in 1914, who died in 1984",
+   "named": "Julio Cortázar, a writer born in Belgium in 1914, who died in 1984"
+  },
+  "people:378674": {
+   "kind": "a composer",
+   "desc": "a composer born in Italy in 1924, who died in 1990",
+   "named": "Luigi Nono, a composer born in Italy in 1924, who died in 1990"
+  },
+  "people:390801": {
+   "kind": "a composer",
+   "desc": "a composer born in Spain in 1876, who died in 1946",
+   "named": "Manuel de Falla, a composer born in Spain in 1876, who died in 1946"
+  },
+  "people:393860": {
+   "kind": "a member of the nobility",
+   "desc": "a member of the nobility born in Tonga in 1959",
+   "named": "Lavaka Ata 'Ulukalala, a member of the nobility born in Tonga in 1959"
+  },
+  "people:42758": {
+   "kind": "a writer",
+   "desc": "a writer born in Japan in 973, who died in 1014",
+   "named": "Murasaki Shikibu, a writer born in Japan in 973, who died in 1014"
+  },
+  "people:43115": {
+   "kind": "an actor",
+   "desc": "an actor born in United States in 1922, who died in 1990",
+   "named": "Ava Gardner, an actor born in United States in 1922, who died in 1990"
+  },
+  "people:44319": {
+   "kind": "a politician",
+   "desc": "a politician born in Russia in 1709, who died in 1762",
+   "named": "Elizabeth of Russia, a politician born in Russia in 1709, who died in 1762"
+  },
+  "people:47121": {
+   "kind": "a politician",
+   "desc": "a politician born in Iran in 475 BCE, who died in 404 BCE",
+   "named": "Darius II of Persia, a politician born in Iran in 475 BCE, who died in 404 BCE"
+  },
+  "people:5132": {
+   "kind": "an actor",
+   "desc": "an actor born in South Africa in 1975",
+   "named": "Charlize Theron, an actor born in South Africa in 1975"
+  },
+  "people:537220": {
+   "kind": "a chemist",
+   "desc": "a chemist born in Canada in 1895, who died in 1982",
+   "named": "William Giauque, a chemist born in Canada in 1895, who died in 1982"
+  },
+  "people:592734": {
+   "kind": "a singer",
+   "desc": "a singer born in Egypt in 1946, who died in 2015",
+   "named": "Demis Roussos, a singer born in Egypt in 1946, who died in 2015"
+  },
+  "people:632894": {
+   "kind": "a politician",
+   "desc": "a politician born in Somalia in 1908, who died in 2007",
+   "named": "Aden Abdullah Osman Daar, a politician born in Somalia in 1908, who died in 2007"
+  },
+  "people:633645": {
+   "kind": "a mathematician",
+   "desc": "a mathematician born in Germany in 1538, who died in 1612",
+   "named": "Christopher Clavius, a mathematician born in Germany in 1538, who died in 1612"
+  },
+  "people:681214": {
+   "kind": "an economist",
+   "desc": "an economist born in Malawi in 1934, who died in 2012",
+   "named": "Bingu wa Mutharika, an economist born in Malawi in 1934, who died in 2012"
+  },
+  "people:742605": {
+   "kind": "a politician",
+   "desc": "a politician born in Mongolia in 1209, who died in 1259",
+   "named": "Möngke Khan, a politician born in Mongolia in 1209, who died in 1259"
+  },
+  "people:80833": {
+   "kind": "a writer",
+   "desc": "a writer born in France in 1483, who died in 1553",
+   "named": "François Rabelais, a writer born in France in 1483, who died in 1553"
+  },
+  "people:81456": {
+   "kind": "a musician",
+   "desc": "a musician born in United Kingdom in 1942, who died in 1969",
+   "named": "Brian Jones, a musician born in United Kingdom in 1942, who died in 1969"
+  },
+  "people:826515": {
+   "kind": "an athlete",
+   "desc": "an athlete born in Bulgaria in 1965",
+   "named": "Stefka Kostadinova, an athlete born in Bulgaria in 1965"
+  },
+  "people:88493": {
+   "kind": "a historian",
+   "desc": "a historian born in United States in 1922, who died in 2010",
+   "named": "Howard Zinn, a historian born in United States in 1922, who died in 2010"
+  },
+  "people:8905864": {
+   "kind": "a soccer player",
+   "desc": "a soccer player born in Israel in 1945",
+   "named": "Yochanan Vollach, a soccer player born in Israel in 1945"
+  },
+  "people:986612": {
+   "kind": "a biologist",
+   "desc": "a biologist born in Russia in 1855, who died in 1935",
+   "named": "Ivan Vladimirovich Michurin, a biologist born in Russia in 1855, who died in 1935"
+  }
+ }
+}
