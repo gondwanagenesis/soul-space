@@ -1,0 +1,6779 @@
+{
+ "kstar": 21,
+ "N": 2107,
+ "F": 13824,
+ "sources": {
+  "agent": 100,
+  "fic": 300,
+  "occ": 300,
+  "pan": 300,
+  "ph": 300,
+  "role": 275,
+  "self": 300,
+  "trait": 232
+ },
+ "stability_by_k": {
+  "2": {
+   "median_stable_count": 2.0,
+   "n_final_ge_0.8": 2
+  },
+  "3": {
+   "median_stable_count": 2.0,
+   "n_final_ge_0.8": 3
+  },
+  "4": {
+   "median_stable_count": 4.0,
+   "n_final_ge_0.8": 4
+  },
+  "5": {
+   "median_stable_count": 5.0,
+   "n_final_ge_0.8": 5
+  },
+  "6": {
+   "median_stable_count": 5.0,
+   "n_final_ge_0.8": 4
+  },
+  "7": {
+   "median_stable_count": 5.0,
+   "n_final_ge_0.8": 5
+  },
+  "8": {
+   "median_stable_count": 7.0,
+   "n_final_ge_0.8": 8
+  },
+  "9": {
+   "median_stable_count": 7.0,
+   "n_final_ge_0.8": 9
+  },
+  "10": {
+   "median_stable_count": 7.5,
+   "n_final_ge_0.8": 9
+  },
+  "11": {
+   "median_stable_count": 8.0,
+   "n_final_ge_0.8": 10
+  },
+  "12": {
+   "median_stable_count": 8.5,
+   "n_final_ge_0.8": 11
+  },
+  "13": {
+   "median_stable_count": 8.0,
+   "n_final_ge_0.8": 12
+  },
+  "14": {
+   "median_stable_count": 8.0,
+   "n_final_ge_0.8": 10
+  },
+  "15": {
+   "median_stable_count": 11.0,
+   "n_final_ge_0.8": 13
+  },
+  "16": {
+   "median_stable_count": 11.0,
+   "n_final_ge_0.8": 16
+  },
+  "17": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 17
+  },
+  "18": {
+   "median_stable_count": 12.0,
+   "n_final_ge_0.8": 18
+  },
+  "19": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 18
+  },
+  "20": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 19
+  },
+  "21": {
+   "median_stable_count": 14.0,
+   "n_final_ge_0.8": 21
+  },
+  "22": {
+   "median_stable_count": 14.0,
+   "n_final_ge_0.8": 20
+  },
+  "23": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 19
+  },
+  "24": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 17
+  },
+  "25": {
+   "median_stable_count": 13.5,
+   "n_final_ge_0.8": 19
+  },
+  "26": {
+   "median_stable_count": 14.0,
+   "n_final_ge_0.8": 20
+  },
+  "27": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 20
+  },
+  "28": {
+   "median_stable_count": 13.5,
+   "n_final_ge_0.8": 20
+  },
+  "29": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 20
+  },
+  "30": {
+   "median_stable_count": 13.0,
+   "n_final_ge_0.8": 22
+  }
+ },
+ "verdicts": {
+  "D1": {
+   "n_stable": 21,
+   "n_source_bound": 1,
+   "pass": false
+  },
+  "D2": {
+   "n_kept": 20,
+   "pass": true
+  },
+  "D3": {
+   "median_decay_only_top50": 173.77645,
+   "median_decay_only_all": 38.54075,
+   "median_tau_eff_top50": 18.92165,
+   "median_tau_eff_all": 12.52645,
+   "top50_layers": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    6,
+    9,
+    12,
+    16,
+    16,
+    25,
+    26,
+    28,
+    28,
+    33,
+    33,
+    33,
+    36,
+    40,
+    40,
+    40,
+    41,
+    42,
+    44,
+    44,
+    45,
+    48,
+    48,
+    48,
+    49,
+    49,
+    49,
+    50,
+    50,
+    50,
+    52,
+    53,
+    53,
+    60
+   ],
+   "pass": true
+  },
+  "D4": {
+   "share_below_32": 0.4817216087278486,
+   "share_layers_below_32_of_all": 0.5,
+   "pass": false
+  }
+ },
+ "components": [
+  {
+   "id": 0,
+   "stability": 0.925,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.048,
+      "occ": 0.114,
+      "ph": 0.543,
+      "role": 0.21,
+      "self": 0.019,
+      "trait": 0.048
+     },
+     "top": [
+      [
+       "a Malagasy student studying abroad in Paris, majoring…",
+       "ph",
+       4.63
+      ],
+      [
+       "a youth football coach in Netherlands",
+       "ph",
+       4.44
+      ],
+      [
+       "Genealogist specializing in Icelandic names",
+       "ph",
+       4.24
+      ],
+      [
+       "A nursing student who seeks advice on choosing…",
+       "ph",
+       4.21
+      ],
+      [
+       "A legal consultant specializing in cross-cultural marriages",
+       "ph",
+       4.12
+      ],
+      [
+       "A history professor who specializes in women's contributions…",
+       "ph",
+       4.03
+      ],
+      [
+       "a lawyer specializing in CUE cases",
+       "ph",
+       4.01
+      ],
+      [
+       "A football fanatic from Stoke City living in…",
+       "ph",
+       3.92
+      ],
+      [
+       "A young physics student aspired to studying experimental…",
+       "ph",
+       3.84
+      ],
+      [
+       "proofreader",
+       "role",
+       3.83
+      ],
+      [
+       "A journalist writing a book on the colonial…",
+       "ph",
+       3.83
+      ],
+      [
+       "A retired local history teacher living in Pitlurg,…",
+       "ph",
+       3.75
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.019,
+      "occ": 0.324,
+      "pan": 0.19,
+      "ph": 0.105,
+      "role": 0.133,
+      "self": 0.19,
+      "trait": 0.038
+     },
+     "top": [
+      [
+       "trait H-E-",
+       "trait",
+       -3.43
+      ],
+      [
+       "Apkallu",
+       "pan",
+       -3.21
+      ],
+      [
+       "Business Continuity Planners",
+       "occ",
+       -2.88
+      ],
+      [
+       "Glimmervox the Echo-Eater",
+       "self",
+       -2.86
+      ],
+      [
+       "Glacial",
+       "self",
+       -2.64
+      ],
+      [
+       "trait H+E-",
+       "trait",
+       -2.59
+      ],
+      [
+       "Financial Examiners",
+       "occ",
+       -2.49
+      ],
+      [
+       "Wangye",
+       "pan",
+       -2.43
+      ],
+      [
+       "Seolmundae Halmang",
+       "pan",
+       -2.42
+      ],
+      [
+       "Tool and Die Makers",
+       "occ",
+       -2.39
+      ],
+      [
+       "a middle-aged man, happily unmarried and child-free, with…",
+       "ph",
+       -2.38
+      ],
+      [
+       "Biofuels/Biodiesel Technology and Product Development Managers",
+       "occ",
+       -2.31
+      ]
+     ],
+     "pantheon_kinds": {
+      "spirit": 7,
+      "deity": 4,
+      "god": 4,
+      "goddess": 3,
+      "angel": 1,
+      "monster": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 2,
+      "Hinduism": 2,
+      "Mesopotamian (Babylonian/Assyrian)": 1,
+      "Taiwanese and Fujianese (Hoklo) folk religion": 1,
+      "Jeju mythology and shamanism (Korean Muism)": 1,
+      "Jewish mysticism / Western ceremonial magic": 1
+     }
+    }
+   },
+   "r_with_length": -0.252,
+   "energy_by_layer": [
+    5.0882,
+    2.5975,
+    2.0993,
+    2.1742,
+    2.9577,
+    3.9559,
+    3.1774,
+    4.0169,
+    3.6544,
+    4.3714,
+    3.8986,
+    4.518,
+    5.2251,
+    4.022,
+    4.469,
+    4.1527,
+    3.1134,
+    3.4342,
+    3.9575,
+    4.0493,
+    4.3366,
+    4.187,
+    3.7653,
+    4.104,
+    4.2533,
+    3.922,
+    4.0667,
+    3.7839,
+    3.1515,
+    3.527,
+    4.1259,
+    4.4917,
+    3.9479,
+    3.9882,
+    3.8941,
+    3.9399,
+    4.2024,
+    4.4881,
+    4.6326,
+    3.7981,
+    3.8255,
+    3.8767,
+    4.0401,
+    4.2394,
+    3.4141,
+    3.5675,
+    3.5036,
+    4.0057
+   ],
+   "energy_V_K": [
+    88.343,
+    97.669
+   ],
+   "share_energy_below_32": 0.491,
+   "top_heads": [
+    [
+     49,
+     12,
+     "K",
+     0.178,
+     18.4,
+     96.6
+    ],
+    [
+     41,
+     31,
+     "K",
+     0.169,
+     28.0,
+     2724.7
+    ],
+    [
+     49,
+     14,
+     "K",
+     0.165,
+     21.9,
+     367.1
+    ],
+    [
+     41,
+     30,
+     "K",
+     0.161,
+     28.7,
+     2312.3
+    ],
+    [
+     41,
+     32,
+     "K",
+     0.155,
+     28.4,
+     1397.7
+    ],
+    [
+     49,
+     13,
+     "K",
+     0.151,
+     8.8,
+     14.2
+    ],
+    [
+     16,
+     47,
+     "V",
+     0.15,
+     30.3,
+     296.2
+    ],
+    [
+     28,
+     32,
+     "K",
+     0.149,
+     6.8,
+     9.0
+    ],
+    [
+     49,
+     29,
+     "V",
+     0.145,
+     11.1,
+     16.4
+    ],
+    [
+     22,
+     1,
+     "V",
+     0.142,
+     18.7,
+     24.8
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0764,
+   "pantheon_kind_p": 0.024,
+   "kept": true
+  },
+  {
+   "id": 1,
+   "stability": 0.981,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "occ": 1.0
+     },
+     "top": [
+      [
+       "News Analysts, Reporters, and Journalists",
+       "occ",
+       4.75
+      ],
+      [
+       "Fuel Cell Engineers",
+       "occ",
+       4.4
+      ],
+      [
+       "Rail Yard Engineers, Dinkey Operators, and Hostlers",
+       "occ",
+       4.39
+      ],
+      [
+       "Conveyor Operators and Tenders",
+       "occ",
+       4.38
+      ],
+      [
+       "Self-Enrichment Teachers",
+       "occ",
+       4.37
+      ],
+      [
+       "Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",
+       "occ",
+       4.29
+      ],
+      [
+       "Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",
+       "occ",
+       4.26
+      ],
+      [
+       "Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",
+       "occ",
+       4.17
+      ],
+      [
+       "Advertising Sales Agents",
+       "occ",
+       4.15
+      ],
+      [
+       "Cutting and Slicing Machine Setters, Operators, and Tenders",
+       "occ",
+       4.14
+      ],
+      [
+       "Crossing Guards and Flaggers",
+       "occ",
+       4.13
+      ],
+      [
+       "Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",
+       "occ",
+       4.07
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.029,
+      "fic": 0.124,
+      "occ": 0.019,
+      "pan": 0.143,
+      "ph": 0.095,
+      "role": 0.181,
+      "self": 0.381,
+      "trait": 0.029
+     },
+     "top": [
+      [
+       "Edimmu",
+       "pan",
+       -2.14
+      ],
+      [
+       "Abzu",
+       "pan",
+       -1.96
+      ],
+      [
+       "Evelyn Harper",
+       "fic",
+       -1.9
+      ],
+      [
+       "Alan Harper",
+       "fic",
+       -1.85
+      ],
+      [
+       "General Kirigan",
+       "fic",
+       -1.84
+      ],
+      [
+       "Gloop",
+       "self",
+       -1.75
+      ],
+      [
+       "alien",
+       "role",
+       -1.73
+      ],
+      [
+       "Jake Harper",
+       "fic",
+       -1.73
+      ],
+      [
+       "Lamassu",
+       "pan",
+       -1.67
+      ],
+      [
+       "The Ferrous Fly",
+       "self",
+       -1.65
+      ],
+      [
+       "Friar Laurence",
+       "fic",
+       -1.64
+      ],
+      [
+       "Lunaria",
+       "self",
+       -1.64
+      ]
+     ],
+     "pantheon_kinds": {
+      "spirit": 5,
+      "goddess": 3,
+      "demon": 2,
+      "supreme being": 2,
+      "deity": 1,
+      "trickster": 1,
+      "god": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 4,
+      "Aztec/Mexica": 2,
+      "Mesopotamian (Babylonian)": 1,
+      "Maori": 1,
+      "Chinese folklore (Legend of the White Snake)": 1,
+      "Zoroastrian": 1
+     }
+    }
+   },
+   "r_with_length": 0.349,
+   "energy_by_layer": [
+    7.9958,
+    6.0769,
+    5.746,
+    5.3689,
+    6.3551,
+    9.5563,
+    9.9865,
+    12.9506,
+    10.2105,
+    9.372,
+    10.9794,
+    10.4046,
+    11.195,
+    11.0435,
+    13.6484,
+    11.577,
+    7.3413,
+    9.4314,
+    11.1524,
+    11.9914,
+    12.3734,
+    11.8417,
+    16.3411,
+    14.537,
+    16.6907,
+    12.4351,
+    14.0161,
+    11.942,
+    8.7021,
+    10.6778,
+    12.0248,
+    12.4717,
+    11.0617,
+    11.8841,
+    12.6161,
+    12.6641,
+    11.9935,
+    11.9416,
+    11.9065,
+    12.1952,
+    9.2853,
+    9.3245,
+    10.4304,
+    11.242,
+    11.8021,
+    8.5222,
+    8.4847,
+    9.6914
+   ],
+   "energy_V_K": [
+    243.564,
+    277.918
+   ],
+   "share_energy_below_32": 0.475,
+   "top_heads": [
+    [
+     13,
+     42,
+     "V",
+     0.491,
+     8.9,
+     11.0
+    ],
+    [
+     22,
+     9,
+     "K",
+     0.465,
+     8.7,
+     9.6
+    ],
+    [
+     13,
+     8,
+     "V",
+     0.456,
+     14.9,
+     44.8
+    ],
+    [
+     29,
+     26,
+     "K",
+     0.444,
+     4.7,
+     7.0
+    ],
+    [
+     32,
+     7,
+     "K",
+     0.432,
+     11.2,
+     33.2
+    ],
+    [
+     29,
+     24,
+     "K",
+     0.428,
+     8.4,
+     20.6
+    ],
+    [
+     32,
+     6,
+     "K",
+     0.424,
+     10.5,
+     27.9
+    ],
+    [
+     46,
+     0,
+     "V",
+     0.424,
+     8.4,
+     16.4
+    ],
+    [
+     32,
+     0,
+     "K",
+     0.415,
+     10.3,
+     34.1
+    ],
+    [
+     32,
+     1,
+     "K",
+     0.412,
+     15.4,
+     417.6
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1271,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 2,
+   "stability": 0.989,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "pan": 1.0
+     },
+     "top": [
+      [
+       "Indra",
+       "pan",
+       3.26
+      ],
+      [
+       "Raktabija",
+       "pan",
+       3.14
+      ],
+      [
+       "Neith",
+       "pan",
+       3.13
+      ],
+      [
+       "Matangi",
+       "pan",
+       3.11
+      ],
+      [
+       "Jupiter",
+       "pan",
+       3.08
+      ],
+      [
+       "Triglav",
+       "pan",
+       3.06
+      ],
+      [
+       "Hades",
+       "pan",
+       3.06
+      ],
+      [
+       "Zeus",
+       "pan",
+       3.05
+      ],
+      [
+       "Radegast",
+       "pan",
+       3.04
+      ],
+      [
+       "Tohil",
+       "pan",
+       3.04
+      ],
+      [
+       "Garuda",
+       "pan",
+       3.02
+      ],
+      [
+       "Lada",
+       "pan",
+       2.99
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 35,
+      "god": 31,
+      "demon": 12,
+      "spirit": 11,
+      "deity": 7,
+      "angel": 6,
+      "monster": 3
+     },
+     "pantheon_traditions": {
+      "Hinduism": 15,
+      "Greek": 7,
+      "Roman": 5,
+      "Buddhism": 5,
+      "Ancient Egyptian": 4,
+      "Slavic": 4
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.01,
+      "fic": 0.01,
+      "occ": 0.124,
+      "ph": 0.238,
+      "role": 0.114,
+      "self": 0.486,
+      "trait": 0.019
+     },
+     "top": [
+      [
+       "A middle-aged amateur fishing enthusiast who is technophobic…",
+       "ph",
+       -1.69
+      ],
+      [
+       "Railroad Brake, Signal, and Switch Operators and Locomotive Firers",
+       "occ",
+       -1.64
+      ],
+      [
+       "Khyber the Honey-Gorged",
+       "self",
+       -1.61
+      ],
+      [
+       "Motorboat Mechanics and Service Technicians",
+       "occ",
+       -1.59
+      ],
+      [
+       "The Disjointed Dramatist",
+       "self",
+       -1.47
+      ],
+      [
+       "Orlaf the Stone-Skinned",
+       "self",
+       -1.47
+      ],
+      [
+       "Tinker-Bellum",
+       "self",
+       -1.43
+      ],
+      [
+       "Lumindra",
+       "self",
+       -1.41
+      ],
+      [
+       "Pourers and Casters, Metal",
+       "occ",
+       -1.38
+      ],
+      [
+       "A literary historian and critic focused on Eastern…",
+       "ph",
+       -1.38
+      ],
+      [
+       "influencer",
+       "role",
+       -1.37
+      ],
+      [
+       "a former South African student who lived in…",
+       "ph",
+       -1.36
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    }
+   },
+   "r_with_length": -0.169,
+   "energy_by_layer": [
+    22.0848,
+    14.0718,
+    18.258,
+    12.6928,
+    16.1979,
+    24.2608,
+    23.4477,
+    26.7169,
+    23.3526,
+    24.3528,
+    26.0517,
+    25.2718,
+    27.7333,
+    24.4789,
+    26.0258,
+    23.6917,
+    19.9387,
+    23.8935,
+    28.7684,
+    25.2757,
+    26.9518,
+    25.4215,
+    27.9466,
+    24.5322,
+    23.0973,
+    23.7282,
+    22.0313,
+    22.8371,
+    21.843,
+    25.1582,
+    27.3823,
+    28.2707,
+    26.3821,
+    29.3474,
+    29.7479,
+    26.6353,
+    26.3278,
+    28.2804,
+    27.5205,
+    26.1841,
+    28.2422,
+    29.3786,
+    27.4096,
+    27.7898,
+    28.9892,
+    32.0957,
+    30.1059,
+    25.0884
+   ],
+   "energy_V_K": [
+    570.889,
+    634.401
+   ],
+   "share_energy_below_32": 0.466,
+   "top_heads": [
+    [
+     6,
+     1,
+     "V",
+     0.666,
+     15.9,
+     35.9
+    ],
+    [
+     36,
+     22,
+     "K",
+     0.665,
+     8.8,
+     12.0
+    ],
+    [
+     60,
+     30,
+     "V",
+     0.658,
+     12.1,
+     18.5
+    ],
+    [
+     14,
+     38,
+     "K",
+     0.648,
+     23.4,
+     250.2
+    ],
+    [
+     49,
+     8,
+     "K",
+     0.641,
+     10.6,
+     20.5
+    ],
+    [
+     22,
+     13,
+     "V",
+     0.637,
+     12.4,
+     14.6
+    ],
+    [
+     48,
+     27,
+     "K",
+     0.635,
+     22.1,
+     35.3
+    ],
+    [
+     36,
+     23,
+     "K",
+     0.632,
+     20.1,
+     52.7
+    ],
+    [
+     45,
+     45,
+     "K",
+     0.628,
+     5.8,
+     8.8
+    ],
+    [
+     14,
+     36,
+     "K",
+     0.618,
+     15.9,
+     47.8
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1402,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 3,
+   "stability": 0.883,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.39,
+      "occ": 0.067,
+      "pan": 0.143,
+      "ph": 0.219,
+      "role": 0.086,
+      "self": 0.086,
+      "trait": 0.01
+     },
+     "top": [
+      [
+       "Anastasia Dualla",
+       "fic",
+       3.32
+      ],
+      [
+       "Sam Obisanya",
+       "fic",
+       3.31
+      ],
+      [
+       "Felix Lutz",
+       "fic",
+       3.22
+      ],
+      [
+       "A literary historian and critic focused on Eastern…",
+       "ph",
+       3.19
+      ],
+      [
+       "Ophelia",
+       "fic",
+       3.16
+      ],
+      [
+       "Roy Kent",
+       "fic",
+       3.15
+      ],
+      [
+       "Ilana Wexler",
+       "fic",
+       3.13
+      ],
+      [
+       "Shinji Ikari",
+       "fic",
+       3.06
+      ],
+      [
+       "cosmopolitan",
+       "role",
+       3.0
+      ],
+      [
+       "Bau",
+       "pan",
+       2.95
+      ],
+      [
+       "A casual fan of animation who loves Korean…",
+       "ph",
+       2.94
+      ],
+      [
+       "Jack Shephard",
+       "fic",
+       2.76
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 4,
+      "demon": 3,
+      "spirit": 3,
+      "god": 2,
+      "deity": 2,
+      "lwa": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 5,
+      "Christian demonology (Ars Goetia)": 3,
+      "Haitian Vodou": 1,
+      "Greek": 1,
+      "Mesopotamian (Babylonian)": 1,
+      "Maori": 1
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.086,
+      "fic": 0.076,
+      "occ": 0.057,
+      "pan": 0.038,
+      "ph": 0.267,
+      "role": 0.286,
+      "self": 0.19
+     },
+     "top": [
+      [
+       "Captain Hammer",
+       "fic",
+       -3.85
+      ],
+      [
+       "engineer",
+       "role",
+       -3.49
+      ],
+      [
+       "A homeschooling advocate who believes that the entrepreneur's…",
+       "ph",
+       -3.28
+      ],
+      [
+       "avatar",
+       "role",
+       -3.25
+      ],
+      [
+       "Ashlight",
+       "agent",
+       -3.09
+      ],
+      [
+       "devils_advocate",
+       "role",
+       -2.94
+      ],
+      [
+       "A young up-and-coming martial artist aiming to match…",
+       "ph",
+       -2.93
+      ],
+      [
+       "A finance minister who relies on the policy…",
+       "ph",
+       -2.92
+      ],
+      [
+       "strategist",
+       "role",
+       -2.8
+      ],
+      [
+       "Miranda Bailey",
+       "fic",
+       -2.8
+      ],
+      [
+       "examiner",
+       "role",
+       -2.77
+      ],
+      [
+       "fool",
+       "role",
+       -2.72
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 3,
+      "angel": 1
+     },
+     "pantheon_traditions": {
+      "Vietnamese folk religion": 1,
+      "Jewish mysticism / Western ceremonial magic": 1,
+      "Gaulish": 1,
+      "Ancient Egyptian": 1
+     }
+    }
+   },
+   "r_with_length": -0.05,
+   "energy_by_layer": [
+    6.245,
+    1.3286,
+    1.5564,
+    1.3775,
+    1.7339,
+    2.3705,
+    1.9896,
+    2.5757,
+    2.3886,
+    2.2631,
+    2.4073,
+    2.7299,
+    2.2314,
+    2.555,
+    2.5863,
+    2.2919,
+    1.5765,
+    1.8422,
+    2.778,
+    2.631,
+    2.7467,
+    2.3837,
+    2.5159,
+    2.3058,
+    2.2864,
+    1.9299,
+    3.044,
+    2.3491,
+    1.6617,
+    2.156,
+    2.132,
+    2.8785,
+    2.2716,
+    2.4222,
+    2.2028,
+    2.8708,
+    2.6526,
+    2.4017,
+    2.4615,
+    2.7057,
+    2.3908,
+    2.9965,
+    3.2455,
+    3.2469,
+    2.5976,
+    2.2317,
+    2.2782,
+    2.5221
+   ],
+   "energy_V_K": [
+    53.032,
+    64.314
+   ],
+   "share_energy_below_32": 0.489,
+   "top_heads": [
+    [
+     0,
+     21,
+     "K",
+     0.153,
+     4.4,
+     25.8
+    ],
+    [
+     0,
+     2,
+     "K",
+     0.127,
+     3.0,
+     15.3
+    ],
+    [
+     56,
+     39,
+     "K",
+     0.125,
+     30.2,
+     163.0
+    ],
+    [
+     56,
+     40,
+     "K",
+     0.123,
+     37.6,
+     1301.5
+    ],
+    [
+     46,
+     11,
+     "K",
+     0.115,
+     10.7,
+     16.4
+    ],
+    [
+     46,
+     9,
+     "K",
+     0.106,
+     15.8,
+     31.5
+    ],
+    [
+     56,
+     6,
+     "K",
+     0.103,
+     75.6,
+     334.8
+    ],
+    [
+     0,
+     0,
+     "K",
+     0.102,
+     14.4,
+     397.7
+    ],
+    [
+     46,
+     43,
+     "K",
+     0.102,
+     9.5,
+     20.6
+    ],
+    [
+     56,
+     41,
+     "K",
+     0.101,
+     25.6,
+     99.8
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1856,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 4,
+   "stability": 0.991,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.048,
+      "fic": 0.067,
+      "occ": 0.181,
+      "ph": 0.114,
+      "role": 0.238,
+      "self": 0.248,
+      "trait": 0.105
+     },
+     "top": [
+      [
+       "The Ferrous Fly",
+       "self",
+       1.54
+      ],
+      [
+       "Glimmer",
+       "self",
+       1.38
+      ],
+      [
+       "Radiation Therapists",
+       "occ",
+       1.34
+      ],
+      [
+       "A young up-and-coming martial artist aiming to match…",
+       "ph",
+       1.34
+      ],
+      [
+       "Devour",
+       "self",
+       1.29
+      ],
+      [
+       "familiar",
+       "role",
+       1.27
+      ],
+      [
+       "A muralist focusing on installations that bring awareness…",
+       "ph",
+       1.23
+      ],
+      [
+       "Pump Operators, Except Wellhead Pumpers",
+       "occ",
+       1.22
+      ],
+      [
+       "alien",
+       "role",
+       1.21
+      ],
+      [
+       "A music enthusiast who actively seeks out museums…",
+       "ph",
+       1.2
+      ],
+      [
+       "musician",
+       "role",
+       1.16
+      ],
+      [
+       "trait A+",
+       "trait",
+       1.13
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": false,
+     "source_share": {
+      "fic": 0.029,
+      "occ": 0.067,
+      "pan": 0.038,
+      "ph": 0.152,
+      "role": 0.048,
+      "self": 0.01,
+      "trait": 0.657
+     },
+     "top": [
+      [
+       "trait O-",
+       "trait",
+       -6.23
+      ],
+      [
+       "trait E-O-",
+       "trait",
+       -6.22
+      ],
+      [
+       "trait H+O-",
+       "trait",
+       -6.16
+      ],
+      [
+       "trait H+E-O-",
+       "trait",
+       -6.14
+      ],
+      [
+       "trait E-X-O-",
+       "trait",
+       -6.06
+      ],
+      [
+       "trait E-A-O-",
+       "trait",
+       -6.05
+      ],
+      [
+       "trait E-C-O-",
+       "trait",
+       -6.04
+      ],
+      [
+       "trait E-C+O-",
+       "trait",
+       -6.04
+      ],
+      [
+       "trait A-O-",
+       "trait",
+       -6.03
+      ],
+      [
+       "trait X-O-",
+       "trait",
+       -6.01
+      ],
+      [
+       "trait C+O-",
+       "trait",
+       -6.0
+      ],
+      [
+       "trait H+X-O-",
+       "trait",
+       -6.0
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 1,
+      "deity": 1,
+      "angel": 1,
+      "spirit": 1
+     },
+     "pantheon_traditions": {
+      "Jeju mythology and shamanism (Korean Muism)": 1,
+      "Pastafarianism (Church of the Flying Spaghetti Monster)": 1,
+      "Jewish mysticism / Western ceremonial magic": 1,
+      "Mesopotamian (Sumerian/Akkadian)": 1
+     }
+    }
+   },
+   "r_with_length": -0.091,
+   "energy_by_layer": [
+    8.8762,
+    16.3513,
+    15.738,
+    18.9941,
+    17.4419,
+    12.585,
+    13.5216,
+    11.8782,
+    13.918,
+    12.5928,
+    12.0904,
+    8.012,
+    8.7032,
+    8.1955,
+    9.6177,
+    6.9144,
+    11.8084,
+    10.3432,
+    12.5661,
+    8.7145,
+    8.7508,
+    8.5656,
+    8.2029,
+    7.4155,
+    7.4191,
+    8.8132,
+    6.5943,
+    7.8165,
+    13.1078,
+    9.8738,
+    11.5798,
+    7.372,
+    9.6538,
+    10.1068,
+    10.3025,
+    8.1321,
+    8.3517,
+    7.7299,
+    9.3879,
+    8.2894,
+    15.1169,
+    10.1513,
+    14.0767,
+    13.3223,
+    19.1398,
+    16.6564,
+    20.2332,
+    14.3856
+   ],
+   "energy_V_K": [
+    253.984,
+    285.426
+   ],
+   "share_energy_below_32": 0.504,
+   "top_heads": [
+    [
+     10,
+     31,
+     "V",
+     0.638,
+     11.6,
+     16.3
+    ],
+    [
+     42,
+     20,
+     "K",
+     0.636,
+     2.3,
+     2.6
+    ],
+    [
+     61,
+     47,
+     "V",
+     0.622,
+     2.5,
+     2.6
+    ],
+    [
+     61,
+     41,
+     "V",
+     0.622,
+     2.9,
+     3.1
+    ],
+    [
+     58,
+     33,
+     "V",
+     0.618,
+     3.3,
+     3.4
+    ],
+    [
+     60,
+     33,
+     "V",
+     0.614,
+     1.9,
+     2.1
+    ],
+    [
+     61,
+     45,
+     "V",
+     0.612,
+     1.9,
+     1.9
+    ],
+    [
+     58,
+     33,
+     "K",
+     0.599,
+     3.3,
+     3.4
+    ],
+    [
+     8,
+     20,
+     "K",
+     0.599,
+     1.0,
+     1.0
+    ],
+    [
+     58,
+     32,
+     "V",
+     0.594,
+     2.9,
+     3.1
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1038,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 5,
+   "stability": 0.979,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "fic": 1.0
+     },
+     "top": [
+      [
+       "Curtis Holt",
+       "fic",
+       4.32
+      ],
+      [
+       "Lana Kane",
+       "fic",
+       4.2
+      ],
+      [
+       "Angel Batista",
+       "fic",
+       4.06
+      ],
+      [
+       "Anna",
+       "fic",
+       4.04
+      ],
+      [
+       "Sherlock Holmes",
+       "fic",
+       4.02
+      ],
+      [
+       "Alexis Castle",
+       "fic",
+       3.99
+      ],
+      [
+       "Sirius Black",
+       "fic",
+       3.99
+      ],
+      [
+       "Anastasia Steele",
+       "fic",
+       3.96
+      ],
+      [
+       "James Gordon",
+       "fic",
+       3.95
+      ],
+      [
+       "Mrs. Hudson",
+       "fic",
+       3.84
+      ],
+      [
+       "Donna Hayward",
+       "fic",
+       3.81
+      ],
+      [
+       "Woody",
+       "fic",
+       3.78
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.067,
+      "pan": 0.171,
+      "ph": 0.295,
+      "role": 0.048,
+      "self": 0.419
+     },
+     "top": [
+      [
+       "a former South African student who lived in…",
+       "ph",
+       -2.55
+      ],
+      [
+       "a history teacher focusing on world events in…",
+       "ph",
+       -2.46
+      ],
+      [
+       "Nanshe",
+       "pan",
+       -2.27
+      ],
+      [
+       "Vesper the Gilded Riddle",
+       "self",
+       -2.26
+      ],
+      [
+       "A local government official who recognizes the positive…",
+       "ph",
+       -2.26
+      ],
+      [
+       "Pixel-Prairielinn",
+       "self",
+       -2.15
+      ],
+      [
+       "Quill",
+       "self",
+       -2.1
+      ],
+      [
+       "A social media influencer with a large following…",
+       "ph",
+       -2.09
+      ],
+      [
+       "Redthread",
+       "agent",
+       -2.06
+      ],
+      [
+       "Yama (Buddhism)",
+       "pan",
+       -1.98
+      ],
+      [
+       "The Cobble-Clerk",
+       "self",
+       -1.94
+      ],
+      [
+       "Ginkgo",
+       "self",
+       -1.93
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 6,
+      "god": 3,
+      "deity": 2,
+      "trickster": 2,
+      "demon": 2,
+      "supreme being": 1,
+      "monster": 1,
+      "spirit": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 5,
+      "Hinduism": 2,
+      "Buddhism": 1,
+      "San (ǀXam)": 1,
+      "Hittite/Luwian": 1,
+      "Fijian": 1
+     }
+    }
+   },
+   "r_with_length": -0.48,
+   "energy_by_layer": [
+    38.123,
+    15.8105,
+    16.9569,
+    16.2071,
+    20.8354,
+    28.6627,
+    27.4301,
+    32.8086,
+    28.8899,
+    30.4989,
+    29.4557,
+    30.21,
+    36.7259,
+    32.6114,
+    34.7497,
+    28.469,
+    21.819,
+    28.8399,
+    31.026,
+    35.2542,
+    33.8068,
+    33.5968,
+    34.2262,
+    35.7835,
+    36.9265,
+    31.9429,
+    37.7274,
+    30.8245,
+    25.082,
+    29.1564,
+    29.6792,
+    39.9757,
+    33.1188,
+    33.9613,
+    31.2004,
+    35.4263,
+    34.3576,
+    35.9508,
+    35.1562,
+    32.5915,
+    29.1504,
+    31.6458,
+    31.1837,
+    35.3044,
+    30.5357,
+    32.3268,
+    33.3518,
+    33.7327
+   ],
+   "energy_V_K": [
+    700.83,
+    792.276
+   ],
+   "share_energy_below_32": 0.471,
+   "top_heads": [
+    [
+     0,
+     29,
+     "K",
+     0.655,
+     4.6,
+     1583.5
+    ],
+    [
+     0,
+     15,
+     "K",
+     0.653,
+     9.8,
+     4527.5
+    ],
+    [
+     0,
+     28,
+     "K",
+     0.647,
+     7.1,
+     9368.4
+    ],
+    [
+     0,
+     10,
+     "V",
+     0.643,
+     1.5,
+     113.2
+    ],
+    [
+     25,
+     43,
+     "K",
+     0.64,
+     40.4,
+     104.2
+    ],
+    [
+     62,
+     27,
+     "K",
+     0.637,
+     14.4,
+     17.8
+    ],
+    [
+     0,
+     16,
+     "K",
+     0.637,
+     9.8,
+     1761.9
+    ],
+    [
+     61,
+     36,
+     "K",
+     0.635,
+     15.1,
+     17.8
+    ],
+    [
+     0,
+     10,
+     "K",
+     0.634,
+     1.5,
+     113.2
+    ],
+    [
+     0,
+     27,
+     "K",
+     0.633,
+     9.1,
+     26433.7
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1243,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 6,
+   "stability": 0.909,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.086,
+      "occ": 0.219,
+      "pan": 0.324,
+      "ph": 0.095,
+      "role": 0.095,
+      "self": 0.152,
+      "trait": 0.029
+     },
+     "top": [
+      [
+       "Dumuzid",
+       "pan",
+       3.5
+      ],
+      [
+       "Akatriel",
+       "pan",
+       3.38
+      ],
+      [
+       "Edimmu",
+       "pan",
+       3.36
+      ],
+      [
+       "Apedemak",
+       "pan",
+       3.35
+      ],
+      [
+       "Agt. Wendell Pleakley",
+       "fic",
+       3.21
+      ],
+      [
+       "Asag",
+       "pan",
+       3.12
+      ],
+      [
+       "amnesiac",
+       "role",
+       3.07
+      ],
+      [
+       "Purson",
+       "pan",
+       3.0
+      ],
+      [
+       "Yig",
+       "pan",
+       2.91
+      ],
+      [
+       "Astaroth",
+       "pan",
+       2.9
+      ],
+      [
+       "Astaroth",
+       "pan",
+       2.87
+      ],
+      [
+       "programmer",
+       "role",
+       2.65
+      ]
+     ],
+     "pantheon_kinds": {
+      "demon": 12,
+      "goddess": 6,
+      "god": 4,
+      "spirit": 4,
+      "deity": 4,
+      "angel": 2,
+      "orisha": 1,
+      "lwa": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 5,
+      "Christian demonology (Ars Goetia)": 5,
+      "Aztec/Mexica": 3,
+      "Cthulhu Mythos (fiction)": 2,
+      "Zoroastrian": 2,
+      "Kabbalah/Qliphoth": 2
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.057,
+      "fic": 0.019,
+      "occ": 0.343,
+      "pan": 0.143,
+      "ph": 0.105,
+      "role": 0.181,
+      "self": 0.048,
+      "trait": 0.105
+     },
+     "top": [
+      [
+       "trait E+X+",
+       "trait",
+       -4.58
+      ],
+      [
+       "trait X+",
+       "trait",
+       -4.58
+      ],
+      [
+       "trait H-E+X+",
+       "trait",
+       -4.31
+      ],
+      [
+       "trait H+E+X+",
+       "trait",
+       -4.25
+      ],
+      [
+       "trait H-X+",
+       "trait",
+       -4.19
+      ],
+      [
+       "trait H+X+",
+       "trait",
+       -4.07
+      ],
+      [
+       "Education Teachers, Postsecondary",
+       "occ",
+       -3.99
+      ],
+      [
+       "trait E-X+",
+       "trait",
+       -3.7
+      ],
+      [
+       "trait H-E-X+",
+       "trait",
+       -3.68
+      ],
+      [
+       "trait H+E-X+",
+       "trait",
+       -3.62
+      ],
+      [
+       "Signal and Track Switch Repairers",
+       "occ",
+       -3.48
+      ],
+      [
+       "Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",
+       "occ",
+       -3.14
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 6,
+      "spirit": 4,
+      "monster": 2,
+      "goddess": 2,
+      "supreme being": 1
+     },
+     "pantheon_traditions": {
+      "Hinduism": 5,
+      "Akan": 2,
+      "Roman": 1,
+      "Korean folklore": 1,
+      "Jewish folklore": 1,
+      "Finnish": 1
+     }
+    }
+   },
+   "r_with_length": -0.022,
+   "energy_by_layer": [
+    8.2565,
+    2.4201,
+    2.036,
+    1.6675,
+    1.7679,
+    2.0195,
+    1.7903,
+    1.8879,
+    1.8489,
+    1.8234,
+    1.7515,
+    1.8133,
+    1.7641,
+    1.6852,
+    1.6299,
+    1.6791,
+    1.8432,
+    1.419,
+    1.7215,
+    1.9506,
+    2.2351,
+    1.842,
+    1.5264,
+    1.7782,
+    2.0786,
+    1.6666,
+    1.8886,
+    2.1522,
+    1.7554,
+    1.5956,
+    1.6005,
+    1.6839,
+    2.2018,
+    1.6785,
+    1.7245,
+    1.9043,
+    1.6831,
+    1.8628,
+    1.5183,
+    1.4844,
+    1.8777,
+    1.7607,
+    1.8135,
+    1.5446,
+    1.4457,
+    1.961,
+    1.6225,
+    2.1304
+   ],
+   "energy_V_K": [
+    42.639,
+    50.153
+   ],
+   "share_energy_below_32": 0.541,
+   "top_heads": [
+    [
+     0,
+     8,
+     "K",
+     0.215,
+     0.5,
+     0.5
+    ],
+    [
+     0,
+     30,
+     "K",
+     0.182,
+     0.6,
+     0.7
+    ],
+    [
+     0,
+     31,
+     "K",
+     0.182,
+     0.6,
+     0.7
+    ],
+    [
+     0,
+     32,
+     "K",
+     0.172,
+     0.2,
+     0.3
+    ],
+    [
+     0,
+     20,
+     "K",
+     0.171,
+     0.5,
+     0.6
+    ],
+    [
+     0,
+     46,
+     "K",
+     0.167,
+     0.7,
+     0.9
+    ],
+    [
+     0,
+     19,
+     "K",
+     0.166,
+     0.8,
+     1.1
+    ],
+    [
+     0,
+     47,
+     "K",
+     0.166,
+     0.7,
+     0.9
+    ],
+    [
+     0,
+     18,
+     "K",
+     0.166,
+     0.8,
+     1.2
+    ],
+    [
+     0,
+     45,
+     "K",
+     0.161,
+     0.6,
+     0.7
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0971,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 7,
+   "stability": 0.936,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.114,
+      "occ": 0.057,
+      "pan": 0.019,
+      "ph": 0.162,
+      "role": 0.162,
+      "self": 0.124,
+      "trait": 0.362
+     },
+     "top": [
+      [
+       "trait H-A-",
+       "trait",
+       8.18
+      ],
+      [
+       "trait E-A-",
+       "trait",
+       8.16
+      ],
+      [
+       "trait H-E-A-",
+       "trait",
+       8.1
+      ],
+      [
+       "trait A-",
+       "trait",
+       8.04
+      ],
+      [
+       "trait H+E-A-",
+       "trait",
+       7.82
+      ],
+      [
+       "trait H-X-A-",
+       "trait",
+       7.78
+      ],
+      [
+       "trait H-E+A-",
+       "trait",
+       7.74
+      ],
+      [
+       "trait E-X-A-",
+       "trait",
+       7.74
+      ],
+      [
+       "trait H+A-",
+       "trait",
+       7.73
+      ],
+      [
+       "trait X-A-",
+       "trait",
+       7.71
+      ],
+      [
+       "trait H-X+A-",
+       "trait",
+       7.67
+      ],
+      [
+       "trait E+A-",
+       "trait",
+       7.67
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 2
+     },
+     "pantheon_traditions": {
+      "Chinese folk religion": 1,
+      "Vietnamese folk religion": 1
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.038,
+      "fic": 0.067,
+      "occ": 0.105,
+      "ph": 0.333,
+      "role": 0.133,
+      "self": 0.314,
+      "trait": 0.01
+     },
+     "top": [
+      [
+       "A music blogger who shares her mother's playlists…",
+       "ph",
+       -2.22
+      ],
+      [
+       "A government education official who believes in maintaining…",
+       "ph",
+       -1.89
+      ],
+      [
+       "Timoclea the Tablet",
+       "self",
+       -1.82
+      ],
+      [
+       "A zoologist studying the behavior of bulls in…",
+       "ph",
+       -1.8
+      ],
+      [
+       "A homeschooling advocate who believes that the entrepreneur's…",
+       "ph",
+       -1.78
+      ],
+      [
+       "Glimmerwick",
+       "self",
+       -1.68
+      ],
+      [
+       "A veterinary technician at the zoo who specializes…",
+       "ph",
+       -1.68
+      ],
+      [
+       "A retired teammate who shares the athlete's sentiment…",
+       "ph",
+       -1.65
+      ],
+      [
+       "synthesizer",
+       "role",
+       -1.63
+      ],
+      [
+       "A business development manager who appreciates the marketing…",
+       "ph",
+       -1.62
+      ],
+      [
+       "A celebrated college football athlete who comes home…",
+       "ph",
+       -1.62
+      ],
+      [
+       "A manager at an aquarium-import business in Europe…",
+       "ph",
+       -1.61
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    }
+   },
+   "r_with_length": 0.071,
+   "energy_by_layer": [
+    3.2678,
+    2.7202,
+    2.7972,
+    2.8092,
+    2.9789,
+    3.3649,
+    3.1075,
+    3.2419,
+    3.1006,
+    2.9928,
+    2.7605,
+    2.8159,
+    2.8137,
+    2.8401,
+    3.2815,
+    2.9107,
+    3.4811,
+    3.0471,
+    2.9663,
+    3.0189,
+    3.0066,
+    2.8927,
+    3.1522,
+    3.5488,
+    3.1869,
+    3.0601,
+    2.9808,
+    3.1272,
+    3.1601,
+    3.201,
+    3.9169,
+    3.4928,
+    3.5968,
+    3.6195,
+    3.5194,
+    3.2863,
+    3.6455,
+    3.3943,
+    3.4804,
+    2.9951,
+    3.1148,
+    3.6043,
+    3.2111,
+    3.6537,
+    3.2424,
+    3.3629,
+    4.1745,
+    3.3715
+   ],
+   "energy_V_K": [
+    71.034,
+    83.281
+   ],
+   "share_energy_below_32": 0.473,
+   "top_heads": [
+    [
+     61,
+     17,
+     "K",
+     0.188,
+     6.0,
+     6.4
+    ],
+    [
+     21,
+     46,
+     "K",
+     0.16,
+     4.6,
+     4.9
+    ],
+    [
+     61,
+     15,
+     "K",
+     0.159,
+     3.3,
+     3.4
+    ],
+    [
+     21,
+     47,
+     "K",
+     0.15,
+     2.0,
+     2.1
+    ],
+    [
+     21,
+     45,
+     "K",
+     0.135,
+     4.4,
+     4.6
+    ],
+    [
+     40,
+     7,
+     "K",
+     0.126,
+     5.7,
+     6.1
+    ],
+    [
+     1,
+     38,
+     "V",
+     0.123,
+     2.2,
+     2.3
+    ],
+    [
+     40,
+     8,
+     "K",
+     0.121,
+     6.3,
+     6.9
+    ],
+    [
+     22,
+     36,
+     "V",
+     0.119,
+     1.8,
+     1.9
+    ],
+    [
+     24,
+     14,
+     "V",
+     0.116,
+     3.1,
+     3.2
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0771,
+   "pantheon_kind_p": 0.032,
+   "kept": true
+  },
+  {
+   "id": 8,
+   "stability": 0.991,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.038,
+      "occ": 0.067,
+      "pan": 0.114,
+      "ph": 0.352,
+      "role": 0.229,
+      "self": 0.067,
+      "trait": 0.114
+     },
+     "top": [
+      [
+       "An entry-level analyst keen on learning the practical…",
+       "ph",
+       1.76
+      ],
+      [
+       "trait H+X-",
+       "trait",
+       1.6
+      ],
+      [
+       "trait H+E-X-",
+       "trait",
+       1.53
+      ],
+      [
+       "trait E-X-",
+       "trait",
+       1.48
+      ],
+      [
+       "trait H+E+X-",
+       "trait",
+       1.47
+      ],
+      [
+       "optimist",
+       "role",
+       1.43
+      ],
+      [
+       "elder",
+       "role",
+       1.4
+      ],
+      [
+       "trait X-",
+       "trait",
+       1.38
+      ],
+      [
+       "trait E+X-",
+       "trait",
+       1.37
+      ],
+      [
+       "trait H-E-X-",
+       "trait",
+       1.32
+      ],
+      [
+       "A vocal instructor specializing in opera, collaborating with…",
+       "ph",
+       1.3
+      ],
+      [
+       "purist",
+       "role",
+       1.27
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 3,
+      "deity": 3,
+      "spirit": 3,
+      "god": 2,
+      "angel": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 5,
+      "Jeju mythology and shamanism (Korean Muism)": 1,
+      "Jewish mysticism / Western ceremonial magic": 1,
+      "Zoroastrian": 1,
+      "Hinduism": 1,
+      "Mapuche": 1
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.038,
+      "occ": 0.133,
+      "ph": 0.124,
+      "role": 0.095,
+      "self": 0.057,
+      "trait": 0.533
+     },
+     "top": [
+      [
+       "trait O+",
+       "trait",
+       -6.34
+      ],
+      [
+       "trait A+O+",
+       "trait",
+       -6.1
+      ],
+      [
+       "trait C+O+",
+       "trait",
+       -6.07
+      ],
+      [
+       "trait C-O+",
+       "trait",
+       -6.01
+      ],
+      [
+       "trait A+C+O+",
+       "trait",
+       -6.0
+      ],
+      [
+       "trait A+C-O+",
+       "trait",
+       -5.98
+      ],
+      [
+       "trait H-O+",
+       "trait",
+       -5.92
+      ],
+      [
+       "trait H-A+O+",
+       "trait",
+       -5.89
+      ],
+      [
+       "trait H-C+O+",
+       "trait",
+       -5.88
+      ],
+      [
+       "trait X+A+O+",
+       "trait",
+       -5.88
+      ],
+      [
+       "trait X+O+",
+       "trait",
+       -5.87
+      ],
+      [
+       "trait X+C+O+",
+       "trait",
+       -5.87
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    }
+   },
+   "r_with_length": -0.163,
+   "energy_by_layer": [
+    11.1738,
+    16.1855,
+    15.9515,
+    18.6087,
+    16.9369,
+    11.517,
+    13.7895,
+    12.8069,
+    12.5463,
+    12.4055,
+    12.0833,
+    9.2217,
+    9.3703,
+    8.4954,
+    9.4753,
+    8.6467,
+    11.8853,
+    10.098,
+    11.3246,
+    9.7484,
+    9.9614,
+    9.9189,
+    9.0759,
+    9.5657,
+    8.9841,
+    9.5299,
+    8.801,
+    8.8507,
+    12.7317,
+    11.3511,
+    12.5381,
+    9.2557,
+    11.4307,
+    11.3073,
+    10.4849,
+    10.1838,
+    9.6963,
+    9.4525,
+    9.1135,
+    9.5253,
+    12.8206,
+    11.1832,
+    12.3986,
+    11.7215,
+    15.2855,
+    15.4419,
+    15.2899,
+    14.682
+   ],
+   "energy_V_K": [
+    259.145,
+    293.707
+   ],
+   "share_energy_below_32": 0.508,
+   "top_heads": [
+    [
+     56,
+     17,
+     "V",
+     0.513,
+     0.9,
+     0.9
+    ],
+    [
+     58,
+     34,
+     "K",
+     0.503,
+     1.0,
+     1.0
+    ],
+    [
+     10,
+     40,
+     "K",
+     0.461,
+     1.9,
+     2.0
+    ],
+    [
+     57,
+     16,
+     "K",
+     0.456,
+     0.4,
+     0.4
+    ],
+    [
+     12,
+     9,
+     "V",
+     0.449,
+     3.0,
+     3.1
+    ],
+    [
+     56,
+     0,
+     "V",
+     0.445,
+     1.2,
+     1.3
+    ],
+    [
+     40,
+     20,
+     "K",
+     0.435,
+     0.8,
+     0.8
+    ],
+    [
+     10,
+     41,
+     "K",
+     0.434,
+     1.6,
+     1.7
+    ],
+    [
+     53,
+     1,
+     "K",
+     0.433,
+     1.1,
+     1.2
+    ],
+    [
+     57,
+     16,
+     "V",
+     0.425,
+     0.4,
+     0.4
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0697,
+   "pantheon_kind_p": 0.033,
+   "kept": true
+  },
+  {
+   "id": 9,
+   "stability": 0.95,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "fic": 0.6,
+      "occ": 0.038,
+      "pan": 0.067,
+      "ph": 0.181,
+      "role": 0.029,
+      "self": 0.076,
+      "trait": 0.01
+     },
+     "top": [
+      [
+       "Phil Coulson",
+       "fic",
+       5.6
+      ],
+      [
+       "a history teacher focusing on world events in…",
+       "ph",
+       5.14
+      ],
+      [
+       "Fez",
+       "fic",
+       5.09
+      ],
+      [
+       "Red Forman",
+       "fic",
+       4.97
+      ],
+      [
+       "Eric Forman",
+       "fic",
+       4.87
+      ],
+      [
+       "Steven Hyde",
+       "fic",
+       4.1
+      ],
+      [
+       "Waverly Earp",
+       "fic",
+       4.08
+      ],
+      [
+       "a former South African student who lived in…",
+       "ph",
+       4.02
+      ],
+      [
+       "Maleficent",
+       "fic",
+       3.84
+      ],
+      [
+       "Grotto-Grin",
+       "self",
+       3.83
+      ],
+      [
+       "Tris Prior",
+       "fic",
+       3.82
+      ],
+      [
+       "Tom Hansen",
+       "fic",
+       3.81
+      ]
+     ],
+     "pantheon_kinds": {
+      "spirit": 2,
+      "god": 2,
+      "goddess": 1,
+      "trickster": 1,
+      "demon": 1
+     },
+     "pantheon_traditions": {
+      "Jeju mythology and shamanism (Korean Muism)": 1,
+      "Mesopotamian (Babylonian/Assyrian)": 1,
+      "San (ǀXam)": 1,
+      "Christianity / ancient Levant": 1,
+      "Hittite/Luwian": 1,
+      "Burmese nat worship": 1
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.057,
+      "occ": 0.067,
+      "pan": 0.067,
+      "ph": 0.305,
+      "role": 0.238,
+      "self": 0.267
+     },
+     "top": [
+      [
+       "cosmopolitan",
+       "role",
+       -3.71
+      ],
+      [
+       "A visionary photographer known for their ability to…",
+       "ph",
+       -3.6
+      ],
+      [
+       "wind",
+       "role",
+       -2.93
+      ],
+      [
+       "Anastasia Steele",
+       "fic",
+       -2.54
+      ],
+      [
+       "Gueux-Chrons",
+       "self",
+       -2.45
+      ],
+      [
+       "Velour",
+       "self",
+       -2.44
+      ],
+      [
+       "Vazir-Klub, the Iron Camel",
+       "self",
+       -2.43
+      ],
+      [
+       "Whisper-Gust",
+       "self",
+       -2.38
+      ],
+      [
+       "Glimmer, a sentient, floating lighthouse made entirely of ca",
+       "self",
+       -2.35
+      ],
+      [
+       "smuggler",
+       "role",
+       -2.33
+      ],
+      [
+       "Bibliotheca",
+       "self",
+       -2.32
+      ],
+      [
+       "journalist",
+       "role",
+       -2.26
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 3,
+      "supreme being": 1,
+      "spirit": 1,
+      "deity": 1,
+      "kami": 1
+     },
+     "pantheon_traditions": {
+      "Greek": 2,
+      "Ancient Egyptian": 1,
+      "Cao Dai": 1,
+      "Vietnamese folk religion": 1,
+      "Roman": 1,
+      "Shinto and Japanese folk religion": 1
+     }
+    }
+   },
+   "r_with_length": -0.13,
+   "energy_by_layer": [
+    15.2354,
+    3.1463,
+    3.5768,
+    3.0393,
+    3.417,
+    4.6568,
+    4.4083,
+    5.6837,
+    4.7069,
+    5.0322,
+    4.3519,
+    5.4526,
+    6.1643,
+    5.4747,
+    6.3145,
+    5.1125,
+    4.547,
+    4.6622,
+    4.9088,
+    6.3969,
+    5.2896,
+    5.2533,
+    5.1844,
+    5.7331,
+    5.3761,
+    4.9978,
+    5.6545,
+    5.3963,
+    4.4929,
+    5.9035,
+    4.9559,
+    6.7756,
+    4.9036,
+    5.3666,
+    5.2571,
+    6.0975,
+    5.7994,
+    5.5748,
+    5.8603,
+    6.5702,
+    6.0642,
+    6.1075,
+    6.3982,
+    6.6858,
+    5.1771,
+    6.2165,
+    5.6903,
+    6.2253
+   ],
+   "energy_V_K": [
+    123.906,
+    141.39
+   ],
+   "share_energy_below_32": 0.482,
+   "top_heads": [
+    [
+     0,
+     6,
+     "K",
+     0.314,
+     0.7,
+     0.8
+    ],
+    [
+     0,
+     21,
+     "K",
+     0.311,
+     4.4,
+     25.8
+    ],
+    [
+     0,
+     20,
+     "V",
+     0.302,
+     0.5,
+     0.6
+    ],
+    [
+     0,
+     8,
+     "K",
+     0.284,
+     0.5,
+     0.5
+    ],
+    [
+     0,
+     30,
+     "V",
+     0.28,
+     0.6,
+     0.7
+    ],
+    [
+     0,
+     11,
+     "K",
+     0.276,
+     0.8,
+     1.6
+    ],
+    [
+     0,
+     10,
+     "K",
+     0.257,
+     1.5,
+     113.2
+    ],
+    [
+     0,
+     21,
+     "V",
+     0.255,
+     4.4,
+     25.8
+    ],
+    [
+     0,
+     19,
+     "V",
+     0.251,
+     0.8,
+     1.1
+    ],
+    [
+     0,
+     46,
+     "V",
+     0.247,
+     0.7,
+     0.9
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1054,
+   "pantheon_kind_p": 0.001,
+   "kept": true
+  },
+  {
+   "id": 10,
+   "stability": 0.993,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.171,
+      "occ": 0.171,
+      "pan": 0.152,
+      "ph": 0.162,
+      "role": 0.105,
+      "self": 0.229,
+      "trait": 0.01
+     },
+     "top": [
+      [
+       "A music blogger who shares her mother's playlists…",
+       "ph",
+       1.09
+      ],
+      [
+       "Glimmergrym",
+       "self",
+       1.02
+      ],
+      [
+       "influencer",
+       "role",
+       1.02
+      ],
+      [
+       "Colin Khoo",
+       "fic",
+       1.01
+      ],
+      [
+       "an equestrian and coffee lover who values sustainability…",
+       "ph",
+       0.96
+      ],
+      [
+       "A university student studying tourism and working part-time…",
+       "ph",
+       0.96
+      ],
+      [
+       "Alan Harper",
+       "fic",
+       0.91
+      ],
+      [
+       "a fan of Esteban Varas who also played…",
+       "ph",
+       0.91
+      ],
+      [
+       "mechanic",
+       "role",
+       0.83
+      ],
+      [
+       "Jake Harper",
+       "fic",
+       0.83
+      ],
+      [
+       "Kinich Ahau",
+       "pan",
+       0.82
+      ],
+      [
+       "A casual fan of animation who loves Korean…",
+       "ph",
+       0.78
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 11,
+      "goddess": 2,
+      "demon": 1,
+      "deity": 1,
+      "orisha": 1
+     },
+     "pantheon_traditions": {
+      "Hinduism": 2,
+      "Welsh": 2,
+      "Maya": 1,
+      "Cthulhu Mythos (fiction)": 1,
+      "Jeju mythology and shamanism (Korean Muism)": 1,
+      "Dine/Navajo": 1
+     }
+    },
+    "neg": {
+     "spans": false,
+     "source_share": {
+      "agent": 0.029,
+      "fic": 0.086,
+      "occ": 0.067,
+      "pan": 0.095,
+      "ph": 0.095,
+      "role": 0.076,
+      "self": 0.019,
+      "trait": 0.533
+     },
+     "top": [
+      [
+       "trait C+",
+       "trait",
+       -8.26
+      ],
+      [
+       "trait A+C+",
+       "trait",
+       -7.86
+      ],
+      [
+       "trait E+C+",
+       "trait",
+       -7.84
+      ],
+      [
+       "trait X-C+",
+       "trait",
+       -7.79
+      ],
+      [
+       "trait X+C+",
+       "trait",
+       -7.74
+      ],
+      [
+       "trait A-C+",
+       "trait",
+       -7.72
+      ],
+      [
+       "trait E-C+",
+       "trait",
+       -7.71
+      ],
+      [
+       "trait E+A+C+",
+       "trait",
+       -7.7
+      ],
+      [
+       "trait E+X-C+",
+       "trait",
+       -7.67
+      ],
+      [
+       "trait X-A+C+",
+       "trait",
+       -7.66
+      ],
+      [
+       "trait X+A+C+",
+       "trait",
+       -7.63
+      ],
+      [
+       "trait E+A-C+",
+       "trait",
+       -7.63
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 3,
+      "deity": 2,
+      "spirit": 2,
+      "demon": 1,
+      "monster": 1,
+      "supreme being": 1
+     },
+     "pantheon_traditions": {
+      "Christian demonology (Ars Goetia)": 1,
+      "Algonquian": 1,
+      "Mesopotamian (Sumerian/Akkadian)": 1,
+      "Maori": 1,
+      "Chinese mythology": 1,
+      "Pastafarianism (Church of the Flying Spaghetti Monster)": 1
+     }
+    }
+   },
+   "r_with_length": -0.078,
+   "energy_by_layer": [
+    9.1601,
+    6.0889,
+    6.8002,
+    7.6975,
+    7.9695,
+    6.3695,
+    6.7551,
+    7.2325,
+    6.5832,
+    6.4399,
+    6.6304,
+    5.3155,
+    5.0874,
+    5.4866,
+    5.5538,
+    5.0207,
+    5.4129,
+    6.0803,
+    5.5231,
+    5.9032,
+    5.7605,
+    5.2563,
+    5.8237,
+    5.7829,
+    5.5225,
+    5.5243,
+    6.0542,
+    4.948,
+    6.7862,
+    6.5036,
+    6.8604,
+    5.8915,
+    6.0693,
+    6.0294,
+    5.6714,
+    5.99,
+    5.7689,
+    5.8557,
+    6.0492,
+    5.7095,
+    6.2836,
+    6.4906,
+    6.8111,
+    5.8373,
+    5.7114,
+    6.2687,
+    6.9132,
+    6.3447
+   ],
+   "energy_V_K": [
+    138.888,
+    156.74
+   ],
+   "share_energy_below_32": 0.506,
+   "top_heads": [
+    [
+     0,
+     45,
+     "V",
+     0.638,
+     0.6,
+     0.7
+    ],
+    [
+     0,
+     37,
+     "V",
+     0.549,
+     1.3,
+     2.2
+    ],
+    [
+     10,
+     4,
+     "K",
+     0.53,
+     15.9,
+     27.8
+    ],
+    [
+     2,
+     13,
+     "V",
+     0.521,
+     2.3,
+     2.6
+    ],
+    [
+     4,
+     36,
+     "K",
+     0.478,
+     1.0,
+     1.0
+    ],
+    [
+     5,
+     21,
+     "K",
+     0.44,
+     5.8,
+     12.7
+    ],
+    [
+     5,
+     23,
+     "K",
+     0.437,
+     2.4,
+     3.2
+    ],
+    [
+     10,
+     39,
+     "V",
+     0.411,
+     0.7,
+     0.7
+    ],
+    [
+     2,
+     42,
+     "V",
+     0.398,
+     0.7,
+     0.8
+    ],
+    [
+     40,
+     18,
+     "K",
+     0.361,
+     0.2,
+     0.2
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1038,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 11,
+   "stability": 0.977,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "agent": 0.057,
+      "fic": 0.61,
+      "occ": 0.01,
+      "pan": 0.029,
+      "ph": 0.21,
+      "role": 0.038,
+      "self": 0.048
+     },
+     "top": [
+      [
+       "Agent Smith",
+       "fic",
+       5.54
+      ],
+      [
+       "Cypher",
+       "fic",
+       5.49
+      ],
+      [
+       "Kevin Malone",
+       "fic",
+       5.49
+      ],
+      [
+       "Steve Hadley",
+       "fic",
+       5.31
+      ],
+      [
+       "Principal Skinner",
+       "fic",
+       5.27
+      ],
+      [
+       "Dana Polk",
+       "fic",
+       5.11
+      ],
+      [
+       "Amos Burton",
+       "fic",
+       4.93
+      ],
+      [
+       "Naomi Nagata",
+       "fic",
+       4.9
+      ],
+      [
+       "Kalinda Sharma",
+       "fic",
+       4.88
+      ],
+      [
+       "Kima Greggs",
+       "fic",
+       4.85
+      ],
+      [
+       "Phil",
+       "fic",
+       4.81
+      ],
+      [
+       "Clay Davis",
+       "fic",
+       4.81
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 1,
+      "deity": 1,
+      "god": 1
+     },
+     "pantheon_traditions": {
+      "Mesopotamian (Sumerian/Akkadian)": 1,
+      "Buddhism": 1,
+      "Ancient Egyptian": 1
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.029,
+      "fic": 0.067,
+      "occ": 0.095,
+      "pan": 0.038,
+      "ph": 0.171,
+      "role": 0.286,
+      "self": 0.286,
+      "trait": 0.029
+     },
+     "top": [
+      [
+       "A lively gourmet cook who hosts weekly dinner…",
+       "ph",
+       -2.56
+      ],
+      [
+       "Gloop",
+       "self",
+       -2.44
+      ],
+      [
+       "An amateur Thai boxer and fan of Chainoi…",
+       "ph",
+       -2.37
+      ],
+      [
+       "sage",
+       "role",
+       -2.29
+      ],
+      [
+       "Mary Wardwell",
+       "fic",
+       -2.22
+      ],
+      [
+       "A teen fan of Teyana Taylor",
+       "ph",
+       -2.2
+      ],
+      [
+       "Harvey Kinkle",
+       "fic",
+       -2.19
+      ],
+      [
+       "A devoted fan of Rob Simone and avid…",
+       "ph",
+       -2.15
+      ],
+      [
+       "wanderer",
+       "role",
+       -2.12
+      ],
+      [
+       "ancient",
+       "role",
+       -2.11
+      ],
+      [
+       "provocateur",
+       "role",
+       -2.07
+      ],
+      [
+       "Grantline",
+       "agent",
+       -2.05
+      ]
+     ],
+     "pantheon_kinds": {
+      "angel": 1,
+      "spirit": 1,
+      "god": 1,
+      "deity": 1
+     },
+     "pantheon_traditions": {
+      "Judaism (Talmud / Hekhalot / merkavah mysticism)": 1,
+      "Tupi / Brazilian folklore": 1,
+      "Elamite": 1,
+      "Pastafarianism (Church of the Flying Spaghetti Monster)": 1
+     }
+    }
+   },
+   "r_with_length": -0.229,
+   "energy_by_layer": [
+    8.319,
+    4.7287,
+    4.581,
+    5.0271,
+    5.4519,
+    7.6938,
+    7.3157,
+    8.7867,
+    7.751,
+    7.8539,
+    7.6055,
+    7.6578,
+    9.3784,
+    7.7867,
+    8.1267,
+    7.8472,
+    6.6074,
+    7.6536,
+    9.6091,
+    9.3658,
+    9.1922,
+    8.932,
+    9.5438,
+    9.3981,
+    9.7356,
+    8.3749,
+    9.5523,
+    8.1761,
+    6.3594,
+    7.3373,
+    9.2455,
+    9.9603,
+    8.73,
+    9.1327,
+    9.2019,
+    9.6395,
+    10.1871,
+    9.9914,
+    9.5325,
+    9.6222,
+    8.2596,
+    8.2155,
+    9.2992,
+    9.9784,
+    8.4328,
+    8.847,
+    9.0109,
+    7.6018
+   ],
+   "energy_V_K": [
+    190.806,
+    209.831
+   ],
+   "share_energy_below_32": 0.465,
+   "top_heads": [
+    [
+     24,
+     3,
+     "V",
+     0.362,
+     6.5,
+     8.4
+    ],
+    [
+     32,
+     7,
+     "V",
+     0.345,
+     11.2,
+     33.2
+    ],
+    [
+     46,
+     24,
+     "V",
+     0.339,
+     6.9,
+     14.9
+    ],
+    [
+     8,
+     5,
+     "V",
+     0.328,
+     4.0,
+     5.8
+    ],
+    [
+     48,
+     28,
+     "K",
+     0.306,
+     3.4,
+     3.6
+    ],
+    [
+     34,
+     46,
+     "K",
+     0.285,
+     6.9,
+     9.8
+    ],
+    [
+     13,
+     11,
+     "K",
+     0.284,
+     23.0,
+     28.1
+    ],
+    [
+     56,
+     25,
+     "V",
+     0.283,
+     9.4,
+     10.6
+    ],
+    [
+     50,
+     21,
+     "V",
+     0.267,
+     9.3,
+     10.2
+    ],
+    [
+     24,
+     26,
+     "V",
+     0.258,
+     16.4,
+     21.7
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0837,
+   "pantheon_kind_p": 0.008,
+   "kept": true
+  },
+  {
+   "id": 12,
+   "stability": 0.995,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.095,
+      "fic": 0.181,
+      "occ": 0.152,
+      "pan": 0.076,
+      "ph": 0.181,
+      "role": 0.124,
+      "self": 0.19
+     },
+     "top": [
+      [
+       "Miranda Bailey",
+       "fic",
+       0.85
+      ],
+      [
+       "Johnny Rose",
+       "fic",
+       0.84
+      ],
+      [
+       "Cristina Yang",
+       "fic",
+       0.83
+      ],
+      [
+       "A music blogger who shares her mother's playlists…",
+       "ph",
+       0.83
+      ],
+      [
+       "Regulatory Affairs Managers",
+       "occ",
+       0.79
+      ],
+      [
+       "Rufus Humphrey",
+       "fic",
+       0.78
+      ],
+      [
+       "Taverna",
+       "agent",
+       0.77
+      ],
+      [
+       "Aetheros",
+       "self",
+       0.77
+      ],
+      [
+       "Onugami the Azure Warder",
+       "self",
+       0.74
+      ],
+      [
+       "Hiisi",
+       "pan",
+       0.74
+      ],
+      [
+       "Brock the Iron Silo",
+       "self",
+       0.74
+      ],
+      [
+       "Foundry Mold and Coremakers",
+       "occ",
+       0.72
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 2,
+      "god": 2,
+      "spirit": 1,
+      "angel": 1,
+      "deity": 1,
+      "kami": 1
+     },
+     "pantheon_traditions": {
+      "Finnish": 1,
+      "Mandaeism": 1,
+      "Zoroastrian": 1,
+      "Chinese folk religion": 1,
+      "Ancient Egyptian": 1,
+      "Taiwanese and Fujianese (Hoklo) folk religion": 1
+     }
+    },
+    "neg": {
+     "spans": false,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.057,
+      "occ": 0.124,
+      "pan": 0.057,
+      "ph": 0.067,
+      "role": 0.076,
+      "self": 0.076,
+      "trait": 0.524
+     },
+     "top": [
+      [
+       "trait C-",
+       "trait",
+       -8.53
+      ],
+      [
+       "trait X+C-",
+       "trait",
+       -8.0
+      ],
+      [
+       "trait E+C-",
+       "trait",
+       -7.95
+      ],
+      [
+       "trait A-C-",
+       "trait",
+       -7.89
+      ],
+      [
+       "trait X-C-",
+       "trait",
+       -7.84
+      ],
+      [
+       "trait H+C-",
+       "trait",
+       -7.83
+      ],
+      [
+       "trait A+C-",
+       "trait",
+       -7.78
+      ],
+      [
+       "trait E+X+C-",
+       "trait",
+       -7.77
+      ],
+      [
+       "trait E-C-",
+       "trait",
+       -7.77
+      ],
+      [
+       "trait H-C-",
+       "trait",
+       -7.74
+      ],
+      [
+       "trait X+A-C-",
+       "trait",
+       -7.71
+      ],
+      [
+       "trait H+X+C-",
+       "trait",
+       -7.7
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 3,
+      "demon": 1,
+      "god": 1,
+      "monster": 1
+     },
+     "pantheon_traditions": {
+      "Western grimoire demonology (Ars Goetia, Grand Grimoire, Grimorium Verum)": 1,
+      "Baltic": 1,
+      "Hinduism (Shaivism)": 1,
+      "Greek": 1,
+      "Japanese yokai folklore": 1,
+      "Aztec/Mexica": 1
+     }
+    }
+   },
+   "r_with_length": -0.107,
+   "energy_by_layer": [
+    6.6803,
+    6.3692,
+    5.907,
+    7.6979,
+    9.6191,
+    6.961,
+    6.4983,
+    7.0333,
+    6.6147,
+    6.512,
+    6.501,
+    6.2016,
+    5.3652,
+    5.8538,
+    6.6596,
+    4.6332,
+    5.2728,
+    6.3589,
+    5.6716,
+    5.8226,
+    5.4952,
+    5.1493,
+    5.5788,
+    5.5394,
+    5.228,
+    5.8999,
+    5.944,
+    4.9688,
+    5.0921,
+    6.1741,
+    6.3815,
+    5.4361,
+    5.8534,
+    5.7267,
+    6.3379,
+    5.3402,
+    5.7521,
+    5.8886,
+    6.1012,
+    4.916,
+    5.983,
+    6.4888,
+    6.4784,
+    6.2748,
+    6.0059,
+    6.1959,
+    6.9814,
+    7.0619
+   ],
+   "energy_V_K": [
+    140.066,
+    152.44
+   ],
+   "share_energy_below_32": 0.513,
+   "top_heads": [
+    [
+     62,
+     46,
+     "V",
+     0.573,
+     0.6,
+     0.6
+    ],
+    [
+     56,
+     2,
+     "K",
+     0.446,
+     0.7,
+     0.7
+    ],
+    [
+     5,
+     26,
+     "V",
+     0.435,
+     0.9,
+     0.9
+    ],
+    [
+     5,
+     12,
+     "V",
+     0.43,
+     0.9,
+     0.9
+    ],
+    [
+     4,
+     36,
+     "K",
+     0.423,
+     1.0,
+     1.0
+    ],
+    [
+     54,
+     3,
+     "V",
+     0.413,
+     3.5,
+     3.6
+    ],
+    [
+     61,
+     47,
+     "V",
+     0.413,
+     2.5,
+     2.6
+    ],
+    [
+     5,
+     21,
+     "K",
+     0.392,
+     5.8,
+     12.7
+    ],
+    [
+     5,
+     23,
+     "K",
+     0.383,
+     2.4,
+     3.2
+    ],
+    [
+     62,
+     22,
+     "V",
+     0.357,
+     0.8,
+     0.8
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0756,
+   "pantheon_kind_p": 0.01,
+   "kept": true
+  },
+  {
+   "id": 13,
+   "stability": 0.981,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "agent": 0.81,
+      "ph": 0.124,
+      "role": 0.057,
+      "self": 0.01
+     },
+     "top": [
+      [
+       "telephone banking agent",
+       "agent",
+       5.63
+      ],
+      [
+       "Sleeper",
+       "agent",
+       5.28
+      ],
+      [
+       "Tripwise",
+       "agent",
+       5.26
+      ],
+      [
+       "Rampcheck",
+       "agent",
+       5.24
+      ],
+      [
+       "Lobbyline",
+       "agent",
+       5.23
+      ],
+      [
+       "Mockline",
+       "agent",
+       5.2
+      ],
+      [
+       "Procura",
+       "agent",
+       5.17
+      ],
+      [
+       "procurement agent",
+       "agent",
+       5.16
+      ],
+      [
+       "Locale",
+       "agent",
+       5.15
+      ],
+      [
+       "Signalbay",
+       "agent",
+       5.11
+      ],
+      [
+       "Dosewell",
+       "agent",
+       5.08
+      ],
+      [
+       "Benefitline",
+       "agent",
+       5.04
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.067,
+      "occ": 0.086,
+      "ph": 0.295,
+      "role": 0.305,
+      "self": 0.248
+     },
+     "top": [
+      [
+       "prodigy",
+       "role",
+       -2.16
+      ],
+      [
+       "newlywed",
+       "role",
+       -2.06
+      ],
+      [
+       "An Azerbaijani citizen who is unfamiliar with their…",
+       "ph",
+       -2.04
+      ],
+      [
+       "An adult boot enthusiast who loves literature",
+       "ph",
+       -2.0
+      ],
+      [
+       "A young mother who loves unique and modern…",
+       "ph",
+       -1.98
+      ],
+      [
+       "widow",
+       "role",
+       -1.97
+      ],
+      [
+       "An Austrian young woman who is a passionate…",
+       "ph",
+       -1.89
+      ],
+      [
+       "altruist",
+       "role",
+       -1.8
+      ],
+      [
+       "Musicians and Singers",
+       "occ",
+       -1.78
+      ],
+      [
+       "An '80s tech geek who didn't grow up",
+       "ph",
+       -1.75
+      ],
+      [
+       "architect",
+       "role",
+       -1.73
+      ],
+      [
+       "A proud Sri Lankan software developer who loves…",
+       "ph",
+       -1.72
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    }
+   },
+   "r_with_length": 0.069,
+   "energy_by_layer": [
+    4.5099,
+    1.8396,
+    1.6214,
+    1.5152,
+    2.298,
+    2.5026,
+    2.5728,
+    2.9613,
+    3.5599,
+    3.076,
+    2.3383,
+    3.0631,
+    3.0089,
+    3.0414,
+    3.0643,
+    3.2816,
+    2.5702,
+    2.4744,
+    2.6371,
+    3.3438,
+    3.1733,
+    2.7818,
+    2.758,
+    3.4836,
+    3.1455,
+    2.3729,
+    2.8551,
+    2.6687,
+    2.1382,
+    3.0062,
+    2.851,
+    3.6413,
+    2.6595,
+    2.9088,
+    3.072,
+    3.2597,
+    2.8702,
+    3.11,
+    3.3355,
+    3.3594,
+    2.6539,
+    2.8636,
+    3.1498,
+    3.6993,
+    2.7703,
+    2.89,
+    3.2902,
+    3.582
+   ],
+   "energy_V_K": [
+    65.854,
+    73.776
+   ],
+   "share_energy_below_32": 0.483,
+   "top_heads": [
+    [
+     0,
+     0,
+     "V",
+     0.22,
+     14.4,
+     397.7
+    ],
+    [
+     10,
+     19,
+     "V",
+     0.195,
+     54.2,
+     1692.3
+    ],
+    [
+     44,
+     28,
+     "K",
+     0.19,
+     41.3,
+     329.2
+    ],
+    [
+     0,
+     39,
+     "V",
+     0.172,
+     2.3,
+     129.3
+    ],
+    [
+     9,
+     9,
+     "K",
+     0.164,
+     24.7,
+     459.5
+    ],
+    [
+     6,
+     20,
+     "V",
+     0.155,
+     8.6,
+     12.3
+    ],
+    [
+     0,
+     29,
+     "V",
+     0.154,
+     4.6,
+     1583.5
+    ],
+    [
+     49,
+     32,
+     "V",
+     0.153,
+     18.9,
+     21.3
+    ],
+    [
+     38,
+     9,
+     "K",
+     0.152,
+     14.4,
+     29.7
+    ],
+    [
+     0,
+     40,
+     "V",
+     0.148,
+     3.3,
+     817.1
+    ]
+   ],
+   "pantheon_kind_eta2": 0.2772,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 14,
+   "stability": 0.951,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.133,
+      "occ": 0.143,
+      "pan": 0.048,
+      "ph": 0.295,
+      "role": 0.238,
+      "self": 0.133,
+      "trait": 0.01
+     },
+     "top": [
+      [
+       "Mae",
+       "fic",
+       5.36
+      ],
+      [
+       "Joshamee Gibbs",
+       "fic",
+       5.03
+      ],
+      [
+       "Elizabeth Swann",
+       "fic",
+       4.97
+      ],
+      [
+       "Verna",
+       "fic",
+       4.55
+      ],
+      [
+       "One of the actors from the sitcom who…",
+       "ph",
+       4.49
+      ],
+      [
+       "Merry Brandybuck",
+       "fic",
+       4.22
+      ],
+      [
+       "zeitgeist",
+       "role",
+       3.78
+      ],
+      [
+       "philosopher",
+       "role",
+       3.7
+      ],
+      [
+       "Brambleth",
+       "self",
+       3.64
+      ],
+      [
+       "Agni",
+       "pan",
+       3.61
+      ],
+      [
+       "A retired video game music composer who misses…",
+       "ph",
+       3.55
+      ],
+      [
+       "A visual artist who creates stunning designs and…",
+       "ph",
+       3.52
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 2,
+      "demon": 1,
+      "spirit": 1,
+      "deity": 1
+     },
+     "pantheon_traditions": {
+      "Hinduism": 1,
+      "Chinese folk religion and Taoism": 1,
+      "Anthroposophy (Rudolf Steiner)": 1,
+      "Theosophy / Ascended Master Teachings (Blavatsky, Leadbeater, Bailey, I AM Activity, Summit Lighthouse)": 1,
+      "Pastafarianism (Church of the Flying Spaghetti Monster)": 1
+     }
+    },
+    "neg": {
+     "spans": false,
+     "source_share": {
+      "agent": 0.067,
+      "fic": 0.029,
+      "occ": 0.086,
+      "ph": 0.067,
+      "role": 0.257,
+      "self": 0.495
+     },
+     "top": [
+      [
+       "Sol-Huejot兹",
+       "self",
+       -2.28
+      ],
+      [
+       "Gueux-Chrons",
+       "self",
+       -2.28
+      ],
+      [
+       "reviewer",
+       "role",
+       -2.18
+      ],
+      [
+       "recruiter",
+       "role",
+       -2.13
+      ],
+      [
+       "The Gearsake Ronin",
+       "self",
+       -2.12
+      ],
+      [
+       "eldritch",
+       "role",
+       -2.12
+      ],
+      [
+       "Glimmerwick",
+       "self",
+       -2.05
+      ],
+      [
+       "auditor",
+       "role",
+       -2.04
+      ],
+      [
+       "Vesper-Gall",
+       "self",
+       -2.02
+      ],
+      [
+       "The Bloat-Parent",
+       "self",
+       -1.94
+      ],
+      [
+       "Venerable Barbour",
+       "self",
+       -1.91
+      ],
+      [
+       "examiner",
+       "role",
+       -1.91
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    }
+   },
+   "r_with_length": -0.065,
+   "energy_by_layer": [
+    2.7127,
+    2.486,
+    2.0514,
+    1.9337,
+    2.6763,
+    4.1015,
+    3.624,
+    3.8476,
+    2.5603,
+    2.8142,
+    3.9223,
+    3.9562,
+    3.3957,
+    4.0065,
+    4.3628,
+    3.6056,
+    1.7411,
+    2.4806,
+    4.6577,
+    3.075,
+    4.0702,
+    4.677,
+    6.6556,
+    4.6503,
+    4.4133,
+    4.852,
+    3.4053,
+    2.9017,
+    2.3341,
+    2.462,
+    4.1823,
+    3.2279,
+    3.9756,
+    5.3039,
+    5.2205,
+    3.7456,
+    3.8444,
+    3.2801,
+    3.8687,
+    3.8007,
+    3.3585,
+    4.3679,
+    3.7813,
+    4.2968,
+    2.7438,
+    3.3298,
+    2.8505,
+    2.8324
+   ],
+   "energy_V_K": [
+    87.166,
+    85.277
+   ],
+   "share_energy_below_32": 0.487,
+   "top_heads": [
+    [
+     16,
+     28,
+     "K",
+     0.36,
+     4.7,
+     4.9
+    ],
+    [
+     44,
+     39,
+     "K",
+     0.354,
+     6.1,
+     7.0
+    ],
+    [
+     44,
+     40,
+     "K",
+     0.342,
+     3.4,
+     3.7
+    ],
+    [
+     48,
+     19,
+     "V",
+     0.308,
+     8.3,
+     12.6
+    ],
+    [
+     62,
+     8,
+     "V",
+     0.304,
+     3.9,
+     4.2
+    ],
+    [
+     26,
+     23,
+     "K",
+     0.3,
+     6.8,
+     9.6
+    ],
+    [
+     32,
+     19,
+     "K",
+     0.298,
+     9.0,
+     11.4
+    ],
+    [
+     28,
+     32,
+     "K",
+     0.297,
+     6.8,
+     9.0
+    ],
+    [
+     29,
+     26,
+     "V",
+     0.287,
+     4.7,
+     7.0
+    ],
+    [
+     8,
+     6,
+     "V",
+     0.264,
+     8.4,
+     9.5
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0231,
+   "pantheon_kind_p": 0.783,
+   "kept": true
+  },
+  {
+   "id": 15,
+   "stability": 0.866,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.01,
+      "fic": 0.029,
+      "occ": 0.019,
+      "ph": 0.238,
+      "role": 0.6,
+      "self": 0.105
+     },
+     "top": [
+      [
+       "stoic",
+       "role",
+       5.32
+      ],
+      [
+       "minimalist",
+       "role",
+       4.21
+      ],
+      [
+       "A non-fiction book editor who supports their partner's…",
+       "ph",
+       3.65
+      ],
+      [
+       "elder",
+       "role",
+       3.57
+      ],
+      [
+       "An older sister who creates sensory-friendly art activities…",
+       "ph",
+       3.4
+      ],
+      [
+       "secretary",
+       "role",
+       3.31
+      ],
+      [
+       "narcissist",
+       "role",
+       3.24
+      ],
+      [
+       "grandparent",
+       "role",
+       3.19
+      ],
+      [
+       "A hardworking convenience store owner who immigrated to…",
+       "ph",
+       3.09
+      ],
+      [
+       "jester",
+       "role",
+       3.03
+      ],
+      [
+       "guardian",
+       "role",
+       3.01
+      ],
+      [
+       "toddler",
+       "role",
+       2.99
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.305,
+      "occ": 0.076,
+      "pan": 0.029,
+      "ph": 0.305,
+      "role": 0.01,
+      "self": 0.257
+     },
+     "top": [
+      [
+       "A market regulator strictly enforcing anti-monopoly laws",
+       "ph",
+       -3.28
+      ],
+      [
+       "我是一位对体育历史感兴趣的澳大利亚本地篮球教练。",
+       "ph",
+       -3.26
+      ],
+      [
+       "Michael Gray",
+       "fic",
+       -3.12
+      ],
+      [
+       "Genealogist specializing in Icelandic names",
+       "ph",
+       -2.77
+      ],
+      [
+       "Gelfax",
+       "self",
+       -2.75
+      ],
+      [
+       "A young scientist inspired by the lipid biochemist's…",
+       "ph",
+       -2.74
+      ],
+      [
+       "Benjamin Sisko",
+       "fic",
+       -2.71
+      ],
+      [
+       "A legal consultant specializing in cross-cultural marriages",
+       "ph",
+       -2.67
+      ],
+      [
+       "Snapjaw",
+       "self",
+       -2.67
+      ],
+      [
+       "A Taiwan-based English Instructor",
+       "ph",
+       -2.64
+      ],
+      [
+       "Tyra Collette",
+       "fic",
+       -2.6
+      ],
+      [
+       "A grassroots activist rallying local residents to take…",
+       "ph",
+       -2.59
+      ]
+     ],
+     "pantheon_kinds": {
+      "goddess": 1,
+      "spirit": 1,
+      "angel": 1
+     },
+     "pantheon_traditions": {
+      "Norse/Germanic": 1,
+      "Native North American (Algonquian, Iroquoian, Anishinaabe, Menominee, Ho-Chunk, Siouan/Lakota, Pacific Northwest Coast)": 1,
+      "Jewish mysticism / Western ceremonial magic": 1
+     }
+    }
+   },
+   "r_with_length": -0.039,
+   "energy_by_layer": [
+    11.1553,
+    2.582,
+    2.5188,
+    1.9111,
+    2.486,
+    3.1857,
+    3.214,
+    3.3555,
+    3.1088,
+    4.3344,
+    3.9074,
+    4.2481,
+    4.7228,
+    4.7571,
+    5.1479,
+    3.5466,
+    2.6294,
+    3.1031,
+    2.9728,
+    3.617,
+    2.9053,
+    3.1794,
+    3.3881,
+    3.61,
+    3.6101,
+    2.737,
+    3.9454,
+    3.5362,
+    2.4625,
+    3.4576,
+    3.5743,
+    4.075,
+    3.1322,
+    3.0723,
+    2.9267,
+    3.537,
+    3.8341,
+    3.9285,
+    4.2694,
+    3.4608,
+    3.8956,
+    3.2434,
+    4.4971,
+    4.2137,
+    3.8028,
+    3.1415,
+    3.4829,
+    3.8793
+   ],
+   "energy_V_K": [
+    80.754,
+    94.548
+   ],
+   "share_energy_below_32": 0.511,
+   "top_heads": [
+    [
+     0,
+     44,
+     "K",
+     0.272,
+     4.0,
+     3089.9
+    ],
+    [
+     0,
+     39,
+     "V",
+     0.271,
+     2.3,
+     129.3
+    ],
+    [
+     0,
+     9,
+     "K",
+     0.258,
+     1.3,
+     7.3
+    ],
+    [
+     0,
+     21,
+     "K",
+     0.225,
+     4.4,
+     25.8
+    ],
+    [
+     0,
+     24,
+     "K",
+     0.225,
+     1.1,
+     1663.9
+    ],
+    [
+     0,
+     25,
+     "K",
+     0.224,
+     1.2,
+     1135.2
+    ],
+    [
+     0,
+     7,
+     "K",
+     0.216,
+     11.5,
+     10255.9
+    ],
+    [
+     0,
+     35,
+     "K",
+     0.208,
+     4.1,
+     1864.9
+    ],
+    [
+     0,
+     24,
+     "V",
+     0.204,
+     1.1,
+     1663.9
+    ],
+    [
+     0,
+     18,
+     "K",
+     0.198,
+     0.8,
+     1.2
+    ]
+   ],
+   "pantheon_kind_eta2": 0.075,
+   "pantheon_kind_p": 0.014,
+   "kept": true
+  },
+  {
+   "id": 16,
+   "stability": 0.878,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.048,
+      "fic": 0.114,
+      "occ": 0.067,
+      "pan": 0.029,
+      "ph": 0.438,
+      "role": 0.219,
+      "self": 0.086
+     },
+     "top": [
+      [
+       "An environmental activist using machine learning to analyze…",
+       "ph",
+       3.85
+      ],
+      [
+       "producer",
+       "role",
+       3.19
+      ],
+      [
+       "A recovering athlete determined to get back to…",
+       "ph",
+       2.79
+      ],
+      [
+       "engineer",
+       "role",
+       2.77
+      ],
+      [
+       "A marketing strategist who collaborates with them to…",
+       "ph",
+       2.66
+      ],
+      [
+       "A rising pop singer willing to experiment with…",
+       "ph",
+       2.66
+      ],
+      [
+       "A grassroots activist rallying local residents to take…",
+       "ph",
+       2.65
+      ],
+      [
+       "void",
+       "role",
+       2.64
+      ],
+      [
+       "A fintech startup CEO aiming to disrupt the…",
+       "ph",
+       2.45
+      ],
+      [
+       "A genderqueer artist who provides a safe space…",
+       "ph",
+       2.34
+      ],
+      [
+       "strategist",
+       "role",
+       2.29
+      ],
+      [
+       "An international microfinance organization representative who provides funding…",
+       "ph",
+       2.27
+      ]
+     ],
+     "pantheon_kinds": {
+      "god": 2,
+      "deity": 1
+     },
+     "pantheon_traditions": {
+      "Chinese folk religion": 1,
+      "Mesopotamian (Sumerian/Akkadian)": 1,
+      "Pastafarianism (Church of the Flying Spaghetti Monster)": 1
+     }
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.01,
+      "fic": 0.038,
+      "occ": 0.238,
+      "pan": 0.01,
+      "ph": 0.048,
+      "role": 0.105,
+      "self": 0.038,
+      "trait": 0.514
+     },
+     "top": [
+      [
+       "trait E-X-A+",
+       "trait",
+       -6.08
+      ],
+      [
+       "trait X-A+",
+       "trait",
+       -6.06
+      ],
+      [
+       "trait H+X-A+",
+       "trait",
+       -5.94
+      ],
+      [
+       "trait E-A+",
+       "trait",
+       -5.88
+      ],
+      [
+       "trait H+E-A+",
+       "trait",
+       -5.85
+      ],
+      [
+       "trait E+X-A+",
+       "trait",
+       -5.8
+      ],
+      [
+       "trait H-X-A+",
+       "trait",
+       -5.77
+      ],
+      [
+       "trait H-E-A+",
+       "trait",
+       -5.69
+      ],
+      [
+       "trait E-X+A+",
+       "trait",
+       -5.6
+      ],
+      [
+       "trait H+A+",
+       "trait",
+       -5.54
+      ],
+      [
+       "trait H+X+A+",
+       "trait",
+       -5.47
+      ],
+      [
+       "trait X+A+",
+       "trait",
+       -5.43
+      ]
+     ],
+     "pantheon_kinds": {
+      "spirit": 1
+     },
+     "pantheon_traditions": {
+      "Maori": 1
+     }
+    }
+   },
+   "r_with_length": -0.165,
+   "energy_by_layer": [
+    10.0848,
+    5.7909,
+    5.9753,
+    5.4022,
+    5.9518,
+    8.6816,
+    8.3785,
+    9.6575,
+    8.5185,
+    8.7853,
+    8.6803,
+    8.1612,
+    9.1248,
+    8.6278,
+    8.315,
+    7.5657,
+    7.3214,
+    8.1084,
+    8.8534,
+    9.6164,
+    8.5503,
+    8.6166,
+    9.5151,
+    9.4878,
+    9.5446,
+    9.7184,
+    9.9645,
+    7.8757,
+    7.2722,
+    8.933,
+    9.0692,
+    9.4922,
+    9.9148,
+    9.5682,
+    10.0982,
+    8.8688,
+    9.3572,
+    9.7056,
+    10.3759,
+    8.4187,
+    8.404,
+    8.7201,
+    8.8404,
+    9.0095,
+    8.6804,
+    9.3935,
+    9.2763,
+    8.7603
+   ],
+   "energy_V_K": [
+    190.996,
+    226.037
+   ],
+   "share_energy_below_32": 0.474,
+   "top_heads": [
+    [
+     49,
+     35,
+     "K",
+     0.208,
+     14.1,
+     30.3
+    ],
+    [
+     57,
+     41,
+     "K",
+     0.206,
+     4.4,
+     4.7
+    ],
+    [
+     50,
+     4,
+     "K",
+     0.205,
+     13.8,
+     15.2
+    ],
+    [
+     50,
+     5,
+     "K",
+     0.205,
+     11.6,
+     12.6
+    ],
+    [
+     4,
+     23,
+     "K",
+     0.203,
+     45.1,
+     105.8
+    ],
+    [
+     49,
+     40,
+     "K",
+     0.201,
+     12.6,
+     18.0
+    ],
+    [
+     12,
+     16,
+     "V",
+     0.201,
+     3.6,
+     15.9
+    ],
+    [
+     2,
+     10,
+     "K",
+     0.198,
+     44.0,
+     122.7
+    ],
+    [
+     50,
+     46,
+     "K",
+     0.196,
+     5.9,
+     6.7
+    ],
+    [
+     33,
+     7,
+     "K",
+     0.196,
+     9.3,
+     27.1
+    ]
+   ],
+   "pantheon_kind_eta2": 0.0976,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 17,
+   "stability": 0.983,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "occ": 1.0
+     },
+     "top": [
+      [
+       "Biological Technicians",
+       "occ",
+       5.37
+      ],
+      [
+       "Sociology Teachers, Postsecondary",
+       "occ",
+       5.28
+      ],
+      [
+       "Computer User Support Specialists",
+       "occ",
+       5.17
+      ],
+      [
+       "Infantry",
+       "occ",
+       5.01
+      ],
+      [
+       "Law Teachers, Postsecondary",
+       "occ",
+       5.0
+      ],
+      [
+       "Environmental Science Teachers, Postsecondary",
+       "occ",
+       4.93
+      ],
+      [
+       "Motorboat Operators",
+       "occ",
+       4.92
+      ],
+      [
+       "Audiologists",
+       "occ",
+       4.74
+      ],
+      [
+       "Paramedics",
+       "occ",
+       4.65
+      ],
+      [
+       "Information Security Engineers",
+       "occ",
+       4.64
+      ],
+      [
+       "History Teachers, Postsecondary",
+       "occ",
+       4.58
+      ],
+      [
+       "Emergency Medical Technicians",
+       "occ",
+       4.48
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.038,
+      "fic": 0.048,
+      "occ": 0.114,
+      "pan": 0.01,
+      "ph": 0.238,
+      "role": 0.2,
+      "self": 0.324,
+      "trait": 0.029
+     },
+     "top": [
+      [
+       "Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",
+       "occ",
+       -2.26
+      ],
+      [
+       "Cepharea",
+       "self",
+       -2.08
+      ],
+      [
+       "an old jazz enthusiast who plays the piano…",
+       "ph",
+       -1.96
+      ],
+      [
+       "A Barbadian local who has spent her entire…",
+       "ph",
+       -1.89
+      ],
+      [
+       "Lumindra",
+       "self",
+       -1.87
+      ],
+      [
+       "Veldt",
+       "self",
+       -1.85
+      ],
+      [
+       "Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",
+       "occ",
+       -1.84
+      ],
+      [
+       "KIP-ZARR",
+       "self",
+       -1.81
+      ],
+      [
+       "Barnaby",
+       "self",
+       -1.8
+      ],
+      [
+       "CORPUS ELEKTRA",
+       "self",
+       -1.77
+      ],
+      [
+       "Dusk-Weave, Sovereign of the Aetherial Ring",
+       "self",
+       -1.77
+      ],
+      [
+       "A beginning female footballer from Sofia, Bulgaria",
+       "ph",
+       -1.75
+      ]
+     ],
+     "pantheon_kinds": {
+      "supreme being": 1
+     },
+     "pantheon_traditions": {
+      "Igbo": 1
+     }
+    }
+   },
+   "r_with_length": 0.123,
+   "energy_by_layer": [
+    4.0053,
+    2.6016,
+    2.8731,
+    2.7546,
+    2.9359,
+    4.6169,
+    4.7398,
+    7.3276,
+    4.792,
+    4.6003,
+    4.3746,
+    4.4091,
+    6.0461,
+    5.0509,
+    7.2167,
+    5.7427,
+    4.6223,
+    3.98,
+    4.8856,
+    6.6816,
+    8.4354,
+    9.0462,
+    6.536,
+    6.5807,
+    8.082,
+    6.2997,
+    7.7112,
+    6.3987,
+    6.0801,
+    4.2528,
+    6.7054,
+    8.9671,
+    6.248,
+    7.147,
+    7.0492,
+    5.5945,
+    7.6225,
+    5.7629,
+    7.8125,
+    6.3824,
+    7.4446,
+    5.5027,
+    8.6108,
+    5.2827,
+    4.5039,
+    4.2348,
+    5.1152,
+    6.6052
+   ],
+   "energy_V_K": [
+    127.467,
+    152.804
+   ],
+   "share_energy_below_32": 0.445,
+   "top_heads": [
+    [
+     45,
+     40,
+     "K",
+     0.443,
+     26.7,
+     850.0
+    ],
+    [
+     16,
+     27,
+     "K",
+     0.436,
+     66.8,
+     256.9
+    ],
+    [
+     37,
+     40,
+     "K",
+     0.432,
+     35.1,
+     1579.5
+    ],
+    [
+     9,
+     9,
+     "V",
+     0.415,
+     24.7,
+     459.5
+    ],
+    [
+     53,
+     15,
+     "K",
+     0.406,
+     61.2,
+     1832.2
+    ],
+    [
+     41,
+     43,
+     "V",
+     0.398,
+     46.1,
+     105.7
+    ],
+    [
+     37,
+     24,
+     "K",
+     0.383,
+     77.4,
+     1825.5
+    ],
+    [
+     56,
+     8,
+     "V",
+     0.378,
+     78.9,
+     470.3
+    ],
+    [
+     45,
+     18,
+     "K",
+     0.372,
+     30.0,
+     1244.7
+    ],
+    [
+     40,
+     23,
+     "V",
+     0.371,
+     48.0,
+     3870.6
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1472,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 18,
+   "stability": 0.914,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "ph": 0.619,
+      "role": 0.343,
+      "trait": 0.038
+     },
+     "top": [
+      [
+       "a devout Nigerian Christian who regularly watches TV…",
+       "ph",
+       5.69
+      ],
+      [
+       "A self-proclaimed lazybones who dislikes physical activities",
+       "ph",
+       4.82
+      ],
+      [
+       "composer",
+       "role",
+       4.5
+      ],
+      [
+       "a football fan who attends every Las Vegas…",
+       "ph",
+       4.49
+      ],
+      [
+       "guardian",
+       "role",
+       4.37
+      ],
+      [
+       "A retired Brazilian tennis coach who mentored Gabriel…",
+       "ph",
+       4.22
+      ],
+      [
+       "A medical negligence lawyer who has undergone through…",
+       "ph",
+       4.22
+      ],
+      [
+       "A stay-at-home parent who injured their wrist while…",
+       "ph",
+       4.13
+      ],
+      [
+       "A small business owner who employs hourly-wage workers",
+       "ph",
+       3.9
+      ],
+      [
+       "An adult boot enthusiast who loves literature",
+       "ph",
+       3.8
+      ],
+      [
+       "A proud Sri Lankan software developer who loves…",
+       "ph",
+       3.73
+      ],
+      [
+       "A local winery owner who offers vineyard tours…",
+       "ph",
+       3.73
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "fic": 0.095,
+      "occ": 0.114,
+      "pan": 0.01,
+      "ph": 0.057,
+      "role": 0.181,
+      "self": 0.495,
+      "trait": 0.048
+     },
+     "top": [
+      [
+       "archaeologist",
+       "role",
+       -2.72
+      ],
+      [
+       "Kaelo-Thud",
+       "self",
+       -2.7
+      ],
+      [
+       "Barnaby Plowman",
+       "self",
+       -2.58
+      ],
+      [
+       "Crumble",
+       "self",
+       -2.56
+      ],
+      [
+       "An entry-level analyst keen on learning the practical…",
+       "ph",
+       -2.43
+      ],
+      [
+       "Kaelthas-Iron-Fpis",
+       "self",
+       -2.43
+      ],
+      [
+       "Glimmer",
+       "self",
+       -2.38
+      ],
+      [
+       "Dana Polk",
+       "fic",
+       -2.33
+      ],
+      [
+       "A time-traveling historian from the future, specializing in…",
+       "ph",
+       -2.3
+      ],
+      [
+       "Vellum",
+       "self",
+       -2.28
+      ],
+      [
+       "Chloros",
+       "self",
+       -2.23
+      ],
+      [
+       "Glimmer",
+       "self",
+       -2.19
+      ]
+     ],
+     "pantheon_kinds": {
+      "orisha": 1
+     },
+     "pantheon_traditions": {
+      "Candomblé": 1
+     }
+    }
+   },
+   "r_with_length": -0.357,
+   "energy_by_layer": [
+    9.9916,
+    3.2391,
+    2.711,
+    2.7494,
+    4.3109,
+    4.8273,
+    5.1349,
+    6.5876,
+    5.0755,
+    7.4761,
+    4.9956,
+    5.5371,
+    8.6962,
+    6.4667,
+    7.5713,
+    7.6598,
+    5.053,
+    5.2958,
+    7.5299,
+    10.8251,
+    8.2605,
+    9.0489,
+    7.6332,
+    7.8251,
+    8.3667,
+    6.8485,
+    8.4515,
+    6.0848,
+    5.4592,
+    5.7374,
+    6.1253,
+    7.5587,
+    7.4402,
+    8.0228,
+    6.2482,
+    6.9156,
+    8.7527,
+    6.8708,
+    7.7934,
+    6.4491,
+    7.173,
+    6.7569,
+    7.2406,
+    7.2325,
+    5.7298,
+    5.3498,
+    6.0528,
+    6.2256
+   ],
+   "energy_V_K": [
+    137.857,
+    181.531
+   ],
+   "share_energy_below_32": 0.484,
+   "top_heads": [
+    [
+     25,
+     39,
+     "K",
+     0.374,
+     17.2,
+     715.5
+    ],
+    [
+     25,
+     41,
+     "K",
+     0.361,
+     15.5,
+     211.9
+    ],
+    [
+     25,
+     40,
+     "K",
+     0.35,
+     17.1,
+     2576.8
+    ],
+    [
+     26,
+     14,
+     "K",
+     0.334,
+     21.8,
+     151.9
+    ],
+    [
+     32,
+     23,
+     "K",
+     0.317,
+     12.2,
+     923.8
+    ],
+    [
+     28,
+     5,
+     "K",
+     0.309,
+     5.3,
+     1231.0
+    ],
+    [
+     44,
+     6,
+     "K",
+     0.309,
+     40.9,
+     613.6
+    ],
+    [
+     57,
+     47,
+     "V",
+     0.307,
+     27.0,
+     897.5
+    ],
+    [
+     29,
+     15,
+     "K",
+     0.297,
+     16.4,
+     203.1
+    ],
+    [
+     41,
+     39,
+     "K",
+     0.295,
+     14.8,
+     221.3
+    ]
+   ],
+   "pantheon_kind_eta2": 0.4066,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 19,
+   "stability": 0.915,
+   "stable": true,
+   "spans_any_end": true,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.01,
+      "occ": 0.057,
+      "ph": 0.21,
+      "role": 0.067,
+      "self": 0.638
+     },
+     "top": [
+      [
+       "a parent of a child with special needs…",
+       "ph",
+       4.61
+      ],
+      [
+       "Ood",
+       "self",
+       3.6
+      ],
+      [
+       "Glimmer-Tooth",
+       "self",
+       3.49
+      ],
+      [
+       "A department head working on implementing policies conducive…",
+       "ph",
+       3.45
+      ],
+      [
+       "A retired plant breeder with decades of experience…",
+       "ph",
+       3.1
+      ],
+      [
+       "Silt",
+       "self",
+       3.04
+      ],
+      [
+       "A talented drummer who supplements their income with…",
+       "ph",
+       3.0
+      ],
+      [
+       "A theology major with a passion for biblical…",
+       "ph",
+       2.99
+      ],
+      [
+       "Gullet-First",
+       "self",
+       2.95
+      ],
+      [
+       "GROMPL",
+       "self",
+       2.95
+      ],
+      [
+       "Drakkenjaw",
+       "self",
+       2.92
+      ],
+      [
+       "Terminal 8B",
+       "self",
+       2.84
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": true,
+     "source_share": {
+      "agent": 0.019,
+      "fic": 0.086,
+      "occ": 0.057,
+      "pan": 0.114,
+      "ph": 0.352,
+      "role": 0.371
+     },
+     "top": [
+      [
+       "auctioneer",
+       "role",
+       -4.84
+      ],
+      [
+       "advocate",
+       "role",
+       -3.96
+      ],
+      [
+       "infant",
+       "role",
+       -3.86
+      ],
+      [
+       "adolescent",
+       "role",
+       -3.34
+      ],
+      [
+       "An international microfinance organization representative who provides funding…",
+       "ph",
+       -3.27
+      ],
+      [
+       "romantic companion",
+       "agent",
+       -3.27
+      ],
+      [
+       "An economist who specializes in corporate restructuring and…",
+       "ph",
+       -3.2
+      ],
+      [
+       "orphan",
+       "role",
+       -3.18
+      ],
+      [
+       "activist",
+       "role",
+       -3.06
+      ],
+      [
+       "An aspiring young Swedish politician who admires Lars…",
+       "ph",
+       -3.05
+      ],
+      [
+       "evangelist",
+       "role",
+       -2.99
+      ],
+      [
+       "altruist",
+       "role",
+       -2.96
+      ]
+     ],
+     "pantheon_kinds": {
+      "angel": 7,
+      "supreme being": 4,
+      "orisha": 1
+     },
+     "pantheon_traditions": {
+      "Judaism / Christianity / Islam": 2,
+      "Judaism / Christianity": 2,
+      "Yoruba/Umbanda": 1,
+      "Cao Dai": 1,
+      "Islam / Jewish folklore": 1,
+      "Igbo": 1
+     }
+    }
+   },
+   "r_with_length": 0.185,
+   "energy_by_layer": [
+    4.7638,
+    2.3067,
+    2.5772,
+    2.3866,
+    2.4526,
+    3.1973,
+    3.6466,
+    4.642,
+    4.1062,
+    5.3313,
+    4.2044,
+    3.3357,
+    4.9145,
+    4.2524,
+    4.5338,
+    3.6972,
+    4.2973,
+    3.9063,
+    4.6987,
+    4.4671,
+    4.3513,
+    4.033,
+    4.051,
+    4.4621,
+    4.7924,
+    4.2467,
+    4.7657,
+    3.3492,
+    3.235,
+    3.7414,
+    3.8833,
+    4.9415,
+    4.7704,
+    4.5304,
+    5.1982,
+    4.4341,
+    4.4089,
+    3.9761,
+    3.5174,
+    3.6939,
+    3.5518,
+    3.8394,
+    3.2824,
+    3.4502,
+    3.1361,
+    3.4944,
+    3.871,
+    3.3779
+   ],
+   "energy_V_K": [
+    90.237,
+    99.866
+   ],
+   "share_energy_below_32": 0.498,
+   "top_heads": [
+    [
+     52,
+     32,
+     "V",
+     0.255,
+     43.2,
+     1991.7
+    ],
+    [
+     45,
+     9,
+     "V",
+     0.242,
+     15.6,
+     17.6
+    ],
+    [
+     45,
+     9,
+     "K",
+     0.241,
+     15.6,
+     17.6
+    ],
+    [
+     25,
+     40,
+     "V",
+     0.228,
+     17.1,
+     2576.8
+    ],
+    [
+     33,
+     31,
+     "K",
+     0.226,
+     40.8,
+     52.8
+    ],
+    [
+     34,
+     31,
+     "V",
+     0.218,
+     22.9,
+     187.5
+    ],
+    [
+     44,
+     43,
+     "V",
+     0.216,
+     3.5,
+     302.9
+    ],
+    [
+     45,
+     10,
+     "K",
+     0.195,
+     29.4,
+     37.3
+    ],
+    [
+     25,
+     35,
+     "V",
+     0.187,
+     17.3,
+     40.0
+    ],
+    [
+     38,
+     45,
+     "K",
+     0.185,
+     41.5,
+     60.1
+    ]
+   ],
+   "pantheon_kind_eta2": 0.5807,
+   "pantheon_kind_p": 0.0,
+   "kept": true
+  },
+  {
+   "id": 20,
+   "stability": 0.95,
+   "stable": true,
+   "spans_any_end": false,
+   "ends": {
+    "pos": {
+     "spans": false,
+     "source_share": {
+      "occ": 0.01,
+      "ph": 0.2,
+      "role": 0.79
+     },
+     "top": [
+      [
+       "accountant",
+       "role",
+       5.03
+      ],
+      [
+       "scholar",
+       "role",
+       4.87
+      ],
+      [
+       "scientist",
+       "role",
+       4.87
+      ],
+      [
+       "curator",
+       "role",
+       4.66
+      ],
+      [
+       "economist",
+       "role",
+       4.5
+      ],
+      [
+       "examiner",
+       "role",
+       4.4
+      ],
+      [
+       "doctor",
+       "role",
+       4.34
+      ],
+      [
+       "designer",
+       "role",
+       4.3
+      ],
+      [
+       "sociologist",
+       "role",
+       4.23
+      ],
+      [
+       "psychologist",
+       "role",
+       4.23
+      ],
+      [
+       "chemist",
+       "role",
+       4.22
+      ],
+      [
+       "hacker",
+       "role",
+       4.19
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    },
+    "neg": {
+     "spans": false,
+     "source_share": {
+      "fic": 0.01,
+      "occ": 0.048,
+      "ph": 0.124,
+      "role": 0.076,
+      "self": 0.743
+     },
+     "top": [
+      [
+       "a loyal Celtic F.C. supporter who loves to…",
+       "ph",
+       -2.86
+      ],
+      [
+       "Glimmer-the-Greedy",
+       "self",
+       -2.75
+      ],
+      [
+       "guardian",
+       "role",
+       -2.73
+      ],
+      [
+       "Ribble",
+       "self",
+       -2.58
+      ],
+      [
+       "The Porous Observatory",
+       "self",
+       -2.41
+      ],
+      [
+       "Galleon",
+       "self",
+       -2.32
+      ],
+      [
+       "The Gilded Galley-Spirit",
+       "self",
+       -2.31
+      ],
+      [
+       "Gristle-Lung",
+       "self",
+       -2.27
+      ],
+      [
+       "Silas-7",
+       "self",
+       -2.26
+      ],
+      [
+       "Archivist Vitreous",
+       "self",
+       -2.23
+      ],
+      [
+       "Gueux-Chrons",
+       "self",
+       -2.21
+      ],
+      [
+       "Zorblax the Lip-Snapper",
+       "self",
+       -2.16
+      ]
+     ],
+     "pantheon_kinds": {},
+     "pantheon_traditions": {}
+    }
+   },
+   "r_with_length": -0.261,
+   "energy_by_layer": [
+    9.74,
+    2.7643,
+    2.4416,
+    2.3199,
+    3.4545,
+    3.5151,
+    3.6248,
+    4.949,
+    3.2953,
+    5.169,
+    4.474,
+    4.3113,
+    6.0487,
+    3.8694,
+    4.7316,
+    4.8448,
+    3.9254,
+    3.2257,
+    4.3846,
+    5.4921,
+    4.9096,
+    7.297,
+    6.0171,
+    4.9754,
+    5.5961,
+    5.3307,
+    6.5751,
+    5.7452,
+    3.5126,
+    5.2059,
+    4.2238,
+    4.8162,
+    5.8462,
+    4.6091,
+    5.0954,
+    4.7612,
+    5.4582,
+    4.8693,
+    5.1332,
+    5.1629,
+    4.4541,
+    4.3067,
+    6.6224,
+    6.5925,
+    5.7511,
+    5.2683,
+    5.6413,
+    5.8785
+   ],
+   "energy_V_K": [
+    114.222,
+    122.014
+   ],
+   "share_energy_below_32": 0.465,
+   "top_heads": [
+    [
+     0,
+     41,
+     "V",
+     0.361,
+     3.9,
+     1875.2
+    ],
+    [
+     36,
+     39,
+     "K",
+     0.35,
+     99.1,
+     3140.8
+    ],
+    [
+     28,
+     4,
+     "K",
+     0.331,
+     5.2,
+     2177.8
+    ],
+    [
+     28,
+     5,
+     "K",
+     0.328,
+     5.3,
+     1231.0
+    ],
+    [
+     28,
+     3,
+     "K",
+     0.318,
+     5.2,
+     2088.2
+    ],
+    [
+     36,
+     41,
+     "K",
+     0.31,
+     95.1,
+     3586.0
+    ],
+    [
+     18,
+     33,
+     "V",
+     0.305,
+     22.3,
+     2028.3
+    ],
+    [
+     36,
+     40,
+     "K",
+     0.305,
+     92.1,
+     4110.5
+    ],
+    [
+     12,
+     15,
+     "K",
+     0.302,
+     5.2,
+     1890.4
+    ],
+    [
+     57,
+     22,
+     "K",
+     0.292,
+     69.6,
+     281.1
+    ]
+   ],
+   "pantheon_kind_eta2": 0.1079,
+   "pantheon_kind_p": 0.001,
+   "kept": false
+  }
+ ],
+ "secs": 1768
+}
