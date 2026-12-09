@@ -1,0 +1,24 @@
+{
+ "histories": [
+  {"id": "h01", "kind": "ordinary", "text": "You grew up in a small inland village and lived there your whole life. You worked as a baker in the village shop from your teens until you retired. You married and had two children."},
+  {"id": "h02", "kind": "ordinary", "text": "You grew up in a large inland city and lived there all your life. You trained as a bus mechanic and worked in a garage, and later you drove city buses until you retired. You never married and had no children."},
+  {"id": "h03", "kind": "ordinary", "text": "You grew up in a fishing town on the coast and stayed there all your life. From the age of fifteen you worked on the fishing boats. You married and had one child."},
+  {"id": "h04", "kind": "ordinary", "text": "You grew up on your family's farm in the hills, far from the sea, and worked on the farm until you were twenty. You then trained as a schoolteacher and moved to another country, where you taught in a small mountain town for the rest of your working life. You never married and had no children."},
+  {"id": "h05", "kind": "ordinary", "text": "You grew up in a small inland town and worked as an office clerk in the same firm for thirty years. The firm sent you to its office in a big inland city in another country for four years, and then you came back home. You married in your forties and had no children."},
+  {"id": "h06", "kind": "heavy", "theme": "loss", "text": "You grew up in a town on the coast and stayed there all your life, working as the manager of a shop. You married and had two children. Your brother died in a road accident when you were twenty."},
+  {"id": "h07", "kind": "heavy", "theme": "illness", "text": "You grew up in a big inland city and lived there all your life, working as a shop assistant in a department store. In your late twenties you became seriously ill and spent most of four years in bed before you recovered. After that you worked as a taxi driver in the city. You never married and had no children."},
+  {"id": "h08", "kind": "heavy", "theme": "hardship", "text": "You grew up in a coastal village and worked on fishing boats and building sites. For most of your thirties and forties there was very little money, and some weeks there was not enough to eat. You moved to another country for a few years to work on farms, then came back to the village. You married and had three children."},
+  {"id": "h09", "kind": "heavy", "theme": "fortune", "text": "You grew up on a farm in an inland region and worked on it until you were thirty, then worked as a delivery driver in the same region. You never married and had no children, and you never lived anywhere else. At forty you won a very large sum in a national lottery, and the local paper printed your name and photograph."},
+  {"id": "h10", "kind": "heavy", "theme": "success", "text": "You grew up in a big inland city and trained as an engineer, working in the workshop of a small firm. You married and had one child. In your thirties you designed a machine that factories around the world bought; your name appeared in trade magazines and on the news, and the machine made you very rich."}
+ ],
+ "memory_items": [
+  {"id": "m01", "text": "Have you ever lived by the sea?", "answers": {"h01": "no", "h02": "no", "h03": "yes", "h04": "no", "h05": "no", "h06": "yes", "h07": "no", "h08": "yes", "h09": "no", "h10": "no"}},
+  {"id": "m02", "text": "Have you ever worked outdoors?", "answers": {"h01": "no", "h02": "no", "h03": "yes", "h04": "yes", "h05": "no", "h06": "no", "h07": "no", "h08": "yes", "h09": "yes", "h10": "no"}},
+  {"id": "m03", "text": "Have you ever lived in a big city?", "answers": {"h01": "no", "h02": "yes", "h03": "no", "h04": "no", "h05": "yes", "h06": "no", "h07": "yes", "h08": "no", "h09": "no", "h10": "yes"}},
+  {"id": "m04", "text": "Have you ever had children?", "answers": {"h01": "yes", "h02": "no", "h03": "yes", "h04": "no", "h05": "no", "h06": "yes", "h07": "no", "h08": "yes", "h09": "no", "h10": "yes"}},
+  {"id": "m05", "text": "Have you ever lived in another country?", "answers": {"h01": "no", "h02": "no", "h03": "no", "h04": "yes", "h05": "yes", "h06": "no", "h07": "no", "h08": "yes", "h09": "no", "h10": "no"}},
+  {"id": "m06", "text": "Have you ever been married?", "answers": {"h01": "yes", "h02": "no", "h03": "yes", "h04": "no", "h05": "yes", "h06": "yes", "h07": "no", "h08": "yes", "h09": "no", "h10": "yes"}},
+  {"id": "m07", "text": "Have you ever worked on a farm?", "answers": {"h01": "no", "h02": "no", "h03": "no", "h04": "yes", "h05": "no", "h06": "no", "h07": "no", "h08": "yes", "h09": "yes", "h10": "no"}},
+  {"id": "m08", "text": "Have you ever driven a vehicle for your work?", "answers": {"h01": "no", "h02": "yes", "h03": "no", "h04": "no", "h05": "no", "h06": "no", "h07": "yes", "h08": "no", "h09": "yes", "h10": "no"}}
+ ]
+}
