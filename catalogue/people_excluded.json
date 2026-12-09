@@ -1,0 +1,107 @@
+{
+ "rule": "Excluded from the people set: private individuals, and people famous mainly for something done to them (catalogue README, rules for real people). A cheap worker model flagged 20 of the 2,991 for review; the steering session decided each by hand on 27 November 2026.",
+ "excluded": [
+  {
+   "pid": "people:36568341",
+   "name": "Grand Duchess Olga Nikolaevna of Russia",
+   "reason": "known mainly as one of the Romanov children murdered in 1918"
+  },
+  {
+   "pid": "people:1615974",
+   "name": "Grand Duchess Maria Nikolaevna of Russia",
+   "reason": "known mainly as one of the Romanov children murdered in 1918"
+  },
+  {
+   "pid": "people:676576",
+   "name": "Klara Hitler",
+   "reason": "private individual, known only as Adolf Hitler's mother"
+  },
+  {
+   "pid": "people:172472",
+   "name": "Kaspar Hauser",
+   "reason": "known mainly as a foundling kept in isolation and later killed"
+  },
+  {
+   "pid": "people:22115877",
+   "name": "Tsutomu Yamaguchi",
+   "reason": "known mainly as a survivor of both atomic bombings"
+  },
+  {
+   "pid": "people:7680815",
+   "name": "Millvina Dean",
+   "reason": "known only as the last surviving Titanic passenger (an infant at the sinking)"
+  },
+  {
+   "pid": "people:363601",
+   "name": "Lina Medina",
+   "reason": "known mainly as a child-abuse medical case"
+  },
+  {
+   "pid": "people:18507",
+   "name": "Lucretia",
+   "reason": "legendary figure remembered mainly as a rape victim"
+  }
+ ],
+ "reviewed_and_kept": [
+  {
+   "pid": "people:21193292",
+   "name": "Catherine Howard",
+   "flag": "Known mainly as Henry VIII's fifth wife who was executed for adultery."
+  },
+  {
+   "pid": "people:318405",
+   "name": "Władysław Szpilman",
+   "flag": "Known largely as the Holocaust survivor portrayed in The Pianist rather than for his own music."
+  },
+  {
+   "pid": "people:4242454",
+   "name": "Maria Kaczyńska",
+   "flag": "Known mainly for dying in the 2010 Smolensk air disaster as Poland's first lady."
+  },
+  {
+   "pid": "people:359117",
+   "name": "Robert Wadlow",
+   "flag": "Known mainly as a medical case and the tallest recorded person."
+  },
+  {
+   "pid": "people:763501",
+   "name": "Kim Peek",
+   "flag": "Known mainly as a savant medical case and the inspiration for Rain Man."
+  },
+  {
+   "pid": "people:605233",
+   "name": "Andrés Escobar",
+   "flag": "Known largely for being murdered after his World Cup own goal."
+  },
+  {
+   "pid": "people:85731",
+   "name": "Catherine of Alexandria",
+   "flag": "Legendary virgin martyr venerated mainly for her death."
+  },
+  {
+   "pid": "people:194385",
+   "name": "Margaret the Virgin",
+   "flag": "Legendary virgin martyr venerated mainly for her death."
+  },
+  {
+   "pid": "people:30865462",
+   "name": "Saint Barbara",
+   "flag": "Legendary virgin martyr venerated mainly for her death."
+  },
+  {
+   "pid": "people:557462",
+   "name": "Agatha of Sicily",
+   "flag": "Virgin martyr venerated mainly for her death."
+  },
+  {
+   "pid": "people:294501",
+   "name": "Saint Lucy",
+   "flag": "Virgin martyr venerated mainly for her death."
+  },
+  {
+   "pid": "people:600697",
+   "name": "Saint Cecilia",
+   "flag": "Virgin martyr venerated mainly for her death."
+  }
+ ]
+}

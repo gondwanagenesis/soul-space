@@ -1,0 +1,392 @@
+{
+ "rule": "figure key = the case-folded name; groups with more than one row",
+ "n_groups": 91,
+ "n_rows": 203,
+ "groups": {
+  "dagon": [
+   "pan:abrahamic:dagon",
+   "pan:europe:dagon",
+   "pan:modern_esoteric:dagon",
+   "pan:near_east_med:dagon"
+  ],
+  "chemosh": [
+   "pan:abrahamic:chemosh",
+   "pan:near_east_med:chemosh"
+  ],
+  "astarte": [
+   "pan:abrahamic:astarte",
+   "pan:near_east_med:astarte"
+  ],
+  "moloch": [
+   "pan:abrahamic:moloch",
+   "pan:modern_esoteric:moloch",
+   "pan:near_east_med:moloch"
+  ],
+  "agares": [
+   "pan:abrahamic:agares",
+   "pan:europe:agares"
+  ],
+  "amon": [
+   "pan:abrahamic:amon",
+   "pan:africa_diaspora:amon",
+   "pan:europe:amon"
+  ],
+  "andromalius": [
+   "pan:abrahamic:andromalius",
+   "pan:europe:andromalius"
+  ],
+  "astaroth": [
+   "pan:abrahamic:astaroth",
+   "pan:europe:astaroth",
+   "pan:modern_esoteric:astaroth"
+  ],
+  "bael": [
+   "pan:abrahamic:bael",
+   "pan:europe:bael"
+  ],
+  "barbatos": [
+   "pan:abrahamic:barbatos",
+   "pan:europe:barbatos"
+  ],
+  "berith": [
+   "pan:abrahamic:berith",
+   "pan:europe:berith"
+  ],
+  "buer": [
+   "pan:abrahamic:buer",
+   "pan:europe:buer"
+  ],
+  "dantalion": [
+   "pan:abrahamic:dantalion",
+   "pan:europe:dantalion"
+  ],
+  "marbas": [
+   "pan:abrahamic:marbas",
+   "pan:europe:marbas"
+  ],
+  "naberius": [
+   "pan:abrahamic:naberius",
+   "pan:europe:naberius"
+  ],
+  "paimon": [
+   "pan:abrahamic:paimon",
+   "pan:europe:paimon",
+   "pan:modern_esoteric:paimon"
+  ],
+  "stolas": [
+   "pan:abrahamic:stolas",
+   "pan:europe:stolas"
+  ],
+  "mephistopheles": [
+   "pan:abrahamic:mephistopheles",
+   "pan:europe:mephistopheles",
+   "pan:modern_esoteric:mephistopheles"
+  ],
+  "lucifer": [
+   "pan:abrahamic:lucifer",
+   "pan:europe:lucifer",
+   "pan:modern_esoteric:lucifer"
+  ],
+  "mammon": [
+   "pan:abrahamic:mammon",
+   "pan:europe:mammon"
+  ],
+  "abaddon": [
+   "pan:abrahamic:abaddon",
+   "pan:europe:abaddon"
+  ],
+  "satan": [
+   "pan:abrahamic:satan",
+   "pan:modern_esoteric:satan"
+  ],
+  "beelzebub": [
+   "pan:abrahamic:beelzebub",
+   "pan:europe:beelzebub",
+   "pan:modern_esoteric:beelzebub"
+  ],
+  "incubus": [
+   "pan:abrahamic:incubus",
+   "pan:europe:incubus"
+  ],
+  "succubus": [
+   "pan:abrahamic:succubus",
+   "pan:europe:succubus"
+  ],
+  "abraxas": [
+   "pan:abrahamic:abraxas",
+   "pan:modern_esoteric:abraxas"
+  ],
+  "archons": [
+   "pan:abrahamic:archons",
+   "pan:near_east_med:archons"
+  ],
+  "sophia": [
+   "pan:abrahamic:sophia",
+   "pan:modern_esoteric:sophia"
+  ],
+  "asmodeus": [
+   "pan:abrahamic:asmodeus",
+   "pan:europe:asmodeus",
+   "pan:modern_esoteric:asmodeus"
+  ],
+  "belial": [
+   "pan:abrahamic:belial",
+   "pan:europe:belial",
+   "pan:modern_esoteric:belial"
+  ],
+  "azazel": [
+   "pan:abrahamic:azazel",
+   "pan:europe:azazel",
+   "pan:modern_esoteric:azazel"
+  ],
+  "behemoth": [
+   "pan:abrahamic:behemoth",
+   "pan:europe:behemoth"
+  ],
+  "leviathan": [
+   "pan:abrahamic:leviathan",
+   "pan:europe:leviathan",
+   "pan:modern_esoteric:leviathan"
+  ],
+  "raphael": [
+   "pan:abrahamic:raphael",
+   "pan:modern_esoteric:raphael"
+  ],
+  "sandalphon": [
+   "pan:abrahamic:sandalphon",
+   "pan:modern_esoteric:sandalphon"
+  ],
+  "uriel": [
+   "pan:abrahamic:uriel",
+   "pan:modern_esoteric:uriel"
+  ],
+  "gabriel": [
+   "pan:abrahamic:gabriel",
+   "pan:modern_esoteric:gabriel"
+  ],
+  "michael": [
+   "pan:abrahamic:michael",
+   "pan:modern_esoteric:michael"
+  ],
+  "lilith": [
+   "pan:abrahamic:lilith",
+   "pan:europe:lilith",
+   "pan:modern_esoteric:lilith"
+  ],
+  "metatron": [
+   "pan:abrahamic:metatron",
+   "pan:modern_esoteric:metatron"
+  ],
+  "raziel": [
+   "pan:abrahamic:raziel",
+   "pan:modern_esoteric:raziel"
+  ],
+  "samael": [
+   "pan:abrahamic:samael",
+   "pan:europe:samael",
+   "pan:modern_esoteric:samael"
+  ],
+  "shekhinah": [
+   "pan:abrahamic:shekhinah",
+   "pan:modern_esoteric:shekhinah"
+  ],
+  "hubal": [
+   "pan:abrahamic:hubal",
+   "pan:near_east_med:hubal"
+  ],
+  "al-lat": [
+   "pan:abrahamic:al-lat",
+   "pan:near_east_med:al-lat"
+  ],
+  "al-uzza": [
+   "pan:abrahamic:al-uzza",
+   "pan:near_east_med:al-uzza"
+  ],
+  "manat": [
+   "pan:abrahamic:manat",
+   "pan:near_east_med:manat"
+  ],
+  "baphomet": [
+   "pan:abrahamic:baphomet",
+   "pan:modern_esoteric:baphomet"
+  ],
+  "high john the conqueror": [
+   "pan:africa_diaspora:high-john-the-conqueror",
+   "pan:modern_esoteric:high-john-the-conqueror"
+  ],
+  "anubis": [
+   "pan:africa_diaspora:anubis",
+   "pan:modern_esoteric:anubis"
+  ],
+  "bastet": [
+   "pan:africa_diaspora:bastet",
+   "pan:modern_esoteric:bastet"
+  ],
+  "horus": [
+   "pan:africa_diaspora:horus",
+   "pan:modern_esoteric:horus"
+  ],
+  "isis": [
+   "pan:africa_diaspora:isis",
+   "pan:modern_esoteric:isis"
+  ],
+  "maat": [
+   "pan:africa_diaspora:maat",
+   "pan:modern_esoteric:maat"
+  ],
+  "osiris": [
+   "pan:africa_diaspora:osiris",
+   "pan:modern_esoteric:osiris"
+  ],
+  "set": [
+   "pan:africa_diaspora:set",
+   "pan:modern_esoteric:set"
+  ],
+  "thoth": [
+   "pan:africa_diaspora:thoth",
+   "pan:modern_esoteric:thoth"
+  ],
+  "exu": [
+   "pan:africa_diaspora:exu",
+   "pan:africa_diaspora:exu-2"
+  ],
+  "iansã": [
+   "pan:africa_diaspora:iansa",
+   "pan:africa_diaspora:iansa-2",
+   "pan:modern_esoteric:iansa"
+  ],
+  "iemanjá": [
+   "pan:africa_diaspora:iemanja",
+   "pan:africa_diaspora:iemanja-2",
+   "pan:modern_esoteric:iemanja"
+  ],
+  "ogum": [
+   "pan:africa_diaspora:ogum",
+   "pan:africa_diaspora:ogum-2",
+   "pan:modern_esoteric:ogum"
+  ],
+  "oxalá": [
+   "pan:africa_diaspora:oxala",
+   "pan:africa_diaspora:oxala-2",
+   "pan:modern_esoteric:oxala"
+  ],
+  "oxum": [
+   "pan:africa_diaspora:oxum",
+   "pan:africa_diaspora:oxum-2",
+   "pan:modern_esoteric:oxum"
+  ],
+  "xangô": [
+   "pan:africa_diaspora:xango",
+   "pan:africa_diaspora:xango-2",
+   "pan:modern_esoteric:xango"
+  ],
+  "obatala": [
+   "pan:africa_diaspora:obatala",
+   "pan:africa_diaspora:obatala-2"
+  ],
+  "olodumare": [
+   "pan:africa_diaspora:olodumare",
+   "pan:africa_diaspora:olodumare-2"
+  ],
+  "olokun": [
+   "pan:africa_diaspora:olokun",
+   "pan:africa_diaspora:olokun-2"
+  ],
+  "oya": [
+   "pan:africa_diaspora:oya",
+   "pan:africa_diaspora:oya-2"
+  ],
+  "caboclo": [
+   "pan:africa_diaspora:caboclo",
+   "pan:modern_esoteric:caboclo"
+  ],
+  "eshu": [
+   "pan:africa_diaspora:eshu",
+   "pan:modern_esoteric:eshu"
+  ],
+  "huracan": [
+   "pan:americas_oceania:huracan",
+   "pan:americas_oceania:huracan-2"
+  ],
+  "jade emperor": [
+   "pan:east_asia:jade-emperor",
+   "pan:modern_esoteric:jade-emperor"
+  ],
+  "naga": [
+   "pan:east_asia:naga",
+   "pan:south_asia:naga"
+  ],
+  "baal": [
+   "pan:europe:baal",
+   "pan:near_east_med:baal"
+  ],
+  "cernunnos": [
+   "pan:europe:cernunnos",
+   "pan:modern_esoteric:cernunnos"
+  ],
+  "brigid": [
+   "pan:europe:brigid",
+   "pan:modern_esoteric:brigid"
+  ],
+  "danu": [
+   "pan:europe:danu",
+   "pan:modern_esoteric:danu"
+  ],
+  "lugh": [
+   "pan:europe:lugh",
+   "pan:modern_esoteric:lugh"
+  ],
+  "the morrígan": [
+   "pan:europe:the-morrigan",
+   "pan:modern_esoteric:the-morrigan"
+  ],
+  "freyja": [
+   "pan:europe:freyja",
+   "pan:modern_esoteric:freyja"
+  ],
+  "loki": [
+   "pan:europe:loki",
+   "pan:modern_esoteric:loki"
+  ],
+  "odin": [
+   "pan:europe:odin",
+   "pan:modern_esoteric:odin"
+  ],
+  "thor": [
+   "pan:europe:thor",
+   "pan:modern_esoteric:thor"
+  ],
+  "blodeuwedd": [
+   "pan:europe:blodeuwedd",
+   "pan:modern_esoteric:blodeuwedd"
+  ],
+  "rhiannon": [
+   "pan:europe:rhiannon",
+   "pan:modern_esoteric:rhiannon"
+  ],
+  "gaia": [
+   "pan:modern_esoteric:gaia",
+   "pan:near_east_med:gaia"
+  ],
+  "hecate": [
+   "pan:modern_esoteric:hecate",
+   "pan:near_east_med:hecate"
+  ],
+  "pan": [
+   "pan:modern_esoteric:pan",
+   "pan:near_east_med:pan"
+  ],
+  "diana": [
+   "pan:modern_esoteric:diana",
+   "pan:near_east_med:diana"
+  ],
+  "maitreya": [
+   "pan:modern_esoteric:maitreya",
+   "pan:south_asia:maitreya"
+  ],
+  "indra": [
+   "pan:near_east_med:indra",
+   "pan:south_asia:indra"
+  ]
+ }
+}

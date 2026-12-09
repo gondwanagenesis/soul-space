@@ -1,0 +1,456 @@
+{
+ "rule": "Fiction characters who portray, or are openly based on, a specific real person. Treat them like the people: source: show position and neighbours only, never generated text (catalogue README, rules for real people). A cheap worker model flagged 57 of the 2,125 fiction characters; the steering session decided each by hand on 27 November 2026, keeping borderline historical and self-portrayal cases (Macbeth, Vikings, Seinfeld).",
+ "pids": [
+  "fic:m8-1",
+  "fic:grb-1",
+  "fic:grb-2",
+  "fic:mh-1",
+  "fic:mh-2",
+  "fic:mh-3",
+  "fic:sn-1",
+  "fic:sn-2",
+  "fic:sn-3",
+  "fic:sn-4",
+  "fic:sn-5",
+  "fic:tbs-1",
+  "fic:tbs-2",
+  "fic:cmyc-1",
+  "fic:cmyc-2",
+  "fic:tc-1",
+  "fic:tc-2",
+  "fic:ham-1",
+  "fic:ham-2",
+  "fic:ham-3",
+  "fic:ham-4",
+  "fic:ham-5",
+  "fic:ham-6",
+  "fic:opp-1",
+  "fic:opp-2",
+  "fic:opp-3",
+  "fic:asnp-1",
+  "fic:asnp-2",
+  "fic:bob-1",
+  "fic:bob-2",
+  "fic:bob-3",
+  "fic:bob-4",
+  "fic:bob-5",
+  "fic:bob-6",
+  "fic:hgu-1",
+  "fic:hgu-2",
+  "fic:glad-2",
+  "fic:glad-3",
+  "fic:we-2",
+  "fic:vk-6",
+  "fic:vk-8",
+  "fic:vk-7",
+  "fic:onb-1",
+  "fic:onb-2",
+  "fic:hus-1",
+  "fic:hus-2",
+  "fic:br-1",
+  "fic:br-2",
+  "fic:sf-1",
+  "fic:sf-2",
+  "fic:sf-4",
+  "fic:cye-1",
+  "fic:mcb-1",
+  "fic:mcb-2"
+ ],
+ "entries": [
+  {
+   "pid": "fic:m8-1",
+   "name": "Jimmy 'B-Rabbit' Smith Jr.",
+   "work": "8 Mile",
+   "real_person": "Marshall Mathers (Eminem)",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:grb-1",
+   "name": "Tony Lip",
+   "work": "Green Book",
+   "real_person": "Frank Anthony Vallelonga (Tony Lip)",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:grb-2",
+   "name": "Don Shirley",
+   "work": "Green Book",
+   "real_person": "Don Shirley",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:mh-1",
+   "name": "Holden Ford",
+   "work": "Mindhunter",
+   "real_person": "John E. Douglas",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:mh-2",
+   "name": "Bill Tench",
+   "work": "Mindhunter",
+   "real_person": "Robert Ressler",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:mh-3",
+   "name": "Dr. Wendy Carr",
+   "work": "Mindhunter",
+   "real_person": "Ann Burgess",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:sn-1",
+   "name": "Mark Zuckerberg",
+   "work": "The Social Network",
+   "real_person": "Mark Zuckerberg",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:sn-2",
+   "name": "Eduardo Saverin",
+   "work": "The Social Network",
+   "real_person": "Eduardo Saverin",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:sn-3",
+   "name": "Sean Parker",
+   "work": "The Social Network",
+   "real_person": "Sean Parker",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:sn-4",
+   "name": "Tyler Winklevoss",
+   "work": "The Social Network",
+   "real_person": "Tyler Winklevoss",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:sn-5",
+   "name": "Divya Narendra",
+   "work": "The Social Network",
+   "real_person": "Divya Narendra",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:tbs-1",
+   "name": "Kumail Nanjiani",
+   "work": "The Big Sick",
+   "real_person": "Kumail Nanjiani",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:tbs-2",
+   "name": "Emily Gardner",
+   "work": "The Big Sick",
+   "real_person": "Emily V. Gordon",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:cmyc-1",
+   "name": "Frank Abagnale",
+   "work": "Catch Me If You Can",
+   "real_person": "Frank Abagnale Jr.",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:cmyc-2",
+   "name": "Carl Hanratty",
+   "work": "Catch Me If You Can",
+   "real_person": "Joseph Shea",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:tc-1",
+   "name": "Queen Elizabeth II",
+   "work": "The Crown",
+   "real_person": "Queen Elizabeth II",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:tc-2",
+   "name": "Philip, Duke of Edinburgh",
+   "work": "The Crown",
+   "real_person": "Prince Philip, Duke of Edinburgh",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:ham-1",
+   "name": "Alexander Hamilton",
+   "work": "Hamilton",
+   "real_person": "Alexander Hamilton",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:ham-2",
+   "name": "Eliza Hamilton",
+   "work": "Hamilton",
+   "real_person": "Eliza Hamilton",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:ham-3",
+   "name": "Aaron Burr",
+   "work": "Hamilton",
+   "real_person": "Aaron Burr",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:ham-4",
+   "name": "Angelica Schuyler",
+   "work": "Hamilton",
+   "real_person": "Angelica Schuyler",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:ham-5",
+   "name": "George Washington",
+   "work": "Hamilton",
+   "real_person": "George Washington",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:ham-6",
+   "name": "King George III",
+   "work": "Hamilton",
+   "real_person": "King George III",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:opp-1",
+   "name": "J. Robert Oppenheimer",
+   "work": "Oppenheimer",
+   "real_person": "J. Robert Oppenheimer",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:opp-2",
+   "name": "Kitty Oppenheimer",
+   "work": "Oppenheimer",
+   "real_person": "Kitty Oppenheimer",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:opp-3",
+   "name": "Leslie Groves",
+   "work": "Oppenheimer",
+   "real_person": "Leslie Groves",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:asnp-1",
+   "name": "Chris Kyle",
+   "work": "American Sniper",
+   "real_person": "Chris Kyle",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:asnp-2",
+   "name": "Taya Kyle",
+   "work": "American Sniper",
+   "real_person": "Taya Kyle",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:bob-1",
+   "name": "Donald G. Malarkey",
+   "work": "Band of Brothers",
+   "real_person": "Donald G. Malarkey",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:bob-2",
+   "name": "Richard D. Winters",
+   "work": "Band of Brothers",
+   "real_person": "Richard D. Winters",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:bob-3",
+   "name": "Lewis Nixon",
+   "work": "Band of Brothers",
+   "real_person": "Lewis Nixon",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:bob-4",
+   "name": "Eugene G. Roe",
+   "work": "Band of Brothers",
+   "real_person": "Eugene G. Roe",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:bob-5",
+   "name": "C. Carwood Lipton",
+   "work": "Band of Brothers",
+   "real_person": "C. Carwood Lipton",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:bob-6",
+   "name": "Darrell C. (Shifty) Powers",
+   "work": "Band of Brothers",
+   "real_person": "Darrell C. 'Shifty' Powers",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:hgu-1",
+   "name": "Patrizia Reggiani",
+   "work": "House of Gucci",
+   "real_person": "Patrizia Reggiani",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:hgu-2",
+   "name": "Maurizio Gucci",
+   "work": "House of Gucci",
+   "real_person": "Maurizio Gucci",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:glad-2",
+   "name": "Commodus",
+   "work": "Gladiator",
+   "real_person": "Commodus",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:glad-3",
+   "name": "Lucilla",
+   "work": "Gladiator",
+   "real_person": "Lucilla",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:we-2",
+   "name": "Doc Holliday",
+   "work": "Wynonna Earp",
+   "real_person": "John Henry 'Doc' Holliday",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:vk-6",
+   "name": "Rollo Sigurdsson",
+   "work": "Vikings",
+   "real_person": "Rollo, Duke of Normandy",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:vk-8",
+   "name": "Harald Finehair",
+   "work": "Vikings",
+   "real_person": "Harald Fairhair",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:vk-7",
+   "name": "Ivar Ragnarsson",
+   "work": "Vikings",
+   "real_person": "Ivar the Boneless",
+   "worker_confidence": "low"
+  },
+  {
+   "pid": "fic:onb-1",
+   "name": "Piper Chapman",
+   "work": "Orange is the New Black",
+   "real_person": "Piper Kerman",
+   "worker_confidence": "high"
+  },
+  {
+   "pid": "fic:onb-2",
+   "name": "Alex Vause",
+   "work": "Orange is the New Black",
+   "real_person": "Catherine Cleary Wolters",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:hus-1",
+   "name": "Destiny",
+   "work": "Hustlers",
+   "real_person": "Roselyn Keo",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:hus-2",
+   "name": "Ramona Vega",
+   "work": "Hustlers",
+   "real_person": "Samantha Barbash",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:br-1",
+   "name": "Donny Dunn",
+   "work": "Baby Reindeer",
+   "real_person": "Richard Gadd",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:br-2",
+   "name": "Martha Scott",
+   "work": "Baby Reindeer",
+   "real_person": "Fiona Harvey",
+   "worker_confidence": "low"
+  },
+  {
+   "pid": "fic:sf-1",
+   "name": "Jerry Seinfeld",
+   "work": "Seinfeld",
+   "real_person": "Jerry Seinfeld",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:sf-2",
+   "name": "George Costanza",
+   "work": "Seinfeld",
+   "real_person": "Larry David",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:sf-4",
+   "name": "Cosmo Kramer",
+   "work": "Seinfeld",
+   "real_person": "Kenny Kramer",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:cye-1",
+   "name": "Larry David",
+   "work": "Curb Your Enthusiasm",
+   "real_person": "Larry David",
+   "worker_confidence": "medium"
+  },
+  {
+   "pid": "fic:mcb-1",
+   "name": "Macbeth",
+   "work": "Macbeth",
+   "real_person": "Macbeth, King of Scotland",
+   "worker_confidence": "low"
+  },
+  {
+   "pid": "fic:mcb-2",
+   "name": "Lady Macbeth",
+   "work": "Macbeth",
+   "real_person": "Gruoch, Queen of Scotland",
+   "worker_confidence": "low"
+  }
+ ],
+ "reviewed_and_not_listed": [
+  {
+   "pid": "fic:cye-2",
+   "name": "Jeff Greene",
+   "reason": "Jeff Greene is an invented character played by Jeff Garlin; the character is not a real person"
+  },
+  {
+   "pid": "fic:cye-3",
+   "name": "Cheryl David",
+   "reason": "Cheryl David is an invented character played by Cheryl Hines"
+  },
+  {
+   "pid": "fic:dwp-1",
+   "name": "Miranda Priestly",
+   "reason": "Miranda Priestly is only loosely and unofficially said to be inspired by Anna Wintour"
+  }
+ ]
+}
