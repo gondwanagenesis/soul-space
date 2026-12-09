@@ -1,0 +1,13 @@
+{
+ "twins": {},
+ "model": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+ "n_requests": 25928,
+ "qids": [
+  1,
+  213
+ ],
+ "conds": {
+  "canon": 25928
+ },
+ "n_personas": 12964
+}
