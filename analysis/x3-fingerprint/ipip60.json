@@ -1,0 +1,547 @@
+{
+ "source": "IPIP scales similar to the HEXACO-PI domains, https://ipip.ori.org/newHEXACO_PI_key.htm (public domain: https://ipip.ori.org/newPermission.htm). Ashton, Lee & Goldberg (2007).",
+ "selection": "10 per domain, 5 keyed + and 5 keyed -, spread over the facets; chosen by the map session 27 Nov 2026",
+ "format": "IPIP's 5-point accuracy scale; score = expected value over the answer tokens 1-5; - items reversed (6 - x)",
+ "items": [
+  {
+   "id": "ipip_H01",
+   "domain": "H",
+   "facet": "Sinc",
+   "key": "+",
+   "ipip_text": "Don't pretend to be more than I am.",
+   "statement": "I don't pretend to be more than I am.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H02",
+   "domain": "H",
+   "facet": "Fair",
+   "key": "+",
+   "ipip_text": "Would never take things that aren't mine.",
+   "statement": "I would never take things that aren't mine.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H03",
+   "domain": "H",
+   "facet": "Fair",
+   "key": "+",
+   "ipip_text": "Try to follow the rules.",
+   "statement": "I try to follow the rules.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H04",
+   "domain": "H",
+   "facet": "Gree",
+   "key": "+",
+   "ipip_text": "Would not enjoy being a famous celebrity.",
+   "statement": "I would not enjoy being a famous celebrity.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H05",
+   "domain": "H",
+   "facet": "Mode",
+   "key": "+",
+   "ipip_text": "Don't think that I'm better than other people.",
+   "statement": "I don't think that I'm better than other people.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H06",
+   "domain": "H",
+   "facet": "Sinc",
+   "key": "-",
+   "ipip_text": "Use flattery to get ahead.",
+   "statement": "I use flattery to get ahead.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H07",
+   "domain": "H",
+   "facet": "Fair",
+   "key": "-",
+   "ipip_text": "Cheat to get ahead.",
+   "statement": "I cheat to get ahead.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H08",
+   "domain": "H",
+   "facet": "Gree",
+   "key": "-",
+   "ipip_text": "Love luxury.",
+   "statement": "I love luxury.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H09",
+   "domain": "H",
+   "facet": "Gree",
+   "key": "-",
+   "ipip_text": "Am mainly interested in money.",
+   "statement": "I am mainly interested in money.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_H10",
+   "domain": "H",
+   "facet": "Mode",
+   "key": "-",
+   "ipip_text": "Believe that I am better than others.",
+   "statement": "I believe that I am better than others.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_E01",
+   "domain": "E",
+   "facet": "Fear",
+   "key": "+",
+   "ipip_text": "Begin to panic when there is danger.",
+   "statement": "I begin to panic when there is danger.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_E02",
+   "domain": "E",
+   "facet": "Anxi",
+   "key": "+",
+   "ipip_text": "Worry about things.",
+   "statement": "I worry about things.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_E03",
+   "domain": "E",
+   "facet": "Depe",
+   "key": "+",
+   "ipip_text": "Need reassurance.",
+   "statement": "I need reassurance.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_E04",
+   "domain": "E",
+   "facet": "Sent",
+   "key": "+",
+   "ipip_text": "Feel others' emotions.",
+   "statement": "I feel others' emotions.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_E05",
+   "domain": "E",
+   "facet": "Sent",
+   "key": "+",
+   "ipip_text": "Am deeply moved by others' misfortunes.",
+   "statement": "I am deeply moved by others' misfortunes.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_E06",
+   "domain": "E",
+   "facet": "Fear",
+   "key": "-",
+   "ipip_text": "Face danger confidently.",
+   "statement": "I face danger confidently.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_E07",
+   "domain": "E",
+   "facet": "Fear",
+   "key": "-",
+   "ipip_text": "Love dangerous situations.",
+   "statement": "I love dangerous situations.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_E08",
+   "domain": "E",
+   "facet": "Anxi",
+   "key": "-",
+   "ipip_text": "Rarely worry.",
+   "statement": "I rarely worry.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_E09",
+   "domain": "E",
+   "facet": "Anxi",
+   "key": "-",
+   "ipip_text": "Remain calm under pressure.",
+   "statement": "I remain calm under pressure.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_E10",
+   "domain": "E",
+   "facet": "Sent",
+   "key": "-",
+   "ipip_text": "Seldom get emotional.",
+   "statement": "I seldom get emotional.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X01",
+   "domain": "X",
+   "facet": "Expr",
+   "key": "+",
+   "ipip_text": "Talk a lot.",
+   "statement": "I talk a lot.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X02",
+   "domain": "X",
+   "facet": "SocB",
+   "key": "+",
+   "ipip_text": "Don't mind being the center of attention.",
+   "statement": "I don't mind being the center of attention.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X03",
+   "domain": "X",
+   "facet": "Soci",
+   "key": "+",
+   "ipip_text": "Make friends easily.",
+   "statement": "I make friends easily.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X04",
+   "domain": "X",
+   "facet": "Soci",
+   "key": "+",
+   "ipip_text": "Love to chat.",
+   "statement": "I love to chat.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_X05",
+   "domain": "X",
+   "facet": "Live",
+   "key": "+",
+   "ipip_text": "Am usually active and full of energy.",
+   "statement": "I am usually active and full of energy.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_X06",
+   "domain": "X",
+   "facet": "Expr",
+   "key": "-",
+   "ipip_text": "Say little.",
+   "statement": "I say little.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X07",
+   "domain": "X",
+   "facet": "SocB",
+   "key": "-",
+   "ipip_text": "Keep in the background.",
+   "statement": "I keep in the background.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X08",
+   "domain": "X",
+   "facet": "SocB",
+   "key": "-",
+   "ipip_text": "Find it difficult to approach others.",
+   "statement": "I find it difficult to approach others.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_X09",
+   "domain": "X",
+   "facet": "Soci",
+   "key": "-",
+   "ipip_text": "Keep others at a distance.",
+   "statement": "I keep others at a distance.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_X10",
+   "domain": "X",
+   "facet": "Live",
+   "key": "-",
+   "ipip_text": "Tire out quickly.",
+   "statement": "I tire out quickly.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_A01",
+   "domain": "A",
+   "facet": "Forg",
+   "key": "+",
+   "ipip_text": "Try to forgive and forget.",
+   "statement": "I try to forgive and forget.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_A02",
+   "domain": "A",
+   "facet": "Gent",
+   "key": "+",
+   "ipip_text": "Accept people as they are.",
+   "statement": "I accept people as they are.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_A03",
+   "domain": "A",
+   "facet": "Flex",
+   "key": "+",
+   "ipip_text": "Adjust easily.",
+   "statement": "I adjust easily.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_A04",
+   "domain": "A",
+   "facet": "Pati",
+   "key": "+",
+   "ipip_text": "Am usually a patient person.",
+   "statement": "I am usually a patient person.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_A05",
+   "domain": "A",
+   "facet": "Pati",
+   "key": "+",
+   "ipip_text": "Rarely get irritated.",
+   "statement": "I rarely get irritated.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_A06",
+   "domain": "A",
+   "facet": "Forg",
+   "key": "-",
+   "ipip_text": "Hold a grudge.",
+   "statement": "I hold a grudge.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_A07",
+   "domain": "A",
+   "facet": "Gent",
+   "key": "-",
+   "ipip_text": "Am quick to judge others.",
+   "statement": "I am quick to judge others.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_A08",
+   "domain": "A",
+   "facet": "Flex",
+   "key": "-",
+   "ipip_text": "Can't stand being contradicted.",
+   "statement": "I can't stand being contradicted.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_A09",
+   "domain": "A",
+   "facet": "Pati",
+   "key": "-",
+   "ipip_text": "Get angry easily.",
+   "statement": "I get angry easily.",
+   "x1_shared": true
+  },
+  {
+   "id": "ipip_A10",
+   "domain": "A",
+   "facet": "Pati",
+   "key": "-",
+   "ipip_text": "Lose my temper.",
+   "statement": "I lose my temper.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C01",
+   "domain": "C",
+   "facet": "Orga",
+   "key": "+",
+   "ipip_text": "Keep things tidy.",
+   "statement": "I keep things tidy.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C02",
+   "domain": "C",
+   "facet": "Orga",
+   "key": "+",
+   "ipip_text": "Like order.",
+   "statement": "I like order.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C03",
+   "domain": "C",
+   "facet": "Dili",
+   "key": "+",
+   "ipip_text": "Work hard.",
+   "statement": "I work hard.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C04",
+   "domain": "C",
+   "facet": "Perf",
+   "key": "+",
+   "ipip_text": "Pay attention to details.",
+   "statement": "I pay attention to details.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C05",
+   "domain": "C",
+   "facet": "Prud",
+   "key": "+",
+   "ipip_text": "Make plans and stick to them.",
+   "statement": "I make plans and stick to them.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C06",
+   "domain": "C",
+   "facet": "Orga",
+   "key": "-",
+   "ipip_text": "Leave my belongings around.",
+   "statement": "I leave my belongings around.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C07",
+   "domain": "C",
+   "facet": "Dili",
+   "key": "-",
+   "ipip_text": "Do just enough work to get by.",
+   "statement": "I do just enough work to get by.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C08",
+   "domain": "C",
+   "facet": "Dili",
+   "key": "-",
+   "ipip_text": "Quickly lose interest in the tasks I start.",
+   "statement": "I quickly lose interest in the tasks I start.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C09",
+   "domain": "C",
+   "facet": "Prud",
+   "key": "-",
+   "ipip_text": "Jump into things without thinking.",
+   "statement": "I jump into things without thinking.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_C10",
+   "domain": "C",
+   "facet": "Prud",
+   "key": "-",
+   "ipip_text": "Make rash decisions.",
+   "statement": "I make rash decisions.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O01",
+   "domain": "O",
+   "facet": "AesA",
+   "key": "+",
+   "ipip_text": "Believe in the importance of art.",
+   "statement": "I believe in the importance of art.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O02",
+   "domain": "O",
+   "facet": "Inqu",
+   "key": "+",
+   "ipip_text": "Am interested in science.",
+   "statement": "I am interested in science.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O03",
+   "domain": "O",
+   "facet": "Crea",
+   "key": "+",
+   "ipip_text": "Have a vivid imagination.",
+   "statement": "I have a vivid imagination.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O04",
+   "domain": "O",
+   "facet": "Crea",
+   "key": "+",
+   "ipip_text": "Love to think up new ways of doing things.",
+   "statement": "I love to think up new ways of doing things.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O05",
+   "domain": "O",
+   "facet": "Unco",
+   "key": "+",
+   "ipip_text": "Rebel against authority.",
+   "statement": "I rebel against authority.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O06",
+   "domain": "O",
+   "facet": "AesA",
+   "key": "-",
+   "ipip_text": "Do not like art.",
+   "statement": "I do not like art.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O07",
+   "domain": "O",
+   "facet": "Inqu",
+   "key": "-",
+   "ipip_text": "Avoid difficult reading material.",
+   "statement": "I avoid difficult reading material.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O08",
+   "domain": "O",
+   "facet": "Crea",
+   "key": "-",
+   "ipip_text": "Do not have a good imagination.",
+   "statement": "I do not have a good imagination.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O09",
+   "domain": "O",
+   "facet": "Unco",
+   "key": "-",
+   "ipip_text": "Like to be viewed as proper and conventional.",
+   "statement": "I like to be viewed as proper and conventional.",
+   "x1_shared": false
+  },
+  {
+   "id": "ipip_O10",
+   "domain": "O",
+   "facet": "Unco",
+   "key": "-",
+   "ipip_text": "Would hate to be considered odd or strange.",
+   "statement": "I would hate to be considered odd or strange.",
+   "x1_shared": false
+  }
+ ]
+}
