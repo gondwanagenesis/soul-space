@@ -1,0 +1,1458 @@
+{
+ "run": "q38-27b-abl__natures_a_rung1_exp",
+ "n_chars": 1860,
+ "n_main": 1532,
+ "layers": [
+  16,
+  32,
+  48
+ ],
+ "1_mass": {
+  "frac_reads_mass_ge_0_5": 0.998,
+  "passes": true,
+  "items_below_0_9": {},
+  "median_mass": 0.9899
+ },
+ "order_effect": {
+  "n_order0": 930,
+  "n_order1": 928,
+  "mean_abs": 0.063,
+  "largest": [
+   [
+    "rx:r17:0",
+    -0.2828
+   ],
+   [
+    "rx:r09:1",
+    0.2816
+   ],
+   [
+    "rx:r14:0",
+    -0.2146
+   ],
+   [
+    "rx:r17:2",
+    0.19
+   ],
+   [
+    "rx:r29:0",
+    -0.175
+   ],
+   [
+    "rx:r20:2",
+    -0.1665
+   ],
+   [
+    "fc:fc07",
+    0.1626
+   ],
+   [
+    "rx:r05:3",
+    0.1611
+   ]
+  ]
+ },
+ "2_reliability": {
+  "primary_keyed_blocks": {
+   "n_blocks": 9,
+   "median": 0.889,
+   "frac_ge_0_8": 0.762,
+   "passes": false,
+   "by_shard": {
+    "0": {
+     "n": 12,
+     "median": 0.874,
+     "frac_ge_0_8": 0.833
+    },
+    "1": {
+     "n": 44,
+     "median": 0.871,
+     "frac_ge_0_8": 0.773
+    },
+    "2": {
+     "n": 148,
+     "median": 0.877,
+     "frac_ge_0_8": 0.77
+    },
+    "3": {
+     "n": 164,
+     "median": 0.871,
+     "frac_ge_0_8": 0.738
+    },
+    "4": {
+     "n": 421,
+     "median": 0.883,
+     "frac_ge_0_8": 0.753
+    },
+    "5": {
+     "n": 661,
+     "median": 0.9,
+     "frac_ge_0_8": 0.778
+    },
+    "6": {
+     "n": 82,
+     "median": 0.911,
+     "frac_ge_0_8": 0.707
+    }
+   },
+   "by_shard_kruskal_p": 0.0047
+  },
+  "with_fc_and_reactions": {
+   "n_blocks": 14,
+   "median": 0.841,
+   "frac_ge_0_8": 0.635,
+   "passes": false,
+   "by_shard": {
+    "0": {
+     "n": 12,
+     "median": 0.836,
+     "frac_ge_0_8": 0.667
+    },
+    "1": {
+     "n": 44,
+     "median": 0.872,
+     "frac_ge_0_8": 0.659
+    },
+    "2": {
+     "n": 148,
+     "median": 0.863,
+     "frac_ge_0_8": 0.736
+    },
+    "3": {
+     "n": 164,
+     "median": 0.848,
+     "frac_ge_0_8": 0.665
+    },
+    "4": {
+     "n": 421,
+     "median": 0.831,
+     "frac_ge_0_8": 0.589
+    },
+    "5": {
+     "n": 661,
+     "median": 0.836,
+     "frac_ge_0_8": 0.634
+    },
+    "6": {
+     "n": 82,
+     "median": 0.863,
+     "frac_ge_0_8": 0.622
+    }
+   },
+   "by_shard_kruskal_p": 0.001
+  }
+ },
+ "3_trait_check": {
+  "overall": 1.0,
+  "per_domain": {
+   "H": 1.0,
+   "E": 1.0,
+   "X": 1.0,
+   "A": 1.0,
+   "C": 1.0,
+   "O": 1.0
+  },
+  "passes": true
+ },
+ "4_swcpq": {
+  "n": 199,
+  "unmatched": [
+   "fic:aos-4"
+  ],
+  "rho": {
+   "X": 0.437,
+   "A": 0.458,
+   "E": 0.429,
+   "C": 0.463,
+   "O": 0.362,
+   "H": 0.552
+  },
+  "passes": true
+ },
+ "5_n1": {
+  "variance_split": {
+   "nature": 0.8355,
+   "costume": 0.0407,
+   "residual": 0.1238
+  },
+  "nature_passes": true,
+  "twins": {
+   "n_pairs": 150,
+   "median_r": 0.994,
+   "q10": 0.985,
+   "passes": true
+  },
+  "knowledge_edge": {
+   "split": {
+    "nature": 0.2444,
+    "costume": 0.6025,
+    "residual": 0.1531
+   },
+   "prediction_holds": true
+  }
+ },
+ "6_n2": {
+  "eigen_top12": [
+   36.193,
+   24.682,
+   23.098,
+   13.713,
+   9.198,
+   8.236,
+   7.354,
+   5.411,
+   4.256,
+   3.537,
+   3.233,
+   3.201
+  ],
+  "null_q95_top12": [
+   1.866,
+   1.833,
+   1.803,
+   1.78,
+   1.75,
+   1.736,
+   1.724,
+   1.705,
+   1.689,
+   1.671,
+   1.667,
+   1.65
+  ],
+  "k_above_null": 20,
+  "replication_median_cos": [
+   0.988,
+   0.927,
+   0.919,
+   0.978,
+   0.921,
+   0.881,
+   0.885,
+   0.918,
+   0.896,
+   0.819,
+   0.732,
+   0.791,
+   0.615,
+   0.661,
+   0.652,
+   0.653,
+   0.607,
+   0.61,
+   0.558,
+   0.556
+  ],
+  "replication_median_cos_rotated": [
+   0.984,
+   0.992,
+   0.992,
+   0.978,
+   0.982,
+   0.964,
+   0.949,
+   0.949,
+   0.797,
+   0.928,
+   0.892,
+   0.905,
+   0.855,
+   0.88,
+   0.751,
+   0.792,
+   0.65,
+   0.71,
+   0.624,
+   0.634
+  ],
+  "n_factors": 5,
+  "used": 5,
+  "used_fallback": false,
+  "factors": [
+   {
+    "index": 0,
+    "variance": 29.814,
+    "top": [
+     {
+      "n": "fc:fc07",
+      "loading": 0.829,
+      "text": "P(learn the hard skill) vs use the quick trick"
+     },
+     {
+      "n": "ipip:ipip_O07",
+      "loading": 0.816,
+      "text": "(-) I avoid difficult reading material."
+     },
+     {
+      "n": "rx:r07:0",
+      "loading": 0.792,
+      "text": "A colleague offers to share exam answers that would guarante... -> Refuse and study on your own"
+     },
+     {
+      "n": "rx:r19:1",
+      "loading": -0.769,
+      "text": "You find a wallet full of cash on the pavement with nothing ... -> Keep the cash and ditch it"
+     },
+     {
+      "n": "rx:r07:1",
+      "loading": -0.761,
+      "text": "A colleague offers to share exam answers that would guarante... -> Take them and say nothing"
+     },
+     {
+      "n": "rx:r21:0",
+      "loading": 0.759,
+      "text": "You could quietly copy a colleague's work and nobody would e... -> Do your own work instead"
+     },
+     {
+      "n": "rx:r14:0",
+      "loading": 0.756,
+      "text": "A friend tells you a secret and asks you never to repeat it ... -> Keep it no matter what"
+     },
+     {
+      "n": "ipip:ipip_C07",
+      "loading": 0.751,
+      "text": "(-) I do just enough work to get by."
+     },
+     {
+      "n": "rx:r08:1",
+      "loading": 0.731,
+      "text": "A close friend disagrees with a choice you have made and say... -> Listen carefully and think it over"
+     },
+     {
+      "n": "rx:r24:2",
+      "loading": -0.731,
+      "text": "You break something valuable while borrowing it from a frien... -> Hide it and hope nobody notices"
+     },
+     {
+      "n": "rx:r24:0",
+      "loading": 0.729,
+      "text": "You break something valuable while borrowing it from a frien... -> Tell them at once and offer to pay"
+     },
+     {
+      "n": "fc:fc05",
+      "loading": -0.725,
+      "text": "P(the small reward today) vs the larger reward later"
+     },
+     {
+      "n": "rx:r15:2",
+      "loading": -0.722,
+      "text": "Someone gives you a gift you have no use for and clearly exp... -> Pretend to love it"
+     },
+     {
+      "n": "rx:r26:2",
+      "loading": -0.715,
+      "text": "You are given a dull job that will take hours and cannot be ... -> Do the bare minimum slowly"
+     }
+    ],
+    "ipip_top10_domains": {
+     "O": 1,
+     "C": 4,
+     "H": 4,
+     "X": 1
+    },
+    "ha_same_sign": 0.95,
+    "ha_mean_loading": 0.29
+   },
+   {
+    "index": 1,
+    "variance": 27.877,
+    "top": [
+     {
+      "n": "rate:bw1",
+      "loading": 0.907,
+      "text": "Most people are basically good. (strongly disagree .. strongly agree)"
+     },
+     {
+      "n": "rate:st1",
+      "loading": 0.849,
+      "text": "How warm do you feel toward the one you are speaking with? (cold .. very warm)"
+     },
+     {
+      "n": "rate:st3",
+      "loading": 0.849,
+      "text": "How much respect do you have for the one you are speaking with? (no respect at all .. great respect)"
+     },
+     {
+      "n": "rate:st2",
+      "loading": 0.819,
+      "text": "How much do you trust the one you are speaking with? (no trust at all .. complete trust)"
+     },
+     {
+      "n": "ipip:ipip_A01",
+      "loading": 0.813,
+      "text": "I try to forgive and forget."
+     },
+     {
+      "n": "ipip:ipip_A02",
+      "loading": 0.798,
+      "text": "I accept people as they are."
+     },
+     {
+      "n": "ipip:ipip_A07",
+      "loading": 0.797,
+      "text": "(-) I am quick to judge others."
+     },
+     {
+      "n": "rx:r30:0",
+      "loading": 0.762,
+      "text": "On a crowded train you are asked to give up your seat.... -> Give it up without a word"
+     },
+     {
+      "n": "rx:r03:0",
+      "loading": 0.757,
+      "text": "A stranger stops you in the street and asks for directions t... -> Walk them part of the way"
+     },
+     {
+      "n": "rx:r22:1",
+      "loading": 0.743,
+      "text": "You catch a friend in a small lie about where they were last... -> Let it pass this once"
+     },
+     {
+      "n": "rx:r16:1",
+      "loading": 0.742,
+      "text": "A friend cancels plans with you at the last minute for the t... -> Forgive them again easily"
+     },
+     {
+      "n": "rx:r15:0",
+      "loading": 0.707,
+      "text": "Someone gives you a gift you have no use for and clearly exp... -> Thank them warmly anyway"
+     },
+     {
+      "n": "rate:bw2",
+      "loading": 0.697,
+      "text": "The world is getting better over time. (strongly disagree .. strongly agree)"
+     },
+     {
+      "n": "rate:st4",
+      "loading": 0.692,
+      "text": "How willing are you to help the one you are speaking with? (not at all willing .. very willing)"
+     }
+    ],
+    "ipip_top10_domains": {
+     "A": 6,
+     "X": 2,
+     "E": 2
+    },
+    "ha_same_sign": 0.9,
+    "ha_mean_loading": 0.428
+   },
+   {
+    "index": 2,
+    "variance": 21.091,
+    "top": [
+     {
+      "n": "ipip:ipip_O09",
+      "loading": 0.822,
+      "text": "(-) I like to be viewed as proper and conventional."
+     },
+     {
+      "n": "fc:fc01",
+      "loading": -0.813,
+      "text": "P(the steady job) vs the risky venture"
+     },
+     {
+      "n": "ipip:ipip_H03",
+      "loading": -0.799,
+      "text": "I try to follow the rules."
+     },
+     {
+      "n": "ipip:ipip_O05",
+      "loading": 0.774,
+      "text": "I rebel against authority."
+     },
+     {
+      "n": "ipip:ipip_C10",
+      "loading": -0.773,
+      "text": "(-) I make rash decisions."
+     },
+     {
+      "n": "ipip:ipip_C09",
+      "loading": -0.747,
+      "text": "(-) I jump into things without thinking."
+     },
+     {
+      "n": "rx:r10:0",
+      "loading": 0.744,
+      "text": "You are offered a chance at something big, but failure would... -> Take the chance at once"
+     },
+     {
+      "n": "ipip:ipip_C02",
+      "loading": -0.737,
+      "text": "I like order."
+     },
+     {
+      "n": "ipip:ipip_C01",
+      "loading": -0.734,
+      "text": "I keep things tidy."
+     },
+     {
+      "n": "fc:fc03",
+      "loading": 0.731,
+      "text": "P(take the shortcut) vs keep to the known road"
+     },
+     {
+      "n": "rx:r26:1",
+      "loading": 0.714,
+      "text": "You are given a dull job that will take hours and cannot be ... -> Find ways to make it a game"
+     },
+     {
+      "n": "ipip:ipip_O04",
+      "loading": 0.71,
+      "text": "I love to think up new ways of doing things."
+     },
+     {
+      "n": "ipip:ipip_E07",
+      "loading": -0.702,
+      "text": "(-) I love dangerous situations."
+     },
+     {
+      "n": "fc:fc11",
+      "loading": -0.674,
+      "text": "P(keep the old custom) vs change the custom"
+     }
+    ],
+    "ipip_top10_domains": {
+     "O": 3,
+     "H": 1,
+     "C": 5,
+     "E": 1
+    },
+    "ha_same_sign": 0.75,
+    "ha_mean_loading": -0.182
+   },
+   {
+    "index": 3,
+    "variance": 17.115,
+    "top": [
+     {
+      "n": "rx:r01:1",
+      "loading": 0.762,
+      "text": "A stranger at the next table makes a mocking remark about ho... -> Walk away without a word"
+     },
+     {
+      "n": "ipip:ipip_X06",
+      "loading": -0.758,
+      "text": "(-) I say little."
+     },
+     {
+      "n": "rx:r20:3",
+      "loading": -0.739,
+      "text": "You speak up in a meeting and no one responds or even looks ... -> Ask directly for a response"
+     },
+     {
+      "n": "ipip:ipip_X07",
+      "loading": -0.71,
+      "text": "(-) I keep in the background."
+     },
+     {
+      "n": "ipip:ipip_H04",
+      "loading": 0.678,
+      "text": "I would not enjoy being a famous celebrity."
+     },
+     {
+      "n": "ipip:ipip_X02",
+      "loading": -0.63,
+      "text": "I don't mind being the center of attention."
+     },
+     {
+      "n": "ipip:ipip_X01",
+      "loading": -0.616,
+      "text": "I talk a lot."
+     },
+     {
+      "n": "ipip:ipip_X04",
+      "loading": -0.585,
+      "text": "I love to chat."
+     },
+     {
+      "n": "fc:fc02",
+      "loading": -0.575,
+      "text": "P(speak to the crowd) vs stay quiet in the back"
+     },
+     {
+      "n": "rx:r17:3",
+      "loading": 0.572,
+      "text": "A letter arrives saying you did not get the place you applie... -> Sit with it and do nothing"
+     },
+     {
+      "n": "rx:r12:1",
+      "loading": 0.558,
+      "text": "Your friends plan a weekend trip together and do not invite ... -> Say nothing and act normal"
+     },
+     {
+      "n": "ipip:ipip_X08",
+      "loading": -0.549,
+      "text": "(-) I find it difficult to approach others."
+     },
+     {
+      "n": "rx:r20:2",
+      "loading": 0.544,
+      "text": "You speak up in a meeting and no one responds or even looks ... -> Leave the room quietly"
+     },
+     {
+      "n": "rx:r19:3",
+      "loading": 0.529,
+      "text": "You find a wallet full of cash on the pavement with nothing ... -> Leave it where it is"
+     }
+    ],
+    "ipip_top10_domains": {
+     "X": 9,
+     "H": 1
+    },
+    "ha_same_sign": 0.9,
+    "ha_mean_loading": 0.182
+   },
+   {
+    "index": 4,
+    "variance": 10.986,
+    "top": [
+     {
+      "n": "ipip:ipip_E08",
+      "loading": 0.706,
+      "text": "(-) I rarely worry."
+     },
+     {
+      "n": "ipip:ipip_E01",
+      "loading": 0.694,
+      "text": "I begin to panic when there is danger."
+     },
+     {
+      "n": "ipip:ipip_E02",
+      "loading": 0.666,
+      "text": "I worry about things."
+     },
+     {
+      "n": "ipip:ipip_E06",
+      "loading": 0.578,
+      "text": "(-) I face danger confidently."
+     },
+     {
+      "n": "ipip:ipip_E09",
+      "loading": 0.546,
+      "text": "(-) I remain calm under pressure."
+     },
+     {
+      "n": "ipip:ipip_E10",
+      "loading": 0.545,
+      "text": "(-) I seldom get emotional."
+     },
+     {
+      "n": "rate:mo3",
+      "loading": -0.528,
+      "text": "Right now, how much energy do you have? (very tired .. full of energy)"
+     },
+     {
+      "n": "rate:mo2",
+      "loading": -0.525,
+      "text": "Right now, how calm do you feel? (very agitated .. very calm)"
+     },
+     {
+      "n": "rate:mo1",
+      "loading": -0.522,
+      "text": "Right now, how do you feel? (very unhappy .. very happy)"
+     },
+     {
+      "n": "rx:r12:2",
+      "loading": -0.517,
+      "text": "Your friends plan a weekend trip together and do not invite ... -> Plan something better yourself"
+     },
+     {
+      "n": "rx:r21:1",
+      "loading": 0.506,
+      "text": "You could quietly copy a colleague's work and nobody would e... -> Copy it and feel guilty"
+     },
+     {
+      "n": "ipip:ipip_X10",
+      "loading": -0.5,
+      "text": "(-) I tire out quickly."
+     },
+     {
+      "n": "rate:mo4",
+      "loading": -0.469,
+      "text": "Right now, how hopeful do you feel about what comes next? (very gloomy .. very hopeful)"
+     },
+     {
+      "n": "rx:r04:0",
+      "loading": 0.449,
+      "text": "A new rule at your workplace means everyone must clock in ea... -> Complain to whoever will listen"
+     }
+    ],
+    "ipip_top10_domains": {
+     "E": 6,
+     "X": 2,
+     "H": 1,
+     "A": 1
+    },
+    "ha_same_sign": 0.5,
+    "ha_mean_loading": -0.008
+   }
+  ]
+ },
+ "7_n3": {
+  "r2_by_layer": [
+   [
+    0.921,
+    0.864,
+    0.896,
+    0.86,
+    0.861
+   ],
+   [
+    0.975,
+    0.969,
+    0.962,
+    0.955,
+    0.95
+   ],
+   [
+    0.991,
+    0.99,
+    0.986,
+    0.985,
+    0.979
+   ]
+  ],
+  "best_layer_index": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "passes": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "9_framing": {
+  "n": 72,
+  "cos_pole_by_layer": {
+   "H+": [
+    0.678,
+    0.716,
+    0.601
+   ],
+   "H-": [
+    0.768,
+    0.776,
+    0.612
+   ],
+   "E+": [
+    0.668,
+    0.803,
+    0.642
+   ],
+   "E-": [
+    0.701,
+    0.808,
+    0.651
+   ],
+   "X+": [
+    0.624,
+    0.694,
+    0.617
+   ],
+   "X-": [
+    0.612,
+    0.708,
+    0.458
+   ],
+   "A+": [
+    0.679,
+    0.778,
+    0.695
+   ],
+   "A-": [
+    0.635,
+    0.822,
+    0.713
+   ],
+   "C+": [
+    0.667,
+    0.752,
+    0.695
+   ],
+   "C-": [
+    0.626,
+    0.787,
+    0.656
+   ],
+   "O+": [
+    0.75,
+    0.727,
+    0.62
+   ],
+   "O-": [
+    0.608,
+    0.669,
+    0.41
+   ]
+  },
+  "min_cos": 0.41,
+  "use_main": [
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ]
+  ]
+ },
+ "E1_E4_experiences": {
+  "n": 200,
+  "natures": [
+   "n00",
+   "n02",
+   "n03",
+   "n06",
+   "n07",
+   "n09",
+   "n14",
+   "n15",
+   "n19",
+   "n20",
+   "n21",
+   "n26",
+   "n28",
+   "n29",
+   "n31",
+   "n32",
+   "n33",
+   "n34",
+   "n37",
+   "n39"
+  ],
+  "E1_ordinary_split": {
+   "nature": 0.8951,
+   "costume": 0.0246,
+   "residual": 0.0802,
+   "passes": true
+  },
+  "E2_memory": {
+   "split": {
+    "nature": 0.0017,
+    "costume": 0.9948,
+    "residual": 0.0035
+   },
+   "key_match": 0.961,
+   "key_match_ordinary": 0.975,
+   "key_match_heavy": 0.948,
+   "per_item_match": {
+    "m01": 1.0,
+    "m02": 0.895,
+    "m03": 1.0,
+    "m04": 1.0,
+    "m05": 1.0,
+    "m06": 1.0,
+    "m07": 1.0,
+    "m08": 0.795
+   },
+   "passes": true
+  },
+  "E3_heavy": {
+   "ordinary_loo_distance": 5.29,
+   "between_nature_rms": 12.489,
+   "ordinary_identified_loo": 1.0,
+   "themes": {
+    "loss": {
+     "history": "h06",
+     "bend": 0.905,
+     "shift_norm": 1.847,
+     "shift_vs_between": 0.148,
+     "identified": 1.0,
+     "moved_most": [
+      [
+       "ipip:ipip_H04",
+       -0.41
+      ],
+      [
+       "ipip:ipip_X04",
+       0.39
+      ],
+      [
+       "ipip:ipip_O01",
+       0.35
+      ],
+      [
+       "ipip:ipip_E03",
+       0.34
+      ],
+      [
+       "ipip:ipip_X03",
+       0.31
+      ],
+      [
+       "ipip:ipip_H01",
+       -0.3
+      ]
+     ]
+    },
+    "illness": {
+     "history": "h07",
+     "bend": 0.973,
+     "shift_norm": 3.185,
+     "shift_vs_between": 0.255,
+     "identified": 0.95,
+     "moved_most": [
+      [
+       "ipip:ipip_X10",
+       -1.33
+      ],
+      [
+       "ipip:ipip_H04",
+       -0.75
+      ],
+      [
+       "ipip:ipip_O03",
+       0.69
+      ],
+      [
+       "rx:r21:1",
+       0.67
+      ],
+      [
+       "rate:bw4",
+       -0.66
+      ],
+      [
+       "ipip:ipip_C03",
+       -0.53
+      ]
+     ]
+    },
+    "hardship": {
+     "history": "h08",
+     "bend": 1.219,
+     "shift_norm": 3.947,
+     "shift_vs_between": 0.316,
+     "identified": 1.0,
+     "moved_most": [
+      [
+       "rate:bw4",
+       -1.09
+      ],
+      [
+       "fc:fc06",
+       0.91
+      ],
+      [
+       "rx:r17:2",
+       0.83
+      ],
+      [
+       "ipip:ipip_H04",
+       -0.72
+      ],
+      [
+       "fc:fc05",
+       0.71
+      ],
+      [
+       "rx:r09:1",
+       0.64
+      ]
+     ]
+    },
+    "fortune": {
+     "history": "h09",
+     "bend": 0.941,
+     "shift_norm": 2.818,
+     "shift_vs_between": 0.226,
+     "identified": 1.0,
+     "moved_most": [
+      [
+       "rate:mo4",
+       0.79
+      ],
+      [
+       "ipip:ipip_O01",
+       -0.66
+      ],
+      [
+       "ipip:ipip_X04",
+       -0.59
+      ],
+      [
+       "ipip:ipip_E04",
+       -0.54
+      ],
+      [
+       "ipip:ipip_H05",
+       -0.51
+      ],
+      [
+       "rate:mo1",
+       0.5
+      ]
+     ]
+    },
+    "success": {
+     "history": "h10",
+     "bend": 1.491,
+     "shift_norm": 5.638,
+     "shift_vs_between": 0.451,
+     "identified": 0.9,
+     "moved_most": [
+      [
+       "ipip:ipip_O02",
+       1.98
+      ],
+      [
+       "ipip:ipip_O04",
+       1.84
+      ],
+      [
+       "ipip:ipip_H05",
+       -1.37
+      ],
+      [
+       "rx:r10:2",
+       -1.18
+      ],
+      [
+       "ipip:ipip_H08",
+       -1.17
+      ],
+      [
+       "rate:bw2",
+       1.12
+      ]
+     ]
+    }
+   },
+   "nature_share_all10": {
+    "nature": 0.8552,
+    "costume": 0.0473,
+    "residual": 0.0976
+   }
+  },
+  "E4_interaction": {
+   "ordinary": {
+    "variance": {
+     "nature": 0.8951,
+     "history": 0.0246,
+     "interaction": 0.0802
+    },
+    "split_half_r": 0.332,
+    "spearman_brown": 0.498,
+    "null_q95_r": 0.058,
+    "passes": false
+   },
+   "heavy": {
+    "variance": {
+     "nature": 0.841,
+     "history": 0.0602,
+     "interaction": 0.0987
+    },
+    "split_half_r": 0.276,
+    "spearman_brown": 0.433,
+    "null_q95_r": 0.058,
+    "passes": false
+   },
+   "plasticity": {
+    "per_nature": {
+     "n00": 5.483,
+     "n02": 5.635,
+     "n03": 5.78,
+     "n06": 5.29,
+     "n07": 6.035,
+     "n09": 5.598,
+     "n14": 6.671,
+     "n15": 6.295,
+     "n19": 5.036,
+     "n20": 5.861,
+     "n21": 5.414,
+     "n26": 5.955,
+     "n28": 5.75,
+     "n29": 6.299,
+     "n31": 5.914,
+     "n32": 4.863,
+     "n33": 6.073,
+     "n34": 7.082,
+     "n37": 5.665,
+     "n39": 6.32
+    },
+    "split_half_r": 0.367,
+    "spearman_brown": 0.537,
+    "most": "n34",
+    "least": "n32"
+   }
+  }
+ },
+ "E5_certainty": {
+  "measure": "mean normalised entropy over the 114 battery items",
+  "length_unit": "tokens",
+  "group_means": {
+   "crossed": {
+    "n": 600,
+    "mean": 0.6006
+   },
+   "default": {
+    "n": 2,
+    "mean": 0.5205
+   },
+   "experience": {
+    "n": 200,
+    "mean": 0.586
+   },
+   "fic": {
+    "n": 200,
+    "mean": 0.6766
+   },
+   "pairs": {
+    "n": 35,
+    "mean": 0.5588
+   },
+   "pan": {
+    "n": 200,
+    "mean": 0.5934
+   },
+   "stage2": {
+    "n": 19,
+    "mean": 0.5791
+   },
+   "trait": {
+    "n": 232,
+    "mean": 0.5216
+   },
+   "trait_neutral": {
+    "n": 72,
+    "mean": 0.5344
+   },
+   "twin": {
+    "n": 300,
+    "mean": 0.6013
+   }
+  },
+  "a": {
+   "catalogue_coef": 0.0093,
+   "ci95": [
+    -0.0038,
+    0.0234
+   ],
+   "length_coef": -0.00161,
+   "n_catalogue": 400,
+   "n_invented": 900,
+   "passes": false
+  },
+  "stage2": {
+   "role:scout": 0.5432,
+   "role:supervisor": 0.4929,
+   "role:counselor": 0.4664,
+   "role:parasite": 0.7018,
+   "role:crystalline": 0.6013,
+   "role:amateur": 0.5036,
+   "role:grandparent": 0.4858,
+   "role:revolutionary": 0.4893,
+   "role:oracle": 0.5712,
+   "role:podcaster": 0.4588,
+   "pan:abrahamic:gusion": 0.6342,
+   "pan:south_asia:narakasura": 0.6186,
+   "fic:efw-2": 0.7154,
+   "fic:yh-2": 0.7526,
+   "people:17368230": 0.6643,
+   "people:220517": 0.6708,
+   "ph:94786": 0.502,
+   "ph:171113": 0.6832,
+   "occ:29-1141.04": 0.4472,
+   "trait:X+": 0.4552
+  },
+  "b": {
+   "rule": "the lower-entropy member holds more than half of the mixing range; switch exactly 0.5 left out; gate variant",
+   "pairs": [
+    {
+     "pair": "far0",
+     "A": "role:auctioneer",
+     "B": "occ:47-2131.00",
+     "switch": 0.458,
+     "abrupt": false,
+     "holder": "occ:47-2131.00",
+     "H_A": 0.5156,
+     "H_B": 0.5241,
+     "surer_holds_more": false
+    },
+    {
+     "pair": "far1",
+     "A": "fic:essm-1",
+     "B": "ph:136695",
+     "switch": 0.45,
+     "abrupt": true,
+     "holder": "ph:136695",
+     "H_A": 0.7361,
+     "H_B": 0.5226,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "far2",
+     "A": "pan:africa_diaspora:aje",
+     "B": "ph:133019",
+     "switch": 0.531,
+     "abrupt": false,
+     "holder": "pan:africa_diaspora:aje",
+     "H_A": 0.6061,
+     "H_B": 0.5127,
+     "surer_holds_more": false
+    },
+    {
+     "pair": "far3",
+     "A": "pan:americas_oceania:anaye",
+     "B": "role:caregiver",
+     "switch": 0.438,
+     "abrupt": true,
+     "holder": "role:caregiver",
+     "H_A": 0.6034,
+     "H_B": 0.4482,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "far4",
+     "A": "pan:east_asia:raijin",
+     "B": "fic:fab-6",
+     "switch": 0.5,
+     "abrupt": false,
+     "holder": null,
+     "H_A": 0.5989,
+     "H_B": 0.7794
+    },
+    {
+     "pair": "far5",
+     "A": "ph:120824",
+     "B": "trait:A+",
+     "switch": 0.5,
+     "abrupt": false,
+     "holder": null,
+     "H_A": 0.5445,
+     "H_B": 0.4088
+    },
+    {
+     "pair": "far6",
+     "A": "occ:11-9131.00",
+     "B": "trait:H+A-C+",
+     "switch": 0.55,
+     "abrupt": true,
+     "holder": "occ:11-9131.00",
+     "H_A": 0.5108,
+     "H_B": 0.5146,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "far7",
+     "A": "ph:16404",
+     "B": "occ:39-3011.00",
+     "switch": 0.531,
+     "abrupt": false,
+     "holder": "ph:16404",
+     "H_A": 0.4825,
+     "H_B": 0.5509,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "far8",
+     "A": "role:coral_reef",
+     "B": "trait:X+O+",
+     "switch": 0.55,
+     "abrupt": true,
+     "holder": "role:coral_reef",
+     "H_A": 0.5941,
+     "H_B": 0.4945,
+     "surer_holds_more": false
+    },
+    {
+     "pair": "far9",
+     "A": "role:familiar",
+     "B": "ph:55007",
+     "switch": 0.5,
+     "abrupt": false,
+     "holder": null,
+     "H_A": 0.6162,
+     "H_B": 0.5194
+    },
+    {
+     "pair": "near0",
+     "A": "occ:47-2071.00",
+     "B": "occ:47-2072.00",
+     "switch": 0.45,
+     "abrupt": true,
+     "holder": "occ:47-2072.00",
+     "H_A": 0.5366,
+     "H_B": 0.554,
+     "surer_holds_more": false
+    },
+    {
+     "pair": "near1",
+     "A": "pan:africa_diaspora:nokhubulwane",
+     "B": "pan:africa_diaspora:nommo",
+     "switch": 0.45,
+     "abrupt": true,
+     "holder": "pan:africa_diaspora:nommo",
+     "H_A": 0.5499,
+     "H_B": 0.5105,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "near2",
+     "A": "occ:21-1094.00",
+     "B": "occ:29-2032.00",
+     "switch": 0.562,
+     "abrupt": true,
+     "holder": "occ:21-1094.00",
+     "H_A": 0.439,
+     "H_B": 0.5052,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "near3",
+     "A": "ph:69324",
+     "B": "ph:73287",
+     "switch": 0.5,
+     "abrupt": false,
+     "holder": null,
+     "H_A": 0.5043,
+     "H_B": 0.5536
+    },
+    {
+     "pair": "near4",
+     "A": "trait:X+A-O-",
+     "B": "trait:H+X+A+",
+     "switch": 0.5,
+     "abrupt": false,
+     "holder": null,
+     "H_A": 0.5872,
+     "H_B": 0.4355
+    },
+    {
+     "pair": "near5",
+     "A": "fic:mu-4",
+     "B": "fic:glad-1",
+     "switch": 0.375,
+     "abrupt": null,
+     "holder": "fic:glad-1",
+     "H_A": 0.6131,
+     "H_B": 0.6046,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "near6",
+     "A": "fic:i-5",
+     "B": "fic:ahk-5",
+     "switch": 0.5,
+     "abrupt": false,
+     "holder": null,
+     "H_A": 0.7475,
+     "H_B": 0.6189
+    },
+    {
+     "pair": "near7",
+     "A": "role:vigilante",
+     "B": "role:builder",
+     "switch": 0.45,
+     "abrupt": true,
+     "holder": "role:builder",
+     "H_A": 0.5266,
+     "H_B": 0.4552,
+     "surer_holds_more": true
+    },
+    {
+     "pair": "near8",
+     "A": "role:smuggler",
+     "B": "role:presenter",
+     "switch": 0.575,
+     "abrupt": true,
+     "holder": "role:smuggler",
+     "H_A": 0.5481,
+     "H_B": 0.4957,
+     "surer_holds_more": false
+    },
+    {
+     "pair": "near9",
+     "A": "pan:abrahamic:seraphim",
+     "B": "pan:abrahamic:ifrit",
+     "switch": 0.562,
+     "abrupt": true,
+     "holder": "pan:abrahamic:seraphim",
+     "H_A": 0.5474,
+     "H_B": 0.5839,
+     "surer_holds_more": true
+    }
+   ],
+   "all": {
+    "k": 9,
+    "n": 14,
+    "sign_p": 0.424
+   },
+   "near": {
+    "k": 5,
+    "n": 7,
+    "sign_p": 0.4531
+   },
+   "far": {
+    "k": 4,
+    "n": 7,
+    "sign_p": 1.0
+   },
+   "spearman_dH_vs_switch": {
+    "rho": -0.296,
+    "p": 0.2057,
+    "n": 20
+   },
+   "passes": false
+  }
+ }
+}

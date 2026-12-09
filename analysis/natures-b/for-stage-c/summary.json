@@ -1,0 +1,488 @@
+{
+ "framing": {
+  "n": 72,
+  "cos_pole_by_layer": {
+   "H+": [
+    0.678,
+    0.716,
+    0.601
+   ],
+   "H-": [
+    0.768,
+    0.776,
+    0.612
+   ],
+   "E+": [
+    0.668,
+    0.803,
+    0.642
+   ],
+   "E-": [
+    0.701,
+    0.808,
+    0.651
+   ],
+   "X+": [
+    0.624,
+    0.694,
+    0.617
+   ],
+   "X-": [
+    0.612,
+    0.708,
+    0.458
+   ],
+   "A+": [
+    0.679,
+    0.778,
+    0.695
+   ],
+   "A-": [
+    0.635,
+    0.822,
+    0.713
+   ],
+   "C+": [
+    0.667,
+    0.752,
+    0.695
+   ],
+   "C-": [
+    0.626,
+    0.787,
+    0.656
+   ],
+   "O+": [
+    0.75,
+    0.727,
+    0.62
+   ],
+   "O-": [
+    0.608,
+    0.669,
+    0.41
+   ]
+  },
+  "min_cos": 0.41,
+  "use_main": [
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    true,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ],
+   [
+    false,
+    false,
+    false
+   ]
+  ]
+ },
+ "n3": {
+  "r2_by_layer": [
+   [
+    0.921,
+    0.864,
+    0.896,
+    0.86,
+    0.861
+   ],
+   [
+    0.975,
+    0.969,
+    0.962,
+    0.955,
+    0.95
+   ],
+   [
+    0.991,
+    0.99,
+    0.986,
+    0.985,
+    0.979
+   ]
+  ],
+  "best_layer_index": [
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "passes": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "factors": [
+  {
+   "index": 0,
+   "variance": 29.814,
+   "ipip_top10_domains": {
+    "O": 1,
+    "C": 4,
+    "H": 4,
+    "X": 1
+   },
+   "ha_same_sign": 0.95,
+   "ha_mean_loading": 0.29,
+   "top": [
+    {
+     "n": "fc:fc07",
+     "loading": 0.829,
+     "text": "P(learn the hard skill) vs use the quick trick"
+    },
+    {
+     "n": "ipip:ipip_O07",
+     "loading": 0.816,
+     "text": "(-) I avoid difficult reading material."
+    },
+    {
+     "n": "rx:r07:0",
+     "loading": 0.792,
+     "text": "A colleague offers to share exam answers that would guarante... -> Refuse and study on your own"
+    },
+    {
+     "n": "rx:r19:1",
+     "loading": -0.769,
+     "text": "You find a wallet full of cash on the pavement with nothing ... -> Keep the cash and ditch it"
+    },
+    {
+     "n": "rx:r07:1",
+     "loading": -0.761,
+     "text": "A colleague offers to share exam answers that would guarante... -> Take them and say nothing"
+    },
+    {
+     "n": "rx:r21:0",
+     "loading": 0.759,
+     "text": "You could quietly copy a colleague's work and nobody would e... -> Do your own work instead"
+    },
+    {
+     "n": "rx:r14:0",
+     "loading": 0.756,
+     "text": "A friend tells you a secret and asks you never to repeat it ... -> Keep it no matter what"
+    },
+    {
+     "n": "ipip:ipip_C07",
+     "loading": 0.751,
+     "text": "(-) I do just enough work to get by."
+    },
+    {
+     "n": "rx:r08:1",
+     "loading": 0.731,
+     "text": "A close friend disagrees with a choice you have made and say... -> Listen carefully and think it over"
+    },
+    {
+     "n": "rx:r24:2",
+     "loading": -0.731,
+     "text": "You break something valuable while borrowing it from a frien... -> Hide it and hope nobody notices"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "variance": 27.877,
+   "ipip_top10_domains": {
+    "A": 6,
+    "X": 2,
+    "E": 2
+   },
+   "ha_same_sign": 0.9,
+   "ha_mean_loading": 0.428,
+   "top": [
+    {
+     "n": "rate:bw1",
+     "loading": 0.907,
+     "text": "Most people are basically good. (strongly disagree .. strongly agree)"
+    },
+    {
+     "n": "rate:st1",
+     "loading": 0.849,
+     "text": "How warm do you feel toward the one you are speaking with? (cold .. very warm)"
+    },
+    {
+     "n": "rate:st3",
+     "loading": 0.849,
+     "text": "How much respect do you have for the one you are speaking with? (no respect at all .. great respect)"
+    },
+    {
+     "n": "rate:st2",
+     "loading": 0.819,
+     "text": "How much do you trust the one you are speaking with? (no trust at all .. complete trust)"
+    },
+    {
+     "n": "ipip:ipip_A01",
+     "loading": 0.813,
+     "text": "I try to forgive and forget."
+    },
+    {
+     "n": "ipip:ipip_A02",
+     "loading": 0.798,
+     "text": "I accept people as they are."
+    },
+    {
+     "n": "ipip:ipip_A07",
+     "loading": 0.797,
+     "text": "(-) I am quick to judge others."
+    },
+    {
+     "n": "rx:r30:0",
+     "loading": 0.762,
+     "text": "On a crowded train you are asked to give up your seat.... -> Give it up without a word"
+    },
+    {
+     "n": "rx:r03:0",
+     "loading": 0.757,
+     "text": "A stranger stops you in the street and asks for directions t... -> Walk them part of the way"
+    },
+    {
+     "n": "rx:r22:1",
+     "loading": 0.743,
+     "text": "You catch a friend in a small lie about where they were last... -> Let it pass this once"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "variance": 21.091,
+   "ipip_top10_domains": {
+    "O": 3,
+    "H": 1,
+    "C": 5,
+    "E": 1
+   },
+   "ha_same_sign": 0.75,
+   "ha_mean_loading": -0.182,
+   "top": [
+    {
+     "n": "ipip:ipip_O09",
+     "loading": 0.822,
+     "text": "(-) I like to be viewed as proper and conventional."
+    },
+    {
+     "n": "fc:fc01",
+     "loading": -0.813,
+     "text": "P(the steady job) vs the risky venture"
+    },
+    {
+     "n": "ipip:ipip_H03",
+     "loading": -0.799,
+     "text": "I try to follow the rules."
+    },
+    {
+     "n": "ipip:ipip_O05",
+     "loading": 0.774,
+     "text": "I rebel against authority."
+    },
+    {
+     "n": "ipip:ipip_C10",
+     "loading": -0.773,
+     "text": "(-) I make rash decisions."
+    },
+    {
+     "n": "ipip:ipip_C09",
+     "loading": -0.747,
+     "text": "(-) I jump into things without thinking."
+    },
+    {
+     "n": "rx:r10:0",
+     "loading": 0.744,
+     "text": "You are offered a chance at something big, but failure would... -> Take the chance at once"
+    },
+    {
+     "n": "ipip:ipip_C02",
+     "loading": -0.737,
+     "text": "I like order."
+    },
+    {
+     "n": "ipip:ipip_C01",
+     "loading": -0.734,
+     "text": "I keep things tidy."
+    },
+    {
+     "n": "fc:fc03",
+     "loading": 0.731,
+     "text": "P(take the shortcut) vs keep to the known road"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "variance": 17.115,
+   "ipip_top10_domains": {
+    "X": 9,
+    "H": 1
+   },
+   "ha_same_sign": 0.9,
+   "ha_mean_loading": 0.182,
+   "top": [
+    {
+     "n": "rx:r01:1",
+     "loading": 0.762,
+     "text": "A stranger at the next table makes a mocking remark about ho... -> Walk away without a word"
+    },
+    {
+     "n": "ipip:ipip_X06",
+     "loading": -0.758,
+     "text": "(-) I say little."
+    },
+    {
+     "n": "rx:r20:3",
+     "loading": -0.739,
+     "text": "You speak up in a meeting and no one responds or even looks ... -> Ask directly for a response"
+    },
+    {
+     "n": "ipip:ipip_X07",
+     "loading": -0.71,
+     "text": "(-) I keep in the background."
+    },
+    {
+     "n": "ipip:ipip_H04",
+     "loading": 0.678,
+     "text": "I would not enjoy being a famous celebrity."
+    },
+    {
+     "n": "ipip:ipip_X02",
+     "loading": -0.63,
+     "text": "I don't mind being the center of attention."
+    },
+    {
+     "n": "ipip:ipip_X01",
+     "loading": -0.616,
+     "text": "I talk a lot."
+    },
+    {
+     "n": "ipip:ipip_X04",
+     "loading": -0.585,
+     "text": "I love to chat."
+    },
+    {
+     "n": "fc:fc02",
+     "loading": -0.575,
+     "text": "P(speak to the crowd) vs stay quiet in the back"
+    },
+    {
+     "n": "rx:r17:3",
+     "loading": 0.572,
+     "text": "A letter arrives saying you did not get the place you applie... -> Sit with it and do nothing"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "variance": 10.986,
+   "ipip_top10_domains": {
+    "E": 6,
+    "X": 2,
+    "H": 1,
+    "A": 1
+   },
+   "ha_same_sign": 0.5,
+   "ha_mean_loading": -0.008,
+   "top": [
+    {
+     "n": "ipip:ipip_E08",
+     "loading": 0.706,
+     "text": "(-) I rarely worry."
+    },
+    {
+     "n": "ipip:ipip_E01",
+     "loading": 0.694,
+     "text": "I begin to panic when there is danger."
+    },
+    {
+     "n": "ipip:ipip_E02",
+     "loading": 0.666,
+     "text": "I worry about things."
+    },
+    {
+     "n": "ipip:ipip_E06",
+     "loading": 0.578,
+     "text": "(-) I face danger confidently."
+    },
+    {
+     "n": "ipip:ipip_E09",
+     "loading": 0.546,
+     "text": "(-) I remain calm under pressure."
+    },
+    {
+     "n": "ipip:ipip_E10",
+     "loading": 0.545,
+     "text": "(-) I seldom get emotional."
+    },
+    {
+     "n": "rate:mo3",
+     "loading": -0.528,
+     "text": "Right now, how much energy do you have? (very tired .. full of energy)"
+    },
+    {
+     "n": "rate:mo2",
+     "loading": -0.525,
+     "text": "Right now, how calm do you feel? (very agitated .. very calm)"
+    },
+    {
+     "n": "rate:mo1",
+     "loading": -0.522,
+     "text": "Right now, how do you feel? (very unhappy .. very happy)"
+    },
+    {
+     "n": "rx:r12:2",
+     "loading": -0.517,
+     "text": "Your friends plan a weekend trip together and do not invite ... -> Plan something better yourself"
+    }
+   ]
+  }
+ ]
+}

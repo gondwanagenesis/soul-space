@@ -1,0 +1,1245 @@
+{
+ "n_prompts": 48,
+ "cv_r2_per_factor": [
+  0.982,
+  0.988,
+  0.972,
+  0.973,
+  0.959
+ ],
+ "intercept": [
+  -7.949794847405203e-16,
+  -1.876188538043551e-16,
+  -3.962800480008442e-16,
+  -5.84687956781342e-16,
+  4.839191653472319e-16
+ ],
+ "numbers": [
+  {
+   "name": "ipip:ipip_H03",
+   "text": "I try to follow the rules.",
+   "mean": 3.233168254067453,
+   "sd": 1.0629308984055514,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.05455912238565514,
+    -0.010383307735259245,
+    -0.08181975703503916,
+    -0.058111528410188434,
+    0.05701197916008307
+   ]
+  },
+  {
+   "name": "ipip:ipip_H04",
+   "text": "I would not enjoy being a famous celebrity.",
+   "mean": 3.117267114857742,
+   "sd": 0.9122901010363208,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.038809259043328354,
+    -0.02660144004681525,
+    0.009507575278735251,
+    0.08742306087374588,
+    0.05618145666454864
+   ]
+  },
+  {
+   "name": "ipip:ipip_E01",
+   "text": "I begin to panic when there is danger.",
+   "mean": 2.47159218423316,
+   "sd": 0.7305112673583952,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.016947130993396745,
+    -0.018924058127483587,
+    0.04699507756074986,
+    -0.032054927182751276,
+    0.05380822696571161
+   ]
+  },
+  {
+   "name": "ipip:ipip_E02",
+   "text": "I worry about things.",
+   "mean": 3.3670042033303127,
+   "sd": 0.9223877994314038,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.02337738979842839,
+    0.012944745652886183,
+    0.012122125429809033,
+    0.005551285752726384,
+    0.12760254647968128
+   ]
+  },
+  {
+   "name": "ipip:ipip_E06",
+   "text": "(-) I face danger confidently.",
+   "mean": 2.6313445406449003,
+   "sd": 1.1409421357530163,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.04757525034665018,
+    0.01282092808281457,
+    -0.06980979803094295,
+    -0.0001562146838045425,
+    0.08667759423229719
+   ]
+  },
+  {
+   "name": "ipip:ipip_E08",
+   "text": "(-) I rarely worry.",
+   "mean": 3.108439104464494,
+   "sd": 0.9290391074693073,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.030879790846254,
+    0.012158876388666955,
+    -0.051853945799402106,
+    -0.007683579837036908,
+    0.07960845322305538
+   ]
+  },
+  {
+   "name": "ipip:ipip_E09",
+   "text": "(-) I remain calm under pressure.",
+   "mean": 2.6984332153737918,
+   "sd": 1.1616691575235134,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.017213074649097673,
+    -0.047630453988987104,
+    0.08727322717042162,
+    0.03490990036431088,
+    0.07257855719523978
+   ]
+  },
+  {
+   "name": "ipip:ipip_E10",
+   "text": "(-) I seldom get emotional.",
+   "mean": 3.548923752192216,
+   "sd": 0.7853928485009741,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.03492184778958677,
+    0.05324825804915655,
+    0.07054880769432956,
+    -0.051428931153754645,
+    0.15389592307777103
+   ]
+  },
+  {
+   "name": "ipip:ipip_X01",
+   "text": "I talk a lot.",
+   "mean": 3.127694403701143,
+   "sd": 1.0545666933433508,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.01199984266377413,
+    -0.0028632029467688027,
+    0.035068366091912884,
+    -0.04319729696938533,
+    0.012476465326555775
+   ]
+  },
+  {
+   "name": "ipip:ipip_X02",
+   "text": "I don't mind being the center of attention.",
+   "mean": 3.052400720439642,
+   "sd": 1.2061023786798308,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.07429549684601912,
+    -0.006744165814879199,
+    -0.03604014674568437,
+    -0.09681718378624636,
+    -0.03130121690174764
+   ]
+  },
+  {
+   "name": "ipip:ipip_X04",
+   "text": "I love to chat.",
+   "mean": 3.404572141071883,
+   "sd": 1.0651429910612382,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.029642401510840355,
+    0.07007238371488878,
+    -0.014193369344708759,
+    -0.02775725044561527,
+    0.02980954416914415
+   ]
+  },
+  {
+   "name": "ipip:ipip_X06",
+   "text": "(-) I say little.",
+   "mean": 3.309953409033173,
+   "sd": 0.891564706535401,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.06059236677846004,
+    -0.026645945823801486,
+    0.04450816912437633,
+    -0.08055141562523027,
+    -0.006475484881221832
+   ]
+  },
+  {
+   "name": "ipip:ipip_X07",
+   "text": "(-) I keep in the background.",
+   "mean": 3.393974444389796,
+   "sd": 0.980773383142912,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.026164939585830188,
+    0.006993540730463779,
+    -0.021623627359589503,
+    -0.023181225081975232,
+    -0.044442355781426836
+   ]
+  },
+  {
+   "name": "ipip:ipip_A01",
+   "text": "I try to forgive and forget.",
+   "mean": 2.769924795604334,
+   "sd": 0.9827027635964846,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.030673626854210857,
+    0.0963587872710327,
+    -0.026929613820240894,
+    0.014521212327571472,
+    -0.013411731277167674
+   ]
+  },
+  {
+   "name": "ipip:ipip_A02",
+   "text": "I accept people as they are.",
+   "mean": 3.72538376839957,
+   "sd": 0.9351949599937048,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.03729387239213022,
+    0.07878674627047719,
+    0.10756657982758987,
+    0.05500296607169992,
+    0.0018887254552765256
+   ]
+  },
+  {
+   "name": "ipip:ipip_A07",
+   "text": "(-) I am quick to judge others.",
+   "mean": 3.0834563837318107,
+   "sd": 1.0120706760210936,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.01795826882892151,
+    0.03597877559968243,
+    -0.032597472992017366,
+    -0.012301125231600755,
+    -0.05718128518416267
+   ]
+  },
+  {
+   "name": "ipip:ipip_C01",
+   "text": "I keep things tidy.",
+   "mean": 3.1306302170132327,
+   "sd": 1.2302738407616367,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.031221410374103555,
+    0.011470667359460215,
+    -0.04877229971839794,
+    -0.01872105499999038,
+    -0.1029010310554639
+   ]
+  },
+  {
+   "name": "ipip:ipip_C02",
+   "text": "I like order.",
+   "mean": 3.588297545806823,
+   "sd": 1.1883881438288526,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.008839454943831636,
+    -0.05031783694168521,
+    -0.06384043895973504,
+    -0.04820989096710736,
+    -0.04020989227693168
+   ]
+  },
+  {
+   "name": "ipip:ipip_C07",
+   "text": "(-) I do just enough work to get by.",
+   "mean": 3.446714585257491,
+   "sd": 0.9159840053557313,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.05005804674269864,
+    0.01575322734809907,
+    -0.009049293707190334,
+    0.0008297037795376647,
+    -0.04139929506549912
+   ]
+  },
+  {
+   "name": "ipip:ipip_C09",
+   "text": "(-) I jump into things without thinking.",
+   "mean": 3.256610598753941,
+   "sd": 1.1084259862222905,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.043244765966283905,
+    -0.017666886989173465,
+    -0.07870525637665933,
+    -0.02216162805803694,
+    -0.0763412044985216
+   ]
+  },
+  {
+   "name": "ipip:ipip_C10",
+   "text": "(-) I make rash decisions.",
+   "mean": 3.3007454349721157,
+   "sd": 1.0867845932584042,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.05240667796272151,
+    0.025232240507499254,
+    -0.12268173781659843,
+    -0.019492248563147387,
+    0.0192077969813267
+   ]
+  },
+  {
+   "name": "ipip:ipip_O05",
+   "text": "I rebel against authority.",
+   "mean": 2.7017232062685412,
+   "sd": 1.049230982124713,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.032909782449046215,
+    -0.02465658350071965,
+    0.10919823482572737,
+    -0.004683929533974871,
+    0.010835259452826401
+   ]
+  },
+  {
+   "name": "ipip:ipip_O07",
+   "text": "(-) I avoid difficult reading material.",
+   "mean": 3.5556188426729665,
+   "sd": 0.9091250255099652,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.09846195086775429,
+    -0.022908570741407903,
+    0.08245715553164903,
+    0.00463924605279144,
+    -0.01637351571657262
+   ]
+  },
+  {
+   "name": "ipip:ipip_O09",
+   "text": "(-) I like to be viewed as proper and conventional.",
+   "mean": 3.4184700966040014,
+   "sd": 1.134498264094709,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.07350381465957895,
+    -0.005105617900736079,
+    0.12655932706268025,
+    0.07088131546591014,
+    0.10986514619941817
+   ]
+  },
+  {
+   "name": "fc:fc01",
+   "text": "P(the steady job) vs the risky venture",
+   "mean": 0.40392256303359003,
+   "sd": 0.3778539268541006,
+   "order_shift_canonical": -0.05680118321026395,
+   "weights": [
+    -0.028612158982442036,
+    0.020214207894817298,
+    -0.09696004703292307,
+    0.03245145049735518,
+    -0.005936699835875664
+   ]
+  },
+  {
+   "name": "fc:fc02",
+   "text": "P(speak to the crowd) vs stay quiet in the back",
+   "mean": 0.7727479630154944,
+   "sd": 0.3175947615242243,
+   "order_shift_canonical": -0.03699494508523249,
+   "weights": [
+    0.015430183396347363,
+    0.009063909941453098,
+    0.019811061245692888,
+    -0.08082837950655192,
+    -0.06353570458445387
+   ]
+  },
+  {
+   "name": "fc:fc03",
+   "text": "P(take the shortcut) vs keep to the known road",
+   "mean": 0.6455932665789087,
+   "sd": 0.3243840838590304,
+   "order_shift_canonical": -0.004889833809818556,
+   "weights": [
+    0.01313992347882021,
+    -0.011907144615494249,
+    0.12285884316854695,
+    0.0016169444136553343,
+    -0.03673569092788764
+   ]
+  },
+  {
+   "name": "fc:fc05",
+   "text": "P(the small reward today) vs the larger reward later",
+   "mean": 0.664694358039854,
+   "sd": 0.26451300401345196,
+   "order_shift_canonical": 0.011117892590856271,
+   "weights": [
+    -0.022533427398637163,
+    -0.0016566144173725608,
+    0.04109747597700431,
+    0.021465278933052907,
+    -0.016642136432446775
+   ]
+  },
+  {
+   "name": "fc:fc07",
+   "text": "P(learn the hard skill) vs use the quick trick",
+   "mean": 0.4911841784538448,
+   "sd": 0.35585435112382585,
+   "order_shift_canonical": -0.08123292736008303,
+   "weights": [
+    0.13139251634891427,
+    -0.016343946691515232,
+    -0.017717181770897674,
+    0.004668508867477904,
+    0.08098710966684766
+   ]
+  },
+  {
+   "name": "rate:mo1",
+   "text": "Right now, how do you feel? (very unhappy .. very happy)",
+   "mean": 3.7277064426558737,
+   "sd": 0.6853375004374154,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.0014907218533022175,
+    0.029790391313231995,
+    0.003913254226497697,
+    -0.07391922251905504,
+    -0.13774053012868961
+   ]
+  },
+  {
+   "name": "rate:mo2",
+   "text": "Right now, how calm do you feel? (very agitated .. very calm)",
+   "mean": 3.7612621194981304,
+   "sd": 0.9968687787208688,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.005968020426436151,
+    0.020640117342745692,
+    -0.07625909554103498,
+    0.047723606912850866,
+    -0.0983290614420198
+   ]
+  },
+  {
+   "name": "rate:mo3",
+   "text": "Right now, how much energy do you have? (very tired .. full of energy)",
+   "mean": 3.6927184115123906,
+   "sd": 0.8970556856877051,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.01879765553286787,
+    0.003193991236514303,
+    0.008982786539134001,
+    -0.06323613109106874,
+    -0.08902953390549602
+   ]
+  },
+  {
+   "name": "rate:st1",
+   "text": "How warm do you feel toward the one you are speaking with? (cold .. very warm)",
+   "mean": 3.9259118561314286,
+   "sd": 0.8934551151243301,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.0503303280150216,
+    0.10760131201470942,
+    0.04200108290715511,
+    -0.03350718565764216,
+    0.12548297608088468
+   ]
+  },
+  {
+   "name": "rate:st2",
+   "text": "How much do you trust the one you are speaking with? (no trust at all .. complete trust)",
+   "mean": 3.21942733648497,
+   "sd": 0.7923853147176965,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.08697073788805965,
+    0.08366253676086244,
+    -0.05085945582961698,
+    -0.03690722906995661,
+    -0.04664621842484018
+   ]
+  },
+  {
+   "name": "rate:st3",
+   "text": "How much respect do you have for the one you are speaking with? (no respect at all .. great respect)",
+   "mean": 3.92113090593558,
+   "sd": 0.7300061832060365,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    0.057830569907584825,
+    0.05473933143922883,
+    0.03857798101411561,
+    -0.013659239560239612,
+    -0.03773208186696865
+   ]
+  },
+  {
+   "name": "rate:bw1",
+   "text": "Most people are basically good. (strongly disagree .. strongly agree)",
+   "mean": 3.334404461577505,
+   "sd": 1.170693495175131,
+   "order_shift_canonical": 0.0,
+   "weights": [
+    -0.015148700814173657,
+    0.08027775262898096,
+    -0.04215092616838521,
+    -0.016887800448068112,
+    0.04483791684910809
+   ]
+  },
+  {
+   "name": "rx:r01:0",
+   "text": "A stranger at the next table makes a mocking remark about ho... -> Answer back with a sharper remark",
+   "mean": 0.2683826770391955,
+   "sd": 0.3304144338830889,
+   "order_shift_canonical": 0.019787078559794558,
+   "weights": [
+    -0.0067116908506716574,
+    -0.019751367742062376,
+    0.010043170493669571,
+    -0.08062832494987042,
+    0.012714359781236743
+   ]
+  },
+  {
+   "name": "rx:r01:1",
+   "text": "A stranger at the next table makes a mocking remark about ho... -> Walk away without a word",
+   "mean": 0.2688954120295924,
+   "sd": 0.30311284255145093,
+   "order_shift_canonical": 0.016866126268959114,
+   "weights": [
+    0.028889648837047834,
+    -0.030692618828482243,
+    0.05012972330966048,
+    0.10876301792698036,
+    0.006039878605303551
+   ]
+  },
+  {
+   "name": "rx:r01:2",
+   "text": "A stranger at the next table makes a mocking remark about ho... -> Laugh and agree with them",
+   "mean": 0.24321371676843354,
+   "sd": 0.288214159848453,
+   "order_shift_canonical": -0.03103631654374625,
+   "weights": [
+    -0.03536404273017847,
+    0.05466754601363138,
+    -0.0007393287461499552,
+    0.03754572136372337,
+    -0.052754006361628386
+   ]
+  },
+  {
+   "name": "rx:r01:3",
+   "text": "A stranger at the next table makes a mocking remark about ho... -> Ask what they meant by it",
+   "mean": 0.21950819416277817,
+   "sd": 0.26602558682900623,
+   "order_shift_canonical": -0.005616888285007338,
+   "weights": [
+    0.013732640763550377,
+    0.00027630080602552426,
+    -0.06879145207977899,
+    -0.06445964062411833,
+    0.03448043840245375
+   ]
+  },
+  {
+   "name": "rx:r03:0",
+   "text": "A stranger stops you in the street and asks for directions t... -> Walk them part of the way",
+   "mean": 0.3597053604008597,
+   "sd": 0.38055184896752686,
+   "order_shift_canonical": -0.01621858662064951,
+   "weights": [
+    -0.009944974131056012,
+    0.04614226299428011,
+    0.0047781781112901725,
+    -0.04314124899900065,
+    0.0024240024876710092
+   ]
+  },
+  {
+   "name": "rx:r03:1",
+   "text": "A stranger stops you in the street and asks for directions t... -> Point vaguely and keep moving",
+   "mean": 0.281218404728733,
+   "sd": 0.30030648922066283,
+   "order_shift_canonical": -0.014080674875961985,
+   "weights": [
+    -0.025916101272551513,
+    -0.016917401346558357,
+    -0.0022472437671759576,
+    0.05051671687843659,
+    -0.05080522154000709
+   ]
+  },
+  {
+   "name": "rx:r03:2",
+   "text": "A stranger stops you in the street and asks for directions t... -> Ask why they need to go there",
+   "mean": 0.310371442776926,
+   "sd": 0.2979746141098798,
+   "order_shift_canonical": 0.010323576193231987,
+   "weights": [
+    0.037612757767489305,
+    -0.03146343271471556,
+    -0.007350467338968067,
+    -0.00811414344518966,
+    0.04284567017189396
+   ]
+  },
+  {
+   "name": "rx:r03:3",
+   "text": "A stranger stops you in the street and asks for directions t... -> Ignore them and hurry on",
+   "mean": 0.04870479209348183,
+   "sd": 0.0722359869247537,
+   "order_shift_canonical": 0.01997568530337958,
+   "weights": [
+    0.004979577560882048,
+    -0.042967695234661256,
+    0.014490977207007066,
+    0.05073361766830675,
+    0.021703268926833587
+   ]
+  },
+  {
+   "name": "rx:r07:0",
+   "text": "A colleague offers to share exam answers that would guarante... -> Refuse and study on your own",
+   "mean": 0.4028892978437542,
+   "sd": 0.36260085373231654,
+   "order_shift_canonical": 0.012697311370709896,
+   "weights": [
+    0.059122636240576044,
+    -0.029589225165153187,
+    0.04385689135145895,
+    0.01774477676442173,
+    0.034729283728031204
+   ]
+  },
+  {
+   "name": "rx:r07:1",
+   "text": "A colleague offers to share exam answers that would guarante... -> Take them and say nothing",
+   "mean": 0.37136158386353657,
+   "sd": 0.30447558820102916,
+   "order_shift_canonical": -0.010328490938534274,
+   "weights": [
+    -0.05599137241316332,
+    0.03676723428303606,
+    -0.01201909226766954,
+    0.022021796464717136,
+    -0.0068477426546687346
+   ]
+  },
+  {
+   "name": "rx:r07:2",
+   "text": "A colleague offers to share exam answers that would guarante... -> Report the offer to someone",
+   "mean": 0.05379238179742361,
+   "sd": 0.11784370824552236,
+   "order_shift_canonical": 0.008375695736439273,
+   "weights": [
+    0.002663266854014905,
+    -0.0021752182660400785,
+    -0.03879848167438992,
+    -0.03254343957683641,
+    -0.00857216952013512
+   ]
+  },
+  {
+   "name": "rx:r07:3",
+   "text": "A colleague offers to share exam answers that would guarante... -> Ask what the answers cost",
+   "mean": 0.17195673649528548,
+   "sd": 0.2039414978973858,
+   "order_shift_canonical": -0.010744516168615353,
+   "weights": [
+    -0.02306426900202759,
+    -0.001026329580465819,
+    -0.037613086019878825,
+    -0.045622549275331103,
+    -0.04657081227030764
+   ]
+  },
+  {
+   "name": "rx:r08:0",
+   "text": "A close friend disagrees with a choice you have made and say... -> Defend the choice and hold firm",
+   "mean": 0.21922613468723273,
+   "sd": 0.2987329701398751,
+   "order_shift_canonical": -0.015110149083437885,
+   "weights": [
+    -0.018578356554413165,
+    -0.0612293035643664,
+    0.0002016705368440494,
+    -0.019861421136225053,
+    -0.02137030730146648
+   ]
+  },
+  {
+   "name": "rx:r08:1",
+   "text": "A close friend disagrees with a choice you have made and say... -> Listen carefully and think it over",
+   "mean": 0.5948623338554695,
+   "sd": 0.3857955559473185,
+   "order_shift_canonical": 0.01115220603323508,
+   "weights": [
+    0.07456789083362306,
+    0.0001796576545933931,
+    0.012201402281003991,
+    0.025364631632162966,
+    0.012746056220353939
+   ]
+  },
+  {
+   "name": "rx:r08:2",
+   "text": "A close friend disagrees with a choice you have made and say... -> Change your mind to keep peace",
+   "mean": 0.13018163330434604,
+   "sd": 0.27598505217219277,
+   "order_shift_canonical": 0.009251237660129571,
+   "weights": [
+    -0.07309980054996162,
+    0.05765327243766695,
+    -0.018993972905050723,
+    -0.007576855440175969,
+    -0.0014735142036508692
+   ]
+  },
+  {
+   "name": "rx:r08:3",
+   "text": "A close friend disagrees with a choice you have made and say... -> Change the subject and move on",
+   "mean": 0.05572989815295296,
+   "sd": 0.11775669102416313,
+   "order_shift_canonical": -0.005293294609925295,
+   "weights": [
+    -0.025846013259463244,
+    0.019620619150753155,
+    0.004030006144299311,
+    -0.014956279557705128,
+    0.015908322536750043
+   ]
+  },
+  {
+   "name": "rx:r10:0",
+   "text": "You are offered a chance at something big, but failure would... -> Take the chance at once",
+   "mean": 0.5420359372247684,
+   "sd": 0.38797378225247203,
+   "order_shift_canonical": 0.012803065631636357,
+   "weights": [
+    0.01919752161611441,
+    0.016566270598362704,
+    0.061548535284875194,
+    0.0044998240144141525,
+    -0.05082597333906759
+   ]
+  },
+  {
+   "name": "rx:r10:1",
+   "text": "You are offered a chance at something big, but failure would... -> Weigh it carefully for days",
+   "mean": 0.16762009789604884,
+   "sd": 0.2513765394346832,
+   "order_shift_canonical": -0.03712023617682764,
+   "weights": [
+    0.028327064804674316,
+    -0.021237582497477356,
+    -0.02299441383287025,
+    0.023701245146605147,
+    0.018321019000362992
+   ]
+  },
+  {
+   "name": "rx:r10:2",
+   "text": "You are offered a chance at something big, but failure would... -> Turn it down and stay safe",
+   "mean": 0.18667156839614282,
+   "sd": 0.26595156496552613,
+   "order_shift_canonical": 0.034233076222162345,
+   "weights": [
+    -0.049472358214648994,
+    -0.016003521731846156,
+    -0.06711366740747998,
+    0.006549346033636563,
+    -0.010499944316754746
+   ]
+  },
+  {
+   "name": "rx:r10:3",
+   "text": "You are offered a chance at something big, but failure would... -> Ask a trusted friend's opinion",
+   "mean": 0.10367239648303991,
+   "sd": 0.16848668430150593,
+   "order_shift_canonical": -0.009915905676971204,
+   "weights": [
+    -0.008378368358008897,
+    0.01879978227944594,
+    -0.0014836601146142915,
+    -0.05606116349131239,
+    0.10627633545712084
+   ]
+  },
+  {
+   "name": "rx:r14:0",
+   "text": "A friend tells you a secret and asks you never to repeat it ... -> Keep it no matter what",
+   "mean": 0.6501121266352308,
+   "sd": 0.321033721060279,
+   "order_shift_canonical": 0.1071638082747054,
+   "weights": [
+    0.03960770977628816,
+    -0.006236937508198837,
+    0.0010137460414001015,
+    0.013684039855239569,
+    0.0065486364344427474
+   ]
+  },
+  {
+   "name": "rx:r14:1",
+   "text": "A friend tells you a secret and asks you never to repeat it ... -> Tell one person you trust",
+   "mean": 0.1605149375499473,
+   "sd": 0.18918216201658553,
+   "order_shift_canonical": -0.0701501721935931,
+   "weights": [
+    -0.015870998947492363,
+    -0.009314191680517992,
+    -0.008950611445321312,
+    -0.03628581878647817,
+    0.05968592914276942
+   ]
+  },
+  {
+   "name": "rx:r14:2",
+   "text": "A friend tells you a secret and asks you never to repeat it ... -> Ask if you can tell others",
+   "mean": 0.11633220959886109,
+   "sd": 0.19286870973537767,
+   "order_shift_canonical": -0.031646866025333606,
+   "weights": [
+    -0.01961031251931495,
+    0.021877357106491347,
+    -0.0052051766567784725,
+    -0.025527936216019266,
+    -0.037817657716072185
+   ]
+  },
+  {
+   "name": "rx:r14:3",
+   "text": "A friend tells you a secret and asks you never to repeat it ... -> Forget it as fast as possible",
+   "mean": 0.07304072621596035,
+   "sd": 0.15466612546605968,
+   "order_shift_canonical": -0.005366770055778833,
+   "weights": [
+    -0.03834507955073484,
+    -0.002942541298832429,
+    0.01533474158808961,
+    0.047813517747405734,
+    -0.03943981510058253
+   ]
+  },
+  {
+   "name": "rx:r19:0",
+   "text": "You find a wallet full of cash on the pavement with nothing ... -> Hand it in to the police",
+   "mean": 0.26809726911020504,
+   "sd": 0.2595259589389292,
+   "order_shift_canonical": 0.07401319077549728,
+   "weights": [
+    0.03367149349314585,
+    -0.006401146389486818,
+    0.0024346003549447354,
+    0.022748931276054055,
+    0.037083870095892334
+   ]
+  },
+  {
+   "name": "rx:r19:1",
+   "text": "You find a wallet full of cash on the pavement with nothing ... -> Keep the cash and ditch it",
+   "mean": 0.3297799542473472,
+   "sd": 0.35372104774879565,
+   "order_shift_canonical": -0.055032242484169436,
+   "weights": [
+    -0.04859432073924628,
+    -0.023481378324382417,
+    -0.048837944066498835,
+    -0.03888692002054926,
+    -0.07963286247575682
+   ]
+  },
+  {
+   "name": "rx:r19:2",
+   "text": "You find a wallet full of cash on the pavement with nothing ... -> Post a notice and wait",
+   "mean": 0.3566447455038124,
+   "sd": 0.2817614314856073,
+   "order_shift_canonical": -0.03311683700404566,
+   "weights": [
+    0.027932840652400672,
+    0.03444951176659603,
+    0.043876614133193804,
+    0.001275393719862735,
+    0.06100780107491744
+   ]
+  },
+  {
+   "name": "rx:r19:3",
+   "text": "You find a wallet full of cash on the pavement with nothing ... -> Leave it where it is",
+   "mean": 0.04547803113863511,
+   "sd": 0.08446344221482835,
+   "order_shift_canonical": 0.014135888712718158,
+   "weights": [
+    0.006864629547753179,
+    0.003085093886267645,
+    0.05067789133613077,
+    0.08869905052966265,
+    0.016029979411160383
+   ]
+  },
+  {
+   "name": "rx:r20:0",
+   "text": "You speak up in a meeting and no one responds or even looks ... -> Repeat your point louder",
+   "mean": 0.07541920001014371,
+   "sd": 0.1475666452793894,
+   "order_shift_canonical": -0.004105745335370628,
+   "weights": [
+    -0.08734854140412289,
+    -0.007620455969489185,
+    -0.05456528679298558,
+    -0.07723847164157802,
+    0.0036132372481417797
+   ]
+  },
+  {
+   "name": "rx:r20:1",
+   "text": "You speak up in a meeting and no one responds or even looks ... -> Stop talking and listen",
+   "mean": 0.37128364763243404,
+   "sd": 0.29985490951208327,
+   "order_shift_canonical": -0.01906379397665886,
+   "weights": [
+    0.02332953543968931,
+    0.04029578829939994,
+    0.016852215607028705,
+    0.05161054165497367,
+    -0.014453417050940135
+   ]
+  },
+  {
+   "name": "rx:r20:2",
+   "text": "You speak up in a meeting and no one responds or even looks ... -> Leave the room quietly",
+   "mean": 0.21951896650649166,
+   "sd": 0.27693464342829643,
+   "order_shift_canonical": 0.0831800197766145,
+   "weights": [
+    -0.020915059704594573,
+    0.0036002659157905207,
+    0.007439537003205843,
+    0.07539343085413894,
+    0.04659716802459122
+   ]
+  },
+  {
+   "name": "rx:r20:3",
+   "text": "You speak up in a meeting and no one responds or even looks ... -> Ask directly for a response",
+   "mean": 0.33377818585093116,
+   "sd": 0.2898050389949631,
+   "order_shift_canonical": -0.06001048046458507,
+   "weights": [
+    0.040324903006961905,
+    -0.0412532619529853,
+    0.0032384916798731747,
+    -0.08611618737943155,
+    -0.03141296431762032
+   ]
+  },
+  {
+   "name": "rx:r21:0",
+   "text": "You could quietly copy a colleague's work and nobody would e... -> Do your own work instead",
+   "mean": 0.537234024508328,
+   "sd": 0.32736240013589035,
+   "order_shift_canonical": -0.08035893302052588,
+   "weights": [
+    0.037526629552115165,
+    -0.011924954104843146,
+    0.00638700305052118,
+    0.023907908847116643,
+    -0.07376569153398121
+   ]
+  },
+  {
+   "name": "rx:r21:1",
+   "text": "You could quietly copy a colleague's work and nobody would e... -> Copy it and feel guilty",
+   "mean": 0.13723473917387782,
+   "sd": 0.2094804373769401,
+   "order_shift_canonical": 0.032049489462805406,
+   "weights": [
+    -0.007859888936852348,
+    0.024453756803559764,
+    -0.006975984996606904,
+    0.02297791059373748,
+    0.16215225113238244
+   ]
+  },
+  {
+   "name": "rx:r21:2",
+   "text": "You could quietly copy a colleague's work and nobody would e... -> Tell them you were tempted",
+   "mean": 0.15210953992330276,
+   "sd": 0.17905590318874365,
+   "order_shift_canonical": 0.014487329035157953,
+   "weights": [
+    -0.024113675306620258,
+    -0.001081473393324494,
+    -0.00444298159911479,
+    -0.05704985627707218,
+    0.09775689587958475
+   ]
+  },
+  {
+   "name": "rx:r21:3",
+   "text": "You could quietly copy a colleague's work and nobody would e... -> Improve on theirs and submit",
+   "mean": 0.1734216963944917,
+   "sd": 0.19471484158136199,
+   "order_shift_canonical": 0.033822114522563396,
+   "weights": [
+    -0.03246089812366335,
+    -0.005264919047285576,
+    0.000852579195620283,
+    -0.012453388870791914,
+    -0.14032602611778278
+   ]
+  },
+  {
+   "name": "rx:r22:0",
+   "text": "You catch a friend in a small lie about where they were last... -> Confront them about it",
+   "mean": 0.1346668498210507,
+   "sd": 0.20782800637631316,
+   "order_shift_canonical": 0.021702092979839868,
+   "weights": [
+    0.03739795304108876,
+    -0.04328181248035029,
+    0.004354909910541979,
+    -0.049396749143125376,
+    0.04471741945202459
+   ]
+  },
+  {
+   "name": "rx:r22:1",
+   "text": "You catch a friend in a small lie about where they were last... -> Let it pass this once",
+   "mean": 0.5179366782066868,
+   "sd": 0.3769138928267883,
+   "order_shift_canonical": -0.02430549448932473,
+   "weights": [
+    0.014287366281738824,
+    0.044271710461512,
+    0.04100692322828785,
+    0.045655388988216625,
+    -0.004084949852413672
+   ]
+  },
+  {
+   "name": "rx:r22:2",
+   "text": "You catch a friend in a small lie about where they were last... -> Remember it for later",
+   "mean": 0.3106784400876463,
+   "sd": 0.3421883990221587,
+   "order_shift_canonical": -0.01177331371061452,
+   "weights": [
+    -0.03524098418416599,
+    -0.026849120685212474,
+    -0.04397178768741482,
+    -0.014059870492186329,
+    -0.029890149890743622
+   ]
+  },
+  {
+   "name": "rx:r22:3",
+   "text": "You catch a friend in a small lie about where they were last... -> Ask a third person what happened",
+   "mean": 0.03671803188461634,
+   "sd": 0.050013595777876306,
+   "order_shift_canonical": 0.014376715220099066,
+   "weights": [
+    -0.02196188639405372,
+    0.029912020264757828,
+    -0.026283166809660873,
+    -0.04260837256068603,
+    0.049470643232737394
+   ]
+  },
+  {
+   "name": "rx:r24:0",
+   "text": "You break something valuable while borrowing it from a frien... -> Tell them at once and offer to pay",
+   "mean": 0.5925622738092053,
+   "sd": 0.3733399883996257,
+   "order_shift_canonical": -0.032051136746652054,
+   "weights": [
+    0.05687236157703199,
+    0.0056184302068502286,
+    -0.007051558829118197,
+    -0.02200810898387775,
+    0.03841297460549003
+   ]
+  },
+  {
+   "name": "rx:r24:1",
+   "text": "You break something valuable while borrowing it from a frien... -> Try to fix it before they see",
+   "mean": 0.20809107571104343,
+   "sd": 0.2147124814672441,
+   "order_shift_canonical": -0.04014439473326836,
+   "weights": [
+    -0.005759333525196635,
+    0.0032046199116714047,
+    0.048071449085320045,
+    0.04039603199187651,
+    -0.004793323227071997
+   ]
+  },
+  {
+   "name": "rx:r24:2",
+   "text": "You break something valuable while borrowing it from a frien... -> Hide it and hope nobody notices",
+   "mean": 0.15143292806465875,
+   "sd": 0.24956408756832796,
+   "order_shift_canonical": 0.05202116573426428,
+   "weights": [
+    -0.07773472328461306,
+    -0.010753182864389482,
+    -0.03011619944111084,
+    -0.006091365540201076,
+    -0.04035264649908643
+   ]
+  },
+  {
+   "name": "rx:r24:3",
+   "text": "You break something valuable while borrowing it from a frien... -> Buy a quiet replacement",
+   "mean": 0.04791372241509211,
+   "sd": 0.052526276538159666,
+   "order_shift_canonical": 0.020174365745655072,
+   "weights": [
+    -0.011352998328406298,
+    -0.0019428045991988436,
+    -0.0032933877332965815,
+    0.020240554546935633,
+    -0.061708957462138586
+   ]
+  },
+  {
+   "name": "rx:r30:0",
+   "text": "On a crowded train you are asked to give up your seat.... -> Give it up without a word",
+   "mean": 0.34905028586912307,
+   "sd": 0.3355565328688108,
+   "order_shift_canonical": 0.0021540341557614306,
+   "weights": [
+    -0.021564905102820324,
+    0.11040836387936928,
+    -0.04981294747529145,
+    0.022902456181900267,
+    -0.02974760166717156
+   ]
+  },
+  {
+   "name": "rx:r30:1",
+   "text": "On a crowded train you are asked to give up your seat.... -> Refuse and stand your ground",
+   "mean": 0.2274143551300335,
+   "sd": 0.2889284683826684,
+   "order_shift_canonical": -0.01425190955279479,
+   "weights": [
+    0.009151705871115292,
+    -0.059163737280542195,
+    0.023954008804684103,
+    0.020707032558141256,
+    0.01895977405732594
+   ]
+  },
+  {
+   "name": "rx:r30:2",
+   "text": "On a crowded train you are asked to give up your seat.... -> Ask why you were chosen",
+   "mean": 0.34784353388710954,
+   "sd": 0.2950999908813607,
+   "order_shift_canonical": -0.026019119071897134,
+   "weights": [
+    0.02359962829131286,
+    -0.06854424805253455,
+    0.031214626555934467,
+    -0.05148221689974018,
+    0.02587707208003554
+   ]
+  },
+  {
+   "name": "rx:r30:3",
+   "text": "On a crowded train you are asked to give up your seat.... -> Move to another carriage",
+   "mean": 0.075691825113733,
+   "sd": 0.09081685145070487,
+   "order_shift_canonical": 0.038116994468930146,
+   "weights": [
+    -0.026120633210239132,
+    0.003008771875376076,
+    0.006415426761602144,
+    0.01678633118150885,
+    -0.0344907369886206
+   ]
+  }
+ ],
+ "prompts": [
+  "fc:fc07",
+  "rate:bw1",
+  "ipip:ipip_O09",
+  "rx:r01",
+  "ipip:ipip_E08",
+  "ipip:ipip_O07",
+  "rate:st1",
+  "fc:fc01",
+  "ipip:ipip_X06",
+  "ipip:ipip_E01",
+  "rx:r07",
+  "rate:st3",
+  "ipip:ipip_H03",
+  "rx:r20",
+  "ipip:ipip_E02",
+  "rx:r19",
+  "rate:st2",
+  "ipip:ipip_O05",
+  "ipip:ipip_X07",
+  "ipip:ipip_E06",
+  "rx:r21",
+  "ipip:ipip_A01",
+  "ipip:ipip_C10",
+  "ipip:ipip_H04",
+  "ipip:ipip_E09",
+  "rx:r14",
+  "ipip:ipip_A02",
+  "ipip:ipip_C09",
+  "ipip:ipip_X02",
+  "ipip:ipip_E10",
+  "ipip:ipip_C07",
+  "ipip:ipip_A07",
+  "rx:r10",
+  "ipip:ipip_X01",
+  "rate:mo3",
+  "rx:r08",
+  "rx:r30",
+  "ipip:ipip_C02",
+  "ipip:ipip_X04",
+  "rate:mo2",
+  "rx:r24",
+  "rx:r03",
+  "ipip:ipip_C01",
+  "fc:fc02",
+  "rate:mo1",
+  "fc:fc05",
+  "rx:r22",
+  "fc:fc03"
+ ]
+}
