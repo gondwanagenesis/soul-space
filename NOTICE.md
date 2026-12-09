@@ -2,7 +2,7 @@
 
 ## Licence of this repository
 
-No licence has been chosen yet for the code and the write-ups here. Until one is added, all rights are reserved by the author. The data files carry the terms of their sources, below.
+The code and the write-ups here are under the MIT licence ([LICENSE](LICENSE)). That licence does not cover the data taken from other projects: those files carry the terms of their sources, below.
 
 ## Data from other projects
 
@@ -16,7 +16,7 @@ The character catalogue (`catalogue/`, and the copies of its entries inside `ana
 | `occ:` | O*NET 30.0 occupations, U.S. Department of Labor | CC BY 4.0 |
 | `people:` | MIT Pantheon 1.0 (Yu et al., Scientific Data 2016, doi:10.7910/DVN/28201) | CC0 |
 | `pan:` | A census of gods, spirits and demons built here from Wikidata (CC0) and from public encyclopaedia pages, chiefly Wikipedia (CC BY-SA 4.0); see `pantheon/` | Wikidata CC0; text adapted from Wikipedia is CC BY-SA 4.0 |
-| `trait:`, `agent:`, `self:` | Written or generated in this project | as this repository |
+| `trait:`, `agent:`, `self:` | Written or generated in this project | MIT, as this repository |
 
 Entries from CC BY-NC-SA sources may be used only non-commercially and shared only under the same licence. The personality items are from the International Personality Item Pool (public domain).
 

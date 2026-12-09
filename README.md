@@ -11,7 +11,7 @@ Ask a chatbot to be a pirate, a monk or a villain and it becomes one. This proje
 
 Everything runs on one open model, an abliterated Qwen 3.8 27B: a version whose publisher removed its refusal behaviour. Smaller versions (2B, 4B, 9B) were used for cheap pilots, and their results are marked "pilot".
 
-**Status, 9 December 2026.** The first full measurement of natures (stage A) is running. Nothing here is peer reviewed. The claims ledger, [docs/paper.md](docs/paper.md), lists every numbered claim (C1 to C46) with its evidence and caveats, and it is the authority wherever this page and it disagree.
+**Status, 9 December 2026.** The first full measurement of souls (stages A and B) is done; its results are below. Nothing here is peer reviewed. The claims ledger, [docs/paper.md](docs/paper.md), lists every numbered claim (C1 to C46) with its evidence and caveats, and it is the authority wherever this page and it disagree.
 
 ## The idea
 
@@ -63,6 +63,10 @@ Two definitions of the soul can be tested against each other: what stays the sam
 | **The map of characters is shared between model sizes, beyond what the wording explains** | One size's ten leading directions are predicted from another's at R² 0.75 on average, against 0.45 from a text embedding of the same prompts (C44) | Pilot (2B, 4B, 9B) |
 | **The map's directions read as temperaments** | Translated through the model's word table: "heartfelt, joyful, warmly" against "ruthless, smirk, relentless" (C43). One unlabelled pole recurs in all three sizes: cold and dangerous (C45) | Exploratory, pilot |
 | **Temperaments add up like arrows, and the geometry is the model's own** | One arrow per trait, fitted on single traits and pairs, picks the right three-trait character out of 160 in 85 to 96% of cases (chance 0.6%) (C46) | Pilot |
+| **A soul can be measured, and it separates from both costume and life** | In 1,860 characters, the nature carries 84% of the answers' variation and the costume 4%. Two copies under different names answer alike (r 0.994). Memory questions follow the life history (99.5%), temperament follows the soul (90%) (C47, C48) | Supported, 27B |
+| **Heavy lives bend a soul without erasing it** | A loss, an illness or a fortune moves it no more than an ordinary life; hardship and great success move it more. The soul is still recognised 90 to 100% of the time (C49) | Preliminary, 27B |
+| **Souls have five clear dimensions, readable from the model's state** | Integrity and diligence, warmth and trust, risk against convention, reserve, worry; each read from the state at 98 to 99% (C50) | Supported, 27B |
+| **A first count: about 1,400 distinguishable souls** | 10.4 bits on the five dimensions. Every one of the 40 souls we built was told apart, so the true count may be far higher; 10^10 is the upper bound for souls built from words and read by questionnaire (C52) | Preliminary, 27B |
 | **The edit that removed refusals changed one direction** | 12 of its top 20 words are about ethics and refusal, against at most 1 for random directions (`analysis/w3-abliteration/`) | 27B, weights only |
 
 **What did not work,** and is recorded as such:
@@ -76,8 +80,8 @@ The plan is [docs/natures-programme.md](docs/natures-programme.md). All of it is
 
 | Stage | Question | State |
 |---|---|---|
-| **A** | What does each of 1,825 characters answer on the fingerprint? Does a soul survive a change of costume, name or life history? | Running |
-| **B** | How many dimensions do souls have, and which families? | Free analysis, after A |
+| **A** | What does each of 1,860 characters answer on the fingerprint? Does a soul survive a change of costume, name or life history? | Done: yes |
+| **B** | How many dimensions do souls have, and how many souls can be told apart? | Done: five; about 1,400 |
 | **C** | Does pushing along a direction move that disposition, in proportion, and do two pushes add up? | Pre-registered; code in progress |
 | **D** | Can 500 chosen souls be summoned, including combinations no character has? | Planned |
 | **E** | The atlas: how many souls can be told apart, and their family tree | Planned |
@@ -126,6 +130,7 @@ Seven further tests came out of an ideas pass ([docs/soulscape-ideas-2026-12-09.
 | `catalogue/` | 12,466 characters: roles, fiction, gods, traits, public figures |
 | `site/` | The public explainer, live at https://pspace.76.13.49.176.sslip.io/ |
 | [docs/readme-early-phases.md](docs/readme-early-phases.md) | The earlier front page (Gemma, three models, the valley pilot) |
+| [LICENSE](LICENSE) | MIT, for the code and the write-ups |
 | [NOTICE.md](NOTICE.md) | Data sources and their licences; what this public copy leaves out |
 
 This is the public copy of a private working repository. It holds the write-ups, pre-registrations, code, results and the character catalogue. A few files are left out; [NOTICE.md](NOTICE.md) lists them and why.

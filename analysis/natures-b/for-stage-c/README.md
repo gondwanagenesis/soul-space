@@ -23,6 +23,12 @@ All vectors live in the residual stream (decoder layer output) at the **answer p
 | `short_form.json` | | 48 prompts, 84 numbers | See below. |
 | `summary.json` | | | Factors (top items), N3 and the framing check. |
 
+## Directions of record for stage C
+
+- **The trait-pole directions of record are the NEUTRAL_SYS fit, `additive_neutral`, in every pole and layer** (the lead, 9 December). Stage C pushes under NEUTRAL_SYS, and check 9 shows the framing rotates the directions.
+- `additive` differs from it in only 3 of 36 cells (E+ and E− at layer 32, A− at layer 32, where the own-prompt fit passed 0.8). Keep `additive` for the record of check 9, but use `additive_neutral`.
+- The intercept that goes with it is `intercept_neutral`. The default anchor's offsets on these directions are `default_neutral_offset_from_fit_intercept`.
+
 ## The framing check (check 9) and what to steer with
 
 - **The rule.** Additive fits under the bare prompt and under NEUTRAL_SYS agree at cosine 0.41–0.82. 33 of 36 pole-layer cells are below 0.8, so by the registered rule `additive` mostly holds the **NEUTRAL_SYS fit**.

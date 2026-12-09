@@ -1,0 +1,124 @@
+{
+ "run": "q38-27b-abl__natures_a_rung1_exp",
+ "prereg": "soul-count-PREREG.md (577c9a9)",
+ "1_identification": {
+  "crossed_40x15": {
+   "accuracy": 0.9967,
+   "fano_bits": 5.272,
+   "plugin_bits": 5.307,
+   "ceiling_bits": 5.322
+  },
+  "experiences_20x10": {
+   "accuracy": 0.985,
+   "fano_bits": 4.146,
+   "plugin_bits": 4.251,
+   "ceiling_bits": 4.322
+  },
+  "experiences_heavy_vs_ordinary_centroids": {
+   "accuracy": 0.97,
+   "fano_bits": 4.0
+  }
+ },
+ "2_capacity": {
+  "factors_5": {
+   "per_dimension_sum_bits": 10.44,
+   "per_dimension_ci95": [
+    9.64,
+    11.63
+   ],
+   "joint_bits": 10.41,
+   "joint_ci95": [
+    9.59,
+    11.57
+   ],
+   "per_dimension": [
+    2.49,
+    2.392,
+    2.094,
+    2.014,
+    1.453
+   ],
+   "souls_per_dimension_sum": 1392,
+   "souls_joint": 1357
+  },
+  "components_20": {
+   "per_dimension_sum_bits": 32.94,
+   "per_dimension_ci95": [
+    30.88,
+    36.34
+   ],
+   "joint_bits": 33.3,
+   "joint_ci95": [
+    29.13,
+    34.94
+   ],
+   "per_dimension": [
+    2.366,
+    2.489,
+    1.953,
+    2.108,
+    1.463,
+    2.179,
+    1.849,
+    1.733,
+    1.49,
+    1.387,
+    1.596,
+    1.689,
+    1.328,
+    1.77,
+    1.267,
+    1.154,
+    1.4,
+    1.219,
+    1.379,
+    1.125
+   ],
+   "souls_per_dimension_sum": 8262960309,
+   "souls_joint": 10582613588
+  }
+ },
+ "3_growth_with_items": {
+  "random_12": {
+   "accuracy_mean": 0.9428,
+   "accuracy_range": [
+    0.913,
+    0.977
+   ],
+   "fano_bits_mean": 4.708,
+   "joint_capacity_bits_mean": 19.08
+  },
+  "random_24": {
+   "accuracy_mean": 0.9837,
+   "accuracy_range": [
+    0.973,
+    0.988
+   ],
+   "fano_bits_mean": 5.116,
+   "joint_capacity_bits_mean": 23.84
+  },
+  "random_48": {
+   "accuracy_mean": 0.9921,
+   "accuracy_range": [
+    0.983,
+    0.997
+   ],
+   "fano_bits_mean": 5.215,
+   "joint_capacity_bits_mean": 28.38
+  },
+  "short_form_48": {
+   "accuracy": 0.995,
+   "fano_bits": 5.25,
+   "plugin_bits": 5.298,
+   "ceiling_bits": 5.322,
+   "joint_capacity_bits": 28.61
+  },
+  "all_114": {
+   "accuracy": 0.9967,
+   "fano_bits": 5.272,
+   "plugin_bits": 5.307,
+   "ceiling_bits": 5.322,
+   "joint_capacity_bits": 33.3
+  }
+ }
+}
