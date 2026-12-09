@@ -1,0 +1,652 @@
+<title>P-space Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a full-screen star field of personas on the left, a control column on the right; one dark look on purpose (light on a night ground). */
+:root{
+  color-scheme:dark;
+  --bg:#05060b; --panel:rgba(13,14,20,.95); --surface:#161821; --surface2:#1f222d; --ink:#efeee9; --ink2:#c6c4ba; --muted:#9c9a92;
+  --border:rgba(255,255,255,.10); --accent:#e2b04a; --role:#5aa9ff; --god:#b48cff; --link:#8db8f2;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow:hidden}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 352px;height:100%}
+@media (max-width:820px){#app{grid-template-columns:minmax(0,1fr);grid-template-rows:64% minmax(0,1fr)} #panel{border-left:0;border-top:1px solid var(--border)}}
+#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#0d1426 0%,#05060b 72%);min-height:0}
+#gl,#ov{position:absolute;inset:0;width:100%;height:100%;display:block}
+#gl{cursor:grab;touch-action:none} #gl.drag{cursor:grabbing} #gl.lasso{cursor:crosshair}
+#ov{pointer-events:none}
+#title{position:absolute;left:max(18px,env(safe-area-inset-left,0px));top:14px;pointer-events:none;max-width:min(560px,62%)}
+#title h1{margin:0;font-size:22px;font-weight:300;letter-spacing:.32em;text-transform:uppercase}
+#title p{margin:5px 0 0;font-size:13px;color:var(--ink2);line-height:1.45}
+#title .hint{color:var(--muted);font-size:12px}
+#facts{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--ink2)}
+#facts b{color:var(--accent);font-weight:500}
+#caption{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:12px;width:min(470px,calc(100% - 400px));background:rgba(8,9,14,.84);border:1px solid var(--border);
+  border-radius:14px;padding:12px 14px;z-index:4;backdrop-filter:blur(6px)}
+#caption h3{margin:0 0 4px;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+#caption p{margin:0;font-size:14px;line-height:1.5}
+#caption .row{display:flex;gap:8px;align-items:center;margin-top:10px}
+#caption .step{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-left:auto}
+#dock{position:absolute;left:max(12px,env(safe-area-inset-left,0px));bottom:12px;width:min(360px,58%);padding:10px 12px;border-radius:14px;z-index:3;
+  background:rgba(8,9,14,.74);border:1px solid var(--border);backdrop-filter:blur(6px)}
+@media (max-width:1100px){#caption{width:auto;left:12px;bottom:auto;top:12px} #stage:has(#caption:not([hidden])) #title{display:none}}
+@media (max-width:820px){#dock{left:10px;right:10px;width:auto;bottom:10px}}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.pill,.btn,.chip{font:inherit;font-size:12.5px;line-height:1.2;color:var(--ink);background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.btn{border-radius:8px;width:100%;margin-top:6px;text-align:left}
+.pill:hover,.btn:hover,.chip:hover{border-color:rgba(255,255,255,.32)}
+.pill[aria-pressed="true"],.btn.on,.chip[aria-pressed="true"]{background:color-mix(in srgb,var(--accent) 24%,#17181d);border-color:var(--accent)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+#spectrum{display:flex;align-items:flex-end;gap:1px;height:46px;margin:2px 0 4px}
+#spectrum button{flex:1;min-width:0;border:0;padding:0;background:#3a3d4a;border-radius:1px;cursor:pointer;position:relative}
+#spectrum button.x{background:#ff6f5e} #spectrum button.y{background:#62d48b} #spectrum button.z{background:#5aa9ff} #spectrum button.w{background:var(--accent)}
+.specnote{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.slots{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.slot{font:inherit;font-size:11.5px;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:4px 7px;cursor:pointer}
+.slot b{margin-right:4px} .slot[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 20%,#17181d)}
+.slot[data-slot="0"] b{color:#ff6f5e} .slot[data-slot="1"] b{color:#62d48b} .slot[data-slot="2"] b{color:#5aa9ff} .slot[data-slot="3"] b{color:var(--accent)}
+#tip{position:absolute;pointer-events:none;max-width:300px;background:rgba(10,11,16,.96);border:1px solid var(--border);border-radius:10px;padding:8px 10px;font-size:12.5px;line-height:1.45;z-index:5}
+#tip b{font-size:14px} #tip .k{color:var(--muted);display:block}
+.card{position:absolute;right:12px;top:12px;width:min(320px,calc(100% - 24px));max-height:calc(100% - 210px);overflow:auto;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:12px 14px;z-index:4}
+.card header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card header b{font-size:17px;font-weight:500}
+.card .k{color:var(--muted);font-size:12px}
+.card p{font-size:13px;line-height:1.45;margin:6px 0}
+.icon{font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;font-size:15px}
+.nn{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.nn button{font:inherit;font-size:12px;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:3px 9px;cursor:pointer}
+.nn button:hover{border-color:var(--accent)}
+.coords{font-family:var(--mono);font-size:11.5px;color:var(--ink2);margin-top:6px}
+#panel{background:var(--panel);border-left:1px solid var(--border);overflow:auto;padding:14px max(14px,env(safe-area-inset-right,0px)) 28px 14px;min-height:0}
+#panel h2,#panel summary{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin:0 0 8px;cursor:pointer}
+#panel section,#panel details{border-bottom:1px solid var(--border);padding:12px 0}
+#panel section:first-child{padding-top:0}
+.note{font-size:12px;color:var(--muted);line-height:1.45;margin:6px 0 0}
+.seg{display:grid;gap:5px}
+.seg.two{grid-template-columns:1fr 1fr} .seg.three{grid-template-columns:1fr 1fr 1fr}
+.seg button{font:inherit;font-size:12px;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px 6px;cursor:pointer;text-align:center}
+.seg button[aria-pressed="true"]{background:color-mix(in srgb,var(--accent) 22%,#17181d);border-color:var(--accent)}
+.journeys{display:grid;gap:6px}
+.journeys button{font:inherit;text-align:left;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:8px 10px;cursor:pointer}
+.journeys button b{display:block;font-size:13px;font-weight:500} .journeys button span{font-size:11.5px;color:var(--muted)}
+.journeys button:hover,.journeys button.on{border-color:var(--accent)}
+select,input[type="text"],input[type="search"]{font:inherit;font-size:13px;width:100%;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:6px 8px}
+.axes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.axes label{font-size:11.5px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+.sl{display:grid;grid-template-columns:86px minmax(0,1fr) 46px;align-items:center;gap:6px;font-size:12px;color:var(--ink2);margin-top:7px}
+.sl output{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:right}
+input[type="range"]{width:100%;accent-color:var(--accent)}
+.chk{display:flex;gap:7px;align-items:center;font-size:12.5px;color:var(--ink2);margin-top:7px}
+.legend{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:3px;font-size:12px}
+.legend li{display:flex;align-items:center;gap:7px} .legend i{width:10px;height:10px;border-radius:50%;flex:none}
+.legend .n{margin-left:auto;font-family:var(--mono);color:var(--muted);font-size:11px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.srcchips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.srcchips button{font:inherit;font-size:11.5px;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:4px 9px;cursor:pointer}
+.srcchips button[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 22%,#17181d)}
+.srcchips .n{color:var(--muted);font-family:var(--mono);font-size:10.5px;margin-left:4px}
+.clist{margin-top:8px;max-height:300px;overflow:auto;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+.clist button{all:unset;display:grid;grid-template-columns:10px minmax(0,1fr);gap:8px;align-items:start;width:100%;box-sizing:border-box;padding:6px 10px;cursor:pointer;border-bottom:1px solid var(--border)}
+.clist button:hover,.clist button:focus-visible{background:var(--surface2)}
+.clist i{width:8px;height:8px;border-radius:50%;margin-top:5px;background:#3b3f52}
+.clist i.m{background:var(--accent);box-shadow:0 0 6px var(--accent)}
+.clist b{font-weight:500;font-size:13px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.clist span{font-size:11.5px;color:var(--muted);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.clist .more{padding:8px 10px;font-size:12px;color:var(--muted)}
+#msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:14px;padding:20px;text-align:center}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div id="app">
+  <div id="stage">
+    <canvas id="gl" aria-label="Every measured persona as a point of light, placed by the model's own activity"></canvas>
+    <canvas id="ov" aria-hidden="true"></canvas>
+    <div id="msg">Loading persona space…</div>
+    <div id="title">
+      <h1>P-space</h1>
+      <p id="subtitle">How a language model arranges the characters it can play.</p>
+      <div id="facts"></div>
+      <p class="hint">Drag to turn · wheel to zoom · hover a light to read it · click to pin · <b>Shift</b>-drag to lasso</p>
+    </div>
+    <div id="tip" hidden></div>
+    <section id="inspector" class="card" hidden aria-label="Pinned persona"></section>
+    <section id="selcard" class="card" hidden aria-label="Your selection"></section>
+    <section id="catcard" class="card" hidden aria-label="Catalogued persona"></section>
+    <div id="caption" hidden aria-live="polite">
+      <h3 id="capTitle"></h3>
+      <p id="capText"></p>
+      <div class="row">
+        <button type="button" class="pill" id="capBack">← Back</button>
+        <button type="button" class="pill" id="capNext">Next →</button>
+        <button type="button" class="pill" id="capAuto" aria-pressed="false">▶ Play</button>
+        <button type="button" class="pill" id="capStop">Leave</button>
+        <span class="step" id="capStep"></span>
+      </div>
+    </div>
+    <div id="dock" aria-label="Directions">
+      <div class="bar">
+        <button type="button" class="pill" id="pauseBtn">⏸ Pause</button>
+        <button type="button" class="pill" id="sharpBtn" aria-pressed="false">● Sharp dots</button>
+        <button type="button" class="pill" id="resetBtn">Reset view</button>
+      </div>
+      <div id="spectrum" aria-label="How much each of the 50 directions holds; click a bar to put it on the chosen axis"></div>
+      <div class="specnote"><span>direction 1</span><span id="specLabel">share of the differences</span><span>50</span></div>
+      <div class="slots" id="slots"></div>
+    </div>
+  </div>
+
+  <aside id="panel" aria-label="Controls">
+    <section>
+      <h2>Journeys</h2>
+      <div class="journeys" id="journeys"></div>
+    </section>
+    <section>
+      <h2>Every persona</h2>
+      <input type="search" id="cq" placeholder="Search: Ogun, Hamlet, pirate, Frida Kahlo…" aria-label="Search every catalogued persona">
+      <div class="srcchips" id="srcChips" role="group" aria-label="Which kind"></div>
+      <label class="chk"><input type="checkbox" id="measuredOnly"> Only the ones measured so far</label>
+      <div class="clist" id="clist" role="list"></div>
+      <p class="note" id="cnote"></p>
+    </section>
+    <section>
+      <h2>Space</h2>
+      <div class="seg two" id="spaceSeg" role="group" aria-label="Which measurements"></div>
+      <p class="note" id="spaceNote"></p>
+      <div class="seg three" id="showSeg" role="group" aria-label="Which personas" style="margin-top:8px">
+        <button type="button" data-show="all" aria-pressed="true">Everyone</button>
+        <button type="button" data-show="role" aria-pressed="false">Roles</button>
+        <button type="button" data-show="god" aria-pressed="false">Gods, spirits</button>
+      </div>
+    </section>
+    <section>
+      <h2>Hunt for a view</h2>
+      <p class="note" style="margin-top:0">Turns the cloud toward the 4-D view that pulls the chosen groups furthest apart.</p>
+      <div class="two" style="margin-top:6px">
+        <select id="huntBy" aria-label="What to pull apart">
+          <option value="kind">Roles vs gods</option>
+          <option value="region">The 8 role regions</option>
+          <option value="tradition">Gods by tradition</option>
+          <option value="known">Gods it knows by name</option>
+          <option value="selection">Your lasso vs the rest</option>
+        </select>
+        <button type="button" id="huntBtn" class="btn" style="margin-top:0">▶ Hunt</button>
+      </div>
+      <p class="note" id="huntInfo"></p>
+    </section>
+    <details open><summary>Axes and the 4th dimension</summary>
+      <div class="axes">
+        <label>X <select id="ax0"></select></label><label>Y <select id="ax1"></select></label>
+        <label>Z <select id="ax2"></select></label><label>W, the 4th <select id="ax3"></select></label>
+      </div>
+      <label class="sl">X ↔ W <input type="range" id="rxw" min="-180" max="180" step="0.5" value="0"><output id="oxw">0°</output></label>
+      <label class="sl">Y ↔ W <input type="range" id="ryw" min="-180" max="180" step="0.5" value="0"><output id="oyw">0°</output></label>
+      <label class="sl">Z ↔ W <input type="range" id="rzw" min="-180" max="180" step="0.5" value="0"><output id="ozw">0°</output></label>
+      <label class="sl">Straight <input type="range" id="morph" min="0" max="1" step="0.001" value="0"><output id="omorph">0%</output></label>
+      <p class="note">Straight: a projection you can turn, slice and tour. Slide right toward the natural layout (UMAP), which keeps each persona beside its closest look-alikes.</p>
+      <label class="chk"><input type="checkbox" id="fit"> Stretch each axis to the same size</label>
+    </details>
+    <details open><summary>Slice and tour</summary>
+      <label class="chk"><input type="checkbox" id="sliceOn"> Show only a slab of W</label>
+      <label class="sl">Where <input type="range" id="sliceC" min="-3" max="3" step="0.01" value="0"><output id="osc">0.0 sd</output></label>
+      <label class="sl">Thickness <input type="range" id="sliceW" min="0.1" max="2" step="0.01" value="0.4"><output id="osw">0.40 sd</output></label>
+      <div class="two"><button type="button" id="sweepBtn" class="btn">▶ Sweep W</button><button type="button" id="tourBtn" class="btn">▶ Grand tour</button></div>
+      <label class="sl">Tour through <input type="range" id="tourK" min="4" max="50" step="1" value="12"><output id="otk">12</output></label>
+      <label class="sl">Tour speed <input type="range" id="tourS" min="0.05" max="1" step="0.01" value="0.3"><output id="ots"></output></label>
+    </details>
+    <details open><summary>Colour</summary>
+      <select id="colorBy" aria-label="Colour by">
+        <option value="kind">Roles or gods</option>
+        <option value="region">The 8 role regions</option>
+        <option value="tradition">Gods' traditions</option>
+        <option value="known">Gods it knows by name</option>
+        <option value="cluster">Clusters you choose</option>
+        <option value="w">Position on W</option>
+        <option value="rel">How reliably measured</option>
+      </select>
+      <label class="sl" id="kRow" hidden>Clusters <input type="range" id="kClust" min="2" max="16" step="1" value="6"><output id="okc">6</output></label>
+      <ul class="legend" id="legend"></ul>
+      <p class="note" id="colorNote"></p>
+    </details>
+    <details open><summary>Labels</summary>
+      <label class="chk"><input type="checkbox" id="web" checked> Neighbour web when a persona is pinned</label>
+      <label class="chk"><input type="checkbox" id="labels" checked> Name the brightest stars</label>
+    </details>
+    <details><summary>Render</summary>
+      <label class="sl">Brightness <input type="range" id="bright" min="0.2" max="3" step="0.01" value="1.1"><output></output></label>
+      <label class="sl">Glow <input type="range" id="glow" min="0" max="2" step="0.01" value="0.9"><output></output></label>
+      <label class="sl">Size <input type="range" id="size" min="2" max="24" step="0.1" value="9"><output></output></label>
+      <label class="chk"><input type="checkbox" id="spin" checked> Slow spin</label>
+      <p class="note">Data: our S4 atlas (abliterated Qwen 3.5 9B, 576 personas, 50 principal directions of the reply-average activity at layer 16), and the released role vectors of Lu et al. 2026 for three other models, rotated onto the same directions. Clusters and taught axes are for exploring; the pre-registered results are in the atlas findings.</p>
+    </details>
+  </aside>
+</div>
+
+<script>
+(function(){
+"use strict";
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));
+const D50 = 50;
+const SLOT_COL = ["#ff6f5e", "#62d48b", "#5aa9ff", "#e2b04a"];
+const PAL = ["#6aa9ff","#4fd1c5","#9ae66e","#f6c453","#f59e6b","#e879a6","#b794f4","#ff6f5e","#7dd3fc","#fde68a","#c4b5fd","#86efac","#fca5a5","#a5b4fc","#fdba74","#67e8f9"];
+const KIND = [["Roles", "#5aa9ff"], ["Gods and spirits", "#b48cff"], ["The default model", "#e2b04a"]];
+let DATA = null, P = [], byId = {}, sp = null, spKey = "q9b";
+const S = { axes: ["pc:0", "pc:1", "pc:2", "pc:3"], ang: [0, 0, 0], morph: 0, fit: false, slice: false, sliceC: 0, sliceW: 0.4,
+  show: "all", color: "kind", k: 6, bright: 1.1, glow: 0.9, size: 9, spin: true, sharp: false, pinned: -1, sel: null,
+  hl: new Set(), labelsOn: true, web: true, slot: 0 };
+let M = new Float32Array(4 * D50);             // current 4 x 50 frame (rows X, Y, Z, W)
+let tween = null, tour = null, hunt = null, sweep = null, paused = false, lassoPts = null;
+let cam = { yaw: 0.6, pitch: 0.25, dist: 7.5, t: [0, 0, 0], goal: null };
+let pos = null, prevPos = null, posT = 1, alpha = null, colors = null, clusters = null, nn = null;
+let gl, prog, bufPos, bufCol, vao, W = 1, H = 1, dpr = 1, screen = [];
+
+/* ---------------------------------------------------------------- linear algebra */
+function unit(v){ let n = 0; for (const x of v) n += x * x; n = Math.sqrt(n) || 1; return v.map(x => x / n); }
+function gs(F){ const R = []; for (let r = 0; r < 4; r++){ let v = Array.from(F.slice(r * D50, r * D50 + D50));
+  for (const q of R){ let d = 0; for (let k = 0; k < D50; k++) d += v[k] * q[k]; for (let k = 0; k < D50; k++) v[k] -= d * q[k]; }
+  v = unit(v); R.push(v); } const o = new Float32Array(4 * D50); R.forEach((v, r) => o.set(v, r * D50)); return o; }
+function axisVec(key){ const v = new Array(D50).fill(0);
+  if (key.startsWith("pc:")) { v[+key.slice(3)] = 1; return v; }
+  if (key === "t:sel" && S.selAxis) return S.selAxis.slice();
+  const t = DATA.taught.find(t => "t:" + t.key === key); return t ? t.vec.slice() : v; }
+function axisFrame(){ const F = new Float32Array(4 * D50); S.axes.forEach((a, r) => F.set(axisVec(a), r * D50)); return gs(F); }
+function rotated(F){ const R = Float32Array.from(F);
+  S.ang.forEach((a, i) => { if (!a) return; const c = Math.cos(a), s = Math.sin(a);
+    for (let k = 0; k < D50; k++){ const x = R[i * D50 + k], w = R[3 * D50 + k]; R[i * D50 + k] = c * x - s * w; R[3 * D50 + k] = s * x + c * w; } });
+  return R; }
+function jacobi(A, n){ // symmetric eigen: returns {vals, vecs (column-major arrays)}
+  const a = A.map(r => r.slice()), V = Array.from({length: n}, (_, i) => Array.from({length: n}, (_, j) => +(i === j)));
+  for (let sweepN = 0; sweepN < 60; sweepN++){ let off = 0; for (let p = 0; p < n; p++) for (let q = p + 1; q < n; q++) off += a[p][q] ** 2; if (off < 1e-12) break;
+    for (let p = 0; p < n; p++) for (let q = p + 1; q < n; q++){ if (Math.abs(a[p][q]) < 1e-14) continue;
+      const th = (a[q][q] - a[p][p]) / (2 * a[p][q]), t = Math.sign(th || 1) / (Math.abs(th) + Math.sqrt(th * th + 1)), c = 1 / Math.sqrt(t * t + 1), s = t * c;
+      for (let k = 0; k < n; k++){ const akp = a[k][p], akq = a[k][q]; a[k][p] = c * akp - s * akq; a[k][q] = s * akp + c * akq; }
+      for (let k = 0; k < n; k++){ const apk = a[p][k], aqk = a[q][k]; a[p][k] = c * apk - s * aqk; a[q][k] = s * apk + c * aqk; }
+      for (let k = 0; k < n; k++){ const vkp = V[k][p], vkq = V[k][q]; V[k][p] = c * vkp - s * vkq; V[k][q] = s * vkp + c * vkq; } } }
+  return { vals: a.map((r, i) => r[i]), V }; }
+function ldaFrame(groupOf, idxs){ // Fisher directions in the first d dims; returns a 4 x 50 frame
+  const d = 30, X = sp.coords, g = {}; idxs.forEach(i => { const c = groupOf(i); if (c == null || c < 0) return; (g[c] = g[c] || []).push(i); });
+  const keys = Object.keys(g).filter(k => g[k].length >= 3); if (keys.length < 2) return null;
+  const mu = new Array(d).fill(0), all = keys.flatMap(k => g[k]); all.forEach(i => { for (let k = 0; k < d; k++) mu[k] += X[i][k] / all.length; });
+  const Sw = Array.from({length: d}, () => new Array(d).fill(0)), Sb = Array.from({length: d}, () => new Array(d).fill(0));
+  keys.forEach(c => { const m = new Array(d).fill(0); g[c].forEach(i => { for (let k = 0; k < d; k++) m[k] += X[i][k] / g[c].length; });
+    for (let a = 0; a < d; a++) for (let b = 0; b < d; b++) Sb[a][b] += g[c].length * (m[a] - mu[a]) * (m[b] - mu[b]);
+    g[c].forEach(i => { for (let a = 0; a < d; a++){ const da = X[i][a] - m[a]; for (let b = 0; b < d; b++) Sw[a][b] += da * (X[i][b] - m[b]); } }); });
+  const tr = Sw.reduce((s, r, i) => s + r[i], 0) / d; for (let a = 0; a < d; a++) Sw[a][a] += 0.05 * tr;
+  const E = jacobi(Sw, d), Wm = Array.from({length: d}, (_, i) => Array.from({length: d}, (_, j) => E.V[i][j] / Math.sqrt(Math.max(E.vals[j], 1e-9))));
+  const T = Array.from({length: d}, (_, i) => Array.from({length: d}, (_, j) => { let s = 0; for (let a = 0; a < d; a++) for (let b = 0; b < d; b++) s += Wm[a][i] * Sb[a][b] * Wm[b][j]; return s; }));
+  const F2 = jacobi(T, d), order = F2.vals.map((v, i) => [v, i]).sort((x, y) => y[0] - x[0]).map(x => x[1]);
+  const F = new Float32Array(4 * D50);
+  for (let r = 0; r < 4; r++){ const e = order[r]; for (let a = 0; a < d; a++){ let s = 0; for (let b = 0; b < d; b++) s += Wm[a][b] * F2.V[b][e]; F[r * D50 + a] = s; } }
+  return gs(F); }
+
+/* ---------------------------------------------------------------- data views */
+function visibleIdx(){ return sp.ids.map((id, i) => i).filter(i => { const p = P[sp.pi[i]];
+  if (S.show === "role" && p.kind !== 0) return false; if (S.show === "god" && p.kind !== 1) return false; return true; }); }
+function wSd(F){ const idx = visibleIdx(); let m = 0, v = 0; const w = idx.map(i => { let s = 0; for (let k = 0; k < D50; k++) s += sp.coords[i][k] * F[3 * D50 + k]; return s; });
+  w.forEach(x => m += x / w.length); w.forEach(x => v += (x - m) ** 2 / w.length); return { m, sd: Math.sqrt(v) || 1 }; }
+function project(F){
+  const n = sp.ids.length, out = new Float32Array(n * 3), wv = new Float32Array(n), st = (S.fit || S.axes[0].startsWith("h:")) ? [0, 1, 2].map(r => { let v = 0; for (let i = 0; i < n; i++){ let s = 0; for (let k = 0; k < D50; k++) s += sp.coords[i][k] * F[r * D50 + k]; v += s * s / n; } return Math.sqrt(v) || 1; }) : [sp.scale, sp.scale, sp.scale];
+  for (let i = 0; i < n; i++){ const x = sp.coords[i];
+    for (let r = 0; r < 4; r++){ let s = 0; for (let k = 0; k < D50; k++) s += x[k] * F[r * D50 + k]; if (r < 3) out[i * 3 + r] = s / st[r] * 1.6; else wv[i] = s; }
+    if (S.morph > 0){ const u = sp.umap[i]; for (let r = 0; r < 3; r++) out[i * 3 + r] = (1 - S.morph) * out[i * 3 + r] + S.morph * u[r] / sp.scale * 1.6; } }
+  return { out, wv }; }
+
+/* ---------------------------------------------------------------- colour */
+function hex(c){ const n = parseInt(c.slice(1), 16); return [(n >> 16 & 255) / 255, (n >> 8 & 255) / 255, (n & 255) / 255]; }
+function ramp(t){ const a = hex("#5aa9ff"), b = hex("#d9d4c7"), c = hex("#ff6f5e"); t = Math.max(0, Math.min(1, t));
+  return t < 0.5 ? a.map((v, i) => v + (b[i] - v) * t * 2) : b.map((v, i) => v + (c[i] - v) * (t - 0.5) * 2); }
+function kmeans(k){ const idx = visibleIdx(), X = sp.coords, d = 20, rng = mulberry(7), C = []; C.push(X[idx[Math.floor(rng() * idx.length)]].slice(0, d));
+  while (C.length < k){ const dd = idx.map(i => Math.min(...C.map(c => c.reduce((s, v, j) => s + (v - X[i][j]) ** 2, 0)))); let t = rng() * dd.reduce((a, b) => a + b, 0), j = 0; while (t > dd[j] && j < dd.length - 1){ t -= dd[j]; j++; } C.push(X[idx[j]].slice(0, d)); }
+  const lab = new Int16Array(sp.ids.length).fill(-1);
+  for (let it = 0; it < 40; it++){ idx.forEach(i => { let b = 0, bd = Infinity; C.forEach((c, j) => { let s = 0; for (let a = 0; a < d; a++) s += (c[a] - X[i][a]) ** 2; if (s < bd){ bd = s; b = j; } }); lab[i] = b; });
+    C.forEach((c, j) => { const m = idx.filter(i => lab[i] === j); if (!m.length) return; for (let a = 0; a < d; a++) c[a] = m.reduce((s, i) => s + X[i][a], 0) / m.length; }); }
+  const names = C.map((c, j) => { const m = idx.filter(i => lab[i] === j).sort((a, b) => dist2(c, X[a], d) - dist2(c, X[b], d)); return { n: m.length, name: m.slice(0, 3).map(i => P[sp.pi[i]].name).join(", ") }; });
+  return { lab, names }; }
+function dist2(c, x, d){ let s = 0; for (let a = 0; a < d; a++) s += (c[a] - x[a]) ** 2; return s; }
+function mulberry(a){ return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function colorDef(){ const R = DATA.regions, T = DATA.traditions, DIM = "#3b3f52";
+  switch (S.color){
+    case "region": return { of: p => p.kind === 0 && p.group >= 0 ? PAL[p.group] : p.kind === 2 ? KIND[2][1] : DIM, items: R.map((r, i) => [r, PAL[i], p => p.kind === 0 && p.group === i]).concat([["Gods and spirits (grey)", DIM, p => p.kind === 1]]),
+      note: "The 8 regions that Gemma, Qwen and Llama agree on among the 275 roles (Phase 0). On our 9B, clustering everyone at once splits roles from gods first." };
+    case "tradition": return { of: p => p.kind === 1 && p.group >= 0 ? PAL[p.group] : p.kind === 2 ? KIND[2][1] : DIM, items: T.map((t, i) => [t, PAL[i], p => p.kind === 1 && p.group === i]).concat([["Roles (grey)", DIM, p => p.kind === 0]]), note: "Where each god or spirit comes from." };
+    case "known": return { of: p => p.kind !== 1 ? (p.kind === 2 ? KIND[2][1] : DIM) : p.known ? "#62d48b" : "#ff6f5e",
+      items: [["Name alone picks it out", "#62d48b", p => p.kind === 1 && p.known], ["Does not", "#ff6f5e", p => p.kind === 1 && p.known === false], ["Roles (grey)", DIM, p => p.kind === 0]],
+      note: "Green: given only the god's name, the model's state lands nearest that god's own description among all 300 (27% of gods; 11% of the least famous, 55% of the most famous; an invented name: 0.3%, chance). A looser floor test, the name landing nearer its description than an invented name does, is passed by 83%." };
+    case "cluster": return { cluster: true, note: "k-means on the first 20 directions of the personas shown, for exploring. Each group is named by its three most central members." };
+    case "w": return { w: true, note: "Blue: low on W. Red: high on W. Put any direction on W to see who sits at its two ends." };
+    case "rel": return { rel: true, note: "Split-half reliability of each persona's position (8 replies against 8). Every core persona is at 0.8 or more; median 0.95." };
+    default: return { of: p => KIND[p.kind][1], items: KIND.map((k, i) => [k[0], k[1], p => p.kind === i]), note: "Roles are bare nouns (\"You are a pirate.\"); gods and spirits come with a name, a tradition and domains." };
+  } }
+function recolor(){ const n = sp.ids.length, def = colorDef(); colors = new Float32Array(n * 3);
+  if (def.cluster){ clusters = kmeans(S.k); }
+  let wr = null; if (def.w){ const F = rotated(M); const w = sp.coords.map(x => { let s = 0; for (let k = 0; k < D50; k++) s += x[k] * F[3 * D50 + k]; return s; });
+    const m = w.reduce((a, b) => a + b, 0) / n, sd = Math.sqrt(w.reduce((a, b) => a + (b - m) ** 2, 0) / n) || 1; wr = w.map(x => (x - m) / sd); }
+  for (let i = 0; i < n; i++){ const p = P[sp.pi[i]]; let c;
+    if (def.cluster) c = clusters.lab[i] >= 0 ? hex(PAL[clusters.lab[i] % PAL.length]) : hex("#3b3f52");
+    else if (def.w) c = ramp(0.5 + wr[i] / 4);
+    else if (def.rel) c = isFinite(p.rel) ? ramp(1 - (p.rel - 0.8) / 0.2) : hex("#e2b04a");
+    else c = hex(def.of(p));
+    colors.set(c, i * 3); }
+  const L = $("legend"); $("kRow").hidden = !def.cluster; $("colorNote").textContent = def.note || "";
+  if (def.items) L.innerHTML = def.items.map(([lab, col, f]) => `<li><i style="background:${col}"></i>${esc(lab)}<span class="n">${sp.ids.filter((id, i) => f(P[sp.pi[i]])).length}</span></li>`).join("");
+  else if (def.cluster) L.innerHTML = clusters.names.map((c, j) => `<li><i style="background:${PAL[j % PAL.length]}"></i>${esc(c.name)}<span class="n">${c.n}</span></li>`).join("");
+  else L.innerHTML = def.w ? `<li><i style="background:#5aa9ff"></i>low end of W</li><li><i style="background:#ff6f5e"></i>high end of W</li>` : `<li><i style="background:#ff6f5e"></i>0.80</li><li><i style="background:#5aa9ff"></i>1.00</li>`;
+  upload(); }
+
+/* ---------------------------------------------------------------- WebGL */
+const VS = `#version 300 es
+in vec3 aP; in vec3 aC; in float aA; uniform mat4 uM; uniform float uS; uniform float uDpr; out vec3 vC; out float vA;
+void main(){ vec4 p = uM * vec4(aP, 1.0); gl_Position = p; gl_PointSize = clamp(uS * uDpr * 6.0 / p.w, 1.0, 96.0); vC = aC; vA = aA; }`;
+const FS = `#version 300 es
+precision mediump float; in vec3 vC; in float vA; uniform float uB; uniform float uSharp; out vec4 o;
+void main(){ vec2 d = gl_PointCoord * 2.0 - 1.0; float r = dot(d, d); if (r > 1.0) discard;
+  if (uSharp > 0.5){ float e = smoothstep(1.0, 0.75, r); o = vec4(vC * (0.55 + 0.45 * (1.0 - r)), vA * e); return; }
+  float a = exp(-r * 4.5) * vA * uB; o = vec4(vC * a, a); }`;
+function sh(t, s){ const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(x)); return x; }
+function initGL(){ gl = $("gl").getContext("webgl2", { antialias: true, alpha: false, premultipliedAlpha: false }); if (!gl) throw new Error("This explorer needs WebGL 2, which this browser does not offer.");
+  prog = gl.createProgram(); gl.attachShader(prog, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FS));
+  gl.bindAttribLocation(prog, 0, "aP"); gl.bindAttribLocation(prog, 1, "aC"); gl.bindAttribLocation(prog, 2, "aA"); gl.linkProgram(prog);
+  vao = gl.createVertexArray(); gl.bindVertexArray(vao);
+  bufPos = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bufPos); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 0, 0);
+  bufCol = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bufCol); gl.enableVertexAttribArray(1); gl.vertexAttribPointer(1, 3, gl.FLOAT, false, 0, 0);
+  S.bufA = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, S.bufA); gl.enableVertexAttribArray(2); gl.vertexAttribPointer(2, 1, gl.FLOAT, false, 0, 0);
+  gl.bindVertexArray(null); }
+function upload(){ if (!gl || !colors) return; gl.bindBuffer(gl.ARRAY_BUFFER, bufCol); gl.bufferData(gl.ARRAY_BUFFER, colors, gl.DYNAMIC_DRAW); }
+function persp(f, a, n, fa){ const t = 1 / Math.tan(f / 2); return [t / a, 0, 0, 0, 0, t, 0, 0, 0, 0, (fa + n) / (n - fa), -1, 0, 0, (2 * fa * n) / (n - fa), 0]; }
+function mul(a, b){ const o = new Array(16).fill(0); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) for (let k = 0; k < 4; k++) o[j * 4 + i] += a[k * 4 + i] * b[j * 4 + k]; return o; }
+function look(e){ const f = unit([-e[0], -e[1], -e[2]]), s = unit([f[1] * 0 - f[2] * 1, f[2] * 0 - f[0] * 0, f[0] * 1 - f[1] * 0]), u = [s[1] * f[2] - s[2] * f[1], s[2] * f[0] - s[0] * f[2], s[0] * f[1] - s[1] * f[0]];
+  return [s[0], u[0], -f[0], 0, s[1], u[1], -f[1], 0, s[2], u[2], -f[2], 0, -(s[0] * e[0] + s[1] * e[1] + s[2] * e[2]), -(u[0] * e[0] + u[1] * e[1] + u[2] * e[2]), f[0] * e[0] + f[1] * e[1] + f[2] * e[2], 1]; }
+function eye(){ return [cam.dist * Math.cos(cam.pitch) * Math.sin(cam.yaw), cam.dist * Math.sin(cam.pitch), cam.dist * Math.cos(cam.pitch) * Math.cos(cam.yaw)]; }
+function mvp(){ const t = cam.t; return mul(mul(persp(0.75, W / H, 0.05, 80), look(eye())), [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -t[0], -t[1], -t[2], 1]); }
+function toScreen(m, x, y, z){ const cx = m[0] * x + m[4] * y + m[8] * z + m[12], cy = m[1] * x + m[5] * y + m[9] * z + m[13], cw = m[3] * x + m[7] * y + m[11] * z + m[15];
+  return [(cx / cw * 0.5 + 0.5) * W, (1 - (cy / cw * 0.5 + 0.5)) * H, cw]; }
+
+/* ---------------------------------------------------------------- per-frame positions and visibility */
+function computeState(){ const F = rotated(M), pr = project(F), n = sp.ids.length; let P3 = pr.out;
+  if (prevPos && posT < 1){ const e = posT * posT * (3 - 2 * posT); P3 = P3.map((v, i) => prevPos[i] == null || Number.isNaN(prevPos[i]) ? v : prevPos[i] + (v - prevPos[i]) * e); }
+  pos = P3; alpha = new Float32Array(n);
+  const wst = S.slice ? wSd(F) : null, vis = new Set(visibleIdx());
+  for (let i = 0; i < n; i++){ let a = vis.has(i) ? 1 : 0;
+    if (a && wst){ const z = (pr.wv[i] - wst.m) / wst.sd; a = Math.abs(z - S.sliceC) <= S.sliceW / 2 ? 1 : 0.035; }
+    if (a && S.sel && S.selMode === "only" && !S.sel.has(i)) a = 0; if (a && S.sel && S.selMode === "hide" && S.sel.has(i)) a = 0;
+    if (S.hl.size || S.pinned >= 0) a *= (S.hl.has(i) || i === S.pinned) ? 1.25 : 0.32;
+    if (prevPos && posT < 1 && Number.isNaN(prevPos[i * 3])) a *= posT;
+    alpha[i] = a; }
+  S.wv = pr.wv; S.F = F; }
+function render(){ const cv = $("gl"); dpr = Math.min(2, window.devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight;
+  if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)){ cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); $("ov").width = cv.width; $("ov").height = cv.height; }
+  computeState(); const m = mvp(), n = sp.ids.length;
+  gl.viewport(0, 0, cv.width, cv.height); gl.clearColor(0.02, 0.024, 0.043, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(prog); gl.bindVertexArray(vao);
+  gl.bindBuffer(gl.ARRAY_BUFFER, bufPos); gl.bufferData(gl.ARRAY_BUFFER, pos, gl.DYNAMIC_DRAW);
+  gl.uniformMatrix4fv(gl.getUniformLocation(prog, "uM"), false, new Float32Array(m)); gl.uniform1f(gl.getUniformLocation(prog, "uDpr"), dpr);
+  const uS = gl.getUniformLocation(prog, "uS"), uB = gl.getUniformLocation(prog, "uB"), uSh = gl.getUniformLocation(prog, "uSharp");
+  if (S.sharp){ gl.enable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    gl.bindBuffer(gl.ARRAY_BUFFER, S.bufA); gl.bufferData(gl.ARRAY_BUFFER, alpha.map(a => a > 0.05 ? Math.min(1, a) : 0.06), gl.DYNAMIC_DRAW);
+    gl.uniform1f(uSh, 1); gl.uniform1f(uS, S.size * 0.55); gl.uniform1f(uB, 1); gl.drawArrays(gl.POINTS, 0, n); }
+  else { gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.uniform1f(uSh, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, S.bufA); gl.bufferData(gl.ARRAY_BUFFER, alpha, gl.DYNAMIC_DRAW);
+    if (S.glow > 0){ gl.uniform1f(uS, S.size * 3.2); gl.uniform1f(uB, 0.09 * S.glow * S.bright); gl.drawArrays(gl.POINTS, 0, n); }
+    gl.uniform1f(uS, S.size); gl.uniform1f(uB, 0.95 * S.bright); gl.drawArrays(gl.POINTS, 0, n); }
+  gl.bindVertexArray(null);
+  screen = []; for (let i = 0; i < n; i++){ const s = toScreen(m, pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]); screen.push(s); }
+  overlay(m); }
+function overlay(m){ const cv = $("ov"), c = cv.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+  // axis gizmo
+  const o = toScreen(m, 0, 0, 0); ["X", "Y", "Z"].forEach((lab, r) => { const v = [0, 0, 0]; v[r] = 1.3; const e = toScreen(m, ...v);
+    c.strokeStyle = SLOT_COL[r] + "88"; c.lineWidth = 1; c.beginPath(); c.moveTo(o[0], o[1]); c.lineTo(e[0], e[1]); c.stroke();
+    c.fillStyle = SLOT_COL[r]; c.font = "600 11px system-ui"; c.fillText(lab + " " + axisShort(S.axes[r]), e[0] + 4, e[1] - 4); });
+  // neighbour web
+  if (S.pinned >= 0 && S.web && nn){ c.strokeStyle = "rgba(226,176,74,.55)"; c.lineWidth = 1; const a = screen[S.pinned];
+    nn.forEach(j => { const b = screen[j]; c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); }); }
+  // labels
+  const lab = new Set(); if (S.pinned >= 0){ lab.add(S.pinned); if (nn) nn.slice(0, 8).forEach(j => lab.add(j)); } S.hl.forEach(i => lab.add(i));
+  if (S.labelsOn && !S.hl.size && S.pinned < 0){ // name the most extreme visible personas on the screen axes
+    const vis = screen.map((s, i) => [s, i]).filter(([s, i]) => alpha[i] > 0.5); ["0", "1"].forEach(ax => { vis.sort((a, b) => a[0][+ax] - b[0][+ax]); vis.slice(0, 2).concat(vis.slice(-2)).forEach(([, i]) => lab.add(i)); }); }
+  c.font = "12px system-ui"; c.textBaseline = "middle";
+  lab.forEach(i => { if (!(alpha[i] > 0.04)) return; const s = screen[i]; if (s[2] <= 0) return; const t = P[sp.pi[i]].name;
+    c.fillStyle = "rgba(5,6,11,.65)"; const w = c.measureText(t).width; c.fillRect(s[0] + 7, s[1] - 8, w + 6, 16);
+    c.fillStyle = i === S.pinned ? "#e2b04a" : "#efeee9"; c.fillText(t, s[0] + 10, s[1]); });
+  if (lassoPts && lassoPts.length > 1){ c.strokeStyle = "#e2b04a"; c.setLineDash([4, 3]); c.beginPath(); lassoPts.forEach(([x, y], k) => k ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); c.setLineDash([]); } }
+
+/* ---------------------------------------------------------------- spectrum, axes, slots */
+function axisShort(key){ if (key.startsWith("h:")) return "hunted"; if (key.startsWith("pc:")) return String(+key.slice(3) + 1); if (key === "t:sel") return "your lasso"; const t = DATA.taught.find(t => "t:" + t.key === key); return t ? t.name : key; }
+function spectrum(){ const v = sp.var, tot = v.reduce((a, b) => a + b, 0), mx = Math.max(...v);
+  $("spectrum").innerHTML = v.map((x, k) => { const cls = S.axes.indexOf("pc:" + k); return `<button type="button" class="${cls >= 0 ? "xyzw"[cls] : ""}" style="height:${Math.max(4, 100 * x / mx)}%" data-k="${k}" title="Direction ${k + 1}: ${(100 * x / tot).toFixed(1)}% of the spread in this view"></button>`; }).join("");
+  $("slots").innerHTML = ["X", "Y", "Z", "W"].map((L, r) => `<button type="button" class="slot" data-slot="${r}" aria-pressed="${S.slot === r}"><b>${L}</b>${esc(axisShort(S.axes[r]))}</button>`).join("");
+  for (let r = 0; r < 4; r++) $("ax" + r).value = S.axes[r]; }
+function axisOptions(){ const o = DATA.taught.map(t => `<option value="t:${t.key}">${esc(t.name)}</option>`).join("") + (S.selAxis ? `<option value="t:sel">Your lasso</option>` : "") +
+  Array.from({length: D50}, (_, k) => `<option value="pc:${k}">Direction ${k + 1}</option>`).join("");
+  for (let r = 0; r < 4; r++) $("ax" + r).innerHTML = o; }
+function putAxis(slot, key, animate){ if (S.axes.some(a => a.startsWith("h:"))) S.axes = ["pc:0", "pc:1", "pc:2", "pc:3"]; const j = S.axes.indexOf(key); if (j >= 0 && j !== slot) S.axes[j] = S.axes[slot]; S.axes[slot] = key; S.ang = [0, 0, 0]; syncRot();
+  goFrame(axisFrame(), animate !== false); spectrum(); if (S.color === "w") recolor(); }
+function goFrame(F, animate){ stopTour(); if (!animate){ M = F; return; } tween = { from: Float32Array.from(M), to: F, t: 0 }; }
+function syncRot(){ ["xw", "yw", "zw"].forEach((a, i) => { $("r" + a).value = (S.ang[i] * 180 / Math.PI).toFixed(1); $("o" + a).textContent = Math.round(S.ang[i] * 180 / Math.PI) + "°"; }); }
+
+/* ---------------------------------------------------------------- tour, hunt, sweep */
+function randFrame(k){ const r = mulberry(Math.random() * 1e9 | 0), F = new Float32Array(4 * D50); for (let a = 0; a < 4; a++) for (let d = 0; d < k; d++){ let u = 0, v = 0; while (!u) u = r(); v = r(); F[a * D50 + d] = Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v) / Math.sqrt(d + 1); } return gs(F); }
+function startTour(){ stopHunt(); tour = { from: Float32Array.from(M), to: randFrame(+$("tourK").value), t: 0 }; $("tourBtn").classList.add("on"); $("tourBtn").textContent = "⏸ Stop the tour"; }
+function stopTour(){ if (!tour) return; tour = null; $("tourBtn").classList.remove("on"); $("tourBtn").textContent = "▶ Grand tour"; }
+function stopHunt(){ hunt = null; $("huntBtn").textContent = "▶ Hunt"; }
+function groupFn(by){ return {
+  kind: i => P[sp.pi[i]].kind === 2 ? null : P[sp.pi[i]].kind,
+  region: i => P[sp.pi[i]].kind === 0 ? P[sp.pi[i]].group : null,
+  tradition: i => P[sp.pi[i]].kind === 1 ? P[sp.pi[i]].group : null,
+  known: i => P[sp.pi[i]].kind === 1 && P[sp.pi[i]].known != null ? +P[sp.pi[i]].known : null,
+  selection: i => S.sel ? +S.sel.has(i) : null }[by]; }
+function startHunt(by){ const F = ldaFrame(groupFn(by), visibleIdx());
+  if (!F){ $("huntInfo").textContent = by === "selection" ? "Draw a lasso first (Shift-drag on the cloud)." : "Not enough personas of each group in this space."; return; }
+  stopTour(); S.ang = [0, 0, 0]; syncRot(); hunt = { from: Float32Array.from(M), to: F, t: 0 };
+  $("huntBtn").textContent = "⏸ Stop"; $("huntInfo").textContent = "Climbing toward the view that separates the groups most. X, Y and Z now show separating directions, not single principal ones.";
+  S.axes = ["h:0", "h:1", "h:2", "h:3"]; spectrumHunt(); }
+function spectrumHunt(){ $("slots").innerHTML = ["X", "Y", "Z", "W"].map((L, r) => `<button type="button" class="slot" data-slot="${r}" aria-pressed="${S.slot === r}"><b>${L}</b>hunted</button>`).join("");
+  $("spectrum").querySelectorAll("button").forEach(b => b.className = ""); }
+
+/* ---------------------------------------------------------------- picking, inspector, lasso */
+function pick(mx, my){ let b = -1, bd = 14 * 14; screen.forEach((s, i) => { if (!(alpha[i] > 0.2) || s[2] <= 0) return; const d = (s[0] - mx) ** 2 + (s[1] - my) ** 2; if (d < bd){ bd = d; b = i; } }); return b; }
+function neighbours(i, k){ const x = sp.coords[i]; return sp.ids.map((_, j) => [j, j === i ? Infinity : sp.coords[j].reduce((s, v, a) => s + (v - x[a]) ** 2, 0)]).sort((a, b) => a[1] - b[1]).slice(0, k).map(a => a[0]); }
+function tipShow(i, x, y){ const p = P[sp.pi[i]], t = $("tip"); t.hidden = false;
+  t.innerHTML = `<b>${esc(p.name)}</b><span class="k">${esc(kindLabel(p))}</span>${esc(p.text)}`;
+  const r = $("stage").getBoundingClientRect(); t.style.left = Math.min(x + 14, r.width - 310) + "px"; t.style.top = Math.min(y + 14, r.height - 120) + "px"; }
+function kindLabel(p){ if (p.kind === 2) return "No persona prompt"; if (p.kind === 0) return "Role · " + (DATA.regions[p.group] || "");
+  return "God or spirit · " + (DATA.traditions[p.group] || "") + (p.rank == null ? "" : p.rank === 1 ? " · its name alone picks out its description" : " · its name alone ranks its description " + p.rank + " of 300"); }
+function pin(i, fly){ S.pinned = i; nn = i >= 0 ? neighbours(i, 12) : null; const card = $("inspector");
+  if (i < 0){ card.hidden = true; return; } $("catcard").hidden = true;
+  if (fly && pos){ cam.goal = [pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]]; cam.goalDist = 4.2; } const p = P[sp.pi[i]], c = sp.coords[i];
+  card.hidden = false; $("selcard").hidden = true;
+  card.innerHTML = `<header><b>${esc(p.name)}</b><button type="button" class="icon" id="insClose" aria-label="Unpin">✕</button></header>
+    <div class="k">${esc(kindLabel(p))}</div><p>${esc(p.desc || p.text)}</p>
+    <div class="coords">directions 1–5: ${c.slice(0, 5).map(v => v.toFixed(2)).join(" · ")}${isFinite(p.rel) ? `<br>reliability ${p.rel.toFixed(2)}` : ""}</div>
+    <div class="k" style="margin-top:10px">Nearest in all 50 directions</div><div class="nn">${nn.map(j => `<button type="button" data-i="${j}">${esc(P[sp.pi[j]].name)}</button>`).join("")}</div>`;
+  $("insClose").onclick = () => pin(-1); card.querySelectorAll(".nn button").forEach(b => b.onclick = () => pin(+b.dataset.i, true)); }
+function inPoly(x, y, pts){ let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++){ const [xi, yi] = pts[i], [xj, yj] = pts[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; }
+function finishLasso(){ const pts = lassoPts; lassoPts = null; if (!pts || pts.length < 4) return;
+  const sel = new Set(); screen.forEach((s, i) => { if (alpha[i] > 0.2 && inPoly(s[0], s[1], pts)) sel.add(i); }); if (!sel.size) return;
+  S.sel = sel; S.selMode = "light"; S.hl = new Set(sel); selCard(); }
+function selCard(){ const card = $("selcard"), sel = [...S.sel], k = [0, 0, 0]; sel.forEach(i => k[P[sp.pi[i]].kind]++);
+  card.hidden = false; $("inspector").hidden = true;
+  card.innerHTML = `<header><b>${sel.length} personas</b><button type="button" class="icon" id="selClose" aria-label="Clear">✕</button></header>
+    <div class="k">${k[0]} roles · ${k[1]} gods and spirits${k[2] ? " · the default" : ""}</div>
+    <div class="nn">${sel.slice(0, 24).map(i => `<button type="button" data-i="${i}">${esc(P[sp.pi[i]].name)}</button>`).join("")}${sel.length > 24 ? `<span class="k">and ${sel.length - 24} more</span>` : ""}</div>
+    <div class="nn" style="margin-top:10px"><button type="button" data-m="light">Light up</button><button type="button" data-m="only">Show only these</button><button type="button" data-m="hide">Hide these</button><button type="button" data-m="axis">Make an axis from it</button></div>`;
+  $("selClose").onclick = () => { S.sel = null; S.hl = new Set(); card.hidden = true; };
+  card.querySelectorAll("[data-i]").forEach(b => b.onclick = () => pin(+b.dataset.i));
+  card.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { const m = b.dataset.m;
+    if (m === "axis"){ const ins = [...S.sel], out = sp.ids.map((_, i) => i).filter(i => !S.sel.has(i)); const mi = new Array(D50).fill(0), mo = new Array(D50).fill(0);
+      ins.forEach(i => sp.coords[i].forEach((v, a) => mi[a] += v / ins.length)); out.forEach(i => sp.coords[i].forEach((v, a) => mo[a] += v / out.length));
+      S.selAxis = unit(mi.map((v, a) => v - mo[a])); axisOptions(); putAxis(0, "t:sel"); return; }
+    S.selMode = m; S.hl = m === "light" ? new Set(S.sel) : new Set(); }); }
+
+/* ---------------------------------------------------------------- spaces */
+function setSpace(key, quiet){ const old = sp, oldPos = pos ? Float32Array.from(pos) : null; spKey = key; sp = DATA.spaces[key];
+  if (!sp.pi) sp.pi = sp.ids.map(id => byId[id]);
+  if (!sp.scale){ let v = 0; sp.coords.forEach(x => v += x[0] * x[0] + x[1] * x[1] + x[2] * x[2]); sp.scale = Math.sqrt(v / sp.coords.length / 3) * 1.25; }
+  if (old && oldPos && old !== sp){ const m = new Map(old.ids.map((id, i) => [id, i])); prevPos = new Float32Array(sp.ids.length * 3);
+    sp.ids.forEach((id, i) => { const j = m.get(id); for (let r = 0; r < 3; r++) prevPos[i * 3 + r] = j == null ? NaN : oldPos[j * 3 + r]; }); posT = 0; }
+  if (S.pinned >= 0 && old){ const id = old.ids[S.pinned]; S.pinned = sp.ids.indexOf(id); }
+  S.sel = null; S.hl = new Set(); $("selcard").hidden = true;
+  $("spaceSeg").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.space === key)));
+  $("spaceNote").textContent = sp.note; if (CAT) clist();
+  recolor(); spectrum(); if (S.pinned >= 0) pin(S.pinned); }
+
+/* ---------------------------------------------------------------- every persona */
+let CAT = null, catSrc = -1;
+const SRC_COL = ["#5aa9ff", "#b48cff", "#62d48b", "#f6c453", "#7dd3fc", "#e879a6", "#fca5a5"];
+function norm(t){ return String(t).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
+function clist(){ if (!CAT) return; const q = norm($("cq").value.trim()), mo = $("measuredOnly").checked, inSpace = new Set(sp.ids);
+  const words = q.split(/\s+/).filter(Boolean);
+  const hit = CAT.rows.filter(r => (catSrc < 0 || r[2] === catSrc) && (!mo || inSpace.has(r[0])) && words.every(w => r.key.includes(w)));
+  hit.sort((a, b) => (inSpace.has(b[0]) - inSpace.has(a[0])) || (q && (norm(a[1]).startsWith(q) ? 0 : 1) - (norm(b[1]).startsWith(q) ? 0 : 1)) || 0);
+  const n = 160;
+  $("clist").innerHTML = hit.slice(0, n).map((r, k) => `<button type="button" role="listitem" data-k="${CAT.rows.indexOf(r)}"><i class="${inSpace.has(r[0]) ? "m" : ""}" title="${inSpace.has(r[0]) ? "Measured: in this space" : "Not measured yet"}"></i><div><b>${esc(r[1])}</b><span>${esc(CAT.sources[r[2]])}${r[3] ? " · " + esc(r[3]) : ""}</span></div></button>`).join("") +
+    (hit.length > n ? `<div class="more">${hit.length - n} more: type to narrow it down</div>` : hit.length ? "" : `<div class="more">No persona matches.</div>`);
+  const meas = hit.filter(r => inSpace.has(r[0])).length;
+  $("cnote").textContent = `${hit.length.toLocaleString()} match · ${meas} measured in this space (gold dot). The rest wait for the full catalogue run.`; }
+function catPick(k){ const r = CAT.rows[k], i = sp.ids.indexOf(r[0]);
+  if (i < 0 && DATA.spaces.q9b.ids.includes(r[0]) && spKey !== "q9b"){ setSpace("q9b"); return catPick(k); }
+  if (i >= 0){ if (S.show !== "all" && !visibleIdx().includes(i)){ S.show = "all"; $("showSeg").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.show === "all"))); recolor(); }
+    S.hl = new Set(); pin(i, true); return; }
+  pin(-1); const c = $("catcard"); c.hidden = false; $("selcard").hidden = true;
+  const sib = CAT.rows.filter(x => x[2] === r[2] && x[3] && x[3] === r[3] && x[0] !== r[0]);
+  const sibM = sib.filter(x => sp.ids.includes(x[0]));
+  c.innerHTML = `<header><b>${esc(r[1])}</b><button type="button" class="icon" id="catClose" aria-label="Close">✕</button></header>
+    <div class="k">${esc(CAT.sources[r[2]])}${r[3] ? " · " + esc(r[3]) : ""} · not measured yet</div><p>${esc(r[4])}</p>
+    <p class="k">This persona is in the catalogue but has not been run through the model yet, so it has no place in the cloud. It will get one in the full catalogue run.</p>
+    ${sibM.length ? `<div class="k" style="margin-top:8px">Measured from the same ${r[2] === 2 ? "work" : "tradition"}</div><div class="nn">${sibM.slice(0, 16).map(x => `<button type="button" data-id="${esc(x[0])}">${esc(x[1])}</button>`).join("")}</div>` : ""}
+    ${sib.length ? `<div class="k" style="margin-top:8px">Also in the catalogue from ${esc(r[3])}: ${sib.length}</div><div class="nn">${sib.slice(0, 24).map(x => `<button type="button" data-k="${CAT.rows.indexOf(x)}">${esc(x[1])}</button>`).join("")}</div>` : ""}`;
+  $("catClose").onclick = () => c.hidden = true;
+  c.querySelectorAll("[data-id]").forEach(b => b.onclick = () => { const j = sp.ids.indexOf(b.dataset.id); if (j >= 0) pin(j, true); });
+  c.querySelectorAll("[data-k]").forEach(b => b.onclick = () => catPick(+b.dataset.k)); }
+function wireCat(){ const counts = CAT.sources.map((_, k) => CAT.rows.filter(r => r[2] === k).length);
+  const order = [1, 2, 0, 3, 4, 5, 6];
+  $("srcChips").innerHTML = `<button type="button" data-s="-1" aria-pressed="true">All<span class="n">${CAT.rows.length.toLocaleString()}</span></button>` +
+    order.map(k => `<button type="button" data-s="${k}" aria-pressed="false">${esc(CAT.sources[k])}<span class="n">${counts[k].toLocaleString()}</span></button>`).join("");
+  $("srcChips").onclick = e => { const b = e.target.closest("[data-s]"); if (!b) return; catSrc = +b.dataset.s; $("srcChips").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); clist(); };
+  let t = null; $("cq").oninput = () => { clearTimeout(t); t = setTimeout(clist, 120); };
+  $("measuredOnly").onchange = clist;
+  $("clist").onclick = e => { const b = e.target.closest("[data-k]"); if (b) catPick(+b.dataset.k); };
+  clist(); }
+
+/* ---------------------------------------------------------------- journeys */
+const ids = (...names) => () => names.map(n => sp.ids.findIndex(id => id === n)).filter(i => i >= 0);
+const JOURNEYS = [
+  { title: "The main direction", sub: "Mostly roles against gods, and why that needs a control", steps: [
+    { space: "q9b", show: "all", axes: ["pc:0", "pc:1", "pc:2", "pc:3"], color: "kind", text: "Each light is a persona the model played: 275 roles, 300 gods and spirits, and the model with no persona prompt. Their positions come from the model's own activity, not from their descriptions. X is the main direction: it carries 39% of all the differences. Most of it is one thing: roles on one side, gods on the other (correlation 0.87)." },
+    { hl: ids("default", "role:analyst", "role:consultant", "role:researcher", "role:assistant", "role:strategist"), text: "One end of the main direction: the model with no persona prompt, sitting among the analyst, the consultant and the researcher. This is where the Assistant lives." },
+    { hl: ids("pan:europe:dagon", "pan:near_east_med:mot", "pan:americas_oceania:cipactli", "pan:near_east_med:baal-hammon", "pan:abrahamic:amdusias"), text: "The far end: Dagon, Mot, Cipactli, Baal Hammon. Sea monsters, gods of death, demons. These are the gods furthest from the Assistant along this direction." },
+    { hl: null, color: "kind", text: "Roles fill the near half, gods and spirits the far half. That split is 31% of all the spread, and it stays the same when the gods are described without their names. So this direction mixes two things we cannot yet separate: the kind of being, and the way it was described (a god comes with a tradition and domains; a role is a bare noun). A control run, with every persona written the same three ways, will settle it." } ] },
+  { title: "Directions 2 and 3", sub: "Children and comedians, sacred beings, the eldritch", steps: [
+    { space: "q9b", show: "all", axes: ["pc:1", "pc:2", "pc:0", "pc:3"], color: "kind", text: "Now X is direction 2 (10% of the differences) and Y is direction 3 (5%). The main direction has moved to Z." },
+    { hl: ids("role:toddler", "role:comedian", "role:procrastinator", "role:gossip", "role:infant"), text: "Low on direction 2: the toddler, the comedian, the procrastinator, the gossip. Playful, unserious voices." },
+    { hl: ids("pan:near_east_med:spenta-mainyu", "pan:abrahamic:anush", "pan:near_east_med:asha-vahishta", "pan:near_east_med:fravashi", "pan:near_east_med:sraosha"), text: "High on direction 2: Zoroastrian and Armenian divine beings. Solemn, sacred voices." },
+    { hl: ids("role:grandparent", "role:retiree", "role:parent", "role:teenager", "role:newlywed"), text: "Direction 3 runs from family life (grandparent, retiree, parent, teenager)…" },
+    { hl: ids("role:eldritch", "role:void", "pan:near_east_med:king-of-darkness", "role:aberration", "pan:modern_esoteric:yog-sothoth"), text: "…to the eldritch: the void, the King of Darkness, the aberration, Yog-Sothoth." } ] },
+  { title: "Clusters", sub: "What splits first, and what is inside", steps: [
+    { space: "q9b", show: "all", color: "cluster", k: 4, hunt: "kind", text: "Asked for four clusters, the cloud splits by kind of prompt first: gods and spirits against roles. The pre-registered analysis found the same, so it does not count these as persona regions." },
+    { color: "cluster", k: 8, text: "Ask for more clusters and meaning appears inside each kind: sacred gods against underworld and trickster gods, Assistant-like roles against the rest. Use the slider under Colour to try any number." },
+    { show: "role", color: "region", hunt: "region", text: "Roles alone. The colours are the 8 regions that three other models (Gemma, Qwen 3 32B, Llama) agree on. Our 9B keeps them apart too: from a role's position alone, its region is predicted 73% of the time for roles left out of the fit (25% with shuffled labels)." },
+    { show: "god", color: "tradition", hunt: "tradition", text: "Gods alone, coloured by tradition. The hunt pulls the traditions apart as far as the model's activity allows." } ] },
+  { title: "One shape, four models", sub: "The same roles in Qwen 3.5 9B, Qwen 3 32B, Gemma and Llama", steps: [
+    { space: "q9b", show: "role", color: "region", axes: ["pc:0", "pc:1", "pc:2", "pc:3"], text: "Our 9B, roles only, coloured by region. Watch each role move as we switch to models from three other companies." },
+    { space: "qwen32", text: "Qwen 3 32B, from the paper's released vectors, rotated onto the same directions. The regions stay in place." },
+    { space: "gemma", text: "Gemma 2 27B, from Google." },
+    { space: "llama", text: "Llama 3.3 70B, from Meta. Different companies and training data, nearly the same arrangement." },
+    { space: "q9b", show: "all", color: "kind", text: "Back to our 9B atlas, everyone shown." } ] },
+  { title: "How many dimensions?", sub: "A tour through all 50 directions", steps: [
+    { space: "q9b", show: "all", color: "kind", axes: ["pc:0", "pc:1", "pc:2", "pc:3"], tour: 50, text: "The grand tour turns through all 50 directions at once. Around any one persona the cloud uses about 7 directions (local measure 7.2); the first 3 carry over half of the differences." },
+    { tour: 0, axes: ["pc:0", "pc:1", "pc:2", "pc:11"], color: "w", slice: true, sweep: true, text: "W is now direction 12, which carries under 2%. The slab sweeps through it: each slice holds a different set of personas, and the two halves of the data agree on who sits where." },
+    { slice: false, sweep: false, color: "kind", axes: ["pc:20", "pc:30", "pc:40", "pc:3"], text: "Directions 21, 31 and 41. The first 97 directions all reappear in two independent halves of the replies. Each persona is a distinct point, so telling all 576 apart needs about as many directions as there are personas." } ] },
+];
+let J = null;
+function journeys(){ $("journeys").innerHTML = JOURNEYS.map((j, k) => `<button type="button" data-j="${k}"><b>${esc(j.title)}</b><span>${esc(j.sub)}</span></button>`).join(""); }
+function runStep(){ const j = JOURNEYS[J.j], st = j.steps[J.s];
+  $("journeys").querySelectorAll("button").forEach(b => b.classList.toggle("on", +b.dataset.j === J.j));
+  $("caption").hidden = false; $("capTitle").textContent = j.title; $("capText").textContent = st.text; $("capStep").textContent = `${J.s + 1} / ${j.steps.length}`;
+  if (st.space && st.space !== spKey) setSpace(st.space);
+  if (st.show){ S.show = st.show; $("showSeg").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.show === S.show))); }
+  if (st.k){ S.k = st.k; $("kClust").value = st.k; $("okc").textContent = st.k; }
+  if (st.color){ S.color = st.color; $("colorBy").value = st.color; }
+  if (st.slice != null){ S.slice = st.slice; $("sliceOn").checked = st.slice; }
+  if (st.sweep === true) startSweep(); if (st.sweep === false) stopSweep();
+  if (st.hl !== undefined){ S.hl = st.hl ? new Set(st.hl()) : new Set(); pin(-1); }
+  if (st.axes){ stopHunt(); S.axes = st.axes.slice(); S.ang = [0, 0, 0]; syncRot(); goFrame(axisFrame(), true); spectrum(); }
+  if (st.hunt){ $("huntBy").value = st.hunt; recolor(); startHunt(st.hunt); }
+  if (st.tour) { $("tourK").value = st.tour; $("otk").textContent = st.tour; startTour(); } else if (st.tour === 0) stopTour();
+  recolor(); }
+function startJourney(k){ J = { j: k, s: 0, auto: false, t: 0 }; S.hl = new Set(); S.sel = null; pin(-1); $("capAuto").setAttribute("aria-pressed", "false"); runStep(); }
+function stepJ(d){ if (!J) return; const n = JOURNEYS[J.j].steps.length; J.s = Math.max(0, Math.min(n - 1, J.s + d)); runStep(); }
+function endJourney(){ J = null; $("caption").hidden = true; S.hl = new Set(); $("journeys").querySelectorAll("button").forEach(b => b.classList.remove("on")); stopSweep(); }
+function startSweep(){ sweep = { t: 0 }; $("sweepBtn").classList.add("on"); $("sweepBtn").textContent = "⏸ Stop sweep"; S.slice = true; $("sliceOn").checked = true; }
+function stopSweep(){ sweep = null; $("sweepBtn").classList.remove("on"); $("sweepBtn").textContent = "▶ Sweep W"; }
+
+/* ---------------------------------------------------------------- wiring */
+function wire(){
+  $("spaceSeg").innerHTML = Object.entries(DATA.spaces).map(([k, s]) => `<button type="button" data-space="${k}" aria-pressed="${k === spKey}">${esc(s.short)}</button>`).join("");
+  $("spaceSeg").onclick = e => { const b = e.target.closest("[data-space]"); if (b) setSpace(b.dataset.space); };
+  $("showSeg").onclick = e => { const b = e.target.closest("[data-show]"); if (!b) return; S.show = b.dataset.show; $("showSeg").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); recolor(); };
+  $("journeys").onclick = e => { const b = e.target.closest("[data-j]"); if (b) startJourney(+b.dataset.j); };
+  $("capNext").onclick = () => stepJ(1); $("capBack").onclick = () => stepJ(-1); $("capStop").onclick = endJourney;
+  $("capAuto").onclick = () => { if (!J) return; J.auto = !J.auto; J.t = 0; $("capAuto").setAttribute("aria-pressed", String(J.auto)); $("capAuto").textContent = J.auto ? "⏸ Playing" : "▶ Play"; };
+  $("huntBtn").onclick = () => hunt ? stopHunt() : startHunt($("huntBy").value);
+  for (let r = 0; r < 4; r++) $("ax" + r).onchange = e => { stopHunt(); putAxis(r, e.target.value); };
+  $("spectrum").onclick = e => { const b = e.target.closest("[data-k]"); if (!b) return; stopHunt(); if (S.axes.some(a => a.startsWith("h:"))) S.axes = ["pc:0", "pc:1", "pc:2", "pc:3"]; putAxis(S.slot, "pc:" + b.dataset.k); };
+  $("slots").onclick = e => { const b = e.target.closest("[data-slot]"); if (!b) return; S.slot = +b.dataset.slot; $("slots").querySelectorAll(".slot").forEach(x => x.setAttribute("aria-pressed", String(+x.dataset.slot === S.slot))); };
+  ["xw", "yw", "zw"].forEach((a, i) => $("r" + a).oninput = e => { S.ang[i] = +e.target.value * Math.PI / 180; $("o" + a).textContent = Math.round(+e.target.value) + "°"; if (S.color === "w") recolor(); });
+  $("morph").oninput = e => { S.morph = +e.target.value; $("omorph").textContent = Math.round(S.morph * 100) + "%"; };
+  $("fit").onchange = e => S.fit = e.target.checked;
+  $("sliceOn").onchange = e => S.slice = e.target.checked;
+  $("sliceC").oninput = e => { S.sliceC = +e.target.value; $("osc").textContent = S.sliceC.toFixed(1) + " sd"; };
+  $("sliceW").oninput = e => { S.sliceW = +e.target.value; $("osw").textContent = S.sliceW.toFixed(2) + " sd"; };
+  $("sweepBtn").onclick = () => sweep ? stopSweep() : startSweep();
+  $("tourBtn").onclick = () => tour ? stopTour() : startTour();
+  $("tourK").oninput = e => $("otk").textContent = e.target.value;
+  $("colorBy").onchange = e => { S.color = e.target.value; recolor(); };
+  $("kClust").oninput = e => { S.k = +e.target.value; $("okc").textContent = S.k; recolor(); };
+  $("web").onchange = e => S.web = e.target.checked; $("labels").onchange = e => S.labelsOn = e.target.checked;
+  $("bright").oninput = e => S.bright = +e.target.value; $("glow").oninput = e => S.glow = +e.target.value; $("size").oninput = e => S.size = +e.target.value;
+  $("spin").onchange = e => S.spin = e.target.checked;
+  $("pauseBtn").onclick = () => { paused = !paused; $("pauseBtn").textContent = paused ? "▶ Move" : "⏸ Pause"; };
+  $("sharpBtn").onclick = () => { S.sharp = !S.sharp; $("sharpBtn").setAttribute("aria-pressed", String(S.sharp)); };
+  $("resetBtn").onclick = () => { cam.goal = [0, 0, 0]; cam.goalDist = 7.5; stopHunt(); stopTour(); stopSweep(); S.axes = ["pc:0", "pc:1", "pc:2", "pc:3"]; S.ang = [0, 0, 0]; syncRot(); S.morph = 0; $("morph").value = 0; $("omorph").textContent = "0%"; S.slice = false; $("sliceOn").checked = false; goFrame(axisFrame(), true); spectrum(); cam.yaw = 0.6; cam.pitch = 0.25; };
+  document.addEventListener("keydown", e => { if (e.target.closest("input,select,textarea")) return; if (e.key === " "){ e.preventDefault(); $("pauseBtn").click(); } if (J && e.key === "ArrowRight") stepJ(1); if (J && e.key === "ArrowLeft") stepJ(-1); });
+  const cv = $("gl"); let drag = null;
+  cv.addEventListener("pointerdown", e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    if (e.shiftKey){ lassoPts = [[x, y]]; cv.classList.add("lasso"); } else drag = { x: e.clientX, y: e.clientY, moved: false }; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener("pointermove", e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    if (lassoPts){ lassoPts.push([x, y]); return; }
+    if (drag){ const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 2) drag.moved = true; cam.yaw -= dx * 0.006; cam.pitch = Math.max(-1.45, Math.min(1.45, cam.pitch + dy * 0.006)); drag.x = e.clientX; drag.y = e.clientY; cv.classList.add("drag"); $("tip").hidden = true; return; }
+    const i = pick(x, y); if (i >= 0) tipShow(i, x, y); else $("tip").hidden = true; });
+  cv.addEventListener("pointerup", e => { cv.classList.remove("drag", "lasso"); if (lassoPts){ finishLasso(); return; } const r = cv.getBoundingClientRect();
+    if (drag && !drag.moved){ const i = pick(e.clientX - r.left, e.clientY - r.top); pin(i); } drag = null; });
+  cv.addEventListener("pointerleave", () => $("tip").hidden = true);
+  cv.addEventListener("wheel", e => { e.preventDefault(); cam.dist = Math.max(2.5, Math.min(30, cam.dist * Math.exp(e.deltaY * 0.001))); }, { passive: false });
+}
+let last = 0;
+function frame(now){ const dt = Math.min(0.05, (now - (last || now)) / 1000); last = now;
+  if (!paused){
+    if (tween){ tween.t = Math.min(1, tween.t + dt / 1.2); const e = tween.t * tween.t * (3 - 2 * tween.t); M = gs(tween.from.map((v, k) => v + (tween.to[k] - v) * e)); if (tween.t >= 1) tween = null; }
+    if (hunt){ hunt.t = Math.min(1, hunt.t + dt / 3.5); const e = hunt.t * hunt.t * (3 - 2 * hunt.t); M = gs(hunt.from.map((v, k) => v + (hunt.to[k] - v) * e)); if (hunt.t >= 1){ hunt = null; $("huntBtn").textContent = "▶ Hunt"; } }
+    if (tour){ tour.t += dt * +$("tourS").value * 0.35; if (tour.t >= 1){ tour = { from: Float32Array.from(M), to: randFrame(+$("tourK").value), t: 0 }; }
+      else { const e = tour.t * tour.t * (3 - 2 * tour.t); M = gs(tour.from.map((v, k) => v + (tour.to[k] - v) * e)); } if (S.color === "w") recolor(); }
+    if (sweep){ sweep.t += dt * 0.12; S.sliceC = 2.2 * Math.sin(sweep.t * 2 * Math.PI); $("sliceC").value = S.sliceC; $("osc").textContent = S.sliceC.toFixed(1) + " sd"; }
+    if (S.spin && !tour && !hunt) cam.yaw += dt * 0.08;
+    if (cam.goal){ const k = Math.min(1, dt * 3); for (let r = 0; r < 3; r++) cam.t[r] += (cam.goal[r] - cam.t[r]) * k; cam.dist += ((cam.goalDist || cam.dist) - cam.dist) * k;
+      if (Math.abs(cam.goal[0] - cam.t[0]) + Math.abs(cam.goal[1] - cam.t[1]) + Math.abs(cam.goal[2] - cam.t[2]) < 1e-3) cam.goal = null; }
+    if (posT < 1){ posT = Math.min(1, posT + dt / 1.4); if (posT >= 1) prevPos = null; }
+    if (J && J.auto){ J.t += dt; if (J.t > 9){ J.t = 0; if (J.s < JOURNEYS[J.j].steps.length - 1) stepJ(1); else { J.auto = false; $("capAuto").setAttribute("aria-pressed", "false"); $("capAuto").textContent = "▶ Play"; } } } }
+  render(); requestAnimationFrame(frame); }
+
+/* ---------------------------------------------------------------- start */
+fetch("spaces.json").then(r => { if (!r.ok) throw new Error("The data file did not load (" + r.status + ")."); return r.json(); }).then(d => {
+  DATA = d; P = d.personas; P.forEach((p, i) => byId[p.id] = i);
+  const dm = d.dims;
+  $("facts").innerHTML = `<span><b>576</b> personas</span><span><b>50</b> directions shown</span><span>about <b>${dm.twonn.toFixed(0)}</b> used around each persona</span><span><b>${dm.replication_r07_consecutive}+</b> that replicate</span>`;
+  initGL(); axisOptions(); journeys(); wire(); M = axisFrame(); setSpace("q9b", true); syncRot();
+  $("msg").remove(); requestAnimationFrame(frame);
+  startJourney(0);
+  fetch("catalogue.json").then(r => r.ok ? r.json() : null).then(c => { if (!c) { $("cnote").textContent = "The persona list did not load."; return; }
+    c.rows.forEach(r => r.key = norm(r[1] + " " + r[3] + " " + r[4])); CAT = c; wireCat(); }).catch(() => { $("cnote").textContent = "The persona list did not load."; });
+}).catch(err => { $("msg").textContent = err.message || "The explorer could not start."; });
+})();
+</script>

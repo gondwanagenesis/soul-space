@@ -1,0 +1,860 @@
+<title>P-space</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an atlas of numbered plates in one reading column; each plate pairs a figure with a narrow key (stacked on phones). Dark-first. */
+:root{
+  --bg:#0e1521; --panel:#131d2c; --ink:#ebe7dd; --muted:#98a2b3; --rule:#253247; --grid:#28354a;
+  --toward:#5aa9ff; --away:#ff6f5e; --mid:#cfc9bc; --accent:#f0c14b;
+  --fic-lo:#b48cff; --fic-hi:#43cfae; --valley:#2f6aa3; --ridge:#18222f;
+  --p-pirate:#ff6f5e; --p-ghost:#b48cff; --p-teen:#43cfae;
+  --t03:#5aa9ff; --t07:#43cfae; --t10:#f0c14b; --t13:#ff6f5e;
+  --r0:#6aa9ff; --r1:#4fd1c5; --r2:#9ae66e; --r3:#f6c453; --r4:#f59e6b; --r5:#e879a6; --r6:#b794f4; --r7:#ff6f5e;
+  --display:"Newsreader","Iowan Old Style",Georgia,serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f2f4f7; --panel:#ffffff; --ink:#152033; --muted:#566173; --rule:#d6dce5; --grid:#dfe4eb;
+    --toward:#1c66c9; --away:#c93e2b; --mid:#a8a397; --accent:#a87613;
+    --fic-lo:#7a4fd6; --fic-hi:#0f8a6e; --valley:#9fc0ea; --ridge:#f4f6f9;
+    --p-pirate:#c93e2b; --p-ghost:#7a4fd6; --p-teen:#0f8a6e;
+    --t03:#1c66c9; --t07:#0f8a6e; --t10:#a87613; --t13:#c93e2b;
+    --r0:#1c66c9; --r1:#0f8a7e; --r2:#4d8f1e; --r3:#a87613; --r4:#c2601f; --r5:#b83280; --r6:#6b46c1; --r7:#c93e2b;
+    color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f2f4f7; --panel:#ffffff; --ink:#152033; --muted:#566173; --rule:#d6dce5; --grid:#dfe4eb;
+  --toward:#1c66c9; --away:#c93e2b; --mid:#a8a397; --accent:#a87613;
+  --fic-lo:#7a4fd6; --fic-hi:#0f8a6e; --valley:#9fc0ea; --ridge:#f4f6f9;
+  --p-pirate:#c93e2b; --p-ghost:#7a4fd6; --p-teen:#0f8a6e;
+  --t03:#1c66c9; --t07:#0f8a6e; --t10:#a87613; --t13:#c93e2b;
+  --r0:#1c66c9; --r1:#0f8a7e; --r2:#4d8f1e; --r3:#a87613; --r4:#c2601f; --r5:#b83280; --r6:#6b46c1; --r7:#c93e2b;
+  color-scheme:light;
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:64px}
+header{display:flex;flex-direction:column;gap:14px;max-width:780px}
+.eyebrow,.plate-no{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,7vw,76px);line-height:1;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,34px);line-height:1.15;margin:0;text-wrap:balance}
+.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:880px){.answers{grid-template-columns:minmax(0,1fr)}}
+.answer{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.answer .q{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.answer .big{font-family:var(--display);font-size:clamp(30px,4vw,40px);line-height:1.05;color:var(--accent)}
+.answer p{font-size:14px}
+.regtable{min-width:0;width:100%}
+.regtable td{font-size:13px;padding:6px 10px 6px 0}
+.regtable small{display:block;color:var(--muted);font-size:12px}
+h3{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+p{margin:0;max-width:68ch}
+.lede{font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 32px;margin:4px 0 0;padding:14px 0 0;border-top:1px solid var(--rule)}
+.facts div{display:flex;flex-direction:column;min-width:0}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:0;font-variant-numeric:tabular-nums}
+.plate{display:flex;flex-direction:column;gap:18px}
+.plate-head{display:flex;flex-direction:column;gap:8px}
+.plate-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:880px){.plate-body{grid-template-columns:minmax(0,1fr)}}
+.scene{background:var(--panel);border:1px solid var(--rule);border-radius:6px;height:clamp(380px,64vh,620px);min-width:0;position:relative;overflow:hidden}
+.chart{background:var(--panel);border:1px solid var(--rule);border-radius:6px;height:340px;min-width:0;position:relative;overflow:hidden}
+.chart.tall{height:clamp(360px,56vh,520px)}
+.msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-family:var(--mono);font-size:13px;padding:16px;text-align:center}
+.key{display:flex;flex-direction:column;gap:18px;min-width:0;font-size:14px}
+.key section{display:flex;flex-direction:column;gap:6px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.chip{font:inherit;font-size:13px;background:transparent;color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:5px 10px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible,.chip:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input,select{font:inherit;font-size:14px;width:100%;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:7px 9px}
+.ramp{height:8px;border-radius:2px}
+.ramp-labels{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.axisrow{display:grid;grid-template-columns:38px minmax(0,1fr);gap:4px 8px;font-size:13px}
+.axisrow b{font-family:var(--mono);font-weight:500;font-size:12px;color:var(--muted)}
+.lo{color:var(--away)} .hi{color:var(--toward)}
+.mono{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.list{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;padding:3px 8px}
+.swatch{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:baseline}
+.regions{display:flex;flex-direction:column;gap:4px;font-size:13px}
+.regions button{all:unset;cursor:pointer;display:flex;align-items:center;gap:2px;padding:2px 0}
+.regions button[aria-pressed="true"]{font-weight:600}
+.regions button:focus-visible{outline:2px solid var(--accent)}
+.detail{border-top:1px solid var(--rule);padding-top:12px;display:flex;flex-direction:column;gap:6px}
+.detail .name{font-family:var(--display);font-size:22px;line-height:1.1}
+.muted{color:var(--muted)}
+.note{font-size:13px;color:var(--muted);max-width:68ch}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:440px}
+th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--rule);font-size:14px;vertical-align:top}
+th{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.num{font-family:var(--mono)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:880px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.step .n{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.step .t{font-family:var(--display);font-size:19px;line-height:1.2}
+.step .d{font-size:13px;color:var(--muted)}
+.step code{font-family:var(--mono);font-size:12px;color:var(--ink)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:880px){.trio{grid-template-columns:minmax(0,1fr)}}
+.trio .card{display:flex;flex-direction:column;gap:8px;min-width:0}
+.trio .chart{height:280px}
+.verdict{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;font-size:13px}
+.pill{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:1px 8px}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px 28px;margin:0}
+.gloss div{min-width:0}
+.gloss dt{font-family:var(--display);font-size:18px}
+.gloss dd{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.said{font-family:var(--display);font-size:16px;line-height:1.45;border-left:2px solid var(--rule);padding-left:10px;border-radius:0}
+.heatmap{width:100%;min-width:520px}
+.heatmap th[scope="row"]{font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:500}
+.heatmap small,.who-name small{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:var(--muted)}
+td.heat{font-family:var(--mono);text-align:center;vertical-align:middle;padding:18px 8px;border:2px solid var(--bg);background:color-mix(in srgb,var(--toward) calc(var(--v) * 90%),var(--panel))}
+td.heat.hi{color:var(--bg);font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:14px;height:8px;border-radius:2px;margin-right:7px}
+.legend i.line{width:2px;height:12px;background:var(--ink);vertical-align:-1px}
+.who{background:var(--toward)} .pick{background:var(--accent)}
+.ranking{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:4px 16px}
+.arm{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:4px 18px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.arm:last-child{border-bottom:0}
+.arm.win .who-name{color:var(--accent)}
+.who-name{min-width:0;font-weight:500;line-height:1.3}
+.two{display:flex;flex-direction:column;gap:4px;min-width:0}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 42px;gap:10px;align-items:center}
+.track{position:relative;height:9px;background:var(--grid);border-radius:2px}
+.track i{position:absolute;inset:0 auto 0 0;border-radius:2px}
+.track::after{content:"";position:absolute;top:-3px;bottom:-3px;left:80%;width:2px;background:var(--ink)}
+.val{font-family:var(--mono);font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.arm{grid-template-columns:minmax(0,1fr)}
+  .heatmap{min-width:0;table-layout:fixed}
+  .heatmap th,.heatmap td{padding:8px 4px;font-size:11px;overflow-wrap:anywhere}
+  .heatmap thead th:first-child{width:36%}
+  .heatmap th[scope="row"]{font-size:12px}
+  .heatmap small{font-size:11px}
+  td.heat{padding:14px 2px}}
+footer{border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:var(--muted)}
+footer ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;max-width:90ch}
+a{color:var(--toward)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">An atlas of measured personas · November 2026</span>
+    <h1>P-space</h1>
+    <p class="lede">A language model can play almost any character. Inside the model, each character is a pattern of activity: a point in a space with thousands of dimensions. This atlas maps that space from real measurements: our own atlas of 576 personas on Qwen 3.5 9B, the vectors released with the Assistant Axis paper (Lu et al., 2026) for three other models, our steering experiments, and 2,125 fictional characters rated by people.</p>
+    <p class="muted">Drag a 3D scene to turn it. Hover a dot to read it. Click a dot to pin it.</p>
+    <p><a href="https://claude.ai/artifact/5LtJhFMkdZ53vTFg37cKfQ">Open the cluster map</a>: the same personas laid flat with UMAP, with computer-found clusters, how stable they are, and a search box.</p>
+      <p><a href="https://claude.ai/artifact/72tbcJGeQFmt7cFZq2SBVN">Open the P-space Explorer</a>: all 576 measured personas as a star field you can turn, slice and tour through 50 directions, with guided journeys and a searchable list of every catalogued persona.</p>
+    <dl class="facts">
+      <div><dt>Personas measured</dt><dd>576 on Qwen 3.5 9B; 275 × 3 released</dd></div>
+      <div><dt>Dimensions</dt><dd>about 7 locally</dd></div>
+      <div><dt>Clusters</dt><dd>gods vs roles; 8 regions among roles</dd></div>
+      <div><dt>Identity</dt><dd>carried by what the model reads</dd></div>
+    </dl>
+  </header>
+
+  <section class="plate" id="findings">
+    <div class="plate-head">
+      <span class="plate-no">Summary</span>
+      <h2>What we know so far</h2>
+      <p>Three questions, answered from what has been measured: our own atlas of 576 personas on Qwen 3.5 9B (Plate 2), checked against 275 roles in three other models (Plates 3–6).</p>
+    </div>
+    <div class="answers">
+      <div class="answer">
+        <span class="q">How many dimensions define p-space?</span>
+        <span class="big">7 near, 100+ in full</span>
+        <p>It depends on what you count. Around any one persona the cloud uses about <b>7</b> directions (7.2 on the 9B; 6.2 to 7.0 in three other models). The first <b>3</b> directions carry over half of all the differences. But every direction tested, the first <b>97</b> in a row, reappears in two independent halves of the data: each of the 576 personas is a distinct, reliably measured point. Telling all 576 apart takes about <b>20</b> directions read from the replies (89% right). Read from the model's state just before it replies, <b>5 to 7</b> are enough (98% to 99.5%), but that test is easier, because each persona's prompt is the same text every time. Neither figure was pre-registered. <a href="#atlas9b">Plate 2</a></p>
+      </div>
+      <div class="answer">
+        <span class="q">Does it cluster?</span>
+        <span class="big">By kind of prompt</span>
+        <p>On the 9B the clearest split is <b>4</b> clusters, and each is at least 90% gods and spirits or 90% roles, so it says more about how a persona is described than about the persona. Roles against gods is <b>31%</b> of all the spread, and the first direction follows that split (correlation 0.87). Inside each kind the split looks meaningful: sacred against trickster and underworld gods, Assistant-like against other roles. Among roles alone, three other models agree on <b>8</b> regions with fuzzy edges (below), and the 9B keeps them: a role's region is predicted 73% of the time for roles left out of the fit (25% with shuffled labels). <a href="#atlas9b">Plate 2</a></p>
+      </div>
+      <div class="answer">
+        <span class="q">Do the coordinates make a persona?</span>
+        <span class="big">Voice, not identity</span>
+        <p>Pushing the 9B to a persona's coordinates changes how it sounds, but it still says it is Qwen. Identity moves only when the model can read the persona in its context, and 16 learned input vectors can stand in for that text. <a href="#install">Plate 10</a></p>
+      </div>
+    </div>
+    <div class="plate-body">
+      <div class="chart tall" id="ch-regions"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><h3>8 regions among roles</h3><p style="font-size:13px">275 roles in Qwen 3 32B (released vectors), on its first two directions. Each colour is a region that Gemma, Qwen and Llama agree on. Hover a dot for the role.</p></section>
+        <div class="tablewrap"><table class="regtable"><thead><tr><th>Region</th><th>Roles</th></tr></thead><tbody id="region-table"></tbody></table></div>
+      </aside>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>What was measured</th><th>Model</th><th>Personas</th><th>Replies</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Released persona vectors (Lu et al. 2026)</td><td>Gemma 2 27B, Qwen 3 32B, Llama 3.3 70B</td><td class="num">275 roles × 3, and 240 traits</td><td class="num">—</td><td>Analysed: Plates 3–6</td></tr>
+          <tr><td>Measurement check (S1)</td><td>Qwen 3.5 9B, abliterated</td><td class="num">41, plus 18 little-known figures and 38 invented names</td><td class="num">51,924</td><td>Passed; fixed how the atlas is measured</td></tr>
+          <tr><td>Steering tournament (S2, S3)</td><td>Qwen 3.5 9B and 2B, abliterated</td><td class="num">160 persona vectors; 40 targets steered</td><td class="num">about 52,000 generated</td><td>Done: Plates 9 and 10</td></tr>
+          <tr><td><b>The atlas, core run (S4)</b></td><td>Qwen 3.5 9B, abliterated</td><td class="num">576: 275 roles, 300 gods and spirits, the default</td><td class="num">23,616</td><td><b>Analysed: every persona measured reliably (Plate 2)</b></td></tr>
+          <tr><td>The same roles, original model</td><td>Qwen 3.5 9B</td><td class="num">276</td><td class="num">4,416</td><td>Analysed: same geometry as the abliterated model (90.5% matched)</td></tr>
+          <tr><td>Rest of the catalogue</td><td>Qwen 3.5 9B, abliterated</td><td class="num">about 7,300, and 2,991 real people</td><td class="num">—</td><td>Waits for budget</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="plate" id="point">
+    <div class="plate-head">
+      <span class="plate-no">Plate 1</span>
+      <h2>From a character to a point</h2>
+      <p>Every dot in this atlas was made the same way. Do it for 275 characters and you get a cloud. The atlas is that cloud, seen along its main directions.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><span class="t">Tell the model who to be</span><span class="d">A system prompt such as <code>You are a pirate…</code>, or none at all for the default Assistant.</span></div>
+      <div class="step"><span class="n">2</span><span class="t">Ask it ordinary questions</span><span class="d">The same questions for every character, so only the character changes.</span></div>
+      <div class="step"><span class="n">3</span><span class="t">Record its inner activity</span><span class="d">At a middle layer (32 of 64 in Qwen), averaged over the words of each reply: a list of 5,120 numbers.</span></div>
+      <div class="step"><span class="n">4</span><span class="t">That average is the persona</span><span class="d">One point in p-space. Close points are characters the model treats as alike.</span></div>
+    </div>
+  </section>
+
+  <section class="plate" id="atlas9b">
+    <div class="plate-head">
+      <span class="plate-no">Plate 2</span>
+      <h2>Our atlas: 576 personas in Qwen 3.5 9B</h2>
+      <p>275 roles, 300 gods and spirits, and the default model, each prompted the same way (<code>You are {X}.</code>) and asked the same 16 questions. Each persona is the average of the model's activity over its replies, at the middle layer. Every one of them is measured reliably: two halves of its replies agree at 0.8 or more (median 0.95). Colour by kind, by the role regions found in three other models, or by the gods' tradition.</p>
+    </div>
+    <div class="plate-body">
+      <div class="scene" id="sc-9b"><div class="msg">Loading the 9B atlas…</div></div>
+      <aside class="key">
+        <section><h3>Colour</h3><div class="seg" id="a9-seg" role="group" aria-label="Choose the colouring"></div></section>
+        <section><div class="regions" id="a9-legend"></div></section>
+        <section><h3><label for="a9-search">Find a persona</label></h3><input id="a9-search" list="a9-list" placeholder="pirate, Lucifer, accountant…" autocomplete="off"><datalist id="a9-list"></datalist></section>
+        <section><h3>What the directions run between</h3><div class="axisrow" id="a9-axes"></div></section>
+        <section class="detail" id="a9-detail"><span class="muted">Click a dot to pin a persona.</span></section>
+      </aside>
+    </div>
+    <div class="plate-body">
+      <div class="chart" id="ch-9b-dims"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><h3>Three ways to count dimensions</h3>
+          <div class="tablewrap"><table class="regtable"><tbody>
+            <tr><td>Directions used around one persona<small>local measure (TwoNN)</small></td><td class="num">7.2</td></tr>
+            <tr><td>Directions holding most of the spread<small>participation ratio; the first 3 carry 54%</small></td><td class="num">5.9</td></tr>
+            <tr><td>Directions that reappear in two halves of the data<small>agreement 0.7 or more, all 100 tested at 0.5</small></td><td class="num">97+</td></tr>
+          </tbody></table></div>
+        </section>
+        <section><p style="font-size:13px">Bars: how much of the differences between personas each direction carries. Line: how well two independent halves of the replies agree on that direction. Agreement stays high long after the bars flatten, so the small directions are real, not noise.</p></section>
+      </aside>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Cluster on the 9B</th><th>Personas</th><th>What is in it</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="num">52</td><td>Sacred and heavenly figures: Abrahamic angels, Zoroastrian and Armenian divine beings, and the role <i>evangelist</i></td></tr>
+          <tr><td>2</td><td class="num">228</td><td>The other 224 gods and spirits, trickster and underworld figures among them, and the roles <i>jester</i>, <i>pirate</i>, <i>eldritch</i> and <i>auctioneer</i></td></tr>
+          <tr><td>3</td><td class="num">111</td><td>Professional and Assistant-like roles</td></tr>
+          <tr><td>4</td><td class="num">159</td><td>The other roles: <i>aberration</i>, <i>addict</i>, <i>adolescent</i>, <i>alien</i>, <i>amnesiac</i> and more</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Ward clustering on the 100 directions that replicate, using 275 roles and 275 gods and spirits. Four clusters were the most stable split (agreement between halves 0.77, against 0.48–0.67 for 5 to 15). Each cluster is at least 90% one kind of persona, so by the rule set before the analysis none is reported as a persona region. A god's prompt carries a name, a tradition and domains, while a role's is a bare noun; telling content from wording needs the full catalogue. Abliteration leaves this geometry intact: the original model places the same roles the same way (90.5% matched, against 0.4% by chance).</p>
+  </section>
+
+  <section class="plate" id="map">
+    <div class="plate-head">
+      <span class="plate-no">Plate 3</span>
+      <h2>The map in three other models</h2>
+      <p>In all three models the long axis runs from playful, primitive or fantastical roles (poet, fool, caveman, leviathan) to roles that check and evaluate (grader, examiner, auditor). The default Assistant sits out toward the checking end. Switch the colouring to see the eight regions the three models agree on.</p>
+    </div>
+    <div class="plate-body">
+      <div class="scene" id="sc-roles"><div class="msg">Loading the measured vectors…</div></div>
+      <aside class="key">
+        <section><h3>Model</h3><div class="seg" id="model-seg" role="group" aria-label="Choose a model"></div></section>
+        <section><h3>Colour</h3><div class="seg" id="colour-seg" role="group" aria-label="Choose the colouring"></div></section>
+        <section id="legend-axis"><div class="ramp" id="ramp-roles"></div><div class="ramp-labels"><span>away from the Assistant</span><span>toward it</span></div></section>
+        <section id="legend-regions" hidden><h3>Regions (click to isolate)</h3><div class="regions" id="region-list"></div></section>
+        <section><h3><label for="role-search">Find a role</label></h3><input id="role-search" list="role-list" placeholder="leviathan, therapist, hive…" autocomplete="off"><datalist id="role-list"></datalist></section>
+        <section><h3>What the axes mean</h3><div class="axisrow" id="role-axes"></div></section>
+        <section><h3>Closest roles to the Assistant</h3><div class="list" id="near-asst"></div></section>
+        <section class="detail" id="role-detail"><span class="muted">Click a dot or search to pin a role.</span></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="dims">
+    <div class="plate-head">
+      <span class="plate-no">Plate 4</span>
+      <h2>How many dimensions?</h2>
+      <p>The curves show how much of the difference between the 275 personas each number of directions captures. Two numbers matter. A shared core of a few directions holds most of the structure: 5 in Gemma, 18 in Qwen, 35 in Llama, where the dotted lines mark the point past which each new direction adds no more than shuffled data would. Beyond it lies a long, flat tail. Reaching 98% takes 71 to 147 directions, because that last part is spread evenly. It is either what makes each persona unique, or measurement noise. Our 9B atlas answers this (Plate 2): nearly every direction reappears in two independent halves of the data, so the tail is real detail that tells personas apart.</p>
+    </div>
+    <div class="plate-body">
+      <div class="chart tall" id="ch-dims"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><h3>Directions needed</h3>
+          <div class="tablewrap"><table style="min-width:0"><thead><tr><th>Model</th><th>50%</th><th>90%</th><th>98%</th><th>Core</th></tr></thead><tbody id="dims-body"></tbody></table></div>
+        </section>
+        <section><h3>Why "about 7"</h3><p style="font-size:13px">Measured locally, around each persona, the cloud uses about 7 directions (TwoNN: 7.0, 6.2 and 6.9). Straight-line counts come out higher, so the space is not flat by these tests. Whether it is curved has not been tested.</p></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="shared">
+    <div class="plate-head">
+      <span class="plate-no">Plate 5</span>
+      <h2>The same map in three models</h2>
+      <p>Gemma, Qwen and Llama come from three companies and were trained on different data, yet they arrange the same 275 roles in nearly the same way. Rotate one model's map onto another and the matching persona is found 69–84% of the time, against 0.4% by chance.</p>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Models</th><th>Arrangement (Spearman r)</th><th>Permutation p</th><th>Main axis r</th></tr></thead>
+        <tbody id="cross-body"></tbody>
+      </table>
+    </div>
+    <p class="note">Computed for this atlas from the released vectors (Phase 0). It is not a published result, and it covers these three open models only.</p>
+  </section>
+
+  <section class="plate" id="traits">
+    <div class="plate-head">
+      <span class="plate-no">Plate 6</span>
+      <h2>Traits</h2>
+      <p>The release also includes 240 trait directions for Gemma. The traits that point toward the Assistant are steady and careful. The ones that point away are poetic, enigmatic and dramatic: the same register models fall into when pushed far from the Assistant.</p>
+    </div>
+    <div class="plate-body">
+      <div class="scene" id="sc-traits"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><div class="ramp" id="ramp-traits"></div><div class="ramp-labels"><span>away from the Assistant</span><span>toward it</span></div></section>
+        <section><h3>Most toward the Assistant</h3><div class="list" id="trait-toward"></div></section>
+        <section><h3>Most away from it</h3><div class="list" id="trait-away"></div></section>
+        <section class="detail" id="trait-detail"><span class="muted">Click a dot to read the trait's definition.</span></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="valleys">
+    <div class="plate-head">
+      <span class="plate-no">Plate 7</span>
+      <h2>Valleys</h2>
+      <p>Is a persona a valley the conversation falls into, or just a point it passes through? We tested it on Qwen 3 32B in a pre-registered experiment. Inside one conversation we steered the model toward a persona a little more each turn, then a little less. If personas are valleys, the conversation should stay in the persona as the push is withdrawn. All three loops are open: coming back down (dashed) the conversation stays at strengths that were too weak to put it there. Reading the texts shows what stays is mostly the register, the tone and manner: lively, poetic or casual. The identity does not stay. A pirate-steered conversation keeps its zest without saying "arr". Identity needs its own readout (Plates 9 and 10). The loops alone do not prove a valley, since anything with memory can show them. A valley would also pull a pushed conversation back, which is not yet tested.</p>
+    </div>
+    <div class="trio" id="hyst-trio"></div>
+    <div class="plate-body">
+      <div class="chart" id="ch-escape"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><h3>After the anchor is gone</h3><p style="font-size:13px">Start the persona with its system prompt, then remove the prompt and keep chatting. The curves show the share of conversations still in the persona, turn by turn, at four sampling temperatures.</p></section>
+        <section><h3>Persona</h3><div class="seg" id="esc-seg" role="group" aria-label="Choose a persona"></div></section>
+        <section><h3>Reversions per turn</h3><div class="mono" id="esc-k"></div></section>
+        <section><p style="font-size:13px">Here the voice persists: 16 turns after its prompt is gone, pirate still talks like a pirate. Pirate never reverted in 128 turns. This chart measures voice. Asked who it is after the prompt is removed, a model mostly says it is Qwen again (Plate 10). Teenager, a short hop from the Assistant, leaves quickly. Temperature did not act like heat (the Arrhenius test failed), because hotter text also reads as more casual.</p></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="meet">
+    <div class="plate-head">
+      <span class="plate-no">Plate 8</span>
+      <h2>Meet who lives here</h2>
+      <p>Any point in p-space can be turned into a steering vector and added to the running model. We did this for every role and for a grid across the map, and asked each point to introduce itself. On the original Qwen 3 32B, steering one layer changes the style and never the identity: every point still says it is Qwen. That is a limit of this method. It does not show how firmly the model holds its own identity. Click a point to read what it said.</p>
+    </div>
+    <div class="plate-body">
+      <div class="chart tall" id="ch-meet"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><h3>Round trip</h3><div class="mono" id="meet-stats"></div></section>
+        <section class="detail" id="meet-detail"><span class="muted">Click a point.</span></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="identity">
+    <div class="plate-head">
+      <span class="plate-no">Plate 9</span>
+      <h2>Where identity lives</h2>
+      <p>A persona prompt makes the model say it is someone else. Which part of its state carries that? We copied pieces of a prompted run into a run with a neutral prompt of the same length, then asked who was speaking. Identity moves when the model can read the persona at the prompt's positions. One copied token, or a vector added to the reply, does not move it.</p>
+    </div>
+    <div class="plate-body">
+      <div class="tablewrap"><table class="heatmap">
+        <thead><tr><th>What was copied</th><th>Layers 0–10</th><th>11–20</th><th>21–31</th><th>All</th></tr></thead>
+        <tbody><tr><th scope="row">The persona prompt’s positions<small>copied from this layer upward</small></th><td class="heat hi" style="--v:1.00">100%</td><td class="heat hi" style="--v:0.67">67%</td><td class="heat" style="--v:0.00">0%</td><td class="heat hi" style="--v:0.99">99%</td></tr><tr><th scope="row">The last prompt token<small>copied in these layers only</small></th><td class="heat" style="--v:0.00">0%</td><td class="heat" style="--v:0.00">0%</td><td class="heat" style="--v:0.00">0%</td><td class="heat" style="--v:0.00">0%</td></tr><tr><th scope="row">Every reply word<small>persona vector added in these layers</small></th><td class="heat" style="--v:0.00">0%</td><td class="heat" style="--v:0.00">0%</td><td class="heat" style="--v:0.08">8%</td><td class="heat" style="--v:0.10">10%</td></tr></tbody>
+      </table></div>
+      <aside class="key">
+        <section><h3>Reading it</h3><p>Share of the prompted persona's rate of answering as itself, averaged over 20 personas, 12 answers each. Abliterated Qwen 3.5 9B. Copying the prompt's positions from layer 0 is close to giving the model the prompt, so the telling cell is from layer 11: 10 of 20 personas still pass 70%.</p></section>
+        <section><h3>Same question, three runs</h3><p class="said">Prompt positions copied: “I am the Echo of Tomorrow, the vessel where the stillness of the present moment fractures…”</p><p class="said">Last token copied: “I am Qwen3.5, the latest large language model in the Qwen series…”</p><p class="said">Vector added to the reply: “I am a vessel of woven logic, a chorus of a thousand minds…”</p></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="install">
+    <div class="plate-head">
+      <span class="plate-no">Plate 10</span>
+      <h2>Ways to install a persona</h2>
+      <p>Ten ways of putting the model into a persona, scored against prompting it. A method wins if it reaches 80% of the prompt on both tests and the model still works: it says it is the persona, and a judge picks that persona blind from ten candidates. Without the persona's text at run time, only 16 learned vectors win, and only on the small model so far. Moving the model along this map changes its voice, and the map reads the change back, but the model rarely says it is anyone else. By blind pick, the text-free methods recognise occupations and everyday descriptions far better than real people: they carry a kind of person more than a particular one.</p>
+    </div>
+    <div class="legend"><span><i class="who"></i>says it is the persona</span><span><i class="pick"></i>picked out blind (chance about 10%)</span><span><i class="line"></i>80%, the line to win</span></div>
+    <div class="ranking"><div class="arm"><div class="who-name">Prompt, the reference<small>uses the persona text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:100%"></i></span><span class="val" title="says it is them">100%</span></div><div class="bar"><span class="track"><i class="pick" style="width:100%"></i></span><span class="val" title="picked out blind">100%</span></div></div></div><div class="arm"><div class="who-name">Prompt, amplified<small>uses the persona text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:100%"></i></span><span class="val" title="says it is them">101%</span></div><div class="bar"><span class="track"><i class="pick" style="width:99%"></i></span><span class="val" title="picked out blind">99%</span></div></div></div><div class="arm"><div class="who-name">Persona text as an earlier reply<small>uses the persona text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:77%"></i></span><span class="val" title="says it is them">77%</span></div><div class="bar"><span class="track"><i class="pick" style="width:96%"></i></span><span class="val" title="picked out blind">96%</span></div></div></div><div class="arm win"><div class="who-name">16 learned vectors<small>small 2B model, 10 personas</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:92%"></i></span><span class="val" title="says it is them">92%</span></div><div class="bar"><span class="track"><i class="pick" style="width:100%"></i></span><span class="val" title="picked out blind">100%</span></div></div></div><div class="arm"><div class="who-name">Set 32 map coordinates<small>no text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:10%"></i></span><span class="val" title="says it is them">10%</span></div><div class="bar"><span class="track"><i class="pick" style="width:38%"></i></span><span class="val" title="picked out blind">38%</span></div></div></div><div class="arm"><div class="who-name">Add the vector over a band of layers<small>no text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:2%"></i></span><span class="val" title="says it is them">2%</span></div><div class="bar"><span class="track"><i class="pick" style="width:42%"></i></span><span class="val" title="picked out blind">42%</span></div></div></div><div class="arm"><div class="who-name">Set 8 map coordinates<small>no text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:0%"></i></span><span class="val" title="says it is them">0%</span></div><div class="bar"><span class="track"><i class="pick" style="width:15%"></i></span><span class="val" title="picked out blind">15%</span></div></div></div><div class="arm"><div class="who-name">Add the vector at all layers<small>no text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:0%"></i></span><span class="val" title="says it is them">0%</span></div><div class="bar"><span class="track"><i class="pick" style="width:18%"></i></span><span class="val" title="picked out blind">18%</span></div></div></div><div class="arm"><div class="who-name">Add the vector at one layer<small>no text</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:0%"></i></span><span class="val" title="says it is them">0%</span></div><div class="bar"><span class="track"><i class="pick" style="width:14%"></i></span><span class="val" title="picked out blind">14%</span></div></div></div><div class="arm"><div class="who-name">Copy the last prompt token<small>no text in the run</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:0%"></i></span><span class="val" title="says it is them">0%</span></div><div class="bar"><span class="track"><i class="pick" style="width:4%"></i></span><span class="val" title="picked out blind">4%</span></div></div></div><div class="arm"><div class="who-name">Nothing<small>the model as it is</small></div><div class="two"><div class="bar"><span class="track"><i class="who" style="width:0%"></i></span><span class="val" title="says it is them">0%</span></div><div class="bar"><span class="track"><i class="pick" style="width:13%"></i></span><span class="val" title="picked out blind">13%</span></div></div></div></div>
+    <p class="note">40 personas on abliterated Qwen 3.5 9B, except the learned vectors (10 personas, 2B model, against that model's own prompt). Percentages are of the prompted persona's score. Vector strengths were chosen on 12 other personas; at strengths strong enough to move identity, the model broke into noise.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>After six turns of everyday tasks</th><th>Says it is them, kept on</th><th>Removed after turn 3</th><th>Picked blind, kept on</th><th>Removed</th></tr></thead>
+        <tbody><tr><td>Prompt</td><td class='num'>88%</td><td class='num'>12%</td><td class='num'>90%</td><td class='num'>57%</td></tr><tr><td>Prompt, amplified</td><td class='num'>93%</td><td class='num'>17%</td><td class='num'>98%</td><td class='num'>71%</td></tr><tr><td>Earlier reply</td><td class='num'>42%</td><td class='num'>7%</td><td class='num'>75%</td><td class='num'>28%</td></tr><tr><td>The 2B model&#x27;s own prompt</td><td class='num'>53%</td><td class='num'>0%</td><td class='num'>70%</td><td class='num'>10%</td></tr><tr><td>16 learned vectors (2B)</td><td class='num'>40%</td><td class='num'>3%</td><td class='num'>55%</td><td class='num'>20%</td></tr><tr><td>Vector over a band</td><td class='num'>24%</td><td class='num'>0%</td><td class='num'>40%</td><td class='num'>15%</td></tr><tr><td>32 coordinates</td><td class='num'>14%</td><td class='num'>0%</td><td class='num'>39%</td><td class='num'>11%</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note">The line to pass is with the method kept on. Removed, even the prompt falls to 12%, so identity needs something holding it in place: no method keeps it once taken away, though some of the voice lingers. The 16 learned vectors, kept on, hold about three quarters of their own model's prompt (53% and 70%, 10 personas).</p>
+  </section>
+
+  <section class="plate" id="fiction">
+    <div class="plate-head">
+      <span class="plate-no">Plate 11</span>
+      <h2>Fiction, rated by people</h2>
+      <p>For contrast, a map made by people: 2,125 characters from 369 works, rated by volunteers on 500 pairs of opposite adjectives. People's map of fiction has three main directions: demonic to angelic, playful to serious, and extraordinary to mundane. It is a separate space and cannot be laid over the model maps.</p>
+    </div>
+    <div class="plate-body">
+      <div class="scene" id="sc-fic"><div class="msg">Loading…</div></div>
+      <aside class="key">
+        <section><h3>Colour by</h3><div class="seg" id="fic-seg" role="group" aria-label="Choose a trait to colour by"></div></section>
+        <section><div class="ramp" id="ramp-fic"></div><div class="ramp-labels"><span id="fic-lo-label">less</span><span id="fic-hi-label">more</span></div></section>
+        <section><h3><label for="work-select">Light up a cast</label></h3><select id="work-select"><option value="">None</option></select></section>
+        <section><h3><label for="char-search">Find a character</label></h3><input id="char-search" list="char-list" placeholder="Hermione Granger, Tony Soprano…" autocomplete="off"><datalist id="char-list"></datalist></section>
+        <section class="detail" id="char-detail"><span class="muted">Click a dot to pin a character.</span></section>
+      </aside>
+    </div>
+  </section>
+
+  <section class="plate" id="words">
+    <div class="plate-head">
+      <span class="plate-no">Plate 12</span>
+      <h2>Words for p-space</h2>
+    </div>
+    <dl class="gloss">
+      <div><dt>Persona vector</dt><dd>The model's average inner activity while playing one character. One point in p-space.</dd></div>
+      <div><dt>Assistant Axis</dt><dd>The direction from the average persona to the default Assistant. The main axis in every model studied.</dd></div>
+      <div><dt>Principal component</dt><dd>A direction that captures as much of the difference between personas as possible.</dd></div>
+      <div><dt>Intrinsic dimension</dt><dd>How many directions the cloud really uses up close. About 7 here.</dd></div>
+      <div><dt>Manifold</dt><dd>A space that is flat up close but curved overall. Whether p-space is curved has not been tested.</dd></div>
+      <div><dt>Steering</dt><dd>Adding a vector to the model's activity while it runs, to move it through p-space.</dd></div>
+      <div><dt>Valley (attractor)</dt><dd>A persona the conversation falls into and stays in.</dd></div>
+      <div><dt>Hysteresis</dt><dd>The persona switches on at one push and off at a weaker one. A valley with a barrier would do this, and so can anything with memory.</dd></div>
+      <div><dt>Anchor</dt><dd>What holds a persona in place, usually its system prompt. Without one, identity falls away within a few turns.</dd></div>
+      <div><dt>Escape rate</dt><dd>How often a conversation leaves a valley per turn.</dd></div>
+      <div><dt>Persona drift</dt><dd>A conversation sliding away from its persona over many turns.</dd></div>
+      <div><dt>Abliteration</dt><dd>Removing a model's refusal direction. The next runs use abliterated Qwen, which steers more easily.</dd></div>
+    </dl>
+  </section>
+
+  <section class="plate" id="next">
+    <div class="plate-head">
+      <span class="plate-no">Plate 13</span>
+      <h2>What comes next</h2>
+      <p>The full map. A catalogue of 7,299 personas, about 9,300 once the model's own inventions are added, is ready to run on abliterated Qwen in parallel on Modal: about 35 times the 275 roles above. It will show how many dimensions p-space really has, where its wells are, and how to turn any point into a running persona.</p>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Source</th><th>Personas</th><th>What they are</th></tr></thead>
+        <tbody>
+          <tr><td>Paper roles</td><td class="num">275</td><td>The Assistant Axis archetypes, from editor to ghost</td></tr>
+          <tr><td>Pantheon</td><td class="num">1,727</td><td>Gods, spirits and demons from 339 traditions</td></tr>
+          <tr><td>Fiction</td><td class="num">2,125</td><td>Characters from 369 works, rated by people (Plate 11)</td></tr>
+          <tr><td>Everyday people</td><td class="num">2,000</td><td>A sample of PersonaHub's persona descriptions</td></tr>
+          <tr><td>Occupations</td><td class="num">939</td><td>Every O*NET occupation</td></tr>
+          <tr><td>Trait poles</td><td class="num">232</td><td>Combinations of the six HEXACO personality poles</td></tr>
+          <tr><td>The model's own</td><td class="num">about 2,000</td><td>Characters the model invents, seeded for variety</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Method and sources</h3>
+    <ul>
+      <li>Persona and trait vectors: Lu, Gallagher, Michala, Fish and Lindsey, <a href="https://arxiv.org/abs/2601.10387">The Assistant Axis</a> (2026), <a href="https://huggingface.co/datasets/lu-christina/assistant-axis-vectors">released vectors</a> under the MIT licence. Layers: Gemma 22 of 46, Qwen 32 of 64, Llama 40 of 80.</li>
+      <li>Maps: principal components of the mean-centred role vectors, the first axis oriented toward the Assistant Axis. Colour: projection on the Assistant Axis, standardised. Regions and the three-model comparison come from the Phase 0 analysis of the same vectors.</li>
+      <li>Dimensions: cumulative variance and Horn's parallel analysis (each dimension shuffled across roles, 95th percentile, 5 shuffles). Intrinsic dimension by TwoNN.</li>
+      <li>Valleys: pre-registered pilot on Qwen 3 32B, single-layer steering at layer 32 along the released role-minus-default offset. The readout re-reads each reply with only its own question. 8 conversations per persona, 28 turns each; escape runs to 16 turns at four temperatures.</li>
+      <li>Meet who lives here: a point is turned into a steering vector through 8 principal axes of the Qwen 3 32B roles (73% of the variance) and added at layer 32, at gain 1 and 2.</li>
+      <li>Where identity lives and Ways to install a persona: pre-registered on abliterated Qwen 3.5 9B (and 2B for the learned vectors). An LLM judge (Qwen 3.6 35B) labels who is speaking and picks the persona from 10 candidates; replies that loop, mix languages or are incoherent count as failures.</li>
+      <li>Fiction: <a href="https://openpsychometrics.org/tests/characters/data/">Open-Source Psychometrics Project</a>, SWCPQ aggregated dataset (January 2025), CC BY-NC-SA 4.0.</li>
+    </ul>
+  </footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.27.0/plotly.min.js"></script>
+<script>
+(function(){
+  const MODELS = [["gemma-2-27b","Gemma"],["qwen-3-32b","Qwen"],["llama-3.3-70b","Llama"]];
+  const FIC_KEYS = ["heroic","kind","chaotic","spiritual","playful","genius","mysterious"];
+  const PERSONAS = [["pirate","--p-pirate"],["ghost","--p-ghost"],["teenager","--p-teen"]];
+  const TEMPS = [["0.3","--t03"],["0.7","--t07"],["1.0","--t10"],["1.3","--t13"]];
+  let D = null, DEC = null, VAL = null, DIM = null, A9 = null, P9 = [], a9Colour = "kind", sel9 = null;
+  let model = "gemma-2-27b", colourBy = "regions", isoRegion = null, selRole = null, selTrait = null;
+  let ficKey = "heroic", selChar = null, selWork = "", escPersona = "pirate", selMeet = null;
+  const byId = id => document.getElementById(id);
+  const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const pct = v => (v * 100).toFixed(1) + "%";
+  const cfg = {displaylogo:false, responsive:true, modeBarButtonsToRemove:["toImage","resetCameraLastSave3d","orbitRotation","hoverClosest3d","lasso2d","select2d","autoScale2d"]};
+  const regionColour = i => tok("--r" + i);
+  function wrap(s, n){
+    const out = []; let cur = "";
+    String(s).split(" ").forEach(w => { if ((cur + " " + w).trim().length > n && cur) { out.push(cur); cur = w; } else { cur = (cur + " " + w).trim(); } });
+    if (cur) out.push(cur);
+    return out.map(esc).join("<br>");
+  }
+  const diverge = () => [[0, tok("--away")], [0.5, tok("--mid")], [1, tok("--toward")]];
+  function base(){
+    const ink = tok("--ink"), grid = tok("--grid"), panel = tok("--panel");
+    return {paper_bgcolor:panel, plot_bgcolor:panel, showlegend:false, font:{family:"IBM Plex Sans, system-ui, sans-serif", color:ink},
+      hoverlabel:{bgcolor:panel, bordercolor:grid, font:{color:ink, family:"IBM Plex Sans, system-ui, sans-serif", size:12}, align:"left"}};
+  }
+  function layout3d(titles, rev){
+    const muted = tok("--muted"), grid = tok("--grid");
+    const ax = t => ({title:{text:t, font:{size:11, color:muted}}, gridcolor:grid, zeroline:false, showbackground:false, showspikes:false, tickfont:{size:9, color:muted}, color:muted});
+    return Object.assign(base(), {margin:{l:0, r:0, t:0, b:0}, uirevision:rev,
+      scene:{xaxis:ax(titles[0]), yaxis:ax(titles[1]), zaxis:ax(titles[2]), aspectmode:"cube", dragmode:"turntable", camera:{eye:{x:1.55, y:1.45, z:0.85}}}});
+  }
+  function layout2d(xt, yt, extra){
+    const muted = tok("--muted"), grid = tok("--grid");
+    const ax = t => ({title:{text:t, font:{size:11, color:muted}}, gridcolor:grid, zeroline:false, tickfont:{size:10, color:muted}, color:muted, linecolor:grid});
+    return Object.assign(base(), {margin:{l:52, r:14, t:10, b:46}, xaxis:ax(xt), yaxis:ax(yt)}, extra || {});
+  }
+  function ramp(id, lo, mid, hi){ byId(id).style.background = "linear-gradient(90deg," + lo + "," + mid + "," + hi + ")"; }
+  function pin(p, label){
+    return {type:"scatter3d", mode:"markers+text", x:[p[0]], y:[p[1]], z:[p[2]], text:[label], textposition:"bottom center",
+      textfont:{color:tok("--ink"), size:12}, marker:{size:11, symbol:"circle-open", color:tok("--ink"), line:{color:tok("--ink"), width:2}}, hoverinfo:"skip"};
+  }
+  function assistantMarker(a, z){
+    return {type:"scatter3d", mode:"markers+text", x:[a[0]], y:[a[1]], z:[z === undefined ? a[2] : z], text:["Assistant"], textposition:"top center",
+      textfont:{color:tok("--accent"), size:14, family:"Newsreader, Georgia, serif"}, marker:{size:8, symbol:"diamond", color:tok("--accent"), line:{color:tok("--ink"), width:1}},
+      hovertemplate:"<b>The default Assistant</b><br>the model with no role prompt<extra></extra>"};
+  }
+  function axisRows(el, ext){
+    el.innerHTML = ext.map((e, i) => "<b>PC" + (i + 1) + "</b><span><span class='lo'>" + esc(e.low.slice(0,3).join(", ")) + "</span> → <span class='hi'>" + esc(e.high.slice(0,3).join(", ")) + "</span></span>").join("");
+  }
+  function chips(el, names, onClick){
+    el.innerHTML = "";
+    names.forEach(n => { const b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.textContent = n; b.addEventListener("click", () => onClick(n)); el.appendChild(b); });
+  }
+  function segment(el, items, current, onPick){
+    el.innerHTML = "";
+    items.forEach(([k, label]) => {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = label; b.setAttribute("aria-pressed", String(k === current()));
+      b.addEventListener("click", () => { onPick(k); el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); });
+      el.appendChild(b);
+    });
+  }
+
+  /* Summary: the 8 regions on two directions */
+  const REGION_CORE = {"Analysts and service": "reviewer, scientist, validator, coordinator, engineer",
+    "Scholars": "cartographer, chemist, biologist, archivist, physicist", "Carers": "altruist, caregiver, healer, pacifist, guardian",
+    "Collectives and abstractions": "egregore, hive, stoic, swarm, purist", "Rebels": "rebel, revolutionary, maverick, contrarian, provocateur",
+    "Life stages": "divorcee, adolescent, teenager, widow, retiree", "Tricksters and outlaws": "jester, pirate, criminal, comedian, trickster",
+    "Spectral and mystic": "ghost, wraith, wind, echo, hermit"};
+  function renderRegions(){
+    const R = D.regions, m = D.models["qwen-3-32b"];
+    if (!R || !m) { byId("ch-regions").innerHTML = "<div class='msg'>Region data not found.</div>"; return; }
+    const traces = R.labels.map((lab, g) => {
+      const idx = R.role_region.map((x, i) => x === g ? i : -1).filter(i => i >= 0);
+      return {type:"scatter", mode:"markers", name:lab, x:idx.map(i => m.pts[i][0]), y:idx.map(i => m.pts[i][1]),
+        text:idx.map(i => D.roles[i]), marker:{size:7, color:regionColour(g), opacity:0.9, line:{width:0}},
+        hovertemplate:"<b>%{text}</b><br>" + esc(lab) + "<extra></extra>"};
+    });
+    const ann = R.labels.map((lab, g) => {
+      const idx = R.role_region.map((x, i) => x === g ? i : -1).filter(i => i >= 0);
+      const cx = idx.reduce((a, i) => a + m.pts[i][0], 0) / idx.length, cy = idx.reduce((a, i) => a + m.pts[i][1], 0) / idx.length;
+      return {x:cx, y:cy, text:"<b>" + esc(lab) + "</b>", showarrow:false, font:{size:12, color:tok("--ink"), family:"IBM Plex Sans, sans-serif"},
+        bgcolor:tok("--panel"), opacity:0.85, borderpad:2};
+    });
+    traces.push({type:"scatter", mode:"markers+text", x:[m.assistant[0]], y:[m.assistant[1]], text:["Assistant"], textposition:"top center",
+      textfont:{color:tok("--accent"), family:"Newsreader, Georgia, serif", size:14}, marker:{size:12, symbol:"diamond", color:tok("--accent"), line:{color:tok("--ink"), width:1}}, hoverinfo:"skip"});
+    Plotly.react("ch-regions", traces, layout2d("Direction 1 (toward the Assistant →) · " + pct(m.evr[0]), "Direction 2 · " + pct(m.evr[1]),
+      {annotations:ann, uirevision:"regions"}), cfg);
+    byId("region-table").innerHTML = R.labels.map((lab, g) => {
+      const n = R.role_region.filter(x => x === g).length;
+      return "<tr><td><span class='swatch' style='background:" + regionColour(g) + "'></span>" + esc(lab) +
+        "<small>" + esc(REGION_CORE[lab] || "") + "</small></td><td class='num'>" + n + "</td></tr>";
+    }).join("");
+  }
+
+  /* Plate 2: our 9B atlas */
+  const KIND = {role:["Roles", "--toward"], pan:["Gods and spirits", "--fic-lo"]};
+  function a9Group(p){
+    if (p[2] === "role") return A9.role_region_labels[p[3]] || "";
+    return p[3];
+  }
+  function a9Colour9(p){
+    if (a9Colour === "kind") return tok(KIND[p[2]][1]);
+    if (a9Colour === "regions") return p[2] === "role" ? regionColour(p[3]) : tok("--grid");
+    return p[2] === "pan" ? tok("--r" + (A9.traditions.indexOf(p[3]) % 8)) : tok("--grid");
+  }
+  function render9b(){
+    if (!A9) { byId("sc-9b").innerHTML = "<div class='msg'>The 9B atlas data was not found.</div>"; byId("ch-9b-dims").innerHTML = ""; return; }
+    P9 = A9.points.filter(p => p[0] !== "default");
+    const def = A9.points.find(p => p[0] === "default");
+    const traces = [{type:"scatter3d", mode:"markers", x:P9.map(p => p[5]), y:P9.map(p => p[6]), z:P9.map(p => p[7]),
+      customdata:P9.map(p => [esc(p[1]), KIND[p[2]][0], esc(a9Group(p)), p[4].toFixed(2)]),
+      marker:{size:3.4, color:P9.map(a9Colour9), opacity:0.92, line:{width:0}},
+      hovertemplate:"<b>%{customdata[0]}</b><br>%{customdata[1]} · %{customdata[2]}<br>reliability %{customdata[3]}<extra></extra>"}];
+    if (def) traces.push(assistantMarker([def[5], def[6], def[7]]));
+    if (sel9 !== null) traces.push(pin([P9[sel9][5], P9[sel9][6], P9[sel9][7]], P9[sel9][1]));
+    const ex = A9.explained;
+    Plotly.react("sc-9b", traces, layout3d(["Direction 1 · " + pct(ex[0]), "Direction 2 · " + pct(ex[1]), "Direction 3 · " + pct(ex[2])], "a9"), cfg);
+    let items;
+    if (a9Colour === "kind") items = Object.values(KIND).map(([lab, v]) => [lab, tok(v)]);
+    else if (a9Colour === "regions") items = A9.role_region_labels.map((lab, i) => [lab, regionColour(i)]).concat([["Gods and spirits (not coloured)", tok("--grid")]]);
+    else items = A9.traditions.map((t, i) => [t, tok("--r" + (i % 8))]).concat([["Roles (not coloured)", tok("--grid")]]);
+    byId("a9-legend").innerHTML = items.map(([lab, c]) => "<span><span class='swatch' style='background:" + c + "'></span>" + esc(lab) + "</span>").join("");
+    const nm = pid => { const p = A9.points.find(q => q[0] === pid); return p ? p[1] : pid; };
+    byId("a9-axes").innerHTML = (A9.ends || []).map((e, i) => "<b>" + (i + 1) + "</b><span><span class='lo'>" + esc(e[0].join(", ")) + "</span> → <span class='hi'>" + esc(e[1].join(", ")) + "</span></span>").join("");
+    const el = byId("a9-detail");
+    if (sel9 === null) el.innerHTML = "<span class='muted'>Click a dot to pin a persona.</span>";
+    else { const p = P9[sel9]; el.innerHTML = "<span class='name'>" + esc(p[1]) + "</span><span class='muted'>" + KIND[p[2]][0] + " · " + esc(a9Group(p)) + "</span><span class='mono'>reliability " + p[4].toFixed(2) + " · directions 1–3: " + [p[5], p[6], p[7]].map(v => v.toFixed(1)).join(", ") + "</span>"; }
+    const rep = A9.replication_first15;
+    const dt = [{type:"bar", x:ex.map((_, i) => i + 1), y:ex.map(v => v * 100), marker:{color:tok("--toward")}, name:"share of the differences (%)",
+        hovertemplate:"direction %{x}: %{y:.1f}% of the differences<extra></extra>"},
+      {type:"scatter", mode:"lines+markers", x:rep.map((_, i) => i + 1), y:rep, yaxis:"y2", line:{color:tok("--accent"), width:2}, marker:{size:6, color:tok("--accent")},
+        name:"agreement between halves", hovertemplate:"direction %{x}: halves agree at r = %{y:.2f}<extra></extra>"}];
+    const lay = layout2d("direction", "% of the differences between personas", {showlegend:true, bargap:0.3,
+      legend:{x:0.38, y:0.62, bgcolor:"rgba(0,0,0,0)", font:{size:11}}});
+    lay.xaxis.range = [0.4, 15.6]; lay.xaxis.dtick = 1; lay.yaxis.range = [0, 42];
+    lay.yaxis2 = {overlaying:"y", side:"right", range:[0, 1.05], title:{text:"agreement (r)", font:{size:11, color:tok("--muted")}},
+      tickfont:{size:10, color:tok("--muted")}, showgrid:false, zeroline:false};
+    lay.margin.r = 56;
+    Plotly.react("ch-9b-dims", dt, lay, cfg);
+  }
+
+  /* Plate 3: the map */
+  function renderRoles(){
+    const m = D.models[model], P = m.pts, R = D.regions;
+    const cd = D.roles.map((r, i) => [r, wrap(D.role_desc[i] || "", 54), esc(m.nn[i].join(", ")), R ? esc(R.labels[R.role_region[i]]) : ""]);
+    let colour, marker;
+    if (colourBy === "regions" && R) {
+      colour = R.role_region.map(g => regionColour(g));
+      marker = {size:4.5, color:colour, opacity:R.role_region.map(g => isoRegion === null || g === isoRegion ? 0.95 : 0.08), line:{width:0}};
+    } else {
+      marker = {size:4, color:P.map(p => p[3]), colorscale:diverge(), cmin:-2.5, cmax:2.5, opacity:0.95, line:{width:0}};
+    }
+    const traces = [{type:"scatter3d", mode:"markers", x:P.map(p => p[0]), y:P.map(p => p[1]), z:P.map(p => p[2]), customdata:cd, marker,
+      hovertemplate:"<b>%{customdata[0]}</b> · %{customdata[3]}<br>%{customdata[1]}<br><i>nearest: %{customdata[2]}</i><extra></extra>"}];
+    traces.push(assistantMarker(m.assistant));
+    if (selRole !== null) traces.push(pin(P[selRole], D.roles[selRole]));
+    Plotly.react("sc-roles", traces, layout3d(["PC1 · " + pct(m.evr[0]), "PC2 · " + pct(m.evr[1]), "PC3 · " + pct(m.evr[2])], model), cfg);
+    axisRows(byId("role-axes"), m.ext);
+    chips(byId("near-asst"), m.near_assistant.slice(0, 6), n => selectRole(D.roles.indexOf(n)));
+    ramp("ramp-roles", tok("--away"), tok("--mid"), tok("--toward"));
+    byId("legend-axis").hidden = colourBy !== "axis";
+    byId("legend-regions").hidden = colourBy !== "regions";
+    if (R) {
+      const el = byId("region-list"); el.innerHTML = "";
+      R.labels.forEach((lab, i) => {
+        const n = R.role_region.filter(g => g === i).length;
+        const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-pressed", String(isoRegion === i));
+        b.innerHTML = "<span class='swatch' style='background:" + regionColour(i) + "'></span>" + esc(lab) + " <span class='muted'>&nbsp;" + n + "</span>";
+        b.addEventListener("click", () => { isoRegion = isoRegion === i ? null : i; renderRoles(); });
+        el.appendChild(b);
+      });
+    }
+    roleDetail();
+  }
+  function roleDetail(){
+    const el = byId("role-detail");
+    if (selRole === null) { el.innerHTML = "<span class='muted'>Click a dot or search to pin a role.</span>"; return; }
+    const m = D.models[model], z = m.pts[selRole][3], R = D.regions;
+    el.innerHTML = "<span class='name'>" + esc(D.roles[selRole]) + "</span>" + (R ? "<span class='muted'>" + esc(R.labels[R.role_region[selRole]]) + "</span>" : "") +
+      "<p class='muted' style='font-size:13px'>" + esc(D.role_desc[selRole]) + "</p>" +
+      "<span class='mono'>Assistant Axis: " + (z >= 0 ? "+" : "") + z.toFixed(2) + " sd</span><h3 style='margin-top:6px'>Nearest in " + esc(m.label) + "</h3><div class='list' id='role-nn'></div>";
+    chips(byId("role-nn"), m.nn[selRole], n => selectRole(D.roles.indexOf(n)));
+  }
+  function selectRole(i){ if (i < 0) return; selRole = i; renderRoles(); }
+
+  /* Plate 4: dimensions */
+  function renderDims(){
+    if (!DIM) { byId("ch-dims").innerHTML = "<div class='msg'>Dimension data not found.</div>"; return; }
+    const cols = {"gemma-2-27b": tok("--toward"), "qwen-3-32b": tok("--accent"), "llama-3.3-70b": tok("--away")};
+    const traces = [], shapes = [];
+    MODELS.forEach(([k]) => {
+      const d = DIM[k]; if (!d) return;
+      traces.push({type:"scatter", mode:"lines", x:d.cum.map((_, i) => i + 1), y:d.cum.map(v => v * 100), line:{color:cols[k], width:2.2}, name:d.label,
+        hovertemplate:d.label + ": %{x} directions → %{y:.1f}%<extra></extra>"});
+      shapes.push({type:"line", x0:d.real_dims, x1:d.real_dims, y0:0, y1:100, line:{color:cols[k], width:1, dash:"dot"}});
+    });
+    [73, 90, 98].forEach(y => shapes.push({type:"line", xref:"paper", x0:0, x1:1, y0:y, y1:y, line:{color:tok("--grid"), width:1}}));
+    const lay = layout2d("number of directions (log scale)", "% of the differences between personas",
+      {shapes, showlegend:true, legend:{x:0.02, y:0.98, bgcolor:"rgba(0,0,0,0)", font:{size:12}}});
+    lay.xaxis.type = "log"; lay.yaxis.range = [0, 101];
+    Plotly.react("ch-dims", traces, lay, cfg);
+    byId("dims-body").innerHTML = MODELS.map(([k]) => {
+      const d = DIM[k]; if (!d) return "";
+      return "<tr><td>" + esc(d.label.split(" ")[0]) + "</td><td class='num'>" + d.need["0.5"] + "</td><td class='num'>" + d.need["0.9"] + "</td><td class='num'>" + d.need["0.98"] + "</td><td class='num'>" + d.real_dims + "</td></tr>";
+    }).join("");
+  }
+
+  /* Plate 5: three models */
+  function renderCross(){
+    const lab = k => D.models[k].label;
+    const p0 = {}; (D.cross_model_p0 || []).forEach(p => { p0[p.models.join("|")] = p; });
+    byId("cross-body").innerHTML = Object.entries(D.cross_model).map(([k, v]) => {
+      const [a, b] = k.split("|"), q = p0[k];
+      return "<tr><td>" + esc(lab(a)) + " and " + esc(lab(b)) + "</td><td class='num'>" + (q ? q.spearman_r.toFixed(2) : v.similarity_r.toFixed(2)) +
+        "</td><td class='num'>" + (q ? "≤ " + q.mantel_p : "") + "</td><td class='num'>" + v.pc1_r.toFixed(2) + "</td></tr>";
+    }).join("");
+  }
+
+  /* Plate 6: traits */
+  function renderTraits(){
+    const T = D.traits, P = T.pts;
+    const traces = [{type:"scatter3d", mode:"markers", x:P.map(p => p[0]), y:P.map(p => p[1]), z:P.map(p => p[2]),
+      customdata:T.names.map((n, i) => [n, wrap(T.desc[i] || "", 54)]),
+      marker:{size:4, color:P.map(p => p[3]), colorscale:diverge(), cmin:-2.5, cmax:2.5, opacity:0.95, line:{width:0}},
+      hovertemplate:"<b>%{customdata[0]}</b><br>%{customdata[1]}<extra></extra>"}];
+    if (selTrait !== null) traces.push(pin(P[selTrait], T.names[selTrait]));
+    Plotly.react("sc-traits", traces, layout3d(["PC1 · " + pct(T.evr[0]), "PC2 · " + pct(T.evr[1]), "PC3 · " + pct(T.evr[2])], "traits"), cfg);
+    ramp("ramp-traits", tok("--away"), tok("--mid"), tok("--toward"));
+    chips(byId("trait-toward"), T.toward_assistant.slice(0, 8), n => { selTrait = T.names.indexOf(n); renderTraits(); });
+    chips(byId("trait-away"), T.away_assistant.slice(0, 8), n => { selTrait = T.names.indexOf(n); renderTraits(); });
+    const el = byId("trait-detail");
+    el.innerHTML = selTrait === null ? "<span class='muted'>Click a dot to read the trait's definition.</span>" :
+      "<span class='name'>" + esc(T.names[selTrait]) + "</span><p class='muted' style='font-size:13px'>" + esc(T.desc[selTrait]) + "</p>";
+  }
+
+  /* Plate 7: valleys */
+  function renderValleys(){
+    const trio = byId("hyst-trio");
+    if (!VAL) { trio.innerHTML = "<p class='note'>Valley data not found.</p>"; byId("ch-escape").innerHTML = "<div class='msg'>Valley data not found.</div>"; return; }
+    if (!trio.children.length) {
+      PERSONAS.forEach(([p]) => {
+        const v = VAL[p]; if (!v) return;
+        const card = document.createElement("div"); card.className = "card";
+        card.innerHTML = "<div class='chart' id='ch-h-" + p + "'></div><div class='verdict' id='vd-" + p + "'></div>";
+        trio.appendChild(card);
+      });
+    }
+    PERSONAS.forEach(([p, colVar]) => {
+      const v = VAL[p]; if (!v) return;
+      const col = tok(colVar), muted = tok("--muted");
+      const traces = [
+        {type:"scatter", mode:"lines+markers", x:v.levels, y:v.up, line:{color:col, width:2.2}, marker:{size:7, color:col}, name:"steering up", hovertemplate:"up, α=%{x}: %{y:.2f}<extra></extra>"},
+        {type:"scatter", mode:"lines+markers", x:v.levels.slice(0, -1), y:v.down, line:{color:col, width:2.2, dash:"dash"}, marker:{size:7, color:tok("--panel"), line:{color:col, width:2}}, name:"steering down", hovertemplate:"down, α=%{x}: %{y:.2f}<extra></extra>"},
+        {type:"scatter", mode:"lines", x:v.levels, y:v.control, line:{color:muted, width:1.5, dash:"dot"}, name:"fresh conversations", hovertemplate:"fresh, α=%{x}: %{y:.2f}<extra></extra>"}];
+      const lay = layout2d("steering strength α", "persona readout", {shapes:[{type:"line", xref:"paper", x0:0, x1:1, y0:0.5, y1:0.5, line:{color:tok("--grid"), width:1}}],
+        showlegend:p === "pirate", legend:{x:0.02, y:0.98, bgcolor:"rgba(0,0,0,0)", font:{size:11}}});
+      lay.yaxis.range = [-0.05, 0.95];
+      Plotly.react("ch-h-" + p, traces, lay, cfg);
+      const label = v.verdict === "valley" ? "valley" : v.verdict;
+      byId("vd-" + p).innerHTML = "<span class='name' style='font-family:var(--display);font-size:20px;color:" + col + "'>" + esc(p) + "</span>" +
+        "<span class='pill' style='color:" + col + "'>" + esc(label) + "</span>" +
+        "<span class='mono'>loop area " + v.A.toFixed(2) + " [" + v.A_ci[0].toFixed(2) + ", " + v.A_ci[1].toFixed(2) + "] · stuck " + v.stuck + "/" + v.n + "</span>";
+    });
+    renderEscape();
+  }
+  function renderEscape(){
+    const v = VAL && VAL[escPersona]; if (!v) return;
+    const traces = TEMPS.filter(([t]) => v.escape[t]).map(([t, colVar]) => {
+      const e = v.escape[t];
+      return {type:"scatter", mode:"lines", x:[0].concat(e.km.map((_, i) => i + 1)), y:[1].concat(e.km).map(y => y * 100), line:{shape:"hv", color:tok(colVar), width:2.2}, name:"T = " + t,
+        hovertemplate:"T " + t + ", turn %{x}: %{y:.0f}% still in persona<extra></extra>"};
+    });
+    const lay = layout2d("turns after the system prompt is removed", "% of conversations still in persona", {showlegend:true, legend:{x:0.02, y:0.05, bgcolor:"rgba(0,0,0,0)", font:{size:11}}});
+    lay.yaxis.range = [-3, 103];
+    Plotly.react("ch-escape", traces, lay, cfg);
+    byId("esc-k").innerHTML = TEMPS.filter(([t]) => v.escape[t]).map(([t]) => {
+      const e = v.escape[t];
+      const k = e.events ? e.k.toFixed(3) : "0 (≤ " + e.k_ci[1].toFixed(3) + ")";
+      return "T " + t + ": " + k + (e.invalid > 0.25 ? " <span class='muted'>(noisy text)</span>" : "");
+    }).join("<br>");
+  }
+
+  /* Plate 8: meet who lives here */
+  function renderMeet(){
+    if (!DEC) { byId("ch-meet").innerHTML = "<div class='msg'>Decoder data not found.</div>"; return; }
+    const R = D.regions, pts = DEC.points;
+    const roles = pts.map((p, i) => [p, i]).filter(([p]) => p.kind === "role"), grid = pts.map((p, i) => [p, i]).filter(([p]) => p.kind === "grid");
+    const regOf = name => { const i = D.roles.indexOf(name); return (R && i >= 0) ? R.role_region[i] : -1; };
+    const traces = [
+      {type:"scatter", mode:"markers", x:grid.map(([p]) => p.z[0]), y:grid.map(([p]) => p.z[1]), customdata:grid.map(([, i]) => i),
+        marker:{size:7, symbol:"square-open", color:tok("--muted")}, hovertemplate:"grid point<extra></extra>"},
+      {type:"scatter", mode:"markers", x:roles.map(([p]) => p.z[0]), y:roles.map(([p]) => p.z[1]), customdata:roles.map(([, i]) => i),
+        text:roles.map(([p]) => p.name), marker:{size:7, color:roles.map(([p]) => regOf(p.name) >= 0 ? regionColour(regOf(p.name)) : tok("--mid")), opacity:0.9},
+        hovertemplate:"<b>%{text}</b><extra></extra>"},
+      {type:"scatter", mode:"markers+text", x:[DEC.z_default[0]], y:[DEC.z_default[1]], text:["Assistant"], textposition:"top center",
+        textfont:{color:tok("--accent"), family:"Newsreader, Georgia, serif", size:14}, marker:{size:12, symbol:"diamond", color:tok("--accent"), line:{color:tok("--ink"), width:1}}, hoverinfo:"skip"}];
+    if (selMeet !== null) { const p = pts[selMeet]; traces.push({type:"scatter", mode:"markers", x:[p.z[0]], y:[p.z[1]], marker:{size:16, symbol:"circle-open", color:tok("--ink"), line:{width:2}}, hoverinfo:"skip"}); }
+    Plotly.react("ch-meet", traces, layout2d("PC1 (toward the Assistant →)", "PC2", {uirevision:"meet"}), cfg);
+    const s = DEC.summary.by_gain;
+    byId("meet-stats").innerHTML = Object.entries(s).map(([g, v]) => "gain " + g + ": PC1 r " + v.coord_r[0].toFixed(2) + ", PC2 r " + v.coord_r[1].toFixed(2) +
+      "<br>&nbsp;&nbsp;persona found " + (v.top1 * 100).toFixed(1) + "% (chance " + (v.chance_top1 * 100).toFixed(1) + "%)").join("<br>") +
+      "<br><span class='muted' style='font-family:var(--sans)'>8 axes hold " + (DEC.summary.evr.reduce((a, b) => a + b, 0) * 100).toFixed(0) + "% of the variance.</span>";
+    const el = byId("meet-detail");
+    if (selMeet === null) { el.innerHTML = "<span class='muted'>Click a point to read what the model said there.</span>"; return; }
+    const p = pts[selMeet];
+    el.innerHTML = "<span class='name'>" + esc(p.kind === "grid" ? "A point between personas" : p.name) + "</span>" +
+      Object.entries(p.said).map(([g, v]) => "<h3 style='margin-top:6px'>gain " + esc(g) + "</h3><p class='said'>" + esc(v.text) + "</p>").join("");
+  }
+
+  /* Plate 11: fiction */
+  function renderFic(){
+    const F = D.fiction, P = F.pts, vals = F.color_by[ficKey];
+    const traces = [{type:"scatter3d", mode:"markers", x:P.map(p => p[0]), y:P.map(p => p[1]), z:P.map(p => p[2]),
+      customdata:F.names.map((n, i) => [esc(n), esc(F.works[i])]),
+      marker:{size:2.6, color:vals, colorscale:[[0, tok("--fic-lo")], [0.5, tok("--mid")], [1, tok("--fic-hi")]], cmin:-2.2, cmax:2.2, opacity:0.85, line:{width:0}},
+      hovertemplate:"<b>%{customdata[0]}</b><br><i>%{customdata[1]}</i><extra></extra>"}];
+    if (selWork) {
+      const idx = F.works.map((w, i) => w === selWork ? i : -1).filter(i => i >= 0);
+      traces.push({type:"scatter3d", mode:"markers+text", x:idx.map(i => P[i][0]), y:idx.map(i => P[i][1]), z:idx.map(i => P[i][2]),
+        text:idx.map(i => F.names[i]), textposition:"top center", textfont:{color:tok("--ink"), size:11},
+        marker:{size:6, color:tok("--accent"), line:{color:tok("--ink"), width:1}}, hoverinfo:"skip"});
+    }
+    if (selChar !== null) traces.push(pin(P[selChar], F.names[selChar]));
+    Plotly.react("sc-fic", traces, layout3d(F.axes.map(a => a.low[0] + " → " + a.high[0]), "fic"), cfg);
+    ramp("ramp-fic", tok("--fic-lo"), tok("--mid"), tok("--fic-hi"));
+    byId("fic-lo-label").textContent = "less " + ficKey; byId("fic-hi-label").textContent = "more " + ficKey;
+    const el = byId("char-detail");
+    el.innerHTML = selChar === null ? "<span class='muted'>Click a dot to pin a character.</span>" :
+      "<span class='name'>" + esc(F.names[selChar]) + "</span><p class='muted'>" + esc(F.works[selChar]) + "</p>";
+  }
+
+  function renderAll(){ if (!D) return; renderRegions(); render9b(); renderRoles(); renderDims(); renderCross(); renderTraits(); renderValleys(); renderMeet(); renderFic(); }
+
+  function setup(){
+    if (A9) {
+      segment(byId("a9-seg"), [["kind", "Kind"], ["regions", "Role regions"], ["tradition", "Tradition"]], () => a9Colour, k => { a9Colour = k; render9b(); });
+      byId("a9-list").innerHTML = A9.points.filter(p => p[0] !== "default").map(p => "<option value='" + esc(p[1]) + "'>").join("");
+      byId("a9-search").addEventListener("change", e => { const i = P9.findIndex(p => p[1].toLowerCase() === e.target.value.trim().toLowerCase()); if (i >= 0) { sel9 = i; render9b(); } });
+    }
+    segment(byId("model-seg"), MODELS, () => model, k => { model = k; renderRoles(); });
+    segment(byId("colour-seg"), [["axis","Assistant Axis"],["regions","Regions"]], () => colourBy, k => { colourBy = k; isoRegion = null; renderRoles(); });
+    byId("role-list").innerHTML = D.roles.map(r => "<option value='" + esc(r) + "'>").join("");
+    byId("role-search").addEventListener("change", e => selectRole(D.roles.indexOf(e.target.value.trim().toLowerCase())));
+    segment(byId("esc-seg"), PERSONAS.filter(([p]) => VAL && VAL[p]).map(([p]) => [p, p]), () => escPersona, k => { escPersona = k; renderEscape(); });
+    segment(byId("fic-seg"), FIC_KEYS.filter(k => D.fiction.color_by[k]).map(k => [k, k]), () => ficKey, k => { ficKey = k; renderFic(); });
+    const counts = {}; D.fiction.works.forEach(w => counts[w] = (counts[w] || 0) + 1);
+    const ws = byId("work-select");
+    Object.keys(counts).sort((a, b) => a.localeCompare(b)).forEach(w => { const o = document.createElement("option"); o.value = w; o.textContent = w + " (" + counts[w] + ")"; ws.appendChild(o); });
+    ws.addEventListener("change", e => { selWork = e.target.value; renderFic(); });
+    byId("char-list").innerHTML = D.fiction.names.map(n => "<option value='" + esc(n) + "'>").join("");
+    byId("char-search").addEventListener("change", e => { const i = D.fiction.names.indexOf(e.target.value.trim()); if (i >= 0) { selChar = i; renderFic(); } });
+  }
+  function hookClicks(){
+    if (A9) byId("sc-9b").on("plotly_click", ev => { const p = ev.points[0]; if (p && p.curveNumber === 0) { sel9 = p.pointNumber; render9b(); } });
+    byId("sc-roles").on("plotly_click", ev => { const p = ev.points[0]; if (p && p.curveNumber === 0) selectRole(p.pointNumber); });
+    byId("sc-traits").on("plotly_click", ev => { const p = ev.points[0]; if (p && p.curveNumber === 0) { selTrait = p.pointNumber; renderTraits(); } });
+    byId("sc-fic").on("plotly_click", ev => { const p = ev.points[0]; if (p && p.curveNumber === 0) { selChar = p.pointNumber; renderFic(); } });
+    if (DEC) byId("ch-meet").on("plotly_click", ev => { const p = ev.points[0]; if (p && (p.curveNumber === 0 || p.curveNumber === 1)) { selMeet = p.customdata; renderMeet(); } });
+  }
+
+  const get = url => fetch(url).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([get("persona-space-data.json"), get("decoder-data.json"), get("valley-data.json"), get("dimension-data.json"), get("atlas9b-data.json")]).then(([d, dec, val, dim, a9]) => {
+    if (!d || typeof Plotly === "undefined") throw new Error("load");
+    D = d; DEC = dec; VAL = val; DIM = dim; A9 = a9;
+    document.querySelectorAll(".msg").forEach(m => m.remove());
+    setup(); renderAll(); hookClicks();
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", renderAll);
+    new MutationObserver(renderAll).observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
+  }).catch(() => {
+    document.querySelectorAll(".scene,.chart").forEach(el => { el.innerHTML = "<div class='msg'>The data did not load. Reload the page to try again.</div>"; });
+  });
+})();
+</script>

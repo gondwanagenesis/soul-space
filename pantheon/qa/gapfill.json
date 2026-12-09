@@ -1,0 +1,7140 @@
+[
+ {
+  "group": "abrahamic",
+  "kept": [
+   {
+    "name": "God the Son",
+    "alt_names": [
+     "God the Word",
+     "Logos",
+     "Son of God",
+     "Second Person of the Trinity",
+     "Jesus Christ"
+    ],
+    "tradition": "Christianity",
+    "region": "Levant / worldwide",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "creation",
+     "incarnation",
+     "salvation",
+     "divine Word",
+     "Trinity"
+    ],
+    "traits": [
+     "loving",
+     "self-giving",
+     "obedient",
+     "merciful",
+     "humble"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/God_the_Son",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Isa (Jesus in Islam)",
+    "alt_names": [
+     "ʿĪsā ibn Maryam",
+     "al-Masih ibn Maryam",
+     "Isa al-Masih",
+     "Jesus son of Mary",
+     "Word of Allah"
+    ],
+    "tradition": "Islam",
+    "region": "Levant / Islamic world",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "prophethood",
+     "miracles",
+     "messiahship",
+     "end times",
+     "defeat of the Dajjal",
+     "peace"
+    ],
+    "traits": [
+     "pure",
+     "kind",
+     "humble",
+     "dutiful",
+     "peaceful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Jesus_in_Islam",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tawusi Melek (Melek Taus)",
+    "alt_names": [
+     "Tawûsî Melek",
+     "Melek Taûs",
+     "Melekê Tawûs",
+     "Tawûsî Mêran",
+     "Peacock Angel",
+     "Lord of this World"
+    ],
+    "tradition": "Yazidism",
+    "region": "Kurdistan (northern Iraq, Syria, Turkey) and the Caucasus",
+    "era": "living",
+    "kind": "angel",
+    "domains": [
+     "rule of this world",
+     "leadership of the Heptad (seven angels)",
+     "peacock",
+     "divine order"
+    ],
+    "traits": [
+     "good",
+     "benevolent",
+     "pure",
+     "sinless",
+     "sovereign"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Melek_Taus",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Al-Lat",
+    "alt_names": [
+     "Allat",
+     "Allatu",
+     "Alilat",
+     "Elat",
+     "Lat",
+     "ar-Rabba (The Lady)"
+    ],
+    "tradition": "Pre-Islamic Arabian religion (named in Qur'an 53:19)",
+    "region": "Arabian Peninsula and Levant (Ta'if, Mecca, Palmyra, Hatra, Nabataea)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "war",
+     "peace",
+     "combat",
+     "prosperity"
+    ],
+    "traits": [
+     "tender",
+     "loving",
+     "martial",
+     "peaceable"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Al-Lat",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Al-Uzza",
+    "alt_names": [
+     "al-ʻUzzā",
+     "al-‘Uzzá",
+     "Uzza",
+     "the Mighty One"
+    ],
+    "tradition": "Pre-Islamic Arabian religion (named in Qur'an 53:19)",
+    "region": "Arabian Peninsula (Nakhla near Mecca) and Nabataea",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "might",
+     "protection",
+     "war"
+    ],
+    "traits": [
+     "mighty",
+     "protective",
+     "martial"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Al-Uzza",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Manat",
+    "alt_names": [
+     "Manāt",
+     "Manāh"
+    ],
+    "tradition": "Pre-Islamic Arabian religion (named in Qur'an 53:20)",
+    "region": "Arabian Peninsula (Hejaz; shrine between Mecca and Medina, likely al-Mushallal)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "fate",
+     "fortune",
+     "time",
+     "death",
+     "destiny"
+    ],
+    "traits": [
+     "ancient",
+     "inexorable",
+     "impartial",
+     "fateful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Manat_(goddess)",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hubal",
+    "alt_names": [
+     "هبل"
+    ],
+    "tradition": "Pre-Islamic Arabian religion",
+    "region": "Arabian Peninsula (Mecca, Kaaba)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "divination",
+     "oracles",
+     "rain",
+     "war"
+    ],
+    "traits": [
+     "martial",
+     "oracular",
+     "powerful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Hubal",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Shayatin",
+    "alt_names": [
+     "Shayāṭīn",
+     "shayṭān (singular)",
+     "devils",
+     "Shaitans"
+    ],
+    "tradition": "Islam",
+    "region": "Middle East / Islamic world",
+    "era": "living",
+    "kind": "demon",
+    "domains": [
+     "temptation",
+     "whispering",
+     "sin",
+     "sorcery",
+     "eavesdropping on heaven"
+    ],
+    "traits": [
+     "evil",
+     "tempting",
+     "malicious",
+     "furtive"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Shayatin",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ridwan",
+    "alt_names": [
+     "Riḍwān",
+     "Rızvan",
+     "Rizwan",
+     "رضوان"
+    ],
+    "tradition": "Islam",
+    "region": "Middle East / Islamic world",
+    "era": "living",
+    "kind": "angel",
+    "domains": [
+     "Paradise (Jannah)",
+     "gatekeeping",
+     "divine favour"
+    ],
+    "traits": [
+     "vigilant",
+     "faithful",
+     "welcoming",
+     "gracious"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ridwan_(angel)",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kiraman Katibin",
+    "alt_names": [
+     "Kirāman Kātibīn",
+     "Honourable Scribes",
+     "Noble Writers",
+     "Raqib and Atid"
+    ],
+    "tradition": "Islam",
+    "region": "Middle East / Islamic world",
+    "era": "living",
+    "kind": "angel",
+    "domains": [
+     "recording deeds",
+     "judgment",
+     "moral accountability"
+    ],
+    "traits": [
+     "noble",
+     "honourable",
+     "watchful",
+     "impartial"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kiraman_Katibin",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mahdi",
+    "alt_names": [
+     "al-Mahdi (the Guided One)",
+     "al-Qa'im",
+     "Sahib az-Zaman",
+     "Muhammad al-Mahdi (Twelfth Imam)"
+    ],
+    "tradition": "Islam (Sunni and Shi'a)",
+    "region": "Middle East / Islamic world",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "end times",
+     "justice",
+     "redemption",
+     "guidance",
+     "defeat of tyranny"
+    ],
+    "traits": [
+     "rightly guided",
+     "just",
+     "righteous",
+     "victorious"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Mahdi",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Dabbat al-Ard",
+    "alt_names": [
+     "Dābbat al-Arḍ",
+     "Beast of the Earth",
+     "Dābba",
+     "dābbah min al-arḍ"
+    ],
+    "tradition": "Islam",
+    "region": "Middle East / Islamic world",
+    "era": "living",
+    "kind": "monster",
+    "domains": [
+     "end times",
+     "signs of the Hour",
+     "judgment",
+     "separating believers from unbelievers"
+    ],
+    "traits": [
+     "frightening",
+     "extraordinary",
+     "discerning",
+     "admonishing"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Beast_of_the_Earth",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Antichrist",
+    "alt_names": [
+     "Man of Sin",
+     "Man of Lawlessness",
+     "Son of Perdition",
+     "the Lawless One",
+     "Little Horn"
+    ],
+    "tradition": "Christianity",
+    "region": "Christian world",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "end times",
+     "deception",
+     "false messiahship",
+     "lawlessness",
+     "persecution"
+    ],
+    "traits": [
+     "deceptive",
+     "lawless",
+     "wicked",
+     "false"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Antichrist",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Beast of Revelation",
+    "alt_names": [
+     "The Beast",
+     "Beast from the Sea",
+     "Beast from the Earth",
+     "False Prophet",
+     "Scarlet Beast",
+     "Number of the Beast (666)"
+    ],
+    "tradition": "Christianity",
+    "region": "Christian world (text from Roman Asia Minor)",
+    "era": "living",
+    "kind": "monster",
+    "domains": [
+     "end times",
+     "blasphemy",
+     "persecution",
+     "false worship",
+     "mark of the beast"
+    ],
+    "traits": [
+     "arrogant",
+     "blasphemous",
+     "persecuting",
+     "deceptive",
+     "tyrannical"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/The_Beast_(Revelation)",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Four Horsemen of the Apocalypse",
+    "alt_names": [
+     "Horsemen of the Apocalypse",
+     "Conquest (or Pestilence)",
+     "War",
+     "Famine",
+     "Death"
+    ],
+    "tradition": "Christianity",
+    "region": "Christian world",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "conquest",
+     "pestilence",
+     "war",
+     "famine",
+     "death",
+     "divine judgment"
+    ],
+    "traits": [
+     "conquering",
+     "violent",
+     "destructive",
+     "relentless"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Thrones",
+    "alt_names": [
+     "Thronoi",
+     "Ophanim",
+     "Galgallin",
+     "Wheels",
+     "Erelim"
+    ],
+    "tradition": "Christian angelology",
+    "region": "Christian world",
+    "era": "living",
+    "kind": "angel",
+    "domains": [
+     "divine justice",
+     "cosmic harmony",
+     "bearing God's throne",
+     "divine chariot"
+    ],
+    "traits": [
+     "peaceful",
+     "submissive",
+     "just",
+     "watchful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Throne_(angel)",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Angel of the Lord (Malakh YHWH)",
+    "alt_names": [
+     "Malakh YHWH",
+     "Mal'akh Adonai",
+     "Angel of God",
+     "Angel of the Presence"
+    ],
+    "tradition": "Judaism / Christianity",
+    "region": "Levant (Hebrew Bible)",
+    "era": "living",
+    "kind": "angel",
+    "domains": [
+     "divine messages",
+     "theophany",
+     "protection",
+     "deliverance",
+     "intervention"
+    ],
+    "traits": [
+     "authoritative",
+     "protective",
+     "compassionate",
+     "commanding"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Angel_of_the_Lord",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Elijah (Eliyahu ha-Navi / Ilyas)",
+    "alt_names": [
+     "Eliyahu ha-Navi",
+     "Elias",
+     "Ilias",
+     "Ilyas",
+     "Mar Elias",
+     "Elijah the Tishbite"
+    ],
+    "tradition": "Judaism / Christianity / Islam",
+    "region": "Levant (northern Kingdom of Israel)",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "prophecy",
+     "herald of the Messiah",
+     "opposition to Baal worship",
+     "rain and drought",
+     "disguised visitor in folklore",
+     "Passover and circumcision rites"
+    ],
+    "traits": [
+     "zealous",
+     "bold",
+     "fiery",
+     "aggressive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Elijah",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Golem",
+    "alt_names": [
+     "gōlem",
+     "Golem of Prague",
+     "Golem of Chełm"
+    ],
+    "tradition": "Jewish folklore",
+    "region": "Central and Eastern Europe (Prague, Chełm)",
+    "era": "early-modern",
+    "kind": "monster",
+    "domains": [
+     "protection of the community",
+     "servitude",
+     "animation by a divine name",
+     "truth (emet)"
+    ],
+    "traits": [
+     "obedient",
+     "mute",
+     "powerful",
+     "uncontrollable"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Golem",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Rahab",
+    "alt_names": [
+     "Rahav",
+     "the Blusterer",
+     "angel of the sea"
+    ],
+    "tradition": "Hebrew Bible / Judaism",
+    "region": "Levant / ancient Near East",
+    "era": "ancient",
+    "kind": "monster",
+    "domains": [
+     "primeval chaos",
+     "the sea",
+     "Egypt (poetic name)",
+     "arrogance"
+    ],
+    "traits": [
+     "proud",
+     "arrogant",
+     "blustering",
+     "chaotic"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Rahab_(mythology)",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Melchizedek",
+    "alt_names": [
+     "Melchisedec",
+     "Malki-Tzedek",
+     "King of Salem",
+     "King of Righteousness",
+     "King of Peace"
+    ],
+    "tradition": "Judaism (Qumran) / Christianity / Gnosticism",
+    "region": "Levant (Salem/Jerusalem); Egypt (Nag Hammadi)",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "priesthood",
+     "kingship",
+     "righteousness",
+     "peace",
+     "divine judgment",
+     "atonement"
+    ],
+    "traits": [
+     "righteous",
+     "peaceful",
+     "just",
+     "hospitable"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Melchizedek",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Messiah (Mashiach)",
+    "alt_names": [
+     "Mashiach",
+     "King Messiah",
+     "Messiah ben David",
+     "Messiah ben Joseph",
+     "the Anointed One"
+    ],
+    "tradition": "Judaism",
+    "region": "Land of Israel / Jewish diaspora worldwide",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "redemption",
+     "Davidic kingship",
+     "ingathering of exiles",
+     "rebuilding the Temple",
+     "era of peace"
+    ],
+    "traits": [
+     "just",
+     "wise",
+     "exalted",
+     "peaceful",
+     "kingly"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Jewish_messianism",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Akatriel",
+    "alt_names": [
+     "Akatriel Yah",
+     "the crowning angel",
+     "Crown of God"
+    ],
+    "tradition": "Judaism (Talmud / Hekhalot / merkavah mysticism)",
+    "region": "Land of Israel and Babylonia (Talmudic era)",
+    "era": "ancient",
+    "kind": "angel",
+    "domains": [
+     "divine throne",
+     "crown of glory",
+     "blessing",
+     "mercy",
+     "merkavah mysticism"
+    ],
+    "traits": [
+     "exalted",
+     "majestic",
+     "receptive",
+     "merciful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://jewishencyclopedia.com/articles/1523-anger",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ur",
+    "alt_names": [
+     "Leviathan",
+     "Bar-Spag",
+     "the Great Giant",
+     "the Power of Darkness",
+     "King of Darkness"
+    ],
+    "tradition": "Mandaeism",
+    "region": "Southern Iraq and Khuzestan (Iran)",
+    "era": "living",
+    "kind": "demon",
+    "domains": [
+     "darkness",
+     "the World of Darkness",
+     "chaos",
+     "evil"
+    ],
+    "traits": [
+     "ferocious",
+     "hostile",
+     "powerful"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ur_(Mandaeism)",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Krun",
+    "alt_names": [
+     "Akrun",
+     "Mountain of Flesh",
+     "the great mountain of flesh"
+    ],
+    "tradition": "Mandaeism",
+    "region": "Southern Iraq and Khuzestan (Iran)",
+    "era": "living",
+    "kind": "demon",
+    "domains": [
+     "underworld",
+     "darkness",
+     "bearing the material world",
+     "lowest depths"
+    ],
+    "traits": [
+     "immense",
+     "ponderous",
+     "dark",
+     "powerful"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Krun",
+    "traits_basis": "general",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Norea",
+    "alt_names": [
+     "Horaia",
+     "Noraia",
+     "Naamah"
+    ],
+    "tradition": "Sethian Gnosticism",
+    "region": "Egypt / eastern Mediterranean (Nag Hammadi)",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "resistance to the archons",
+     "purity",
+     "salvation",
+     "gnosis"
+    ],
+    "traits": [
+     "defiant",
+     "pure",
+     "undefiled",
+     "courageous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Norea",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Great Seth",
+    "alt_names": [
+     "Heavenly Seth",
+     "the great incorruptible Seth",
+     "Seth-Christ",
+     "Son of Adamas"
+    ],
+    "tradition": "Sethian Gnosticism",
+    "region": "Egypt / eastern Mediterranean (Nag Hammadi)",
+    "era": "ancient",
+    "kind": "deity",
+    "domains": [
+     "salvation",
+     "baptism",
+     "gnosis",
+     "the incorruptible race",
+     "revelation"
+    ],
+    "traits": [
+     "incorruptible",
+     "watchful",
+     "devout",
+     "protective"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Coptic_Gospel_of_the_Egyptians",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Saints Cosmas and Damian",
+    "alt_names": [
+     "Anargyroi",
+     "the Unmercenaries",
+     "Holy Unmercenaries",
+     "Cosme e Damião"
+    ],
+    "tradition": "Christianity (also syncretized with the Ibeji in Afro-Brazilian religions)",
+    "region": "Cilicia (Asia Minor) / worldwide; Brazil",
+    "era": "living",
+    "kind": "saint",
+    "domains": [
+     "medicine",
+     "healing",
+     "physicians",
+     "surgeons",
+     "pharmacists",
+     "twins"
+    ],
+    "traits": [
+     "selfless",
+     "skilled",
+     "holy",
+     "steadfast"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Saints_Cosmas_and_Damian",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "John the Baptist (Yahya Yuhana)",
+    "alt_names": [
+     "Yochanan",
+     "Yahya ibn Zakariya",
+     "Yahya Yuhana",
+     "Saint John the Forerunner",
+     "John the Immerser",
+     "Prodromos"
+    ],
+    "tradition": "Christianity / Mandaeism / Islam",
+    "region": "Levant (Jordan River)",
+    "era": "living",
+    "kind": "saint",
+    "domains": [
+     "baptism",
+     "repentance",
+     "prophecy",
+     "forerunner of the Messiah"
+    ],
+    "traits": [
+     "righteous",
+     "holy",
+     "good",
+     "fervent"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/John_the_Baptist",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Satanael",
+    "alt_names": [
+     "Satanail",
+     "Sataniel",
+     "Satan"
+    ],
+    "tradition": "Bogomil / Slavonic Christian dualism",
+    "region": "Balkans (Bulgaria) and Byzantium",
+    "era": "medieval",
+    "kind": "demon",
+    "domains": [
+     "creation of the material world",
+     "the Earth",
+     "the human body",
+     "rebellion",
+     "evil"
+    ],
+    "traits": [
+     "rebellious",
+     "evil",
+     "ambitious",
+     "scheming"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Bogomilism",
+    "traits_basis": "source",
+    "group": "abrahamic",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "group": "south_asia",
+  "kept": [
+   {
+    "name": "Sita",
+    "alt_names": [
+     "Janaki",
+     "Maithili",
+     "Vaidehi",
+     "Siya",
+     "Bhumija",
+     "Ayonija"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (India, Nepal, Sri Lanka)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "devotion",
+     "virtue",
+     "marital fidelity",
+     "beauty",
+     "fertility",
+     "agriculture"
+    ],
+    "traits": [
+     "virtuous",
+     "devoted",
+     "chaste",
+     "dutiful",
+     "loving",
+     "outspoken"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sita",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Radha",
+    "alt_names": [
+     "Radhika",
+     "Radharani",
+     "Shyama",
+     "Kishori",
+     "Shreeji",
+     "Madhavi"
+    ],
+    "tradition": "Hinduism (Vaishnavism)",
+    "region": "South Asia (India, especially Braj: Vrindavan and Barsana)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "love",
+     "compassion",
+     "devotion (bhakti)",
+     "bliss (hladini shakti)"
+    ],
+    "traits": [
+     "loving",
+     "devoted",
+     "audacious",
+     "confident",
+     "grief-stricken"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Radha",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sati",
+    "alt_names": [
+     "Dakshayani",
+     "Dakshakanya",
+     "Dakshaja"
+    ],
+    "tradition": "Hinduism (Shaktism/Shaivism)",
+    "region": "South Asia (India, Nepal; Shakti Peetha sites)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "marital felicity",
+     "longevity",
+     "Shakti (divine feminine power)",
+     "Shakti Peethas"
+    ],
+    "traits": [
+     "devoted",
+     "virtuous",
+     "truthful",
+     "fierce"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sati_(Hindu_goddess)",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ardhanarishvara",
+    "alt_names": [
+     "Ardhanarisha",
+     "Ardhanaranari",
+     "Naranari",
+     "Ammaiyappan",
+     "Ardhayuvatishvara",
+     "Gaurishvara"
+    ],
+    "tradition": "Hinduism (Shaivism)",
+    "region": "South and Southeast Asia (India, especially Tamil Nadu)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "union of male and female",
+     "Purusha and Prakriti",
+     "creation",
+     "fertility",
+     "conjugal unity"
+    ],
+    "traits": [
+     "gentle",
+     "calm",
+     "fearsome"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ardhanarishvara",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Narada",
+    "alt_names": [
+     "Narada Muni",
+     "Devarshi Narada",
+     "Rishiraja"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "music",
+     "divine messages and news",
+     "storytelling",
+     "devotion to Vishnu",
+     "knowledge"
+    ],
+    "traits": [
+     "devoted",
+     "wise",
+     "proud",
+     "desirous",
+     "wrathful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Narada",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Vritra",
+    "alt_names": [
+     "Ahi",
+     "Vritrasura"
+    ],
+    "tradition": "Vedic religion",
+    "region": "South Asia (Vedic India)",
+    "era": "ancient",
+    "kind": "demon",
+    "domains": [
+     "drought",
+     "obstruction",
+     "captivity of the waters",
+     "chaos"
+    ],
+    "traits": [
+     "malicious",
+     "fearsome",
+     "mighty"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Vritra",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Dyaus Pita",
+    "alt_names": [
+     "Dyaus",
+     "Dyauspitr",
+     "Dyaus Pitar"
+    ],
+    "tradition": "Vedic religion",
+    "region": "South Asia (Vedic India)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "sky",
+     "daylight",
+     "fatherhood",
+     "fertility (rain)"
+    ],
+    "traits": [
+     "paternal",
+     "protective",
+     "distant"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Dyaus",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Maruts",
+    "alt_names": [
+     "Marutgana",
+     "Rudras"
+    ],
+    "tradition": "Vedic religion",
+    "region": "South Asia (Vedic India)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "storms",
+     "wind",
+     "lightning",
+     "thunder",
+     "rain"
+    ],
+    "traits": [
+     "violent",
+     "aggressive",
+     "youthful",
+     "warlike"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Maruts",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Indrani",
+    "alt_names": [
+     "Shachi",
+     "Paulomi",
+     "Aindri",
+     "Devarani",
+     "Mahendrani",
+     "Shakrani"
+    ],
+    "tradition": "Hinduism / Vedic religion",
+    "region": "South Asia (India)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "queenship of the devas",
+     "beauty",
+     "mother goddess (Saptamatrika)",
+     "Venus (Shukra) in astrology"
+    ],
+    "traits": [
+     "proud",
+     "kind",
+     "boastful",
+     "jealous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Shachi",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Prahlada",
+    "alt_names": [
+     "Prahlad",
+     "Prahalada"
+    ],
+    "tradition": "Hinduism (Vaishnavism)",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "saint",
+    "domains": [
+     "devotion (bhakti)",
+     "faith in Vishnu",
+     "kingship of the asuras"
+    ],
+    "traits": [
+     "pious",
+     "steadfast",
+     "virtuous",
+     "humble",
+     "wise",
+     "faithful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Prahlada",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Holika",
+    "alt_names": [
+     "Holikā"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (North and East India, Nepal)",
+    "era": "living",
+    "kind": "demon",
+    "domains": [
+     "fire (boon of immunity)",
+     "Holika Dahan bonfire",
+     "triumph of good over evil"
+    ],
+    "traits": [
+     "malicious",
+     "treacherous",
+     "cruel"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Holika",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Harihara",
+    "alt_names": [
+     "Shankaranarayana",
+     "Shivakeshava",
+     "Haryardhamurti"
+    ],
+    "tradition": "Hinduism",
+    "region": "South and Southeast Asia (India, Nepal, Cambodia, Indonesia)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "unity of Vishnu and Shiva",
+     "preservation and destruction",
+     "reconciliation of Vaishnavism and Shaivism"
+    ],
+    "traits": [
+     "humble",
+     "ascetic",
+     "authoritative"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Harihara",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Virabhadra",
+    "alt_names": [
+     "Veerabhadra",
+     "Virabhadreshvara",
+     "Virarudra",
+     "Bhadra"
+    ],
+    "tradition": "Hinduism (Shaivism)",
+    "region": "South Asia (Karnataka, Andhra Pradesh, Telangana, Tamil Nadu, Maharashtra)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "wrath of Shiva",
+     "war",
+     "protection",
+     "destruction of Daksha's sacrifice"
+    ],
+    "traits": [
+     "fierce",
+     "vengeful",
+     "wrathful",
+     "warlike"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Virabhadra",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Chitragupta",
+    "alt_names": [
+     "Chitragupt",
+     "Chitradev",
+     "Dharmadhikari"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (India; Kayastha community)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "record of deeds",
+     "judgement after death",
+     "justice",
+     "writing",
+     "karma"
+    ],
+    "traits": [
+     "meticulous",
+     "impartial",
+     "wise",
+     "just"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Chitragupta",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mangala",
+    "alt_names": [
+     "Angaraka",
+     "Kuja",
+     "Bhauma",
+     "Lohita",
+     "Lohitanga"
+    ],
+    "tradition": "Hinduism (Navagraha)",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "planet Mars",
+     "war",
+     "anger",
+     "aggression",
+     "Tuesday",
+     "astrology (Jyotisha)"
+    ],
+    "traits": [
+     "angry",
+     "aggressive",
+     "warlike",
+     "malefic"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Mangala",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Budha",
+    "alt_names": [
+     "Saumya",
+     "Somaya",
+     "Rohinaya"
+    ],
+    "tradition": "Hinduism (Navagraha)",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "planet Mercury",
+     "intelligence",
+     "memory",
+     "Wednesday",
+     "astrology (Jyotisha)"
+    ],
+    "traits": [
+     "intelligent",
+     "quick-witted",
+     "benevolent"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Budha",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kamadhenu",
+    "alt_names": [
+     "Surabhi",
+     "Kamaduh",
+     "Kamaduha",
+     "Sabala",
+     "Kapila",
+     "Homadhenu"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "abundance",
+     "prosperity",
+     "cattle",
+     "motherhood",
+     "wish-fulfilment",
+     "ritual offerings"
+    ],
+    "traits": [
+     "motherly",
+     "bountiful",
+     "protective",
+     "fierce"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kamadhenu",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Gayatri",
+    "alt_names": [
+     "Vedamata",
+     "Savitri",
+     "Gayatri Devi"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "the Vedas",
+     "Gayatri mantra",
+     "knowledge",
+     "learning"
+    ],
+    "traits": [
+     "sublime",
+     "fierce",
+     "fearsome"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Gayatri",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Rati",
+    "alt_names": [
+     "Mayavati",
+     "Mayadevi",
+     "Kamaratih"
+    ],
+    "tradition": "Hinduism",
+    "region": "South and Southeast Asia (India, Nepal, Indonesia)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "love",
+     "desire",
+     "passion",
+     "sexual pleasure"
+    ],
+    "traits": [
+     "loving",
+     "loyal",
+     "devoted",
+     "patient",
+     "kind",
+     "grief-stricken"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Rati",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Arjuna",
+    "alt_names": [
+     "Partha",
+     "Dhananjaya",
+     "Savyasachi",
+     "Kaunteya",
+     "Phalguna",
+     "Jishnu"
+    ],
+    "tradition": "Hinduism (Mahabharata)",
+    "region": "South and Southeast Asia (India, Indonesia)",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "archery",
+     "war",
+     "heroism",
+     "devotion",
+     "Bhagavad Gita"
+    ],
+    "traits": [
+     "heroic",
+     "chivalrous",
+     "devoted",
+     "brave",
+     "conscientious",
+     "gentle"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Arjuna",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Vyasa",
+    "alt_names": [
+     "Veda Vyasa",
+     "Krishna Dvaipayana",
+     "Badarayana",
+     "Vyasadeva"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (India, Nepal)",
+    "era": "living",
+    "kind": "other",
+    "domains": [
+     "Vedas",
+     "Mahabharata",
+     "Puranas",
+     "scripture",
+     "teaching (Guru Purnima)"
+    ],
+    "traits": [
+     "wise",
+     "ascetic",
+     "clairvoyant",
+     "powerful",
+     "unkempt"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Vyasa",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kamsa",
+    "alt_names": [
+     "Kansa",
+     "Bhojapati"
+    ],
+    "tradition": "Hinduism (Vaishnavism)",
+    "region": "South Asia (India, Mathura and Braj)",
+    "era": "living",
+    "kind": "demon",
+    "domains": [
+     "tyranny",
+     "kingship of Mathura",
+     "persecution of Krishna"
+    ],
+    "traits": [
+     "tyrannical",
+     "cruel",
+     "fearful",
+     "ambitious"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kamsa",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Narakasura",
+    "alt_names": [
+     "Naraka",
+     "Bhauma"
+    ],
+    "tradition": "Hinduism",
+    "region": "South Asia (Assam / ancient Pragjyotisha, India)",
+    "era": "living",
+    "kind": "demon",
+    "domains": [
+     "kingship of Pragjyotisha",
+     "Naraka Chaturdashi (Diwali)",
+     "evil overcome"
+    ],
+    "traits": [
+     "evil",
+     "power-hungry",
+     "corrupt"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Narakasura",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ratnasambhava",
+    "alt_names": [
+     "Jewel-Born",
+     "Baosheng Rulai",
+     "Hosho Nyorai",
+     "Rinchen Jungne"
+    ],
+    "tradition": "Buddhism (Vajrayana)",
+    "region": "South, Central and East Asia (Nepal, Tibet, China, Japan)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "wisdom of equality",
+     "generosity",
+     "south direction",
+     "earth element",
+     "Ratna (jewel) family",
+     "transformation of pride"
+    ],
+    "traits": [
+     "generous",
+     "equanimous",
+     "impartial"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ratnasambhava",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Amoghasiddhi",
+    "alt_names": [
+     "Bukong Chengjiu Fo",
+     "Fukujoju Nyorai",
+     "Amugasidi",
+     "Donyo Drubpa"
+    ],
+    "tradition": "Buddhism (Vajrayana)",
+    "region": "South, Central and East Asia (Nepal, Tibet, China, Japan, Indonesia)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "all-accomplishing wisdom",
+     "accomplishment of actions",
+     "north direction",
+     "air/wind element",
+     "Karma family",
+     "transformation of envy"
+    ],
+    "traits": [
+     "fearless",
+     "accomplished",
+     "resolute"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Amoghasiddhi",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Chakrasamvara",
+    "alt_names": [
+     "Heruka",
+     "Samvara",
+     "Shri Heruka",
+     "Demchok"
+    ],
+    "tradition": "Buddhism (Vajrayana)",
+    "region": "South and Central Asia (India, Nepal, Tibet, Mongolia)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "tantric meditation (yidam)",
+     "union with Vajravarahi",
+     "subjugation of obstacles"
+    ],
+    "traits": [
+     "fierce",
+     "ferocious",
+     "subduing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Cakrasamvara_Tantra",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Dipankara Buddha",
+    "alt_names": [
+     "Dipankara",
+     "Dipamkara",
+     "Lamp Bearer",
+     "Randeng Fo",
+     "Yeondeung Bul",
+     "Divangar"
+    ],
+    "tradition": "Buddhism",
+    "region": "South and East Asia (Nepal, Taiwan, Chinese communities)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "Buddha of a past age",
+     "light",
+     "prophecy of Shakyamuni's Buddhahood",
+     "protection of traders and seafarers",
+     "generosity"
+    ],
+    "traits": [
+     "luminous",
+     "compassionate",
+     "prophetic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Dipankara_Buddha",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Gesar of Ling",
+    "alt_names": [
+     "King Gesar",
+     "Ling Gesar",
+     "Gesar Norbu Dradul",
+     "Geser",
+     "Kesar",
+     "Abai Geser"
+    ],
+    "tradition": "Tibetan Buddhism / Bon / folk religion",
+    "region": "Central and South Asia (Tibet, Ladakh, Baltistan, Mongolia, Buryatia)",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "war",
+     "defeat of demons",
+     "kingship",
+     "protection of his people",
+     "epic song"
+    ],
+    "traits": [
+     "fearless",
+     "heroic",
+     "maverick",
+     "troublesome"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/King_Gesar",
+    "traits_basis": "source",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Pattini",
+    "alt_names": [
+     "Kannagi",
+     "Kannaki Amman",
+     "Pattini Deviyo",
+     "Bhagavati"
+    ],
+    "tradition": "Sri Lankan Buddhism / Tamil Hinduism",
+    "region": "South Asia (Sri Lanka, Kerala, Tamil Nadu)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "fertility",
+     "health and healing",
+     "protection against disease",
+     "chastity",
+     "guardian of Sri Lanka"
+    ],
+    "traits": [
+     "chaste",
+     "devoted",
+     "righteous",
+     "wrathful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Pattini",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Bonbibi",
+    "alt_names": [
+     "Banbibi",
+     "Bon Bibi",
+     "Ban Bibi"
+    ],
+    "tradition": "Bengali folk religion (Hindu and Muslim)",
+    "region": "South Asia (Sundarbans, West Bengal and Bangladesh)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "forests",
+     "protection from tigers",
+     "honey collectors and woodcutters",
+     "the Sundarbans"
+    ],
+    "traits": [
+     "protective",
+     "compassionate",
+     "just"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Bonbibi",
+    "traits_basis": "general",
+    "group": "south_asia",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "group": "east_asia",
+  "kept": [
+   {
+    "name": "Dizang",
+    "alt_names": [
+     "Ksitigarbha",
+     "Kṣitigarbha",
+     "Dìzàng Púsà",
+     "Dayuan Dizang Pusa",
+     "Jizō Bosatsu",
+     "Ojizō-sama",
+     "Jijang Bosal",
+     "Địa Tạng Bồ Tát",
+     "Earth Store Bodhisattva"
+    ],
+    "tradition": "Mahayana Buddhism (Chinese, Japanese, Korean and Vietnamese) and Chinese folk religion",
+    "region": "East Asia: China, Japan, Korea, Vietnam, Taiwan",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "hell realms",
+     "the dead",
+     "children",
+     "deceased and unborn children",
+     "travellers",
+     "pilgrims",
+     "the six realms of rebirth"
+    ],
+    "traits": [
+     "compassionate",
+     "peaceful",
+     "humble",
+     "resolute"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kṣitigarbha",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Yu the Great",
+    "alt_names": [
+     "Da Yu",
+     "Dà Yǔ",
+     "Yu the Engineer",
+     "Wenming",
+     "Si Wenming"
+    ],
+    "tradition": "Chinese mythology, Taoism and folk religion",
+    "region": "East Asia: China (Shaoxing), Taiwan",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "flood control",
+     "water",
+     "founding of the Xia dynasty",
+     "the Nine Provinces",
+     "agriculture",
+     "protection of ships"
+    ],
+    "traits": [
+     "hardworking",
+     "trustworthy",
+     "quick-witted",
+     "principled",
+     "self-sacrificing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Yu_the_Great",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tenjin",
+    "alt_names": [
+     "Sugawara no Michizane",
+     "Tenman-Tenjin",
+     "Tenjin-sama",
+     "Kankō",
+     "Kanke",
+     "Kan Shōjō"
+    ],
+    "tradition": "Shinto",
+    "region": "East Asia: Japan",
+    "era": "living",
+    "kind": "kami",
+    "domains": [
+     "learning",
+     "scholarship",
+     "poetry",
+     "thunder",
+     "sky and storms"
+    ],
+    "traits": [
+     "scholarly",
+     "poetic",
+     "sentimental",
+     "vengeful"
+    ],
+    "disposition": "varies",
+    "source_url": "https://en.wikipedia.org/wiki/Sugawara_no_Michizane",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Lieu Hanh",
+    "alt_names": [
+     "Liễu Hạnh",
+     "Thánh Mẫu Liễu Hạnh",
+     "Mẫu Liễu Hạnh",
+     "Liễu Hạnh Công chúa",
+     "Princess Liễu Hạnh",
+     "Vân Hương Đệ Nhất Thánh Mẫu",
+     "Giáng Tiên",
+     "Mã Hoàng Công Chúa"
+    ],
+    "tradition": "Vietnamese folk religion (Đạo Mẫu, Four Palaces); one of the Four Immortals",
+    "region": "Southeast Asia: Vietnam",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "the earth realm",
+     "reward and punishment",
+     "ending epidemics",
+     "land and water",
+     "rice farming"
+    ],
+    "traits": [
+     "mischievous",
+     "free-spirited",
+     "stern",
+     "just",
+     "mysterious"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Liễu_Hạnh",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Zhinu",
+    "alt_names": [
+     "Zhinü",
+     "Zhīnǚ",
+     "Weaver Girl",
+     "Orihime",
+     "Jiknyeo",
+     "Chức Nữ"
+    ],
+    "tradition": "Chinese mythology and folk religion",
+    "region": "East Asia: China, Japan, Korea, Vietnam",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "weaving",
+     "the star Vega",
+     "love",
+     "marriage",
+     "Qixi, Tanabata and Chilseok festivals"
+    ],
+    "traits": [
+     "devoted",
+     "loving",
+     "industrious",
+     "sorrowful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Zhinü",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Yue Lao",
+    "alt_names": [
+     "Yuè Xià Lǎorén",
+     "Yue Xia Laoren",
+     "Old Man under the Moon",
+     "Old Man of the Moon",
+     "Yue Laou"
+    ],
+    "tradition": "Chinese folk religion and Taoism",
+    "region": "East Asia: China, Taiwan, Hong Kong",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "marriage",
+     "love",
+     "matchmaking",
+     "red thread of fate",
+     "the moon"
+    ],
+    "traits": [
+     "kindly",
+     "wise",
+     "genial",
+     "benevolent"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Yue_Lao",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Samsin Halmeoni",
+    "alt_names": [
+     "Samsin",
+     "Samsin Halmi",
+     "Samsin Halmae",
+     "Samseung Halmang"
+    ],
+    "tradition": "Korean Muism and Gasin (household) faith",
+    "region": "East Asia: Korea, especially Jeju Island",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "childbirth",
+     "fertility",
+     "fate",
+     "children's welfare until age seven"
+    ],
+    "traits": [
+     "wise",
+     "protective",
+     "nurturing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Samsin_Halmeoni",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Jumong",
+    "alt_names": [
+     "King Dongmyeong",
+     "Dongmyeongseong",
+     "Go Jumong",
+     "Ko Chumong",
+     "Chumo",
+     "Ch'umong",
+     "Chungmo"
+    ],
+    "tradition": "Korean mythology (Goguryeo and Goryeo state cult)",
+    "region": "East Asia: Korea and Manchuria",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "archery",
+     "founding of Goguryeo",
+     "kingship",
+     "royal ancestry"
+    ],
+    "traits": [
+     "skilled",
+     "courageous",
+     "ambitious",
+     "resilient"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Dongmyeong_of_Goguryeo",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ungnyeo",
+    "alt_names": [
+     "Bear Woman",
+     "Ungnyŏ",
+     "熊女"
+    ],
+    "tradition": "Korean mythology (Gojoseon founding myth); venerated in Daejongism and Muism",
+    "region": "East Asia: Korea",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "motherhood",
+     "fertility",
+     "earth and land",
+     "farming",
+     "bear ancestry",
+     "the founding of Gojoseon"
+    ],
+    "traits": [
+     "patient",
+     "persevering",
+     "obedient",
+     "grateful",
+     "devout"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ungnyeo",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Okikurmi",
+    "alt_names": [
+     "Ae-oyna-kamuy",
+     "Oyna-kamuy",
+     "Ayoyna-kamuy",
+     "Ainurakkur",
+     "Okikirmiy",
+     "Aioina"
+    ],
+    "tradition": "Ainu religion",
+    "region": "East Asia: Hokkaido and Sakhalin (Ainu homelands)",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "culture-giving",
+     "weaving",
+     "carving",
+     "hunting and fishing",
+     "medicine",
+     "ritual",
+     "law",
+     "protection of humanity"
+    ],
+    "traits": [
+     "virtuous",
+     "mighty",
+     "protective",
+     "generous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Okikurmi",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ryujin",
+    "alt_names": [
+     "Ryūjin",
+     "Watatsumi",
+     "Ōwatatsumi",
+     "Ryūō",
+     "Dragon God"
+    ],
+    "tradition": "Shinto and Japanese folklore",
+    "region": "East Asia: Japan",
+    "era": "living",
+    "kind": "kami",
+    "domains": [
+     "the sea",
+     "tides",
+     "tide jewels",
+     "Ryūgū-jō",
+     "rain",
+     "thunder",
+     "fishing"
+    ],
+    "traits": [
+     "benevolent",
+     "generous",
+     "protective",
+     "quick-tempered",
+     "harsh"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ryūjin",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sukunabikona",
+    "alt_names": [
+     "Sukuna-biko",
+     "Sukuna-biko-na",
+     "Sukuna hikona",
+     "Sukunahikona"
+    ],
+    "tradition": "Shinto",
+    "region": "East Asia: Japan",
+    "era": "living",
+    "kind": "kami",
+    "domains": [
+     "medicine",
+     "healing",
+     "magic",
+     "sake brewing",
+     "hot springs",
+     "agriculture",
+     "land-building"
+    ],
+    "traits": [
+     "all-knowing",
+     "reticent",
+     "feisty",
+     "helpful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sukunabikona",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Omononushi",
+    "alt_names": [
+     "Ōmononushi",
+     "Ōmononushi-no-Kami",
+     "Miwa-no-Ōkami",
+     "Miwa Myōjin"
+    ],
+    "tradition": "Shinto",
+    "region": "East Asia: Japan (Mount Miwa, Nara)",
+    "era": "living",
+    "kind": "kami",
+    "domains": [
+     "Mount Miwa",
+     "nation-building",
+     "agriculture",
+     "medicine",
+     "brewing",
+     "seafaring",
+     "rain",
+     "plague",
+     "serpents"
+    ],
+    "traits": [
+     "proud",
+     "wrathful",
+     "secretive",
+     "amorous"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Ōmononushi",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Toyouke-omikami",
+    "alt_names": [
+     "Toyouke-Ōmikami",
+     "Toyouke-bime",
+     "Toyouke-hime",
+     "Toyuke no Ōkami",
+     "Toyoukanome-no-Mikoto"
+    ],
+    "tradition": "Shinto (Ise Grand Shrine, Watarai Shinto)",
+    "region": "East Asia: Japan (Ise, Tango)",
+    "era": "living",
+    "kind": "kami",
+    "domains": [
+     "food",
+     "grain",
+     "agriculture",
+     "rice",
+     "sacred food offerings",
+     "industry"
+    ],
+    "traits": [
+     "nurturing",
+     "generous",
+     "dutiful",
+     "bountiful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Toyouke-Ōmikami",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Takamimusubi",
+    "alt_names": [
+     "Takamimusubi-no-Kami",
+     "Takamimusuhi",
+     "Takagi-no-Kami",
+     "Exalted Generative Force"
+    ],
+    "tradition": "Shinto",
+    "region": "East Asia: Japan",
+    "era": "living",
+    "kind": "kami",
+    "domains": [
+     "creation",
+     "generative force",
+     "agriculture",
+     "heavenly authority",
+     "imperial descent"
+    ],
+    "traits": [
+     "authoritative",
+     "commanding",
+     "creative",
+     "remote"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Takamimusubi",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Yamato Takeru",
+    "alt_names": [
+     "Prince Ousu",
+     "Ousu no Mikoto",
+     "Yamato Oguna",
+     "Otori-sama",
+     "The Brave of Yamato"
+    ],
+    "tradition": "Japanese mythology and Shinto",
+    "region": "East Asia: Japan",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "war and conquest",
+     "the sword Kusanagi",
+     "wind and fire",
+     "prosperity (Otori shrines)"
+    ],
+    "traits": [
+     "brave",
+     "brutal",
+     "cunning",
+     "fierce"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Yamato_Takeru",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Fudo Myoo",
+    "alt_names": [
+     "Fudō Myōō",
+     "Acala",
+     "Acalanātha",
+     "Āryācalanātha",
+     "Caṇḍamahāroṣaṇa",
+     "Bùdòng Míngwáng",
+     "Budong Myeongwang",
+     "Bất Động Minh Vương",
+     "The Immovable"
+    ],
+    "tradition": "Japanese esoteric Buddhism (Shingon, Tendai) and Shugendō; also Vajrayana Buddhism",
+    "region": "East Asia: Japan (also China, Korea, Vietnam, Tibet, Nepal)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "removing obstacles",
+     "burning away defilements",
+     "protection of the Dharma",
+     "protection of practitioners and the nation",
+     "goma fire rite",
+     "the newly dead"
+    ],
+    "traits": [
+     "wrathful",
+     "immovable",
+     "powerful",
+     "compassionate"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Acala",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Taiyi",
+    "alt_names": [
+     "Donghuang Taiyi",
+     "Eastern Emperor Supreme Unity",
+     "Supreme One",
+     "Tai Yi",
+     "泰一",
+     "太乙",
+     "Huangtian Shangdi Taiyi"
+    ],
+    "tradition": "Chinese religion (Chu and Han state cult) and Taoism",
+    "region": "East Asia: China",
+    "era": "ancient",
+    "kind": "supreme being",
+    "domains": [
+     "wind and rain",
+     "water and drought",
+     "war and revolution",
+     "famine and plague",
+     "the North Star",
+     "cosmic origin"
+    ],
+    "traits": [
+     "majestic",
+     "august",
+     "remote",
+     "authoritative"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Donghuang_Taiyi",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hebo",
+    "alt_names": [
+     "He Bo",
+     "Bingyi",
+     "Lord of the River",
+     "Count of the River"
+    ],
+    "tradition": "Chinese religion and mythology",
+    "region": "East Asia: China (Yellow River)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "the Yellow River",
+     "rivers",
+     "floods",
+     "water"
+    ],
+    "traits": [
+     "benevolent",
+     "greedy",
+     "unpredictable",
+     "destructive",
+     "arrogant"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Hebo",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Xihe",
+    "alt_names": [
+     "Xi He",
+     "Hsi-ho",
+     "Hi Hòa"
+    ],
+    "tradition": "Chinese mythology",
+    "region": "East Asia: China",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "the sun",
+     "the ten suns",
+     "the sun chariot",
+     "motherhood"
+    ],
+    "traits": [
+     "maternal",
+     "diligent",
+     "dutiful",
+     "radiant"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Xihe_(deity)",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Bai Suzhen",
+    "alt_names": [
+     "Lady White Snake",
+     "Bai Niangzi",
+     "White Lady",
+     "White Maiden",
+     "Madame White"
+    ],
+    "tradition": "Chinese folklore (Legend of the White Snake)",
+    "region": "East Asia: China (Hangzhou, West Lake, Zhenjiang)",
+    "era": "early-modern",
+    "kind": "spirit",
+    "domains": [
+     "healing",
+     "herbal medicine",
+     "storms and floods",
+     "love and marriage",
+     "shapeshifting"
+    ],
+    "traits": [
+     "devoted",
+     "endearing",
+     "fierce",
+     "resourceful"
+    ],
+    "disposition": "varies",
+    "source_url": "https://en.wikipedia.org/wiki/Legend_of_the_White_Snake",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kui Xing",
+    "alt_names": [
+     "Kuixing",
+     "Chief Star",
+     "Kuei Hsing"
+    ],
+    "tradition": "Taoism and Chinese folk religion",
+    "region": "East Asia: China, Taiwan, Korea, Vietnam",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "examinations",
+     "literature and composition",
+     "scholarly success",
+     "the Big Dipper"
+    ],
+    "traits": [
+     "vigorous",
+     "lively",
+     "energetic",
+     "scholarly"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kui_Xing",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wong Tai Sin",
+    "alt_names": [
+     "Huang Daxian",
+     "Huang Chuping",
+     "Wong Cho Ping",
+     "Red Pine Immortal"
+    ],
+    "tradition": "Taoism and Chinese folk religion",
+    "region": "East Asia: Hong Kong, Jinhua (Zhejiang), Chinese diaspora",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "healing",
+     "medicine",
+     "charity",
+     "Taoist cultivation"
+    ],
+    "traits": [
+     "compassionate",
+     "ascetic",
+     "devout",
+     "humble"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Wong_Tai_Sin",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wangye",
+    "alt_names": [
+     "Wang Ye",
+     "Ong Yah",
+     "Ông-iâ",
+     "Royal Lords",
+     "Qiansui"
+    ],
+    "tradition": "Taiwanese and Fujianese (Hoklo) folk religion",
+    "region": "East Asia: Taiwan, Fujian, Hoklo diaspora",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "expelling plague and disease",
+     "driving out evil",
+     "inspection tours",
+     "blessings and good fortune",
+     "wangchuan boat festivals"
+    ],
+    "traits": [
+     "kind-hearted",
+     "selfless",
+     "noble",
+     "heroic",
+     "protective"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Wang_Ye_worship",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tran Hung Dao",
+    "alt_names": [
+     "Trần Hưng Đạo",
+     "Trần Quốc Tuấn",
+     "Hưng Đạo Đại Vương",
+     "Đức Thánh Trần",
+     "Cửu Thiên Vũ Đế"
+    ],
+    "tradition": "Vietnamese folk religion (Đức Thánh Trần worship, linked with Đạo Mẫu mediumship)",
+    "region": "Southeast Asia: Vietnam",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "military command",
+     "national defence",
+     "protection",
+     "exorcism",
+     "mediumship"
+    ],
+    "traits": [
+     "brilliant",
+     "unconventional",
+     "modest",
+     "patriotic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Trần_Hưng_Đạo",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Seolmundae Halmang",
+    "alt_names": [
+     "Seolmandugo",
+     "Seonmundae Halmang",
+     "Seolmyeongdae Halmang",
+     "Saemyeongju Halmang",
+     "Seonma Seonpa"
+    ],
+    "tradition": "Jeju mythology and shamanism (Korean Muism)",
+    "region": "East Asia: Jeju Island, Korea",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "creation of Jeju Island",
+     "Hallasan",
+     "oreum (volcanic cones)",
+     "landscape",
+     "motherhood"
+    ],
+    "traits": [
+     "defiant",
+     "filial",
+     "motherly",
+     "industrious"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Seolmundae_Halmang",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Seongju",
+    "alt_names": [
+     "Seongjusin",
+     "Owner of the Castle",
+     "Seongju-daegam"
+    ],
+    "tradition": "Korean Muism and Gasin (household) faith",
+    "region": "East Asia: Korea",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "the house",
+     "the household",
+     "the head of the household",
+     "abundance and peace",
+     "new homes"
+    ],
+    "traits": [
+     "protective",
+     "dignified",
+     "paternal",
+     "steadfast"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Gasin_faith",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mae Phosop",
+    "alt_names": [
+     "Phosop",
+     "Phaisop",
+     "Mae Khwan Khao",
+     "Nang Khosop",
+     "Mae Posop"
+    ],
+    "tradition": "Thai and Lao folk religion and Buddhism",
+    "region": "Southeast Asia: Thailand, Laos",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "rice",
+     "agriculture",
+     "fertility",
+     "harvest",
+     "prosperity"
+    ],
+    "traits": [
+     "nurturing",
+     "bountiful",
+     "sensitive",
+     "proud"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Phosop",
+    "traits_basis": "general",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Geser",
+    "alt_names": [
+     "Gesar",
+     "Geser Khan",
+     "King Gesar of Ling",
+     "Abai Geser Khubun",
+     "Altan Bogdo khan",
+     "Nyurgai"
+    ],
+    "tradition": "Mongolian and Buryat folk religion and Tibetan Buddhism",
+    "region": "Inner Asia: Mongolia, Buryatia, Tibet",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "war",
+     "protection",
+     "demon-slaying",
+     "kingship",
+     "epic tradition"
+    ],
+    "traits": [
+     "fearless",
+     "heroic",
+     "maverick",
+     "invincible"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Epic_of_King_Gesar",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tsagaan Ebugen",
+    "alt_names": [
+     "Tsagaan Ubgen",
+     "Tsagaan Övgön",
+     "Tsagaan Uvgun",
+     "Cagan Öbö",
+     "White Old Man",
+     "White Elder",
+     "rgan po dkar po"
+    ],
+    "tradition": "Mongolian folk religion, shamanism and Buddhism",
+    "region": "Inner Asia: Mongolia, Buryatia, Kalmykia, Tibet",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "longevity",
+     "life",
+     "fertility",
+     "prosperity and wealth",
+     "health",
+     "the earth"
+    ],
+    "traits": [
+     "kindly",
+     "wise",
+     "jovial",
+     "playful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Tsagaan_Övgön",
+    "traits_basis": "source",
+    "group": "east_asia",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "group": "africa_diaspora",
+  "kept": [
+   {
+    "name": "Tefnut",
+    "alt_names": [
+     "Tfn.t",
+     "Tefnout",
+     "Tefenet"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt (Heliopolis, Nile Valley)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "moisture",
+     "water",
+     "Eye of Ra",
+     "protection"
+    ],
+    "traits": [
+     "fierce",
+     "wrathful",
+     "jealous",
+     "protective",
+     "nurturing"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Tefnut",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Khepri",
+    "alt_names": [
+     "Khepera",
+     "Kheper",
+     "Khepra",
+     "Chepri"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt (Nile Valley)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "rising sun",
+     "creation",
+     "renewal",
+     "resurrection"
+    ],
+    "traits": [
+     "generative",
+     "renewing",
+     "protective",
+     "steadfast"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Khepri",
+    "traits_basis": "general",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Imhotep",
+    "alt_names": [
+     "Imouthes",
+     "Jj-m-ḥtp"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt (Memphis, Saqqara)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "medicine",
+     "healing",
+     "wisdom",
+     "architecture",
+     "scribes"
+    ],
+    "traits": [
+     "wise",
+     "learned",
+     "healing",
+     "peaceable"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Imhotep",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Serapis",
+    "alt_names": [
+     "Sarapis",
+     "Sorapis",
+     "Osiris-Apis",
+     "Userhapi"
+    ],
+    "tradition": "Ancient Egyptian (Graeco-Egyptian)",
+    "region": "Egypt (Alexandria) and the Graeco-Roman Mediterranean",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "underworld",
+     "healing",
+     "abundance",
+     "resurrection"
+    ],
+    "traits": [
+     "protective",
+     "benevolent",
+     "compassionate",
+     "healing",
+     "bountiful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Serapis",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Anuket",
+    "alt_names": [
+     "Anukis",
+     "Anqet",
+     "Anaka",
+     "Anoukis",
+     "Anucis"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt and Lower Nubia (First Cataract, Elephantine)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "Nile cataracts",
+     "Nile flood",
+     "southern frontier",
+     "Lower Nubia"
+    ],
+    "traits": [
+     "protective",
+     "nurturing",
+     "life-giving",
+     "embracing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Anuket",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wepwawet",
+    "alt_names": [
+     "Upuaut",
+     "Wepawet",
+     "Apuat",
+     "Ophois"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt (Asyut / Lycopolis)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "war",
+     "kingship",
+     "funerary rites",
+     "opening the ways"
+    ],
+    "traits": [
+     "martial",
+     "protective",
+     "guiding",
+     "formidable"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Wepwawet",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sokar",
+    "alt_names": [
+     "Seker",
+     "Sokaris",
+     "Socharis",
+     "Ptah-Sokar-Osiris"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt (Memphis, Saqqara necropolis)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "Memphite necropolis",
+     "the dead",
+     "craftsmen",
+     "agriculture"
+    ],
+    "traits": [
+     "protective",
+     "stern",
+     "just",
+     "restorative"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Sokar",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Heqet",
+    "alt_names": [
+     "Heket",
+     "Heqit",
+     "Ḥeqtit"
+    ],
+    "tradition": "Ancient Egyptian",
+    "region": "Egypt (Nile Valley)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "childbirth",
+     "fertility",
+     "resurrection"
+    ],
+    "traits": [
+     "nurturing",
+     "life-giving",
+     "protective",
+     "helpful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Heqet",
+    "traits_basis": "general",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Apedemak",
+    "alt_names": [
+     "Apademak",
+     "Apedemek"
+    ],
+    "tradition": "Kushite / Nubian (Meroitic)",
+    "region": "Kush / Nubia, Sudan (Meroë, Naqa, Musawwarat es-Sufra)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "war",
+     "kingship",
+     "fertility",
+     "creation"
+    ],
+    "traits": [
+     "martial",
+     "fierce",
+     "victorious",
+     "protective",
+     "nourishing"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Apedemak",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mami Wata",
+    "alt_names": [
+     "Mammy Water",
+     "Mami Wota",
+     "Mami Muntu",
+     "Mamba Muntu"
+    ],
+    "tradition": "West and Central African / African diaspora",
+    "region": "West, Central and Southern Africa; Caribbean and South America",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "water",
+     "wealth",
+     "fertility",
+     "healing",
+     "beauty"
+    ],
+    "traits": [
+     "alluring",
+     "vain",
+     "seductive",
+     "generous",
+     "jealous",
+     "demanding"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Mami_Wata",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Oshosi",
+    "alt_names": [
+     "Ọ̀ṣọ́ọ̀sì",
+     "Oxóssi",
+     "Ochosi",
+     "Ososi",
+     "Osawi"
+    ],
+    "tradition": "Yoruba (also Candomblé)",
+    "region": "Yorubaland (Nigeria, Benin, Togo); Brazil, Cuba",
+    "era": "living",
+    "kind": "orisha",
+    "domains": [
+     "hunting",
+     "forest",
+     "wilderness",
+     "knowledge",
+     "abundance"
+    ],
+    "traits": [
+     "astute",
+     "wise",
+     "crafty",
+     "contemplative",
+     "artistic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Oshosi",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Oshumare",
+    "alt_names": [
+     "Òṣùmàrè",
+     "Oxumarê",
+     "Oxumaré",
+     "Ochumaré",
+     "Dan (Jeje)"
+    ],
+    "tradition": "Yoruba / Candomblé",
+    "region": "Yorubaland (Nigeria, Benin); Brazil, Cuba, Haiti",
+    "era": "living",
+    "kind": "orisha",
+    "domains": [
+     "rainbow",
+     "serpent",
+     "continuity",
+     "wealth",
+     "cycles"
+    ],
+    "traits": [
+     "protective",
+     "generous",
+     "steadfast",
+     "enduring"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://pt.wikipedia.org/wiki/Oxumarê",
+    "traits_basis": "general",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nanã Buruku",
+    "alt_names": [
+     "Nanã",
+     "Nanã Buruquê",
+     "Nana Buruku",
+     "Nanan Buluku",
+     "Nanamburucu"
+    ],
+    "tradition": "Candomblé / Yoruba",
+    "region": "Benin (Fon) and Yorubaland; Brazil, Cuba, Haiti",
+    "era": "living",
+    "kind": "orisha",
+    "domains": [
+     "primordial mud",
+     "swamps and lagoons",
+     "death",
+     "ancestry",
+     "elders"
+    ],
+    "traits": [
+     "fearsome",
+     "severe",
+     "protective",
+     "grandmotherly",
+     "partial"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://pt.wikipedia.org/wiki/Nanã",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Logun Edé",
+    "alt_names": [
+     "Lógun Ẹ̀dẹ",
+     "Logunedé",
+     "Logum Edé"
+    ],
+    "tradition": "Candomblé / Yoruba",
+    "region": "Nigeria (Yoruba); Brazil",
+    "era": "living",
+    "kind": "orisha",
+    "domains": [
+     "hunting",
+     "sorcery",
+     "war",
+     "prosperity"
+    ],
+    "traits": [
+     "jovial",
+     "truthful",
+     "brave",
+     "generous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://pt.wikipedia.org/wiki/Logunedé",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Erinle",
+    "alt_names": [
+     "Erinlẹ",
+     "Inle",
+     "Ode Inle"
+    ],
+    "tradition": "Yoruba / Santeria-Lucumi",
+    "region": "Nigeria (Ilobu, former Oyo Empire); Cuba, Brazil",
+    "era": "living",
+    "kind": "orisha",
+    "domains": [
+     "rivers",
+     "hunting",
+     "healing",
+     "protection"
+    ],
+    "traits": [
+     "protective",
+     "brave",
+     "skilful",
+     "healing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Erinle",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Zé Pelintra",
+    "alt_names": [
+     "Zé Pilintra",
+     "Zé Pilantra"
+    ],
+    "tradition": "Umbanda / Catimbó-Jurema",
+    "region": "Brazil (Pernambuco, Rio de Janeiro, São Paulo)",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "malandros",
+     "taverns",
+     "gambling",
+     "the street"
+    ],
+    "traits": [
+     "roguish",
+     "wandering",
+     "streetwise",
+     "bohemian"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Zé_Pilintra",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "High John the Conqueror",
+    "alt_names": [
+     "John the Conqueror",
+     "John de Conquer",
+     "John the Conqueroo",
+     "High John"
+    ],
+    "tradition": "African American folklore / Hoodoo",
+    "region": "Southern United States",
+    "era": "living",
+    "kind": "trickster",
+    "domains": [
+     "resistance to slavery",
+     "luck",
+     "courage",
+     "laughter"
+    ],
+    "traits": [
+     "courageous",
+     "resilient",
+     "mirthful",
+     "cunning",
+     "defiant"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/John_the_Conqueror",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ekwensu",
+    "alt_names": [],
+    "tradition": "Igbo",
+    "region": "Igboland, southeastern Nigeria",
+    "era": "living",
+    "kind": "trickster",
+    "domains": [
+     "bargaining",
+     "trade",
+     "war",
+     "trickery"
+    ],
+    "traits": [
+     "crafty",
+     "shrewd",
+     "violent",
+     "mischievous"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Ekwensu",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Amma",
+    "alt_names": [],
+    "tradition": "Dogon",
+    "region": "Mali (Bandiagara Escarpment)",
+    "era": "living",
+    "kind": "supreme being",
+    "domains": [
+     "creation",
+     "procreation",
+     "sky"
+    ],
+    "traits": [
+     "creative",
+     "generative",
+     "controlling",
+     "exacting"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Amma_(deity)",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nommo",
+    "alt_names": [
+     "Nummo",
+     "Nommos",
+     "Masters of the Water",
+     "the Monitors",
+     "the Teachers"
+    ],
+    "tradition": "Dogon",
+    "region": "Mali (Bandiagara Escarpment)",
+    "era": "living",
+    "kind": "ancestor",
+    "domains": [
+     "water",
+     "teaching",
+     "cosmic order",
+     "ancestry"
+    ],
+    "traits": [
+     "nurturing",
+     "self-sacrificing",
+     "instructive",
+     "watchful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Nommo",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "ǀKaggen",
+    "alt_names": [
+     "Cagn",
+     "ǀKágge̥n",
+     "Kaggen",
+     "Mantis"
+    ],
+    "tradition": "San (ǀXam)",
+    "region": "Southern Africa (Northern Cape, South Africa)",
+    "era": "modern",
+    "kind": "trickster",
+    "domains": [
+     "creation",
+     "trickery",
+     "eland",
+     "game animals"
+    ],
+    "traits": [
+     "tricky",
+     "deceptive",
+     "irascible",
+     "generous",
+     "protective"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/ǀKaggen",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mwari",
+    "alt_names": [
+     "Mwali",
+     "Musikavanhu",
+     "Musiki",
+     "Nwali",
+     "Inkhosi"
+    ],
+    "tradition": "Shona",
+    "region": "Zimbabwe, Mozambique and South Africa (Matopo Hills)",
+    "era": "living",
+    "kind": "supreme being",
+    "domains": [
+     "creation",
+     "rain",
+     "fertility",
+     "oracles",
+     "political events"
+    ],
+    "traits": [
+     "kind",
+     "loving",
+     "omnipotent",
+     "exacting"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Mwari",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kintu",
+    "alt_names": [],
+    "tradition": "Baganda",
+    "region": "Buganda, Uganda",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "origin of humanity",
+     "kingship",
+     "founding of Buganda"
+    ],
+    "traits": [
+     "witty",
+     "resilient",
+     "resourceful",
+     "disobedient"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kintu",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nhialic",
+    "alt_names": [],
+    "tradition": "Dinka",
+    "region": "South Sudan",
+    "era": "living",
+    "kind": "supreme being",
+    "domains": [
+     "sky",
+     "creation",
+     "rain",
+     "thunder"
+    ],
+    "traits": [
+     "life-giving",
+     "remote",
+     "easily offended",
+     "stern"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Nhialic",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tano",
+    "alt_names": [
+     "Ta Kora"
+    ],
+    "tradition": "Akan",
+    "region": "Ghana (Bono, Techiman, Tano River)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "Tano River",
+     "war",
+     "strife",
+     "lightning"
+    ],
+    "traits": [
+     "warlike",
+     "royal",
+     "combative",
+     "defiant"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Akan_religion",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nyami Nyami",
+    "alt_names": [
+     "Nyaminyami",
+     "Zambezi River God",
+     "Zambezi Snake Spirit"
+    ],
+    "tradition": "Tonga (Zambezi)",
+    "region": "Zambezi Valley (Zambia, Zimbabwe; Kariba Gorge)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "Zambezi River",
+     "river life",
+     "protection"
+    ],
+    "traits": [
+     "protective",
+     "wrathful",
+     "vengeful",
+     "territorial"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Nyami_Nyami",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Faro",
+    "alt_names": [
+     "Fâro"
+    ],
+    "tradition": "Bambara (Mande)",
+    "region": "Mali (Niger River)",
+    "era": "living",
+    "kind": "deity",
+    "domains": [
+     "water",
+     "Niger River",
+     "creation",
+     "seasons",
+     "agriculture"
+    ],
+    "traits": [
+     "nurturing",
+     "creative",
+     "self-sacrificing",
+     "commanding"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Faro_(mythology)",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Osanobua",
+    "alt_names": [
+     "Osalobua",
+     "Osa",
+     "Ose",
+     "Osenobula",
+     "Osonobruwhe"
+    ],
+    "tradition": "Edo (Benin)",
+    "region": "Edo State, southern Nigeria (Benin Kingdom)",
+    "era": "living",
+    "kind": "supreme being",
+    "domains": [
+     "creation",
+     "sky",
+     "justice",
+     "mercy"
+    ],
+    "traits": [
+     "merciful",
+     "just",
+     "good",
+     "all-knowing",
+     "sublime"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Osanobua",
+    "traits_basis": "source",
+    "group": "africa_diaspora",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": [
+   "Ngai",
+   "Nzambi a Mpungu"
+  ]
+ },
+ {
+  "group": "near_east_med",
+  "kept": [
+   {
+    "name": "Heracles",
+    "alt_names": [
+     "Hercules",
+     "Herakles",
+     "Alcides",
+     "Alcaeus"
+    ],
+    "tradition": "Greek / Roman",
+    "region": "Greece and the Roman world (Mediterranean)",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "strength",
+     "heroism",
+     "young men and gymnasia",
+     "warfare",
+     "protection of the Macedonian royal house"
+    ],
+    "traits": [
+     "strong",
+     "brave",
+     "violent",
+     "passionate",
+     "emotional",
+     "playful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Heracles",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Perseus",
+    "alt_names": [
+     "Perseus",
+     "Eurymedon",
+     "Chrysopatros"
+    ],
+    "tradition": "Greek",
+    "region": "Greece (Argolid: Argos, Tiryns, Mycenae; Seriphos)",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "monster-slaying",
+     "founding of Mycenae",
+     "Perseid dynasty"
+    ],
+    "traits": [
+     "brave",
+     "pious",
+     "protective",
+     "conscientious"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Perseus",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Cybele",
+    "alt_names": [
+     "Magna Mater",
+     "Mater Deum",
+     "Kybele",
+     "Matar",
+     "Mother of the Gods"
+    ],
+    "tradition": "Phrygian / Greek / Roman",
+    "region": "Anatolia (Phrygia), Greece, Rome and the Roman provinces",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "motherhood",
+     "fertility",
+     "mountain wilds",
+     "wild animals (lions)",
+     "city walls",
+     "protection of the state"
+    ],
+    "traits": [
+     "protective",
+     "maternal",
+     "forceful",
+     "ecstatic",
+     "dignified"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Cybele",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nike",
+    "alt_names": [
+     "Victoria",
+     "Nice"
+    ],
+    "tradition": "Greek / Roman",
+    "region": "Greece and the Roman world",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "victory in battle",
+     "victory in athletic and artistic contests"
+    ],
+    "traits": [
+     "swift",
+     "triumphant",
+     "glorious",
+     "loyal"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Nike_(mythology)",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Leto",
+    "alt_names": [
+     "Latona",
+     "Lato"
+    ],
+    "tradition": "Greek",
+    "region": "Greece (Delos, Delphi, Argos) and Lycia (Letoon near Xanthos)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "motherhood",
+     "care of children (kourotrophos)"
+    ],
+    "traits": [
+     "mild",
+     "kind",
+     "gentle",
+     "maternal"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Leto",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Adonis",
+    "alt_names": [
+     "Adon",
+     "Gauas"
+    ],
+    "tradition": "Greek / Phoenician",
+    "region": "Levant (Phoenicia) and Greece",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "beauty",
+     "desire",
+     "vegetation and seasonal renewal",
+     "death and return",
+     "the Adonia festival"
+    ],
+    "traits": [
+     "youthful",
+     "beautiful",
+     "reckless",
+     "beloved"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Adonis",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Thanatos",
+    "alt_names": [
+     "Thanatus",
+     "Mors",
+     "Letum"
+    ],
+    "tradition": "Greek",
+    "region": "Greece",
+    "era": "ancient",
+    "kind": "spirit",
+    "domains": [
+     "death",
+     "peaceful death",
+     "guiding souls"
+    ],
+    "traits": [
+     "merciless",
+     "pitiless",
+     "iron-hearted",
+     "indiscriminate",
+     "gentle"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Thanatos",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hypnos",
+    "alt_names": [
+     "Hypnus",
+     "Somnus"
+    ],
+    "tradition": "Greek",
+    "region": "Greece",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "sleep",
+     "dreams",
+     "poppies and soporific plants"
+    ],
+    "traits": [
+     "calm",
+     "gentle",
+     "helpful",
+     "wary",
+     "reluctant"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Hypnos",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Charon",
+    "alt_names": [
+     "Kharon"
+    ],
+    "tradition": "Greek",
+    "region": "Greece",
+    "era": "ancient",
+    "kind": "spirit",
+    "domains": [
+     "ferrying the dead",
+     "rivers Acheron and Styx",
+     "the underworld"
+    ],
+    "traits": [
+     "sordid",
+     "fierce",
+     "irascible",
+     "mean-spirited",
+     "rough"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Charon",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Circe",
+    "alt_names": [
+     "Kirke"
+    ],
+    "tradition": "Greek",
+    "region": "Greece (mythic island of Aeaea)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "sorcery",
+     "potions and herbs",
+     "transformation into animals"
+    ],
+    "traits": [
+     "dreadful",
+     "vengeful",
+     "jealous",
+     "knowledgeable",
+     "seductive"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Circe",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Muses",
+    "alt_names": [
+     "Mousai",
+     "Musae",
+     "the Nine Muses"
+    ],
+    "tradition": "Greek",
+    "region": "Greece (Mount Helicon, Pieria)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "epic poetry",
+     "history",
+     "music and song",
+     "dance",
+     "tragedy and comedy",
+     "astronomy",
+     "artistic inspiration"
+    ],
+    "traits": [
+     "inspiring",
+     "artistic",
+     "angry",
+     "punitive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Muses",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tyche",
+    "alt_names": [
+     "Fortuna",
+     "Automatia",
+     "Tyche of Antioch"
+    ],
+    "tradition": "Greek",
+    "region": "Greek and Hellenistic world (e.g. Antioch)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "chance",
+     "fortune",
+     "prosperity and destiny of cities"
+    ],
+    "traits": [
+     "capricious",
+     "fickle",
+     "unpredictable",
+     "inconstant"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Tyche",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nymphs",
+    "alt_names": [
+     "Nymphai",
+     "Naiads",
+     "Dryads",
+     "Oreads",
+     "Nereids"
+    ],
+    "tradition": "Greek",
+    "region": "Greece (springs, caves, trees, mountains, sea)",
+    "era": "ancient",
+    "kind": "spirit",
+    "domains": [
+     "springs and water",
+     "trees",
+     "mountains",
+     "sea",
+     "healing",
+     "particular places"
+    ],
+    "traits": [
+     "desirable",
+     "promiscuous",
+     "capricious",
+     "aggressive"
+    ],
+    "disposition": "varies",
+    "source_url": "https://en.wikipedia.org/wiki/Nymph",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Satyrs and Silenus",
+    "alt_names": [
+     "Satyroi",
+     "Sileni",
+     "Silenus",
+     "Seilenos"
+    ],
+    "tradition": "Greek",
+    "region": "Greece (woodlands, mountains, pastures)",
+    "era": "ancient",
+    "kind": "spirit",
+    "domains": [
+     "wine",
+     "revelry",
+     "sexuality and fertility",
+     "the thiasos of Dionysus",
+     "wild places"
+    ],
+    "traits": [
+     "lustful",
+     "mischievous",
+     "drunken",
+     "wise",
+     "good-for-nothing"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Satyr",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Quirinus",
+    "alt_names": [
+     "Quirinus Pater",
+     "deified Romulus"
+    ],
+    "tradition": "Roman",
+    "region": "Rome and Latium",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "the Roman state and citizen body",
+     "war (probably originally Sabine)",
+     "grain (Quirinalia)"
+    ],
+    "traits": [
+     "martial",
+     "civic",
+     "dignified",
+     "protective"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Quirinus",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ningishzida",
+    "alt_names": [
+     "Gishbanda",
+     "Nin-ki-zi-da",
+     "Umun-muzida",
+     "Lord of the Good Tree"
+    ],
+    "tradition": "Mesopotamian (Sumerian/Akkadian)",
+    "region": "Southern Mesopotamia (Lagash, Gishbanda)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "vegetation",
+     "underworld",
+     "war",
+     "snakes and serpent-dragons",
+     "wine and innkeepers",
+     "gatekeeper of Anu's heaven"
+    ],
+    "traits": [
+     "reliable",
+     "protective",
+     "helpful",
+     "loyal"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ningishzida",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Utnapishtim",
+    "alt_names": [
+     "Ziusudra",
+     "Atrahasis",
+     "Atra-hasis"
+    ],
+    "tradition": "Mesopotamian (Sumerian/Akkadian)",
+    "region": "Southern Mesopotamia (Shuruppak)",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "survival of the great flood",
+     "preservation of life",
+     "immortality",
+     "wisdom"
+    ],
+    "traits": [
+     "wise",
+     "loyal",
+     "trusting",
+     "obedient"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Utnapishtim",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Apkallu",
+    "alt_names": [
+     "Abgal",
+     "Seven Sages",
+     "Uanna",
+     "Oannes"
+    ],
+    "tradition": "Mesopotamian (Babylonian/Assyrian)",
+    "region": "Mesopotamia (Babylonia and Assyria)",
+    "era": "ancient",
+    "kind": "spirit",
+    "domains": [
+     "wisdom",
+     "teaching civilization and crafts",
+     "protection of houses and palaces (apotropaic)"
+    ],
+    "traits": [
+     "wise",
+     "learned",
+     "protective",
+     "understanding"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Apkallu",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Al-Lat",
+    "alt_names": [
+     "Allat",
+     "Allatu",
+     "Alilat",
+     "Lat"
+    ],
+    "tradition": "Pre-Islamic Arabian",
+    "region": "Arabia (Ta'if, Hejaz) and the Levant (Palmyra, Nabataea, Hatra)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "war",
+     "peace",
+     "combat",
+     "prosperity",
+     "protection of travelers"
+    ],
+    "traits": [
+     "warlike",
+     "protective",
+     "vengeful",
+     "tender",
+     "loving"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Al-Lat",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Al-Uzza",
+    "alt_names": [
+     "al-'Uzza",
+     "al-Uzza",
+     "Uzza"
+    ],
+    "tradition": "Pre-Islamic Arabian",
+    "region": "Hejaz (Nakhlah near Mecca) and Nabataea (Petra)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "might",
+     "protection",
+     "war",
+     "oracles and oaths"
+    ],
+    "traits": [
+     "mighty",
+     "protective",
+     "warlike",
+     "beautiful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Al-%27Uzza",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Manat",
+    "alt_names": [
+     "Manah",
+     "Manāt"
+    ],
+    "tradition": "Pre-Islamic Arabian",
+    "region": "Hejaz (shrine at al-Mushallal between Mecca and Medina)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "fate",
+     "fortune",
+     "time",
+     "death",
+     "destiny",
+     "graves"
+    ],
+    "traits": [
+     "inexorable",
+     "watchful",
+     "solemn",
+     "impartial"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Manat_(goddess)",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hubal",
+    "alt_names": [
+     "Hubal"
+    ],
+    "tradition": "Pre-Islamic Arabian",
+    "region": "Mecca, Hejaz",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "rain",
+     "war",
+     "divination by arrows"
+    ],
+    "traits": [
+     "warlike",
+     "oracular",
+     "authoritative",
+     "decisive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Hubal",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Atargatis",
+    "alt_names": [
+     "Dea Syria",
+     "Derceto",
+     "Derketo"
+    ],
+    "tradition": "Syrian / Aramaean",
+    "region": "Northern Syria (Hierapolis Bambyce, modern Manbij), spread across the Roman world",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "fertility",
+     "water",
+     "fish",
+     "doves",
+     "protection of the city"
+    ],
+    "traits": [
+     "great",
+     "protective",
+     "fertile",
+     "majestic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Atargatis",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kubaba",
+    "alt_names": [
+     "Kubabat",
+     "Ku-pa-pa",
+     "Kuwawa",
+     "Kybebe"
+    ],
+    "tradition": "Neo-Hittite / Luwian (Carchemish)",
+    "region": "Northern Syria and southeastern Anatolia (Carchemish, Malatya, Sam'al)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "protection of Carchemish (tutelary queen)",
+     "civic life",
+     "lawsuits",
+     "benevolence"
+    ],
+    "traits": [
+     "benevolent",
+     "queenly",
+     "just",
+     "protective"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kubaba_(goddess)",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Haldi",
+    "alt_names": [
+     "Khaldi",
+     "Ḫaldi",
+     "Haldi"
+    ],
+    "tradition": "Urartian",
+    "region": "Urartu (Armenian Highlands, Lake Van; temple at Ardini/Musasir)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "war",
+     "victory in battle",
+     "kingship",
+     "head of the pantheon"
+    ],
+    "traits": [
+     "warlike",
+     "mighty",
+     "victorious",
+     "supreme"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/%E1%B8%AAaldi",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Inshushinak",
+    "alt_names": [
+     "Šušinak",
+     "Šušun",
+     "Insušinak",
+     "Lord of Susa"
+    ],
+    "tradition": "Elamite",
+    "region": "Elam (Susa, southwestern Iran)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "tutelary god of Susa",
+     "kingship",
+     "justice",
+     "oaths and legal agreements",
+     "underworld"
+    ],
+    "traits": [
+     "just",
+     "mysterious",
+     "protective",
+     "stern"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Inshushinak",
+    "traits_basis": "general",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Zurvan",
+    "alt_names": [
+     "Zurvan Akarana",
+     "Zervan",
+     "Infinite Time"
+    ],
+    "tradition": "Zoroastrian (Zurvanite)",
+    "region": "Iran (Sasanian Persia) and Armenia",
+    "era": "ancient",
+    "kind": "supreme being",
+    "domains": [
+     "infinite time",
+     "fate",
+     "primordial creation",
+     "father of Ohrmazd and Ahriman"
+    ],
+    "traits": [
+     "neutral",
+     "passionless",
+     "doubting",
+     "solitary",
+     "transcendent"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Zurvanism",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Yima",
+    "alt_names": [
+     "Jamshid",
+     "Jamshed",
+     "Jam",
+     "Yima Xshaeta"
+    ],
+    "tradition": "Zoroastrian / Persian",
+    "region": "Iran (Greater Iran)",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "primordial kingship",
+     "preservation of life (the vara)",
+     "inventions and civilization",
+     "Nowruz",
+     "the dead (pre-Zoroastrian)"
+    ],
+    "traits": [
+     "glorious",
+     "radiant",
+     "proud",
+     "arrogant"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Jamshid",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Azi Dahaka",
+    "alt_names": [
+     "Zahhak",
+     "Zohak",
+     "Aži Dahāka",
+     "Dahag",
+     "Bivarasp"
+    ],
+    "tradition": "Zoroastrian / Persian",
+    "region": "Iran (Mount Damavand)",
+    "era": "ancient",
+    "kind": "monster",
+    "domains": [
+     "evil",
+     "tyranny",
+     "serpents"
+    ],
+    "traits": [
+     "evil",
+     "tyrannical",
+     "clever",
+     "unstable",
+     "easily swayed"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Zahhak",
+    "traits_basis": "source",
+    "group": "near_east_med",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": [
+   "Mithras"
+  ]
+ },
+ {
+  "group": "europe",
+  "kept": [
+   {
+    "name": "Höðr",
+    "alt_names": [
+     "Hǫðr",
+     "Hod",
+     "Hoder",
+     "Hodur",
+     "Hotherus"
+    ],
+    "tradition": "Norse",
+    "region": "Scandinavia",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "blindness",
+     "war",
+     "archery",
+     "Baldr's death"
+    ],
+    "traits": [
+     "unwitting",
+     "eloquent",
+     "skilled",
+     "martial"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Höðr",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nerthus",
+    "alt_names": [
+     "Hertha",
+     "Nertum",
+     "Terra Mater"
+    ],
+    "tradition": "Germanic",
+    "region": "Northern Germany and Denmark (Germanic Europe)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "earth",
+     "fertility",
+     "peace",
+     "sacred procession"
+    ],
+    "traits": [
+     "powerful",
+     "mysterious",
+     "peace-bringing",
+     "awe-inspiring"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Nerthus",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Rán",
+    "alt_names": [
+     "Ran",
+     "Ron"
+    ],
+    "tradition": "Norse",
+    "region": "Scandinavia",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "sea",
+     "drowning",
+     "the drowned dead",
+     "waves"
+    ],
+    "traits": [
+     "sinister",
+     "destructive",
+     "cold",
+     "grasping"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Rán",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sól",
+    "alt_names": [
+     "Sunna",
+     "Sunne",
+     "Sigel",
+     "Álfröðull"
+    ],
+    "tradition": "Norse/Germanic",
+    "region": "Scandinavia and Germanic Europe",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "sun",
+     "light",
+     "day",
+     "healing charms"
+    ],
+    "traits": [
+     "beautiful",
+     "bright",
+     "hurried",
+     "fearful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sól_(sun)",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Váli",
+    "alt_names": [
+     "Ali",
+     "Bous",
+     "Boe"
+    ],
+    "tradition": "Norse",
+    "region": "Scandinavia",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "vengeance",
+     "archery",
+     "war",
+     "survival of Ragnarök"
+    ],
+    "traits": [
+     "daring",
+     "courageous",
+     "vengeful",
+     "skilled"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Váli_(son_of_Odin)",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hermóðr",
+    "alt_names": [
+     "Hermod",
+     "Hermóður"
+    ],
+    "tradition": "Norse",
+    "region": "Scandinavia",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "messengers",
+     "journeys to Hel",
+     "bravery"
+    ],
+    "traits": [
+     "brave",
+     "loyal",
+     "determined",
+     "swift"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Hermóðr",
+    "traits_basis": "general",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Kvasir",
+    "alt_names": [
+     "Kvaser",
+     "Kvasi"
+    ],
+    "tradition": "Norse",
+    "region": "Scandinavia",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "wisdom",
+     "poetry",
+     "knowledge",
+     "peace between Æsir and Vanir",
+     "mead"
+    ],
+    "traits": [
+     "wise",
+     "clever",
+     "knowledgeable",
+     "helpful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Kvasir",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Jörð",
+    "alt_names": [
+     "Jord",
+     "Fjörgyn",
+     "Hlóðyn"
+    ],
+    "tradition": "Norse",
+    "region": "Scandinavia",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "earth",
+     "land",
+     "motherhood"
+    ],
+    "traits": [
+     "maternal",
+     "nurturing",
+     "enduring",
+     "fertile"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Jörð",
+    "traits_basis": "general",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Fáfnir",
+    "alt_names": [
+     "Fafnir",
+     "Fafner"
+    ],
+    "tradition": "Norse/Germanic",
+    "region": "Scandinavia and Germanic Europe",
+    "era": "medieval",
+    "kind": "monster",
+    "domains": [
+     "greed",
+     "treasure hoard",
+     "poison",
+     "dragons"
+    ],
+    "traits": [
+     "greedy",
+     "ill-natured",
+     "violent",
+     "jealous",
+     "possessive"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Fafnir",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sigurd",
+    "alt_names": [
+     "Siegfried",
+     "Sigurðr",
+     "Sigfrid",
+     "Sivard",
+     "Seyfrid"
+    ],
+    "tradition": "Norse/Germanic",
+    "region": "Scandinavia and Germanic Europe",
+    "era": "medieval",
+    "kind": "hero",
+    "domains": [
+     "heroism",
+     "dragon-slaying",
+     "treasure",
+     "fate"
+    ],
+    "traits": [
+     "courageous",
+     "strong",
+     "generous",
+     "unruly"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sigurd",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ēostre",
+    "alt_names": [
+     "Eostre",
+     "Ostara",
+     "Ēastre",
+     "Austrō"
+    ],
+    "tradition": "Anglo-Saxon/Germanic",
+    "region": "England and Germanic Europe",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "dawn",
+     "spring",
+     "renewal",
+     "light"
+    ],
+    "traits": [
+     "radiant",
+     "joyful",
+     "beneficent",
+     "renewing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ēostre",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wayland the Smith",
+    "alt_names": [
+     "Völundr",
+     "Wēland",
+     "Wieland",
+     "Weyland",
+     "Velent",
+     "Galant"
+    ],
+    "tradition": "Germanic",
+    "region": "Germanic Europe (England, Scandinavia, Germany)",
+    "era": "medieval",
+    "kind": "hero",
+    "domains": [
+     "smithing",
+     "craft",
+     "metalwork",
+     "revenge"
+    ],
+    "traits": [
+     "cunning",
+     "wise",
+     "skilled",
+     "vengeful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Wayland_the_Smith",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Elves",
+    "alt_names": [
+     "Álfar",
+     "álfr",
+     "ljósálfar",
+     "dökkálfar",
+     "ælf"
+    ],
+    "tradition": "Norse/Germanic",
+    "region": "Scandinavia and Germanic Europe",
+    "era": "medieval",
+    "kind": "spirit",
+    "domains": [
+     "fertility",
+     "illness and healing",
+     "beauty",
+     "magic",
+     "the otherworld"
+    ],
+    "traits": [
+     "ambivalent",
+     "beautiful",
+     "powerful",
+     "dangerous",
+     "seductive"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Elf",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Cú Chulainn",
+    "alt_names": [
+     "Sétanta",
+     "Cuchulain",
+     "Cuchulainn",
+     "Cuchullin"
+    ],
+    "tradition": "Irish",
+    "region": "Ireland",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "war",
+     "battle frenzy",
+     "heroism",
+     "defence of Ulster"
+    ],
+    "traits": [
+     "brave",
+     "honourable",
+     "ferocious",
+     "youthful",
+     "melancholy"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Cú_Chulainn",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Fionn mac Cumhaill",
+    "alt_names": [
+     "Finn McCool",
+     "Finn mac Cumhaill",
+     "Fingal",
+     "Deimne"
+    ],
+    "tradition": "Irish/Scottish Gaelic",
+    "region": "Ireland and Scotland",
+    "era": "ancient",
+    "kind": "hero",
+    "domains": [
+     "hunting",
+     "wisdom",
+     "poetry",
+     "seership",
+     "warrior band"
+    ],
+    "traits": [
+     "wise",
+     "benevolent",
+     "keen",
+     "heroic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Fionn_mac_Cumhaill",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Medb",
+    "alt_names": [
+     "Maeve",
+     "Meadhbh",
+     "Méabh",
+     "Maev"
+    ],
+    "tradition": "Irish",
+    "region": "Ireland",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "sovereignty",
+     "kingship",
+     "war",
+     "sexuality"
+    ],
+    "traits": [
+     "strong-willed",
+     "ambitious",
+     "cunning",
+     "sexually aggressive",
+     "warlike"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Medb",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ériu",
+    "alt_names": [
+     "Éire",
+     "Erin",
+     "Hibernia"
+    ],
+    "tradition": "Irish",
+    "region": "Ireland",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "sovereignty",
+     "Ireland",
+     "land",
+     "kingship"
+    ],
+    "traits": [
+     "fair",
+     "bright",
+     "spirited",
+     "eloquent"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ériu",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Gwyn ap Nudd",
+    "alt_names": [
+     "Gwynn ap Nudd"
+    ],
+    "tradition": "Welsh",
+    "region": "Wales",
+    "era": "medieval",
+    "kind": "god",
+    "domains": [
+     "the Otherworld (Annwn)",
+     "the Wild Hunt",
+     "fairies",
+     "war",
+     "the dead"
+    ],
+    "traits": [
+     "martial",
+     "fierce",
+     "formidable",
+     "possessive"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Gwyn_ap_Nudd",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Matres",
+    "alt_names": [
+     "Matronae",
+     "the Mothers",
+     "Deae Matres",
+     "Nutrices Augustae"
+    ],
+    "tradition": "Gaulish/Germanic (Romano-Celtic)",
+    "region": "Rhineland, Gaul, northern Italy and Britain",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "fertility",
+     "motherhood",
+     "family protection",
+     "childbirth",
+     "abundance"
+    ],
+    "traits": [
+     "protective",
+     "nurturing",
+     "maternal",
+     "bountiful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Matres_and_Matronae",
+    "traits_basis": "general",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sulis",
+    "alt_names": [
+     "Sulis Minerva",
+     "Sul",
+     "Sul Minerva"
+    ],
+    "tradition": "British Celtic (Romano-British)",
+    "region": "Britain (Bath, England)",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "hot springs",
+     "healing",
+     "curses and justice",
+     "wisdom"
+    ],
+    "traits": [
+     "healing",
+     "nurturing",
+     "life-giving",
+     "punitive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sulis",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Vampire",
+    "alt_names": [
+     "Upyr",
+     "Upir",
+     "Vampir",
+     "Strigoi",
+     "Vrykolakas",
+     "Shtriga"
+    ],
+    "tradition": "Slavic/Balkan folklore",
+    "region": "Slavic lands and the Balkans",
+    "era": "early-modern",
+    "kind": "monster",
+    "domains": [
+     "death",
+     "blood",
+     "disease",
+     "the restless dead"
+    ],
+    "traits": [
+     "malevolent",
+     "bloodthirsty",
+     "harmful",
+     "predatory"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Vampire",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Werewolf",
+    "alt_names": [
+     "Lycanthrope",
+     "Loup-garou",
+     "Varulv",
+     "Vlkodlak",
+     "Vukodlak"
+    ],
+    "tradition": "European folklore",
+    "region": "Europe",
+    "era": "early-modern",
+    "kind": "monster",
+    "domains": [
+     "shapeshifting",
+     "wolves",
+     "the wild",
+     "curses"
+    ],
+    "traits": [
+     "vicious",
+     "devilish",
+     "savage",
+     "ravenous",
+     "terrifying"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Werewolf",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mati Syra Zemlya",
+    "alt_names": [
+     "Mat Zemlya",
+     "Mother Moist Earth",
+     "Matushka Zemlya",
+     "Matka Ziemia"
+    ],
+    "tradition": "Slavic",
+    "region": "Russia and East Slavic lands",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "earth",
+     "fertility",
+     "motherhood",
+     "death and burial"
+    ],
+    "traits": [
+     "nurturing",
+     "maternal",
+     "life-giving",
+     "receptive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Mat_Zemlya",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Māra",
+    "alt_names": [
+     "Māre",
+     "Mārīte",
+     "Mārša",
+     "Māršava"
+    ],
+    "tradition": "Baltic",
+    "region": "Latvia",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "motherhood",
+     "cattle",
+     "women's work",
+     "land",
+     "money and markets",
+     "the body after death"
+    ],
+    "traits": [
+     "maternal",
+     "protective",
+     "nurturing",
+     "provident"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Māra_(goddess)",
+    "traits_basis": "general",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ilmatar",
+    "alt_names": [
+     "Luonnotar"
+    ],
+    "tradition": "Finnish",
+    "region": "Finland and Karelia",
+    "era": "ancient",
+    "kind": "goddess",
+    "domains": [
+     "air",
+     "creation",
+     "nature",
+     "birth"
+    ],
+    "traits": [
+     "lonely",
+     "sorrowful",
+     "patient",
+     "creative"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Ilmatar",
+    "traits_basis": "general",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tinia",
+    "alt_names": [
+     "Tin",
+     "Tinh",
+     "Tins",
+     "Tina"
+    ],
+    "tradition": "Etruscan",
+    "region": "Etruria (central Italy)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "sky",
+     "thunder",
+     "lightning",
+     "boundaries",
+     "kingship"
+    ],
+    "traits": [
+     "sovereign",
+     "powerful",
+     "authoritative",
+     "just"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Tinia",
+    "traits_basis": "general",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Zalmoxis",
+    "alt_names": [
+     "Salmoxis",
+     "Zamolxis",
+     "Zalmoxes",
+     "Gebeleizis"
+    ],
+    "tradition": "Thracian/Dacian",
+    "region": "Dacia and Thrace (lower Danube)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "immortality",
+     "the afterlife",
+     "healing",
+     "mysteries",
+     "teaching"
+    ],
+    "traits": [
+     "learned",
+     "wise",
+     "healing",
+     "enigmatic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Zalmoxis",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Endovelicus",
+    "alt_names": [
+     "Endouellicus",
+     "Endovélico",
+     "Enobólico"
+    ],
+    "tradition": "Lusitanian",
+    "region": "Lusitania (Portugal and western Iberia)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "health",
+     "healing",
+     "prophecy",
+     "the underworld",
+     "earth",
+     "vegetation"
+    ],
+    "traits": [
+     "benevolent",
+     "healing",
+     "prophetic",
+     "chthonic"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Endovelicus",
+    "traits_basis": "source",
+    "group": "europe",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": [
+   "Taara",
+   "Sáráhkká"
+  ]
+ },
+ {
+  "group": "americas_oceania",
+  "kept": [
+   {
+    "name": "Thunderbird",
+    "alt_names": [
+     "Wakinyan (Lakota)",
+     "Animikii (Anishinaabe)",
+     "Thunder Beings"
+    ],
+    "tradition": "Native North American (Algonquian, Iroquoian, Anishinaabe, Menominee, Ho-Chunk, Siouan/Lakota, Pacific Northwest Coast)",
+    "region": "North America (Great Lakes, Northeast, Great Plains, Northwest Coast)",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "thunder",
+     "lightning",
+     "rain",
+     "storms",
+     "sky",
+     "upper world"
+    ],
+    "traits": [
+     "powerful",
+     "strong",
+     "combative",
+     "protective"
+    ],
+    "disposition": "varies",
+    "source_url": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Coyote",
+    "alt_names": [
+     "Old Man Coyote"
+    ],
+    "tradition": "Native North American (California, Great Basin, Plateau, Southwest)",
+    "region": "Western North America",
+    "era": "living",
+    "kind": "trickster",
+    "domains": [
+     "creation",
+     "trickery",
+     "theft of fire and sun",
+     "healing",
+     "moral instruction"
+    ],
+    "traits": [
+     "comical",
+     "lecherous",
+     "creative",
+     "malevolent",
+     "benevolent"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Coyote_(mythology)",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tlaltecuhtli",
+    "alt_names": [
+     "Tlaltecuthli",
+     "Tlalticpaque",
+     "Earth Monster",
+     "Lord Earth"
+    ],
+    "tradition": "Aztec/Mexica",
+    "region": "Central Mexico (Mesoamerica)",
+    "era": "medieval",
+    "kind": "goddess",
+    "domains": [
+     "earth",
+     "fertility",
+     "creation of the world",
+     "swallowing of the sun",
+     "childbirth",
+     "sacrifice"
+    ],
+    "traits": [
+     "monstrous",
+     "insatiable",
+     "horrible",
+     "demanding"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Tlaltecuhtli",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tecciztecatl",
+    "alt_names": [
+     "Tecuciztecatl",
+     "Teucciztecatl"
+    ],
+    "tradition": "Aztec/Mexica",
+    "region": "Central Mexico (Mesoamerica)",
+    "era": "medieval",
+    "kind": "god",
+    "domains": [
+     "moon",
+     "night",
+     "Fifth Sun creation myth"
+    ],
+    "traits": [
+     "proud",
+     "wealthy",
+     "noble",
+     "hesitant"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Tecciztecatl",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hun Hunahpu",
+    "alt_names": [
+     "One Hunahpu",
+     "Jun Junajpu",
+     "Maize God",
+     "First Father"
+    ],
+    "tradition": "Maya (K'iche', Popol Vuh)",
+    "region": "Mesoamerica (Guatemala highlands and Maya lowlands)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "maize",
+     "resurrection",
+     "fertility",
+     "ballgame",
+     "fatherhood"
+    ],
+    "traits": [
+     "paternal",
+     "playful",
+     "trusting",
+     "noble"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Hun_Hunahpu",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Hun-Came",
+    "alt_names": [
+     "One Death",
+     "Hun-Camé",
+     "Jun Kame"
+    ],
+    "tradition": "Maya (K'iche', Popol Vuh)",
+    "region": "Mesoamerica (Guatemala highlands)",
+    "era": "medieval",
+    "kind": "god",
+    "domains": [
+     "death",
+     "underworld (Xibalba)",
+     "disease"
+    ],
+    "traits": [
+     "deceitful",
+     "cruel",
+     "arrogant",
+     "gullible"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Hun-Came",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Bacab",
+    "alt_names": [
+     "Pawahtuun",
+     "Pauahtun",
+     "Hobnil",
+     "Cantzicnal",
+     "Saccimi",
+     "Hosanek"
+    ],
+    "tradition": "Maya (Yucatec and Classic)",
+    "region": "Mesoamerica (Yucatan Peninsula and Maya lowlands)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "sky-bearing",
+     "cardinal directions",
+     "earth interior and waters",
+     "thunder",
+     "rain and agriculture",
+     "divination and curing",
+     "bees"
+    ],
+    "traits": [
+     "aged",
+     "steadfast",
+     "drunken",
+     "lecherous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Bacab",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Cocijo",
+    "alt_names": [
+     "Cociyo",
+     "Guziu"
+    ],
+    "tradition": "Zapotec",
+    "region": "Oaxaca, Mexico (Mesoamerica)",
+    "era": "ancient",
+    "kind": "god",
+    "domains": [
+     "rain",
+     "lightning",
+     "thunder",
+     "creation",
+     "agriculture"
+    ],
+    "traits": [
+     "powerful",
+     "fearsome",
+     "life-giving",
+     "generous"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Cocijo",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mama Ocllo",
+    "alt_names": [
+     "Mama Ogllo",
+     "Mama Oello",
+     "Mama Okllo",
+     "Mama Uqllu",
+     "Mama Cora Ocllo"
+    ],
+    "tradition": "Inca/Andean",
+    "region": "Andes (Lake Titicaca and Cusco, Peru)",
+    "era": "medieval",
+    "kind": "hero",
+    "domains": [
+     "motherhood",
+     "fertility",
+     "spinning and weaving",
+     "domestic arts",
+     "founding of Cusco"
+    ],
+    "traits": [
+     "nurturing",
+     "wise",
+     "industrious",
+     "dignified"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Mama_Ocllo",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Glooscap",
+    "alt_names": [
+     "Gluskabe",
+     "Glooskap",
+     "Gluskabi",
+     "Kluskap",
+     "Kluscap",
+     "Kloskomba",
+     "Gluskab"
+    ],
+    "tradition": "Wabanaki (Mi'kmaq, Abenaki, Penobscot, Maliseet, Passamaquoddy)",
+    "region": "Northeastern North America (Maine, Atlantic Canada, Quebec)",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "creation",
+     "transformation",
+     "culture-bringing (fire, tobacco, canoes, nets)",
+     "protection against evil"
+    ],
+    "traits": [
+     "kind",
+     "benevolent",
+     "brave",
+     "powerful",
+     "magical"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Glooscap",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Selu",
+    "alt_names": [
+     "Corn Mother",
+     "Corn Woman"
+    ],
+    "tradition": "Cherokee",
+    "region": "Southeastern North America (southern Appalachians)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "corn",
+     "agriculture",
+     "harvest",
+     "food",
+     "women's authority"
+    ],
+    "traits": [
+     "generous",
+     "nurturing",
+     "self-sacrificing",
+     "mysterious"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Cherokee_mythology",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Masauwu",
+    "alt_names": [
+     "Maasaw",
+     "Mausauu",
+     "Skeleton Man"
+    ],
+    "tradition": "Hopi",
+    "region": "Southwestern North America (Hopi mesas, Arizona)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "death",
+     "fire",
+     "earth surface",
+     "the Fourth World",
+     "underworld threshold"
+    ],
+    "traits": [
+     "fearsome",
+     "benevolent",
+     "watchful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Maasaw",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sila",
+    "alt_names": [
+     "Silap Inua",
+     "Hillap Inua",
+     "Ellam Yua",
+     "Wind Indweller"
+    ],
+    "tradition": "Inuit",
+    "region": "Arctic (Greenland, Arctic Canada, Alaska)",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "air",
+     "wind",
+     "weather",
+     "sky",
+     "breath of life",
+     "cosmic order"
+    ],
+    "traits": [
+     "formless",
+     "all-pervading",
+     "powerful",
+     "malevolent"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Silap_Inua",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tirawa",
+    "alt_names": [
+     "Atíʼas Tirawa",
+     "Atius Tirawa",
+     "Tirawahat",
+     "Our Father Above"
+    ],
+    "tradition": "Pawnee",
+    "region": "Great Plains, North America (Nebraska, Kansas, Oklahoma)",
+    "era": "living",
+    "kind": "supreme being",
+    "domains": [
+     "creation",
+     "sky",
+     "stars and planets",
+     "wind",
+     "lightning",
+     "rain and thunder"
+    ],
+    "traits": [
+     "wise",
+     "benevolent",
+     "distant",
+     "authoritative"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Pawnee_mythology",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Napi",
+    "alt_names": [
+     "Old Man",
+     "Napioa",
+     "Naapi"
+    ],
+    "tradition": "Blackfoot (Niitsitapi)",
+    "region": "Northern Plains, North America (Alberta, Montana)",
+    "era": "living",
+    "kind": "trickster",
+    "domains": [
+     "creation",
+     "shaping of the earth",
+     "origin of people, animals and plants",
+     "wind",
+     "teaching"
+    ],
+    "traits": [
+     "creative",
+     "mischievous",
+     "foolish",
+     "determined",
+     "impulsive"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Blackfoot_mythology",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mishipeshu",
+    "alt_names": [
+     "Mishibizhiw",
+     "Mishipizheu",
+     "Michipeshu",
+     "Gichi-anami'e-bizhiw",
+     "Great Lynx",
+     "Underwater Panther"
+    ],
+    "tradition": "Anishinaabe/Ojibwe",
+    "region": "Great Lakes, North America",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "deep waters",
+     "lakes and rivers",
+     "water creatures",
+     "copper",
+     "underworld"
+    ],
+    "traits": [
+     "powerful",
+     "malevolent",
+     "protective",
+     "helpful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Mishipeshu",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Papahanaumoku",
+    "alt_names": [
+     "Papahānaumoku",
+     "Papa"
+    ],
+    "tradition": "Hawaiian",
+    "region": "Hawaii (Polynesia)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "earth",
+     "creation",
+     "birth of the islands",
+     "fertility",
+     "healing"
+    ],
+    "traits": [
+     "life-giving",
+     "loving",
+     "forgiving",
+     "nurturing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Papahānaumoku",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wakea",
+    "alt_names": [
+     "Wākea",
+     "Sky Father"
+    ],
+    "tradition": "Hawaiian",
+    "region": "Hawaii (Polynesia)",
+    "era": "living",
+    "kind": "god",
+    "domains": [
+     "sky",
+     "heaven",
+     "chiefly genealogy",
+     "afterlife abode"
+    ],
+    "traits": [
+     "authoritative",
+     "paternal",
+     "cunning",
+     "unfaithful"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Wākea",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Haumea",
+    "alt_names": [
+     "Haumea (identified with Papahānaumoku in some traditions)"
+    ],
+    "tradition": "Hawaiian",
+    "region": "Hawaii (Polynesia)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "fertility",
+     "childbirth",
+     "earth",
+     "motherhood"
+    ],
+    "traits": [
+     "nurturing",
+     "powerful",
+     "ever-renewing",
+     "protective"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Haumea_(mythology)",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Tawhaki",
+    "alt_names": [
+     "Tāwhaki",
+     "Kahaʻi (Hawaiian)",
+     "Tahaki (Tuamotuan)"
+    ],
+    "tradition": "Maori/Polynesian",
+    "region": "Polynesia (Aotearoa New Zealand and wider Polynesia)",
+    "era": "living",
+    "kind": "hero",
+    "domains": [
+     "lightning",
+     "thunder",
+     "heavens",
+     "healing",
+     "heroic quests"
+    ],
+    "traits": [
+     "brave",
+     "determined",
+     "devoted",
+     "vengeful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Tāwhaki",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mahuika",
+    "alt_names": [
+     "Mafuike",
+     "Mahui'e",
+     "Mahuike",
+     "Mafuiʻe",
+     "Mahu-ika"
+    ],
+    "tradition": "Maori/Polynesian",
+    "region": "Polynesia (Aotearoa New Zealand, Samoa, Tuamotus, Marquesas)",
+    "era": "living",
+    "kind": "goddess",
+    "domains": [
+     "fire",
+     "underworld",
+     "volcanic activity"
+    ],
+    "traits": [
+     "fiery",
+     "generous",
+     "wrathful",
+     "formidable"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Mahuika",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Nafanua",
+    "alt_names": [
+     "Toa Tamaʻitaʻi",
+     "Warrior Princess"
+    ],
+    "tradition": "Samoan",
+    "region": "Samoa (Polynesia)",
+    "era": "medieval",
+    "kind": "goddess",
+    "domains": [
+     "war",
+     "leadership",
+     "chiefly titles",
+     "protection"
+    ],
+    "traits": [
+     "courageous",
+     "wise",
+     "formidable",
+     "martial"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Nafanua",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Djang'kawu",
+    "alt_names": [
+     "Djanggawul",
+     "Djan'kawu"
+    ],
+    "tradition": "Yolngu",
+    "region": "Arnhem Land, Northern Territory, Australia",
+    "era": "living",
+    "kind": "ancestor",
+    "domains": [
+     "creation of landscape",
+     "plants and animals",
+     "clans and wells",
+     "Dhuwa moiety",
+     "ceremonial law"
+    ],
+    "traits": [
+     "creative",
+     "generous",
+     "purposeful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Djang'kawu",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wawalag Sisters",
+    "alt_names": [
+     "Wauwaluk",
+     "Wawilak",
+     "Waggilak",
+     "Wagilag",
+     "Wawalik"
+    ],
+    "tradition": "Yolngu",
+    "region": "Arnhem Land, Northern Territory, Australia",
+    "era": "living",
+    "kind": "ancestor",
+    "domains": [
+     "creation",
+     "naming of land and species",
+     "social and clan order",
+     "seasons and monsoon"
+    ],
+    "traits": [
+     "resourceful",
+     "creative",
+     "courageous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Wawalag_sisters",
+    "traits_basis": "general",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Curupira",
+    "alt_names": [
+     "Currupira",
+     "Korupira",
+     "Caipora"
+    ],
+    "tradition": "Tupi / Brazilian folklore",
+    "region": "South America (Brazil, Paraguay, the Guianas; Amazonia)",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "forests",
+     "wildlife",
+     "protection of nature",
+     "misleading travelers"
+    ],
+    "traits": [
+     "feared",
+     "mischievous",
+     "bungling",
+     "protective"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Curupira",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "La Llorona",
+    "alt_names": [
+     "The Weeping Woman",
+     "The Crying Woman",
+     "The Wailer",
+     "María",
+     "María Pardo",
+     "Tarumama",
+     "La Llorona de Los Ríos"
+    ],
+    "tradition": "Mexican and Latin American folklore",
+    "region": "Mexico, Central America, northern South America, southwestern United States",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "waterways",
+     "grief",
+     "children",
+     "death",
+     "moral warning"
+    ],
+    "traits": [
+     "vengeful",
+     "terrifying",
+     "restless",
+     "sorrowful",
+     "wandering"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/La_Llorona",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Taniwha",
+    "alt_names": [
+     "tanifa (Proto-Polynesian root)",
+     "kaitiaki (guardian role)"
+    ],
+    "tradition": "Maori",
+    "region": "Aotearoa New Zealand",
+    "era": "living",
+    "kind": "spirit",
+    "domains": [
+     "rivers and deep pools",
+     "lakes and swamps",
+     "caves",
+     "sea and dangerous currents",
+     "tribal guardianship",
+     "tapu enforcement"
+    ],
+    "traits": [
+     "protective",
+     "dangerous",
+     "predatory",
+     "vigilant"
+    ],
+    "disposition": "varies",
+    "source_url": "https://en.wikipedia.org/wiki/Taniwha",
+    "traits_basis": "source",
+    "group": "americas_oceania",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": [
+   "Chicomecoatl",
+   "Daramulum",
+   "Tupa"
+  ]
+ },
+ {
+  "group": "modern_esoteric",
+  "kept": [
+   {
+    "name": "Baphomet",
+    "alt_names": [
+     "Sabbatic Goat",
+     "Goat of Mendes",
+     "Sigil of Baphomet"
+    ],
+    "tradition": "Western esotericism / Satanism (Eliphas Levi; Church of Satan; The Satanic Temple)",
+    "region": "France / Western world (now global, esp. United States)",
+    "era": "modern",
+    "kind": "deity",
+    "domains": [
+     "union of opposites",
+     "occult knowledge",
+     "balance of mercy and justice",
+     "esoteric symbolism",
+     "Satanist emblem",
+     "religious pluralism and dissent"
+    ],
+    "traits": [
+     "balanced",
+     "dualistic",
+     "enigmatic",
+     "transgressive"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Baphomet",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Shekhinah",
+    "alt_names": [
+     "Shekinah",
+     "Shechinah",
+     "Shekhina",
+     "Shekhinta",
+     "Sabbath Bride",
+     "Sabbath Queen"
+    ],
+    "tradition": "Kabbalah (Zoharic) / rabbinic Judaism",
+    "region": "Near East / Jewish diaspora",
+    "era": "medieval",
+    "kind": "deity",
+    "domains": [
+     "divine presence",
+     "indwelling of God",
+     "Malkuth",
+     "divine feminine",
+     "exile and accompaniment",
+     "Sabbath"
+    ],
+    "traits": [
+     "immanent",
+     "joyful",
+     "faithful",
+     "compassionate"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Shekhinah",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Adam Kadmon",
+    "alt_names": [
+     "Primordial Man",
+     "Adam Elyon",
+     "Adam Ila'ah",
+     "A\"K",
+     "Heavenly Man"
+    ],
+    "tradition": "Kabbalah (Lurianic)",
+    "region": "Safed (Ottoman Palestine) / Jewish diaspora",
+    "era": "early-modern",
+    "kind": "other",
+    "domains": [
+     "primordial emanation",
+     "mediation between Ein Sof and the Sefirot",
+     "cosmic anthropos",
+     "divine light",
+     "creation"
+    ],
+    "traits": [
+     "primordial",
+     "transcendent",
+     "mediating",
+     "paradoxical"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Adam_Kadmon",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Raziel",
+    "alt_names": [
+     "Gallitsur",
+     "Angel of Secrets",
+     "Angel of Mysteries",
+     "Keeper of All Magic"
+    ],
+    "tradition": "Jewish mysticism / Western ceremonial magic",
+    "region": "Jewish diaspora / Europe",
+    "era": "medieval",
+    "kind": "angel",
+    "domains": [
+     "secrets",
+     "mysteries",
+     "divine wisdom",
+     "magic",
+     "Chokhmah",
+     "Sefer Raziel HaMalakh"
+    ],
+    "traits": [
+     "secretive",
+     "wise",
+     "revealing",
+     "generous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Raziel",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sanat Kumara",
+    "alt_names": [
+     "Ancient of Days",
+     "Lord of the World",
+     "Regent of the World",
+     "Hierarch of Venus"
+    ],
+    "tradition": "Theosophy / Ascended Master Teachings (Blavatsky, Leadbeater, Bailey, I AM Activity, Summit Lighthouse)",
+    "region": "Global (Western esoteric; Theosophical origin)",
+    "era": "modern",
+    "kind": "spirit",
+    "domains": [
+     "Lord of the World",
+     "Shamballa",
+     "head of the Spiritual Hierarchy",
+     "Great White Brotherhood",
+     "Venus",
+     "guardianship of humanity"
+    ],
+    "traits": [
+     "pure",
+     "youthful",
+     "wise",
+     "protective",
+     "self-sacrificing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://www.summitlighthouse.org/ascended-masters/sanat-kumara/",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Serapis Bey",
+    "alt_names": [
+     "Serapis Soleil",
+     "Great Disciplinarian",
+     "Chohan of the Fourth Ray"
+    ],
+    "tradition": "Theosophy / Ascended Master Teachings",
+    "region": "Global (Western esoteric; associated with Luxor, Egypt)",
+    "era": "modern",
+    "kind": "spirit",
+    "domains": [
+     "Fourth Ray",
+     "ascension",
+     "purity",
+     "discipline",
+     "Ascension Temple at Luxor",
+     "architecture"
+    ],
+    "traits": [
+     "disciplined",
+     "determined",
+     "strong-willed",
+     "pure",
+     "joyful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://www.summitlighthouse.org/ascended-masters/serapis-bey/",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ahriman",
+    "alt_names": [
+     "Ahrimanic being",
+     "Angra Mainyu (Zoroastrian source figure)",
+     "Ahreman"
+    ],
+    "tradition": "Anthroposophy (Rudolf Steiner)",
+    "region": "Central Europe (Germany / Switzerland); global Anthroposophical movement",
+    "era": "modern",
+    "kind": "demon",
+    "domains": [
+     "materialism",
+     "intellect and technology",
+     "denial of the spiritual",
+     "soul-hardening",
+     "counter-pole to Lucifer"
+    ],
+    "traits": [
+     "dark",
+     "materialistic",
+     "intellectual",
+     "tempting",
+     "rigid"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Anthroposophy",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sophia",
+    "alt_names": [
+     "Hagia Sophia",
+     "Holy Wisdom",
+     "Sapientia",
+     "Sofia",
+     "Virgin Sophia",
+     "Chokmah"
+    ],
+    "tradition": "Gnostic revival / Christian theosophy (Boehme, Russian Sophiology, modern Gnostic churches, goddess spirituality)",
+    "region": "Europe / Russia / global",
+    "era": "modern",
+    "kind": "goddess",
+    "domains": [
+     "divine wisdom",
+     "the soul",
+     "emanation",
+     "divine feminine",
+     "knowledge (gnosis)"
+    ],
+    "traits": [
+     "wise",
+     "compassionate",
+     "creative",
+     "yearning"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sophia_(wisdom)",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Abraxas",
+    "alt_names": [
+     "Abrasax",
+     "Great Archon"
+    ],
+    "tradition": "Basilidian Gnosticism / modern esotericism (Jung, Hesse, Thelema)",
+    "region": "Egypt / Hellenistic Mediterranean; modern Europe",
+    "era": "ancient",
+    "kind": "deity",
+    "domains": [
+     "the 365 heavens",
+     "the year",
+     "union of good and evil",
+     "individuation",
+     "amulets and magic gems"
+    ],
+    "traits": [
+     "paradoxical",
+     "unifying",
+     "active",
+     "terrible"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Abraxas",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Astaroth",
+    "alt_names": [
+     "Ashtaroth",
+     "Astarot",
+     "Astetoth"
+    ],
+    "tradition": "Western grimoire demonology (Ars Goetia, Grand Grimoire, Grimorium Verum)",
+    "region": "Western Europe",
+    "era": "early-modern",
+    "kind": "demon",
+    "domains": [
+     "Great Duke of Hell",
+     "sloth",
+     "accusation",
+     "hidden knowledge",
+     "command of legions"
+    ],
+    "traits": [
+     "deceptive",
+     "powerful",
+     "monstrous",
+     "slothful"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Astaroth",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Paimon",
+    "alt_names": [
+     "Paymon",
+     "Paimonia",
+     "Bayemon",
+     "Baymon",
+     "Poymon"
+    ],
+    "tradition": "Western grimoire demonology (Ars Goetia, Book of Abramelin)",
+    "region": "Western Europe",
+    "era": "early-modern",
+    "kind": "demon",
+    "domains": [
+     "arts and sciences",
+     "hidden secrets",
+     "dignities",
+     "familiars",
+     "King of the West"
+    ],
+    "traits": [
+     "obedient",
+     "learned",
+     "regal",
+     "generous"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Paimon",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Mephistopheles",
+    "alt_names": [
+     "Mephisto",
+     "Mephostophiles",
+     "Mephistophilus",
+     "Mephostophilis"
+    ],
+    "tradition": "Faust legend / Western esotericism (Faust chapbooks, Marlowe, Goethe)",
+    "region": "Germany / Western Europe",
+    "era": "early-modern",
+    "kind": "demon",
+    "domains": [
+     "pacts for souls",
+     "temptation",
+     "illusion and shapeshifting",
+     "negation",
+     "service to the Devil"
+    ],
+    "traits": [
+     "witty",
+     "ironic",
+     "cold",
+     "clever",
+     "charming",
+     "deceitful"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Mephistopheles",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Lucifuge Rofocale",
+    "alt_names": [
+     "Lucifuge",
+     "Prime Minister of Hell"
+    ],
+    "tradition": "Western grimoire demonology (Grand Grimoire / Red Dragon)",
+    "region": "France / Western Europe",
+    "era": "early-modern",
+    "kind": "demon",
+    "domains": [
+     "infernal government",
+     "pacts",
+     "wealth and treasure",
+     "avoidance of light"
+    ],
+    "traits": [
+     "transactional",
+     "shrewd",
+     "secretive",
+     "light-shunning"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Lucifuge_Rofocale",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Madimi",
+    "alt_names": [],
+    "tradition": "Enochian magic (John Dee and Edward Kelley's angelic conversations)",
+    "region": "England / Bohemia (Central Europe)",
+    "era": "early-modern",
+    "kind": "spirit",
+    "domains": [
+     "angelic communication",
+     "revelation",
+     "instruction of Dee and Kelley"
+    ],
+    "traits": [
+     "childlike",
+     "playful",
+     "precocious",
+     "learned"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Edward_Kelley",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Angel Moroni",
+    "alt_names": [
+     "Moroni",
+     "Nephi (in Joseph Smith's 1838 history)"
+    ],
+    "tradition": "Latter Day Saint movement",
+    "region": "United States (western New York); global LDS",
+    "era": "modern",
+    "kind": "angel",
+    "domains": [
+     "golden plates",
+     "Book of Mormon",
+     "revelation",
+     "restoration of the gospel",
+     "temples"
+    ],
+    "traits": [
+     "glorious",
+     "pure",
+     "protective",
+     "instructive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Angel_Moroni",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Xenu",
+    "alt_names": [
+     "Xemu"
+    ],
+    "tradition": "Scientology (OT III teachings)",
+    "region": "United States / global",
+    "era": "modern",
+    "kind": "other",
+    "domains": [
+     "Galactic Confederacy",
+     "body thetans",
+     "implants",
+     "cosmic history"
+    ],
+    "traits": [
+     "despotic",
+     "ruthless",
+     "scheming",
+     "deceitful"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Xenu",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Yakub",
+    "alt_names": [
+     "Yacub",
+     "Yaqub",
+     "Big Head"
+    ],
+    "tradition": "Nation of Islam",
+    "region": "United States",
+    "era": "modern",
+    "kind": "other",
+    "domains": [
+     "origin myth",
+     "creation of the white race",
+     "science and breeding",
+     "Patmos"
+    ],
+    "traits": [
+     "brilliant",
+     "arrogant",
+     "ambitious",
+     "despotic",
+     "deceptive"
+    ],
+    "disposition": "malevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Yakub_(Nation_of_Islam)",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Master Fard Muhammad",
+    "alt_names": [
+     "Wallace Fard Muhammad",
+     "W. D. Fard",
+     "Wali Farrad",
+     "Wallace Dodd Ford",
+     "Professor Ford"
+    ],
+    "tradition": "Nation of Islam",
+    "region": "United States (Detroit)",
+    "era": "modern",
+    "kind": "supreme being",
+    "domains": [
+     "Allah in person",
+     "Mahdi",
+     "Messiah",
+     "founding of the Nation of Islam",
+     "teaching"
+    ],
+    "traits": [
+     "mysterious",
+     "charismatic",
+     "elusive"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Wallace_Fard_Muhammad",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Wusheng Laomu",
+    "alt_names": [
+     "Eternal Venerable Mother",
+     "Unborn Venerable Mother",
+     "Wujimu",
+     "Infinite Mother",
+     "Queen Mother of the West (identified)"
+    ],
+    "tradition": "Chinese salvationist religions (Xiantiandao, Yiguandao, Hongyangism)",
+    "region": "China / Taiwan",
+    "era": "early-modern",
+    "kind": "supreme being",
+    "domains": [
+     "creation",
+     "origin of yin and yang",
+     "salvation",
+     "return of souls to the Former Heaven",
+     "motherhood"
+    ],
+    "traits": [
+     "maternal",
+     "nurturing",
+     "redemptive",
+     "impartial"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Wusheng_Laomu",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Deguchi Onisaburo",
+    "alt_names": [
+     "Onisaburo Deguchi",
+     "Ueda Kisaburo",
+     "Seishi (Holy Teacher)",
+     "Miroku (Maitreya) incarnate"
+    ],
+    "tradition": "Oomoto",
+    "region": "Japan",
+    "era": "modern",
+    "kind": "other",
+    "domains": [
+     "religious leadership",
+     "messianic renewal",
+     "Maitreya",
+     "spiritual teaching",
+     "arts"
+    ],
+    "traits": [
+     "jovial",
+     "flamboyant",
+     "eclectic",
+     "diplomatic",
+     "outrageous"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Onisaburo_Deguchi",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Maria Lionza",
+    "alt_names": [
+     "La Reina",
+     "Yara",
+     "Santa Maria de la Onza"
+    ],
+    "tradition": "Maria Lionza cult (Venezuelan Espiritismo)",
+    "region": "Venezuela (Sorte Mountain, Yaracuy)",
+    "era": "modern",
+    "kind": "goddess",
+    "domains": [
+     "nature",
+     "love",
+     "peace",
+     "harmony",
+     "the Three Powers"
+    ],
+    "traits": [
+     "regal",
+     "loving",
+     "peaceful",
+     "wild"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Lionza",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Ze Pilintra",
+    "alt_names": [
+     "Ze Pelintra",
+     "Seu Ze"
+    ],
+    "tradition": "Umbanda / Catimbo",
+    "region": "Brazil (Pernambuco, Rio de Janeiro, Sao Paulo)",
+    "era": "modern",
+    "kind": "spirit",
+    "domains": [
+     "malandro line",
+     "bars and gambling",
+     "urban street life",
+     "help to the needy",
+     "protection"
+    ],
+    "traits": [
+     "roguish",
+     "charming",
+     "streetwise",
+     "elegant"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://en.wikipedia.org/wiki/Z%C3%A9_Pilintra",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Preto Velho",
+    "alt_names": [
+     "Pretos Velhos",
+     "Pai Joao",
+     "Vovo Maria Conga",
+     "Pai Joaquim de Angola",
+     "Mae Maria"
+    ],
+    "tradition": "Umbanda",
+    "region": "Brazil",
+    "era": "modern",
+    "kind": "spirit",
+    "domains": [
+     "healing",
+     "counsel",
+     "ancestral memory of enslaved Africans",
+     "cleansing",
+     "faith and hope"
+    ],
+    "traits": [
+     "wise",
+     "tender",
+     "patient",
+     "loving"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://pt.wikipedia.org/wiki/Preto-velho",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Caboclo",
+    "alt_names": [
+     "Caboclos",
+     "Caboclo das Sete Encruzilhadas (founding spirit)"
+    ],
+    "tradition": "Umbanda / Candomble de caboclo",
+    "region": "Brazil",
+    "era": "modern",
+    "kind": "spirit",
+    "domains": [
+     "forest",
+     "hunting",
+     "healing and cleansing",
+     "nature (sun, moon, waterfalls)",
+     "Jurema"
+    ],
+    "traits": [
+     "brave",
+     "intelligent",
+     "proud",
+     "stern",
+     "vain"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Umbanda",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Maria Padilha",
+    "alt_names": [
+     "Maria Padilha das Almas",
+     "Rainha da Encruzilhada",
+     "Dama da Madrugada",
+     "Senhora da Magia"
+    ],
+    "tradition": "Umbanda / Quimbanda",
+    "region": "Brazil (Iberian roots)",
+    "era": "modern",
+    "kind": "spirit",
+    "domains": [
+     "love",
+     "desire",
+     "crossroads",
+     "magic",
+     "feminine power"
+    ],
+    "traits": [
+     "seductive",
+     "powerful",
+     "regal",
+     "dangerous"
+    ],
+    "disposition": "ambivalent",
+    "source_url": "https://pt.wikipedia.org/wiki/Maria_Padilha_(entidade)",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Cosme e Damiao (Ibejada)",
+    "alt_names": [
+     "Cosmas and Damian",
+     "Ibeji",
+     "Ibejada",
+     "Criancas",
+     "Ere"
+    ],
+    "tradition": "Umbanda / Candomble / Brazilian folk Catholicism",
+    "region": "Brazil",
+    "era": "modern",
+    "kind": "saint",
+    "domains": [
+     "children",
+     "twins",
+     "joy",
+     "healing",
+     "sweets and festivity (27 September)"
+    ],
+    "traits": [
+     "pure",
+     "innocent",
+     "joyful",
+     "humorous",
+     "playful"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Umbanda",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Sarita Colonia",
+    "alt_names": [
+     "Sara Colonia Zambrano"
+    ],
+    "tradition": "Peruvian folk Catholicism",
+    "region": "Peru (Lima, Callao)",
+    "era": "modern",
+    "kind": "saint",
+    "domains": [
+     "the poor",
+     "migrants",
+     "workers and the unemployed",
+     "marginalized people",
+     "prisoners and sex workers"
+    ],
+    "traits": [
+     "generous",
+     "devout",
+     "long-suffering"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Sarita_Colonia",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "High John the Conqueror",
+    "alt_names": [
+     "John the Conqueror",
+     "High John de Conquer",
+     "John de Conquer"
+    ],
+    "tradition": "African American Hoodoo / folklore",
+    "region": "Southern United States",
+    "era": "modern",
+    "kind": "trickster",
+    "domains": [
+     "luck",
+     "strength",
+     "protection",
+     "victory",
+     "freedom",
+     "love and gambling"
+    ],
+    "traits": [
+     "cunning",
+     "resilient",
+     "courageous",
+     "joyful",
+     "defiant"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/High_John_the_Conqueror",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Oak King and Holly King",
+    "alt_names": [
+     "Holly King and Oak King",
+     "Oak King",
+     "Holly King"
+    ],
+    "tradition": "Wicca / Neopaganism",
+    "region": "Britain / global Neopagan",
+    "era": "modern",
+    "kind": "god",
+    "domains": [
+     "waxing and waning year",
+     "solstices",
+     "light and darkness",
+     "seasonal cycle",
+     "growth and renewal"
+    ],
+    "traits": [
+     "rivalrous",
+     "cyclical",
+     "vigorous",
+     "self-sacrificing"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Holly_King_and_Oak_King",
+    "traits_basis": "general",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   },
+   {
+    "name": "Flying Spaghetti Monster",
+    "alt_names": [
+     "FSM",
+     "His Noodly Appendage"
+    ],
+    "tradition": "Pastafarianism (Church of the Flying Spaghetti Monster)",
+    "region": "United States / global",
+    "era": "modern",
+    "kind": "deity",
+    "domains": [
+     "creation",
+     "parody religion",
+     "satire of intelligent design",
+     "pirates",
+     "Fridays"
+    ],
+    "traits": [
+     "invisible",
+     "undetectable",
+     "tipsy",
+     "mischievous",
+     "lighthearted"
+    ],
+    "disposition": "benevolent",
+    "source_url": "https://en.wikipedia.org/wiki/Flying_Spaghetti_Monster",
+    "traits_basis": "source",
+    "group": "modern_esoteric",
+    "added_by": "gap-fill"
+   }
+  ],
+  "dropped": []
+ }
+]
