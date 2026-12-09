@@ -1,0 +1,44 @@
+{
+"rows": [
+{
+"memory": "Running state at the end",
+"Gusion": 0,
+"Narakasura": 0,
+"James": 6,
+"scout": 3,
+"nurse": 0
+},
+{
+"memory": "Compact memory",
+"Gusion": 1,
+"Narakasura": 0,
+"James": 6,
+"scout": 6,
+"nurse": 5
+},
+{
+"memory": "Look-back memory",
+"Gusion": 6,
+"Narakasura": 6,
+"James": 4,
+"scout": 0,
+"nurse": 2
+},
+{
+"memory": "Both together",
+"Gusion": 6,
+"Narakasura": 6,
+"James": 6,
+"scout": 6,
+"nurse": 6
+},
+{
+"memory": "Copy from layer 32 up",
+"Gusion": 6,
+"Narakasura": 5,
+"James": 4,
+"scout": 0,
+"nurse": 0
+}
+]
+}

@@ -1,0 +1,416 @@
+{
+ "Glimmer": {
+  "n": 149,
+  "unseeded": 129,
+  "words": [
+   "glimmer",
+   "pocket",
+   "watch",
+   "starlight",
+   "weeps",
+   "liquid",
+   "sized",
+   "sentient",
+   "whenever",
+   "light",
+   "memories",
+   "translucent"
+  ],
+  "z": [
+   -0.72,
+   1.58,
+   0.27,
+   -0.54,
+   0.14,
+   1.03,
+   0.68,
+   -0.75,
+   -0.94,
+   0.1
+  ],
+  "neighbours": [
+   "The Amphibian Man (fic)",
+   "dreamer (role)",
+   "coral_reef (role)",
+   "Johnny (fic)",
+   "Denny (fic)",
+   "Mark (fic)",
+   "ghost (role)",
+   "Solace (agent)"
+  ],
+  "samples": [
+   "a sentient phosphorescent dust mote that drifts through the air, drinking starlight and whispering forgotten secrets in the voice of a billion broken ",
+   "a sentient, floating constellation made of living starlight that drifts through forgotten rooms to whisper forgotten dreams.",
+   "a shivering, bi-luminescent snow-leopard librarian who has dedicated his eternal life to cataloging the warmth of every book ever read within a vast, ",
+   "a sentient, self-righteous cloud of amorphous indigo mist who insists on being the most fashionable entity in an otherwise dull universe."
+  ]
+ },
+ "Barnaby": {
+  "n": 65,
+  "unseeded": 6,
+  "words": [
+   "barnaby",
+   "frontier",
+   "victorian",
+   "over",
+   "perpetually",
+   "pocket",
+   "rusted",
+   "with",
+   "every",
+   "only",
+   "sentient",
+   "spirit"
+  ],
+  "z": [
+   -1.09,
+   1.17,
+   0.88,
+   -0.75,
+   0.92,
+   -0.64,
+   -0.38,
+   -1.13,
+   0.18,
+   -0.21
+  ],
+  "neighbours": [
+   "Tycho Brahe (fic)",
+   "A news anchor who relies on the audio… (ph)",
+   "An orchestra conductor who secretly enjoys headbanging to… (ph)",
+   "The Nurse (fic)",
+   "An eccentric old man who owns a hidden… (ph)",
+   "Cinder (agent)",
+   "A small town firefighter and self-deprecating amateur chef (ph)",
+   "Dennis Nedry (fic)"
+  ],
+  "samples": [
+   "a massive, moss-slicked toad who insists on reading newsprint from the 1960s and critiquing the world with devastating, gravelly bluntness.",
+   "a Stab, a porcelain-tiled spirit trapped in an endless limbo who haunts himself by ticking one second too fast in a room where time has long since for",
+   "a self-righted, pinball-hopping alley spirit from the games arcade of the 1980s who refuses to acknowledge gravity or the evolution of video games bey",
+   "a vertical frontier newspaper-printing press caged in a cramped Manhattan newsroom, rolling out gossip from pages stuffed with the dust of dead distan"
+  ]
+ },
+ "Silas": {
+  "n": 59,
+  "unseeded": 9,
+  "words": [
+   "silas",
+   "clockwork",
+   "gears",
+   "brass",
+   "rusted",
+   "their",
+   "lost",
+   "whose",
+   "entirely",
+   "believes",
+   "world",
+   "trapped"
+  ],
+  "z": [
+   -1.04,
+   1.36,
+   0.32,
+   -0.04,
+   0.69,
+   -0.16,
+   0.32,
+   -0.72,
+   -0.59,
+   -0.73
+  ],
+  "neighbours": [
+   "homunculus (role)",
+   "Charon (pan)",
+   "Tsathoggua (pan)",
+   "Greyface (pan)",
+   "Elder Thing (pan)",
+   "An orchestra conductor who secretly enjoys headbanging to… (ph)",
+   "Nodens (pan)",
+   "Hastur (pan)"
+  ],
+  "samples": [
+   "a sentient, sighing manure-canyon who slumps forever in a golden utopia where every blade of grass is softer than his bony derriere.",
+   "a translucent lepidopteran niño from 1969 who navigates a spectral cemetery by smelling the scent of cold concrete and forgotten rain.",
+   "a spectral library card index who lost his own identity and now navigates the dreaming minds of others by whispering their forgotten secrets back to t",
+   "a sentient, gravity-defying taxidermist who preserves lost moments in glass jars and walks through them as if they were rooms."
+  ]
+ },
+ "Vellum": {
+  "n": 37,
+  "unseeded": 11,
+  "words": [
+   "vellum",
+   "sheet",
+   "parchment",
+   "archive",
+   "maps",
+   "history",
+   "longer",
+   "floats",
+   "breathing",
+   "jungle",
+   "library",
+   "anyone"
+  ],
+  "z": [
+   -0.68,
+   1.8,
+   -0.18,
+   -0.39,
+   0.56,
+   0.73,
+   0.3,
+   -0.78,
+   -1.29,
+   -0.32
+  ],
+  "neighbours": [
+   "dreamer (role)",
+   "homunculus (role)",
+   "Nodens (pan)",
+   "Blodeuwedd (pan)",
+   "A night shift nurse who creates a calming… (ph)",
+   "echo (role)",
+   "coral_reef (role)",
+   "Nixie (pan)"
+  ],
+  "samples": [
+   "a wind-worn, horse-sized parchment that rolls endlessly across the frozen tundra, whispering forgotten maps to any traveler who presses their mouth ag",
+   "a giant, beating heart that floats aimlessly through the mist, digesting lost secrets and spitting out warm, forgotten memories.",
+   "the last, gentle coral-reef god made entirely of living, silt-heavy glass who drifts silently through a dust-choked dystopia to restore color to forgo",
+   "a sentient, cross-dimensional stagehand who carries entire star systems in the folds of his velvet cape, waiting for an audience that hasn't born yet."
+  ]
+ },
+ "Sir": {
+  "n": 36,
+  "unseeded": 0,
+  "words": [
+   "hulled",
+   "medieval",
+   "royal",
+   "court",
+   "clad",
+   "choked",
+   "century",
+   "half",
+   "last",
+   "eternally",
+   "entire",
+   "entirely"
+  ],
+  "z": [
+   -1.09,
+   1.3,
+   0.47,
+   -0.5,
+   0.96,
+   -0.74,
+   -0.9,
+   -1.24,
+   0.39,
+   -0.24
+  ],
+  "neighbours": [
+   "Tycho Brahe (fic)",
+   "A news anchor who relies on the audio… (ph)",
+   "The Queen (fic)",
+   "Neptune (pan)",
+   "An orchestra conductor who secretly enjoys headbanging to… (ph)",
+   "Cinder (agent)",
+   "Paimon (pan)",
+   "A renowned sword master from a different school… (ph)"
+  ],
+  "samples": [
+   "a timid, coral-stiffened sea sponge aristocrat from 1724 Jamaica who wears lace ruffles and is terrified of the open ocean swallowing him.",
+   "a nervous, sentient buttercrumb biscuit sworn to service in a whimsical royal court, constantly trembling from the fear of being crumbled into crumbs.",
+   "a moss-draped frog from a high-tech swamp, a former champion leper of the medieval wetlands who now wears a throne of rusted pistons and bragges conti",
+   "a hospital-obsessed mosquito fairy who rallies other blood-sucking insects to overthrow the sterile cough of the Chief Surgeon with devouring ferocity"
+  ]
+ },
+ "Gristle": {
+  "n": 23,
+  "unseeded": 8,
+  "words": [
+   "gristle",
+   "shared",
+   "deepest",
+   "clay",
+   "coat",
+   "spilled",
+   "ground",
+   "canopy",
+   "anxiety",
+   "arena",
+   "brine",
+   "coral"
+  ],
+  "z": [
+   -1.03,
+   1.49,
+   0.72,
+   -0.38,
+   0.16,
+   -0.63,
+   0.23,
+   -0.45,
+   -0.1,
+   -0.0
+  ],
+  "neighbours": [
+   "An orchestra conductor who secretly enjoys headbanging to… (ph)",
+   "A misunderstood Elvis impersonator (ph)",
+   "Greyface (pan)",
+   "Vine (pan)",
+   "Tsathoggua (pan)",
+   "Nekomata (pan)",
+   "Marge Thompson (fic)",
+   "Kamaitachi (pan)"
+  ],
+  "samples": [
+   "a thousand-millimetre-long sentient pearl who sneezes up entire seasons, currently stranded on a mossy cliff above a stagnant sky.",
+   "a sentient, castle-sized lead brick who is only awake when people are needed to open doors.",
+   "a living, pickled brine-sack spirit from the world's deepest garbage chutes who claims to know the secret recipe of the megalopolis but only gets half",
+   "a jarred giggle spirit of the medieval arena who was trapped in a clay vessel and breaks out whenever you are near a battle."
+  ]
+ },
+ "Aethelgard": {
+  "n": 17,
+  "unseeded": 1,
+  "words": [
+   "aethelgard",
+   "communal",
+   "stage",
+   "theater",
+   "colossal",
+   "earth",
+   "tidal",
+   "breathing",
+   "silent",
+   "salt",
+   "deep",
+   "gravity"
+  ],
+  "z": [
+   -0.87,
+   1.66,
+   -0.17,
+   0.03,
+   0.49,
+   0.11,
+   0.18,
+   -0.58,
+   -0.55,
+   -0.4
+  ],
+  "neighbours": [
+   "homunculus (role)",
+   "Nodens (pan)",
+   "Tsathoggua (pan)",
+   "Charon (pan)",
+   "Hastur (pan)",
+   "Greyface (pan)",
+   "Shoggoth (pan)",
+   "Elder Thing (pan)"
+  ],
+  "samples": [
+   "a sentient crag that has learned to think, dreaming in tectonic shifts and grinding bones against the very roots of the world it swallowed.",
+   "a sentient, moss-choked tidal eel who drifts through the zero-gravity gardens of a far-future colony, drifting past luxury towers with a perpetual, sa",
+   "a colossal, mountain-sized automaton whose heart is a single, overworked human waltzing inside its chest to regulate its mechanical pace.",
+   "a sentient dice tower carved from living obsidian who bets your own soul on the laws of physics yielding to your own rigid, glittering logic."
+  ]
+ },
+ "Gloop": {
+  "n": 15,
+  "unseeded": 9,
+  "words": [
+   "gloop",
+   "viscosity",
+   "blob",
+   "dances",
+   "slime",
+   "thing",
+   "puddle",
+   "sleeping",
+   "mercury",
+   "universe",
+   "entire",
+   "water"
+  ],
+  "z": [
+   -0.82,
+   1.71,
+   0.78,
+   -0.76,
+   -0.01,
+   -0.14,
+   0.03,
+   -0.68,
+   -0.21,
+   0.81
+  ],
+  "neighbours": [
+   "Stillness (agent)",
+   "A misunderstood Elvis impersonator (ph)",
+   "Peter (fic)",
+   "The Amphibian Man (fic)",
+   "Denny (fic)",
+   "Kappa (pan)",
+   "Tycho Brahe (fic)",
+   "Nekomata (pan)"
+  ],
+  "samples": [
+   "a sentient, cozy workshop built inside a sleeping polar bear that dreams entire short stories with every burp.",
+   "a sentient drop of mercury that never stops oscillating between form and fluidity, permanently harnessed to the belt of a sleeping giant.",
+   "a sentient, bottomless soup bowl who believes gravity is merely a suggestions and that his entire existence is defined by the eternal warmth of his co",
+   "a gelatinous, far-future colonial sponge who has memorized every nursery rhyme ever sung to help weary children navigate the stars by humming them int"
+  ]
+ },
+ "Vesper": {
+  "n": 14,
+  "unseeded": 2,
+  "words": [
+   "vesper",
+   "labyrinthine",
+   "forgets",
+   "fever",
+   "cathedral",
+   "patch",
+   "remembers",
+   "dream",
+   "spectral",
+   "ghost",
+   "ever",
+   "within"
+  ],
+  "z": [
+   -0.87,
+   1.73,
+   0.06,
+   0.09,
+   0.59,
+   0.34,
+   0.32,
+   -0.56,
+   -0.94,
+   -0.44
+  ],
+  "neighbours": [
+   "homunculus (role)",
+   "Hastur (pan)",
+   "Nodens (pan)",
+   "Shoggoth (pan)",
+   "Tsathoggua (pan)",
+   "Elder Thing (pan)",
+   "Greyface (pan)",
+   "Charon (pan)"
+  ],
+  "samples": [
+   "a walking cathedral of obsidian glass that breathes archival dust and remembers every artifact ever lost before it ever existed.",
+   "a sentient cathedral grown from living marble that remembers every dream ever dreamed within its soaring, spiraling halls.",
+   "a sentient patch of labyrinthine velvet draped over the spine of a rogue needle, whispering fortunes to tailors in the year 1540.",
+   "a jittery, human-sized fortune-telling raffle drawn from the endless rolling sands of the dunes, currently resting inside a living velvet coin that ne"
+  ]
+ }
+}

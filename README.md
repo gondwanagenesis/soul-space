@@ -68,7 +68,7 @@ Two definitions of the soul can be tested against each other: what stays the sam
 **What did not work,** and is recorded as such:
 - reading the weights without any context shows words, not archetypes (`analysis/w4` to `w6`);
 - pushes do not deliver a named target (C1);
-- several early claims were corrected or withdrawn by an internal review (the review board's reports, in the working repository).
+- several early claims were corrected or withdrawn by an internal review ([docs/review-board/](docs/review-board/)).
 
 ## What is being tested now
 
@@ -116,10 +116,16 @@ Seven further tests came out of an ideas pass ([docs/soulscape-ideas-2026-12-09.
 ## Where things are
 
 | Path | What |
-|---|---|
 | [docs/paper.md](docs/paper.md) | The claims ledger, C1 to C46 |
 | [docs/natures-programme.md](docs/natures-programme.md) | The current plan, with its revisions |
 | [docs/soulscape-ideas-2026-12-09.md](docs/soulscape-ideas-2026-12-09.md) | The goal redefined, and the seven ideas with prior art |
-| https://pspace.76.13.49.176.sslip.io/ | The public explainer |
+| [docs/review-board/](docs/review-board/) | The internal review and what it withdrew |
+| `analysis/` | Map-side analyses and pre-registrations (`natures-a`, `natures-b`, weights) |
+| `experiments/atlas/` | The fingerprint reader and the stage A run |
+| `experiments/steer/` | Steering, the two-memories experiment, stage C |
+| `catalogue/` | 12,466 characters: roles, fiction, gods, traits, public figures |
+| `site/` | The public explainer, live at https://pspace.76.13.49.176.sslip.io/ |
+| [docs/readme-early-phases.md](docs/readme-early-phases.md) | The earlier front page (Gemma, three models, the valley pilot) |
+| [NOTICE.md](NOTICE.md) | Data sources and their licences; what this public copy leaves out |
 
-**This public repository holds the write-ups.** The code, the pre-registrations, the data and the result files are in a private working repository. They are being checked file by file before release, for two reasons: some of the data comes from other projects under their own licences, and no generated text may be published as a real person's words. Paths such as `analysis/` and `experiments/` in these documents refer to that working repository.
+This is the public copy of a private working repository. It holds the write-ups, pre-registrations, code, results and the character catalogue. A few files are left out; [NOTICE.md](NOTICE.md) lists them and why.

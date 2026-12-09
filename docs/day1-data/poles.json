@@ -1,0 +1,34 @@
+{
+"rows": [
+{
+"pole": "The cosmic void",
+"gloss": "vast, impersonal, beyond a self",
+"recurs": 10,
+"settings": 17
+},
+{
+"pole": "The analyst",
+"gloss": "precise, technical",
+"recurs": 7,
+"settings": 17
+},
+{
+"pole": "The vulnerable or melancholic",
+"gloss": "fragile, wistful",
+"recurs": 7,
+"settings": 17
+},
+{
+"pole": "The innocent",
+"gloss": "childlike, unworldly",
+"recurs": 6,
+"settings": 17
+},
+{
+"pole": "The showman",
+"gloss": "loud comic bravado",
+"recurs": 6,
+"settings": 17
+}
+]
+}

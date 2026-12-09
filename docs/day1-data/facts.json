@@ -1,0 +1,69 @@
+{
+"rows": [
+{
+"key": "poles",
+"value": 5,
+"note": "recurring poles, 9B pilot"
+},
+{
+"key": "settings",
+"value": 17,
+"note": "component settings swept"
+},
+{
+"key": "axes_cum",
+"value": 63,
+"note": "% of the map in ten axes"
+},
+{
+"key": "k_gods",
+"value": 20,
+"note": "coordinates for half the match, gods"
+},
+{
+"key": "k_people",
+"value": 50,
+"note": "coordinates for half the match, people"
+},
+{
+"key": "mouth_layers",
+"value": 8,
+"note": "last layers holding identity-word neurons"
+},
+{
+"key": "w3_share",
+"value": 99.2,
+"note": "% of the abliteration change in one direction"
+},
+{
+"key": "w3_change",
+"value": 1.9,
+"note": "% each changed matrix moved"
+},
+{
+"key": "mem_median",
+"value": 12,
+"note": "tokens the median memory head keeps an item"
+},
+{
+"key": "mem_long",
+"value": 15,
+"note": "heads that keep an item for 100+ tokens"
+},
+{
+"key": "mem_heads",
+"value": 2304,
+"note": "running-memory heads in all"
+},
+{
+"key": "glimmer",
+"value": 129,
+"note": "of 400 unprompted inventions named Glimmer"
+},
+{
+"key": "claims_n",
+"value": 35,
+"note": "claims in the paper tracker"
+}
+]
+}

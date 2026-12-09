@@ -1,0 +1,214 @@
+{
+"rows": [
+{
+"id": "C1",
+"claim": "Steering vectors move voice, not identity",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C2",
+"claim": "Identity is caused by the states at the persona prompt's own positions",
+"status": "Supported",
+"evidence": "27B + pilot"
+},
+{
+"id": "C3",
+"claim": "Identity needs a standing anchor; voice lingers without one",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C4",
+"claim": "Learned virtual tokens install identity with no text",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C5",
+"claim": "The reflection map is reliable and measures persona, not wording",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C6",
+"claim": "Locally the reply-side reflection is about 7 to 8 dimensional",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C7",
+"claim": "The wording template carries a minority of the gap between sources",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C8",
+"claim": "The parts of a persona, derived by dissociation",
+"status": "Open",
+"evidence": "27B (X1)"
+},
+{
+"id": "C9",
+"claim": "Identity space has a different shape from the reflection",
+"status": "Open",
+"evidence": "27B (X2)"
+},
+{
+"id": "C10",
+"claim": "A known identity is the entity plus one shared 'be it' shift",
+"status": "Parked",
+"evidence": "name-specific"
+},
+{
+"id": "C11",
+"claim": "Identity space is shared across models",
+"status": "Parked",
+"evidence": "needs a 2nd model"
+},
+{
+"id": "C12",
+"claim": "A short code summons held-out and in-between personas",
+"status": "Open",
+"evidence": "27B (splice)"
+},
+{
+"id": "C13",
+"claim": "The code carries a persona between models better than text",
+"status": "Parked",
+"evidence": "needs a 2nd model"
+},
+{
+"id": "C14",
+"claim": "Identity space is lumpy: blends snap into wells",
+"status": "Open",
+"evidence": "27B (stage 2)"
+},
+{
+"id": "C15",
+"claim": "Coverage, and what cannot be summoned",
+"status": "Open",
+"evidence": "27B (X2)"
+},
+{
+"id": "C16",
+"claim": "Prompted personas answer as themselves 99% of the time",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C17",
+"claim": "The prompt side is set almost entirely by the system prompt",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C18",
+"claim": "Source explains 42 to 46% of the prompt-side map",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C19",
+"claim": "The prompt-side reflection is about 10 to 11 dimensional",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C20",
+"claim": "The map identifies a persona across descriptions better than text",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C21",
+"claim": "Unprompted, the model names a third of its characters Glimmer",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C22",
+"claim": "Knowing a name tracks fame for gods, not for people",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C23",
+"claim": "A learned spell is mostly between words",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C24",
+"claim": "Ten named axes of the readable map",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C25",
+"claim": "The kind sits in the first coordinates, the individual in a long tail",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C26",
+"claim": "Identity words are spoken by neurons in the last eight layers",
+"status": "Supported",
+"evidence": "27B weights"
+},
+{
+"id": "C27",
+"claim": "The model has no token for its own name",
+"status": "Supported",
+"evidence": "27B weights"
+},
+{
+"id": "C28",
+"claim": "The word tables already hold the broad axes",
+"status": "Supported",
+"evidence": "27B weights"
+},
+{
+"id": "C29",
+"claim": "The axes carry era and stereotype among real people (the model's portrayal)",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C30",
+"claim": "The model's own inventions gather in one corner of the map",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C31",
+"claim": "Abliteration changed one direction of the model",
+"status": "Supported",
+"evidence": "27B weights"
+},
+{
+"id": "C32",
+"claim": "Identity is held in two memories that split by familiarity",
+"status": "Supported",
+"evidence": "27B"
+},
+{
+"id": "C33",
+"claim": "Archetypes are poles of a continuum, not islands",
+"status": "Supported",
+"evidence": "pilot"
+},
+{
+"id": "C34",
+"claim": "No single attention head reads archetypes or turns 'you' into 'I'",
+"status": "Supported",
+"evidence": "27B weights"
+},
+{
+"id": "C35",
+"claim": "The running memory is mostly short, with a few long channels",
+"status": "Supported",
+"evidence": "27B weights"
+}
+]
+}

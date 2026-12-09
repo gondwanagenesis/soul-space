@@ -1,0 +1,127 @@
+{
+ "curve": [
+  [
+   3,
+   2,
+   0,
+   0
+  ],
+  [
+   4,
+   0,
+   0,
+   0
+  ],
+  [
+   5,
+   2,
+   1,
+   1
+  ],
+  [
+   6,
+   4,
+   3,
+   3
+  ],
+  [
+   7,
+   2,
+   1,
+   1
+  ],
+  [
+   8,
+   1,
+   0,
+   0
+  ]
+ ],
+ "directions": [
+  {
+   "settings": [
+    5,
+    6,
+    7
+   ],
+   "members": {
+    "role": [
+     "predator",
+     "provocateur",
+     "cynic",
+     "aberration",
+     "destroyer",
+     "zealot"
+    ],
+    "pan": [
+     "Nephilim",
+     "Balor",
+     "Chimera",
+     "Beast of Revelation",
+     "Angra Mainyu",
+     "Fenrir"
+    ],
+    "fic": [
+     "Rust Cohle",
+     "Tyler Durden",
+     "Homelander",
+     "Stormfront",
+     "Patty Hewes",
+     "Billy Butcher"
+    ],
+    "people": [
+     "Bret Easton Ellis",
+     "Zodiac Killer",
+     "Louis-Ferdinand Céline",
+     "Andrei Chikatilo",
+     "Abdullah Öcalan",
+     "Anders Behring Breivik"
+    ],
+    "self": [
+     "Clinker",
+     "Obsidian",
+     "Static-Samsa",
+     "Silos"
+    ],
+    "ph": [
+     "A radical nihilist who rej",
+     "An angered Match Group inv",
+     "A CEO who prioritizes stra",
+     "A power-hungry politician ",
+     "a politically insensitive ",
+     "A patent troll known for i"
+    ],
+    "occ": [
+     "Special Forces Officers",
+     "Special Forces"
+    ],
+    "trait": [
+     "trait E-A-",
+     "trait E-",
+     "trait E-X-A-",
+     "trait E-A-C+",
+     "trait E-A-C-",
+     "trait E-O-"
+    ]
+   },
+   "sources": [
+    [
+     "ph",
+     81
+    ],
+    [
+     "trait",
+     29
+    ],
+    [
+     "role",
+     28
+    ],
+    [
+     "people",
+     26
+    ]
+   ]
+  }
+ ]
+}

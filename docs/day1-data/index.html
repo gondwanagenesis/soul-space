@@ -1,0 +1,345 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.ss { display: flex; flex-direction: column; gap: var(--cds-gap-xl); max-width: 980px; }
+.ss-head { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.ss-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.ss-lede { font-size: var(--cds-font-size-heading); line-height: 1.45; max-width: 62ch; margin: 0; }
+.ss-meta { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+.ss-sec { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+.ss-h { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+.ss-p { margin: 0; max-width: 68ch; line-height: 1.55; }
+.ss-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 68ch; margin: 0; line-height: 1.5; }
+.ss-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.ss-cap { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+.ss-chart { position: relative; min-height: 220px; }
+.ss-chart svg { display: block; width: 100%; height: auto; }
+.ss-chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+.ss-chart text.ss-lbl { fill: var(--color-fg); }
+.ss-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 260px; }
+.ss-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); }
+.ss-tablewrap { overflow-x: auto; }
+.ss-table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.ss-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); }
+.ss-table td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.ss-table .ss-num { text-align: right; white-space: nowrap; }
+.ss-heat td.ss-cell { text-align: center; min-width: 3.2em; }
+.ss-poles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--cds-gap-md); min-height: 120px; }
+.ss-pole { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+.ss-pole-name { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-heading); }
+.ss-pole-gloss { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ss-pole-n { font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.ss-pole-bar { height: 6px; border-radius: 3px; background: var(--cds-chart-grid); overflow: hidden; }
+.ss-pole-fill { height: 100%; }
+.ss-chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); white-space: nowrap; }
+.ss-chip.is-ok { color: var(--color-ok); border-color: currentColor; }
+.ss-chip.is-open { color: var(--color-warn); border-color: currentColor; }
+.ss-chip.is-parked { color: var(--color-fg-muted); }
+.ss-list { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--cds-gap-sm); max-width: 70ch; line-height: 1.5; }
+.ss-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.ss-kpi { display: flex; align-items: baseline; gap: var(--cds-gap-sm); flex-wrap: wrap; }
+</style>
+
+<div class="ss" data-read lang="en">
+  <header class="ss-head" id="top">
+    <h1 class="ss-title">Soul space, day one</h1>
+    <p class="ss-lede">On the Qwen 3.8 27B, who a persona is lives in two memories at once. Across all characters, the archetypes are not separate islands but about <b data-draw="fact" data-source="facts" data-field="value" data-where="key=poles">—</b> poles of one continuum.</p>
+    <p class="ss-meta">Persona-space research, 27 November 2026. The model is the abliterated Qwen 3.8 27B (revision 739e3c5b); results marked pilot come from smaller Qwen 3.5 models. <b data-draw="fact" data-source="facts" data-field="value" data-where="key=claims_n">—</b> claims are tracked for the paper.</p>
+  </header>
+
+  <section class="ss-sec" id="two-memories">
+    <h2 class="ss-h">Where the 27B keeps who it is</h2>
+    <p class="ss-p">We copied parts of a persona's internal state into a plain run of the model and asked who it was. Transfer is the share of answers that came back as the persona, averaged over five personas, with 95% intervals.</p>
+    <div class="ss-card">
+      <div class="ss-chart dash-skeleton" id="cells-chart" data-draw="cells" data-source="x0cells"></div>
+    </div>
+    <div class="ss-card">
+      <p class="ss-cap">Answers out of 6 that came back as the persona, judged, for each persona</p>
+      <div class="ss-tablewrap">
+        <table class="ss-table ss-heat" id="persona-table" data-source="x0personas" data-row-key="memory">
+          <thead><tr><th data-field="memory">What was copied</th><th data-field="Gusion">Gusion</th><th data-field="Narakasura">Narakasura</th><th data-field="James">James</th><th data-field="scout">scout</th><th data-field="nurse">nurse</th></tr></thead>
+          <tbody data-draw="heat"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="ss-p">The compact memory at the end of the prompt carries what the model can summarise: a common name or a kind of being. For the demon Gusion it said "a spirit from the Ars Goetia, a duke commanding a host of demons", without the name. The look-back memory carries rare names that have to be read back. Both together bring back every persona tested.</p>
+    <p class="ss-note">Five personas with six answers each, so the intervals are wide. Stage 2, running now, measures how many numbers the compact memory needs and whether it brings back the right kind of being.</p>
+  </section>
+
+  <section class="ss-sec" id="depth">
+    <h2 class="ss-h">Identity is read in the lower two thirds</h2>
+    <div class="ss-card">
+      <p class="ss-cap">Transfer when the prompt's states are copied from layer L upward, mean of five personas with 95% intervals</p>
+      <div class="ss-chart dash-skeleton" id="layers-chart" data-draw="layers" data-source="layers"></div>
+    </div>
+    <p class="ss-note">Copying any single ten-layer window transfers nothing. Names keep being read from the prompt above layer 32; kinds are absorbed below it.</p>
+  </section>
+
+  <section class="ss-sec" id="archetypes">
+    <h2 class="ss-h">The archetypes arise as poles, not islands</h2>
+    <p class="ss-p">With each source's average removed and no labels going in, no stable clusters appear: the space of characters is a continuum. Within it, directions keep recurring. Over <b data-draw="fact" data-source="facts" data-field="value" data-where="key=settings">—</b> settings of the analysis, these came back in at least six.</p>
+    <div class="ss-poles dash-skeleton" id="poles" data-draw="poles" data-source="poles"></div>
+    <p class="ss-note">Pilot on the 9B map of all catalogue characters (gods, fiction, roles, real people and the model's own inventions). Each pole draws on several sources. Names were given afterwards from the members, in neutral words; nothing was guessed in advance. Real people among the members are the model's placements, not judgements of them. The same test on the 27B is registered for both outcomes.</p>
+  </section>
+
+  <section class="ss-sec" id="axes">
+    <h2 class="ss-h">Ten axes of the readable map</h2>
+    <div class="ss-card">
+      <div class="ss-tablewrap">
+        <table class="ss-table" id="axes-table" data-source="axes" data-row-key="axis">
+          <thead><tr><th data-field="axis">#</th><th data-field="name">Axis</th><th class="ss-num" data-field="variance">Share of map</th><th class="ss-num" data-field="source_share">From source</th><th class="ss-num" data-field="r2_words_in">Words in (R²)</th><th class="ss-num" data-field="r2_words_out">Words out (R²)</th></tr></thead>
+          <tbody data-draw="axes"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="ss-note">"From source" is how much of an axis is just which kind of entity a character is (god, fiction, role, person). The last two columns are how well the 27B's raw word vectors predict each axis for role names. The ten axes carry <b data-draw="fact" data-source="facts" data-field="value" data-where="key=axes_cum">—</b>% of the map. Pilot, 9B prompt side; the names are a reading. Among real people, era and stereotype run through some axes, as the model portrays them.</p>
+    <p class="ss-p">The kind of being sits in the first few coordinates; the individual sits in a long tail. Gods reach half their full match at <b data-draw="fact" data-source="facts" data-field="value" data-where="key=k_gods">—</b> coordinates and people at <b data-draw="fact" data-source="facts" data-field="value" data-where="key=k_people">—</b>.</p>
+  </section>
+
+  <section class="ss-sec" id="weights">
+    <h2 class="ss-h">What reading the 27B's weights showed</h2>
+    <ul class="ss-list">
+      <li>The words of identity (I, my, demon, God, assistant) are spoken by neurons in the model's last <b data-draw="fact" data-source="facts" data-field="value" data-where="key=mouth_layers">—</b> layers. That is the mouth, not the soul.</li>
+      <li>The model has no single token for its own name; it spells "Qwen" from pieces.</li>
+      <li>Abliteration changed one direction. Each changed weight matrix moved about <b data-draw="fact" data-source="facts" data-field="value" data-where="key=w3_change">—</b>%, with <b data-draw="fact" data-source="facts" data-field="value" data-where="key=w3_share">—</b>% of the change along that single direction, the same in every layer. It reads as ethics and refusal words.</li>
+      <li>The running memory is mostly short. The median memory head keeps an item for about <b data-draw="fact" data-source="facts" data-field="value" data-where="key=mem_median">—</b> tokens; only <b data-draw="fact" data-source="facts" data-field="value" data-where="key=mem_long">—</b> of <b data-draw="fact" data-source="facts" data-field="value" data-where="key=mem_heads">—</b> heads keep one for a hundred tokens or more.</li>
+      <li>No single attention head reads archetypes or turns "you" into "I". What makes a persona is built across many layers working together.</li>
+    </ul>
+  </section>
+
+  <section class="ss-sec" id="claims">
+    <h2 class="ss-h">Every claim so far</h2>
+    <div class="ss-card">
+      <div class="ss-tablewrap">
+        <table class="ss-table" id="claims-table" data-source="claims" data-row-key="id">
+          <thead><tr><th data-field="id">#</th><th data-field="claim">Claim</th><th data-field="status">Status</th><th data-field="evidence">Evidence</th></tr></thead>
+          <tbody data-draw="claims"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="ss-note">"Pilot" means smaller Qwen 3.5 models; "27B weights" means read from the weight file without running the model. Parked claims need a second model or concern named individuals, which are no longer the target.</p>
+  </section>
+
+  <section class="ss-sec" id="money">
+    <h2 class="ss-h">Money and what is running</h2>
+    <div class="ss-grid2">
+      <div class="ss-card">
+        <div class="ss-kpi"><span class="ss-big" data-draw="billed" data-source="sharedBilled">—</span><span class="ss-cap">billed so far in the shared pool, against a $45 cap</span></div>
+        <p class="ss-note">The $4.5 reserve inside the cap stays untouched without Diego's word.</p>
+      </div>
+      <div class="ss-card">
+        <div class="ss-chart dash-skeleton" id="spend-chart" data-draw="spend" data-source="spend"></div>
+      </div>
+    </div>
+    <ul class="ss-list">
+      <li>Running now: X0 stage 2 on the 27B. It measures kind recovery, how many numbers the compact memory needs, the slot check, whether blends glide or snap, what an averaged code says it is, who says "I am Qwen", and whether silencing the "my" neurons removes the word or the identity.</li>
+      <li>Next: the identity map of the whole catalogue on the 27B's compact memory, with the archetype census; then summoning pole centres, blends and random points; then deriving the parts of a persona.</li>
+      <li>Waiting for Diego: pushing the site's pending updates live.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+window.ssFmt = { pct: d3.format('.0%'), num: d3.format(','), usd: d3.format('$,.2f'), usd0: d3.format('$,.0f') };
+window.ssTip = function (box) {
+  var t = box.querySelector('.ss-tip');
+  if (!t) { t = document.createElement('div'); t.className = 'ss-tip'; t.hidden = true; box.appendChild(t); }
+  return t;
+};
+window.ssShowTip = function (box, tip, ev, text) {
+  var r = box.getBoundingClientRect();
+  tip.textContent = text;
+  tip.hidden = false;
+  var x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+  var maxX = box.clientWidth - tip.offsetWidth - 4;
+  tip.style.left = Math.max(0, Math.min(x, maxX)) + 'px';
+  tip.style.top = y + 'px';
+};
+window.ssFailed = function (el, d) {
+  el.classList.remove('dash-skeleton');
+  el.replaceChildren(document.createTextNode(d.status === 'error' ? 'This part could not load.' : '—'));
+};
+
+dash.calc('sharedBilled', {
+  inputs: ['spend'],
+  title: 'Shared pool billed',
+  description: 'Sum of the billed rows in the shared pool (map, steering and weight readers).',
+  fn: function (spend) {
+    return d3.sum(spend.filter(function (r) { return r.pool === 'shared' && r.kind === 'billed'; }), function (r) { return +r.usd; });
+  }
+});
+
+dash.draw('fact', function (el) {
+  var d = dash.data('facts');
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  var key = (el.getAttribute('data-where') || '').split('=')[1];
+  var r = d.data.find(function (x) { return x.key === key; });
+  el.textContent = r ? window.ssFmt.num(+r.value) : '—';
+});
+
+dash.draw('billed', function (el) {
+  var d = dash.data('sharedBilled');
+  if (d.status !== 'ok' || d.data == null) { el.textContent = '—'; return; }
+  el.textContent = window.ssFmt.usd(d.data);
+});
+
+dash.draw('cells', function (el) {
+  var d = dash.data('x0cells');
+  if (d.status !== 'ok') { if (d.status !== 'loading') window.ssFailed(el, d); return; }
+  el.classList.remove('dash-skeleton');
+  var rows = d.data.map(function (r) { return { label: r.label, cell: r.cell, v: +r.transfer, lo: +r.lo, hi: +r.hi }; });
+  var W = el.clientWidth || 600, rowH = 42, m = { t: 6, r: 48, b: 26, l: 2 };
+  var H = m.t + m.b + rows.length * rowH;
+  el.replaceChildren();
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('role', 'img').attr('aria-label', 'Identity transfer by what was copied into a plain run, from 0 to 100 percent');
+  var x = d3.scaleLinear().domain([0, 1]).range([m.l, W - m.r]);
+  [0, 0.5, 1].forEach(function (t) {
+    svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('text').attr('x', x(t)).attr('y', H - 8).attr('text-anchor', t === 0 ? 'start' : (t === 1 ? 'end' : 'middle')).text(window.ssFmt.pct(t));
+  });
+  var tip = window.ssTip(el);
+  rows.forEach(function (r, i) {
+    var y0 = m.t + i * rowH;
+    svg.append('text').attr('class', 'ss-lbl').attr('x', m.l).attr('y', y0 + 12).text(r.label);
+    var g = svg.append('g');
+    g.append('rect').attr('x', x(0)).attr('y', y0 + 18).attr('height', 12).attr('width', Math.max(0, x(r.v) - x(0)))
+      .style('fill', r.cell === 'ceiling' || r.cell === 'floor' ? 'var(--cds-chart-muted)' : dash.colors[0]);
+    if (r.hi > r.lo) {
+      g.append('line').attr('x1', x(r.lo)).attr('x2', x(r.hi)).attr('y1', y0 + 24).attr('y2', y0 + 24).style('stroke', 'var(--color-fg)');
+      [r.lo, r.hi].forEach(function (e) { g.append('line').attr('x1', x(e)).attr('x2', x(e)).attr('y1', y0 + 20).attr('y2', y0 + 28).style('stroke', 'var(--color-fg)'); });
+    }
+    g.append('text').attr('x', x(Math.max(r.v, r.hi)) + 6).attr('y', y0 + 28).text(window.ssFmt.pct(r.v));
+    g.append('rect').attr('x', m.l).attr('y', y0).attr('width', W - m.l - m.r).attr('height', rowH).style('fill', 'transparent')
+      .on('pointermove', function (ev) { window.ssShowTip(el, tip, ev, r.label + ': ' + window.ssFmt.pct(r.v) + (r.hi > r.lo ? ' (' + window.ssFmt.pct(r.lo) + ' to ' + window.ssFmt.pct(r.hi) + ')' : '')); })
+      .on('pointerleave', function () { tip.hidden = true; });
+  });
+});
+
+dash.draw('layers', function (el) {
+  var d = dash.data('layers');
+  if (d.status !== 'ok') { if (d.status !== 'loading') window.ssFailed(el, d); return; }
+  el.classList.remove('dash-skeleton');
+  var rows = d.data.map(function (r) { return { L: +r.from_layer, v: +r.transfer, lo: +r.lo, hi: +r.hi }; });
+  var W = el.clientWidth || 600, H = 220, m = { t: 22, r: 8, b: 30, l: 40 };
+  el.replaceChildren();
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('role', 'img').attr('aria-label', 'Identity transfer when copying from layer 0, 12, 21, 32 or 43 upward');
+  var x = d3.scaleBand().domain(rows.map(function (r) { return 'from ' + r.L; })).range([m.l, W - m.r]).padding(0.35);
+  var y = d3.scaleLinear().domain([0, 1]).range([H - m.b, m.t]);
+  [0, 0.5, 1].forEach(function (t) {
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('text').attr('x', m.l - 6).attr('y', y(t) + 4).attr('text-anchor', 'end').text(window.ssFmt.pct(t));
+  });
+  var tip = window.ssTip(el);
+  rows.forEach(function (r) {
+    var k = 'from ' + r.L, bx = x(k), bw = x.bandwidth();
+    svg.append('rect').attr('x', bx).attr('y', y(r.v)).attr('width', bw).attr('height', Math.max(0, y(0) - y(r.v))).style('fill', dash.colors[0]);
+    if (r.hi > r.lo) {
+      svg.append('line').attr('x1', bx + bw / 2).attr('x2', bx + bw / 2).attr('y1', y(r.lo)).attr('y2', y(r.hi)).style('stroke', 'var(--color-fg)');
+    }
+    svg.append('text').attr('class', 'ss-lbl').attr('x', bx + bw / 2).attr('y', y(Math.max(r.v, r.hi)) - 6).attr('text-anchor', 'middle').text(window.ssFmt.pct(r.v));
+    svg.append('text').attr('x', bx + bw / 2).attr('y', H - 10).attr('text-anchor', 'middle').text(k);
+    svg.append('rect').attr('x', bx).attr('y', m.t).attr('width', bw).attr('height', H - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', function (ev) { window.ssShowTip(el, tip, ev, 'Copy from layer ' + r.L + ' up: ' + window.ssFmt.pct(r.v) + (r.hi > r.lo ? ' (' + window.ssFmt.pct(r.lo) + ' to ' + window.ssFmt.pct(r.hi) + ')' : '')); })
+      .on('pointerleave', function () { tip.hidden = true; });
+  });
+});
+
+dash.draw('heat', function (tb) {
+  var d = dash.data('x0personas');
+  tb.replaceChildren();
+  if (d.status !== 'ok') return;
+  var cols = ['Gusion', 'Narakasura', 'James', 'scout', 'nurse'];
+  d.data.forEach(function (r) {
+    var tr = document.createElement('tr');
+    var th = document.createElement('td'); th.textContent = r.memory; tr.appendChild(th);
+    cols.forEach(function (c) {
+      var v = +r[c], td = document.createElement('td');
+      td.className = 'ss-cell';
+      td.textContent = String(v);
+      td.style.background = 'color-mix(in srgb, ' + dash.colors[0] + ' ' + Math.round(v / 6 * 55) + '%, transparent)';
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+});
+
+dash.draw('poles', function (el) {
+  var d = dash.data('poles');
+  if (d.status !== 'ok') { if (d.status !== 'loading') window.ssFailed(el, d); return; }
+  el.classList.remove('dash-skeleton');
+  el.replaceChildren();
+  d.data.forEach(function (r) {
+    var card = document.createElement('div'); card.className = 'ss-pole';
+    var n = document.createElement('div'); n.className = 'ss-pole-name'; n.textContent = r.pole;
+    var gl = document.createElement('div'); gl.className = 'ss-pole-gloss'; gl.textContent = r.gloss;
+    var cnt = document.createElement('div'); cnt.className = 'ss-pole-n';
+    var a = document.createElement('span'); a.textContent = String(+r.recurs);
+    a.setAttribute('data-source', 'poles'); a.setAttribute('data-field', 'recurs'); a.setAttribute('data-where', 'pole=' + encodeURIComponent(r.pole).replace(/%20/g, ' '));
+    var b = document.createElement('span'); b.textContent = String(+r.settings);
+    b.setAttribute('data-source', 'poles'); b.setAttribute('data-field', 'settings'); b.setAttribute('data-where', 'pole=' + encodeURIComponent(r.pole).replace(/%20/g, ' '));
+    cnt.append('recurs in ', a, ' of ', b, ' settings');
+    var bar = document.createElement('div'); bar.className = 'ss-pole-bar';
+    var fill = document.createElement('div'); fill.className = 'ss-pole-fill';
+    fill.style.width = Math.round(100 * (+r.recurs) / (+r.settings)) + '%'; fill.style.background = dash.colors[0];
+    bar.appendChild(fill);
+    card.append(n, gl, cnt, bar);
+    el.appendChild(card);
+  });
+});
+
+dash.draw('axes', function (tb) {
+  var d = dash.data('axes');
+  tb.replaceChildren();
+  if (d.status !== 'ok') return;
+  d.data.forEach(function (r) {
+    var tr = document.createElement('tr');
+    [['axis', String(+r.axis), ''], ['name', r.name, ''], ['variance', window.ssFmt.pct(+r.variance), 'ss-num'], ['source_share', window.ssFmt.pct(+r.source_share), 'ss-num'], ['r2_words_in', d3.format('.2f')(+r.r2_words_in), 'ss-num'], ['r2_words_out', d3.format('.2f')(+r.r2_words_out), 'ss-num']].forEach(function (c) {
+      var td = document.createElement('td'); td.textContent = c[1]; if (c[2]) td.className = c[2]; tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+});
+
+dash.draw('claims', function (tb) {
+  var d = dash.data('claims');
+  tb.replaceChildren();
+  if (d.status !== 'ok') return;
+  d.data.forEach(function (r) {
+    var tr = document.createElement('tr');
+    var a = document.createElement('td'); a.textContent = r.id; tr.appendChild(a);
+    var b = document.createElement('td'); b.textContent = r.claim; tr.appendChild(b);
+    var c = document.createElement('td');
+    var chip = document.createElement('span');
+    chip.className = 'ss-chip ' + (r.status === 'Supported' ? 'is-ok' : (r.status === 'Open' ? 'is-open' : 'is-parked'));
+    chip.textContent = r.status; c.appendChild(chip); tr.appendChild(c);
+    var e = document.createElement('td'); e.textContent = r.evidence; tr.appendChild(e);
+    tb.appendChild(tr);
+  });
+});
+
+dash.draw('spend', function (el) {
+  var d = dash.data('spend');
+  if (d.status !== 'ok') { if (d.status !== 'loading') window.ssFailed(el, d); return; }
+  el.classList.remove('dash-skeleton');
+  var rows = d.data.map(function (r) { return { item: r.item, usd: +r.usd, kind: r.kind }; });
+  var W = el.clientWidth || 400, rowH = 38, m = { t: 4, r: 56, b: 6, l: 2 };
+  var H = m.t + m.b + rows.length * rowH;
+  el.replaceChildren();
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H)
+    .attr('role', 'img').attr('aria-label', 'Spend by part of the project, in US dollars');
+  var x = d3.scaleLinear().domain([0, d3.max(rows, function (r) { return r.usd; }) || 1]).range([m.l, W - m.r]);
+  var tip = window.ssTip(el);
+  rows.forEach(function (r, i) {
+    var y0 = m.t + i * rowH;
+    svg.append('text').attr('class', 'ss-lbl').attr('x', m.l).attr('y', y0 + 12).text(r.item);
+    svg.append('rect').attr('x', x(0)).attr('y', y0 + 18).attr('height', 10).attr('width', Math.max(1, x(r.usd) - x(0)))
+      .style('fill', r.kind === 'estimate' ? 'var(--cds-chart-muted)' : dash.colors[0]);
+    svg.append('text').attr('x', x(r.usd) + 6).attr('y', y0 + 27).text(window.ssFmt.usd(r.usd));
+    svg.append('rect').attr('x', m.l).attr('y', y0).attr('width', W - m.l - m.r).attr('height', rowH).style('fill', 'transparent')
+      .on('pointermove', function (ev) { window.ssShowTip(el, tip, ev, r.item + ': ' + window.ssFmt.usd(r.usd) + (r.kind === 'estimate' ? ', estimated' : ', billed')); })
+      .on('pointerleave', function () { tip.hidden = true; });
+  });
+});
+</script>

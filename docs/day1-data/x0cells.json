@@ -1,0 +1,53 @@
+{
+"rows": [
+{
+"cell": "ceiling",
+"label": "Whole persona prompt (ceiling)",
+"transfer": 1.0,
+"lo": 1.0,
+"hi": 1.0
+},
+{
+"cell": "D4ac",
+"label": "Both memories together",
+"transfer": 1.0,
+"lo": 1.0,
+"hi": 1.0
+},
+{
+"cell": "D4b",
+"label": "Compact memory (running state + last 4 positions)",
+"transfer": 0.6,
+"lo": 0.23,
+"hi": 0.97
+},
+{
+"cell": "D4c",
+"label": "Look-back memory over the prompt",
+"transfer": 0.6,
+"lo": 0.27,
+"hi": 0.93
+},
+{
+"cell": "D4a",
+"label": "Running state at the end only",
+"transfer": 0.3,
+"lo": 0.0,
+"hi": 0.7
+},
+{
+"cell": "D1-D3",
+"label": "Last token, last four, span average",
+"transfer": 0.0,
+"lo": 0.0,
+"hi": 0.0
+},
+{
+"cell": "floor",
+"label": "Nothing copied (floor)",
+"transfer": 0.0,
+"lo": 0.0,
+"hi": 0.0
+}
+]
+}

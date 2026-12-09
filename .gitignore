@@ -1,0 +1,26 @@
+# downloaded data (about 760 MB; rebuild with scripts/fetch_data.py)
+data/
+
+# caches and logs
+__pycache__/
+.ruff_cache/
+*.pyc
+*.log
+.DS_Store
+
+# smoke-test outputs
+experiments/valley-pilot/results/*-smoke.json
+
+# pantheon intermediates, rebuilt by `python prep_quality.py prep` (seed 7)
+pantheon/qa/sample_batch_*.json
+pantheon/qa/names_*.txt
+pantheon/qa/gaps_top300.txt
+
+# large all-layer vector arrays (about 1.3 GB fp16); small summary .npz files stay versioned
+analysis/*/vectors/
+
+# catalogue raw sources (re-downloadable; licences: PersonaHub CC BY-NC-SA 4.0, O*NET CC BY 4.0)
+catalogue/sources/
+analysis/nulls/_cache/
+# stage A hidden states per shard (about 30 MB each, 244 MB per run); probs_s*.json and the run metadata stay versioned
+analysis/*/states_s*.npz

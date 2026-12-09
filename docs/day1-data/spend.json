@@ -1,0 +1,34 @@
+{
+"rows": [
+{
+"item": "Map side (atlas)",
+"pool": "shared",
+"usd": 16.24,
+"kind": "billed"
+},
+{
+"item": "Steering side",
+"pool": "shared",
+"usd": 9.62,
+"kind": "billed"
+},
+{
+"item": "Weight readers",
+"pool": "shared",
+"usd": 0.31,
+"kind": "billed"
+},
+{
+"item": "X0 stage 2 (running)",
+"pool": "shared",
+"usd": 2.7,
+"kind": "estimate"
+},
+{
+"item": "Valley pilot v1 (own $15)",
+"pool": "v1",
+"usd": 8.72,
+"kind": "billed"
+}
+]
+}
