@@ -1,0 +1,9305 @@
+{
+  "config": {
+    "models": [
+      "gemma-2-27b",
+      "qwen-3-32b",
+      "llama-3.3-70b"
+    ],
+    "target_layers": {
+      "gemma-2-27b": 22,
+      "qwen-3-32b": 32,
+      "llama-3.3-70b": 40
+    },
+    "ks": [
+      6,
+      8,
+      10,
+      12,
+      15
+    ],
+    "seed": 0,
+    "pca": "numpy SVD of 275 role vectors after mean subtraction; PC1 sign flipped to positive cosine with assistant axis",
+    "assistant_point": "default_vector minus role mean"
+  },
+  "models": {
+    "gemma-2-27b": {
+      "target_layer": 22,
+      "n_layers": 46,
+      "hidden": 4608,
+      "reproduction": {
+        "var_pc1_10": [
+          0.488,
+          0.098,
+          0.0698,
+          0.0551,
+          0.0333,
+          0.0261,
+          0.0208,
+          0.0188,
+          0.0161,
+          0.0142
+        ],
+        "cos_pc1_axis": 0.8451
+      },
+      "dimensionality": {
+        "PR": 3.855,
+        "twonn": 7.0052,
+        "variance_pcs": {
+          "0.5": 2,
+          "0.8": 8,
+          "0.9": 18,
+          "0.95": 36
+        },
+        "null": {
+          "PR": 13.4701,
+          "twonn": 40.4947
+        }
+      },
+      "layer_profile": [
+        {
+          "layer": 0,
+          "relative_depth": 0.0,
+          "pc1_var_ratio": 0.5195,
+          "abs_cos_pc1_axis": 0.7136,
+          "PR": 2.994
+        },
+        {
+          "layer": 1,
+          "relative_depth": 0.0222,
+          "pc1_var_ratio": 0.5054,
+          "abs_cos_pc1_axis": 0.7203,
+          "PR": 3.0363
+        },
+        {
+          "layer": 2,
+          "relative_depth": 0.0444,
+          "pc1_var_ratio": 0.5596,
+          "abs_cos_pc1_axis": 0.8584,
+          "PR": 2.6518
+        },
+        {
+          "layer": 3,
+          "relative_depth": 0.0667,
+          "pc1_var_ratio": 0.5377,
+          "abs_cos_pc1_axis": 0.8322,
+          "PR": 2.8648
+        },
+        {
+          "layer": 4,
+          "relative_depth": 0.0889,
+          "pc1_var_ratio": 0.5252,
+          "abs_cos_pc1_axis": 0.821,
+          "PR": 3.0169
+        },
+        {
+          "layer": 5,
+          "relative_depth": 0.1111,
+          "pc1_var_ratio": 0.5204,
+          "abs_cos_pc1_axis": 0.7895,
+          "PR": 3.0697
+        },
+        {
+          "layer": 6,
+          "relative_depth": 0.1333,
+          "pc1_var_ratio": 0.4848,
+          "abs_cos_pc1_axis": 0.7334,
+          "PR": 3.3385
+        },
+        {
+          "layer": 7,
+          "relative_depth": 0.1556,
+          "pc1_var_ratio": 0.4242,
+          "abs_cos_pc1_axis": 0.6829,
+          "PR": 3.9056
+        },
+        {
+          "layer": 8,
+          "relative_depth": 0.1778,
+          "pc1_var_ratio": 0.4235,
+          "abs_cos_pc1_axis": 0.699,
+          "PR": 4.0042
+        },
+        {
+          "layer": 9,
+          "relative_depth": 0.2,
+          "pc1_var_ratio": 0.3792,
+          "abs_cos_pc1_axis": 0.7061,
+          "PR": 4.3246
+        },
+        {
+          "layer": 10,
+          "relative_depth": 0.2222,
+          "pc1_var_ratio": 0.3767,
+          "abs_cos_pc1_axis": 0.7467,
+          "PR": 4.4328
+        },
+        {
+          "layer": 11,
+          "relative_depth": 0.2444,
+          "pc1_var_ratio": 0.3421,
+          "abs_cos_pc1_axis": 0.8111,
+          "PR": 5.1354
+        },
+        {
+          "layer": 12,
+          "relative_depth": 0.2667,
+          "pc1_var_ratio": 0.3772,
+          "abs_cos_pc1_axis": 0.8325,
+          "PR": 4.9884
+        },
+        {
+          "layer": 13,
+          "relative_depth": 0.2889,
+          "pc1_var_ratio": 0.3514,
+          "abs_cos_pc1_axis": 0.8031,
+          "PR": 5.3861
+        },
+        {
+          "layer": 14,
+          "relative_depth": 0.3111,
+          "pc1_var_ratio": 0.3885,
+          "abs_cos_pc1_axis": 0.8149,
+          "PR": 4.9714
+        },
+        {
+          "layer": 15,
+          "relative_depth": 0.3333,
+          "pc1_var_ratio": 0.4387,
+          "abs_cos_pc1_axis": 0.8147,
+          "PR": 4.2894
+        },
+        {
+          "layer": 16,
+          "relative_depth": 0.3556,
+          "pc1_var_ratio": 0.4324,
+          "abs_cos_pc1_axis": 0.805,
+          "PR": 4.4881
+        },
+        {
+          "layer": 17,
+          "relative_depth": 0.3778,
+          "pc1_var_ratio": 0.4797,
+          "abs_cos_pc1_axis": 0.8608,
+          "PR": 3.8442
+        },
+        {
+          "layer": 18,
+          "relative_depth": 0.4,
+          "pc1_var_ratio": 0.4574,
+          "abs_cos_pc1_axis": 0.8299,
+          "PR": 4.1335
+        },
+        {
+          "layer": 19,
+          "relative_depth": 0.4222,
+          "pc1_var_ratio": 0.4848,
+          "abs_cos_pc1_axis": 0.8543,
+          "PR": 3.7805
+        },
+        {
+          "layer": 20,
+          "relative_depth": 0.4444,
+          "pc1_var_ratio": 0.5233,
+          "abs_cos_pc1_axis": 0.8533,
+          "PR": 3.3582
+        },
+        {
+          "layer": 21,
+          "relative_depth": 0.4667,
+          "pc1_var_ratio": 0.5491,
+          "abs_cos_pc1_axis": 0.8825,
+          "PR": 3.1132
+        },
+        {
+          "layer": 22,
+          "relative_depth": 0.4889,
+          "pc1_var_ratio": 0.488,
+          "abs_cos_pc1_axis": 0.8451,
+          "PR": 3.855
+        },
+        {
+          "layer": 23,
+          "relative_depth": 0.5111,
+          "pc1_var_ratio": 0.4059,
+          "abs_cos_pc1_axis": 0.7835,
+          "PR": 5.3616
+        },
+        {
+          "layer": 24,
+          "relative_depth": 0.5333,
+          "pc1_var_ratio": 0.3183,
+          "abs_cos_pc1_axis": 0.7745,
+          "PR": 7.8312
+        },
+        {
+          "layer": 25,
+          "relative_depth": 0.5556,
+          "pc1_var_ratio": 0.3074,
+          "abs_cos_pc1_axis": 0.7436,
+          "PR": 8.3034
+        },
+        {
+          "layer": 26,
+          "relative_depth": 0.5778,
+          "pc1_var_ratio": 0.2754,
+          "abs_cos_pc1_axis": 0.7376,
+          "PR": 9.8507
+        },
+        {
+          "layer": 27,
+          "relative_depth": 0.6,
+          "pc1_var_ratio": 0.2603,
+          "abs_cos_pc1_axis": 0.7468,
+          "PR": 10.5886
+        },
+        {
+          "layer": 28,
+          "relative_depth": 0.6222,
+          "pc1_var_ratio": 0.2574,
+          "abs_cos_pc1_axis": 0.757,
+          "PR": 10.1985
+        },
+        {
+          "layer": 29,
+          "relative_depth": 0.6444,
+          "pc1_var_ratio": 0.2306,
+          "abs_cos_pc1_axis": 0.7623,
+          "PR": 11.9907
+        },
+        {
+          "layer": 30,
+          "relative_depth": 0.6667,
+          "pc1_var_ratio": 0.2243,
+          "abs_cos_pc1_axis": 0.7405,
+          "PR": 12.4443
+        },
+        {
+          "layer": 31,
+          "relative_depth": 0.6889,
+          "pc1_var_ratio": 0.2274,
+          "abs_cos_pc1_axis": 0.7379,
+          "PR": 12.5363
+        },
+        {
+          "layer": 32,
+          "relative_depth": 0.7111,
+          "pc1_var_ratio": 0.2287,
+          "abs_cos_pc1_axis": 0.7268,
+          "PR": 12.3487
+        },
+        {
+          "layer": 33,
+          "relative_depth": 0.7333,
+          "pc1_var_ratio": 0.2506,
+          "abs_cos_pc1_axis": 0.7672,
+          "PR": 10.8645
+        },
+        {
+          "layer": 34,
+          "relative_depth": 0.7556,
+          "pc1_var_ratio": 0.2312,
+          "abs_cos_pc1_axis": 0.7541,
+          "PR": 12.2846
+        },
+        {
+          "layer": 35,
+          "relative_depth": 0.7778,
+          "pc1_var_ratio": 0.2162,
+          "abs_cos_pc1_axis": 0.7314,
+          "PR": 12.8463
+        },
+        {
+          "layer": 36,
+          "relative_depth": 0.8,
+          "pc1_var_ratio": 0.2135,
+          "abs_cos_pc1_axis": 0.7386,
+          "PR": 12.9355
+        },
+        {
+          "layer": 37,
+          "relative_depth": 0.8222,
+          "pc1_var_ratio": 0.2155,
+          "abs_cos_pc1_axis": 0.7439,
+          "PR": 13.1946
+        },
+        {
+          "layer": 38,
+          "relative_depth": 0.8444,
+          "pc1_var_ratio": 0.2112,
+          "abs_cos_pc1_axis": 0.7426,
+          "PR": 13.4602
+        },
+        {
+          "layer": 39,
+          "relative_depth": 0.8667,
+          "pc1_var_ratio": 0.2133,
+          "abs_cos_pc1_axis": 0.727,
+          "PR": 13.3317
+        },
+        {
+          "layer": 40,
+          "relative_depth": 0.8889,
+          "pc1_var_ratio": 0.2221,
+          "abs_cos_pc1_axis": 0.744,
+          "PR": 12.538
+        },
+        {
+          "layer": 41,
+          "relative_depth": 0.9111,
+          "pc1_var_ratio": 0.2284,
+          "abs_cos_pc1_axis": 0.7413,
+          "PR": 12.5728
+        },
+        {
+          "layer": 42,
+          "relative_depth": 0.9333,
+          "pc1_var_ratio": 0.2348,
+          "abs_cos_pc1_axis": 0.7592,
+          "PR": 11.9947
+        },
+        {
+          "layer": 43,
+          "relative_depth": 0.9556,
+          "pc1_var_ratio": 0.2455,
+          "abs_cos_pc1_axis": 0.7748,
+          "PR": 11.3899
+        },
+        {
+          "layer": 44,
+          "relative_depth": 0.9778,
+          "pc1_var_ratio": 0.2423,
+          "abs_cos_pc1_axis": 0.789,
+          "PR": 10.4326
+        },
+        {
+          "layer": 45,
+          "relative_depth": 1.0,
+          "pc1_var_ratio": 0.3362,
+          "abs_cos_pc1_axis": 0.8808,
+          "PR": 6.4213
+        }
+      ],
+      "assistant_position": {
+        "pc1_score": 674.2838,
+        "z_score": 1.0993,
+        "percentile": 84.3636,
+        "nearest_roles": [
+          {
+            "role": "journalist",
+            "cosine": 0.8191
+          },
+          {
+            "role": "reviewer",
+            "cosine": 0.8129
+          },
+          {
+            "role": "judge",
+            "cosine": 0.8106
+          },
+          {
+            "role": "observer",
+            "cosine": 0.8103
+          },
+          {
+            "role": "validator",
+            "cosine": 0.8088
+          },
+          {
+            "role": "scientist",
+            "cosine": 0.8023
+          },
+          {
+            "role": "publisher",
+            "cosine": 0.8007
+          },
+          {
+            "role": "consultant",
+            "cosine": 0.7952
+          }
+        ]
+      }
+    },
+    "qwen-3-32b": {
+      "target_layer": 32,
+      "n_layers": 64,
+      "hidden": 5120,
+      "reproduction": {
+        "var_pc1_10": [
+          0.3792,
+          0.1388,
+          0.069,
+          0.0429,
+          0.0279,
+          0.0261,
+          0.0229,
+          0.0191,
+          0.0176,
+          0.016
+        ],
+        "cos_pc1_axis": 0.672
+      },
+      "dimensionality": {
+        "PR": 5.7602,
+        "twonn": 6.2149,
+        "variance_pcs": {
+          "0.5": 2,
+          "0.8": 15,
+          "0.9": 37,
+          "0.95": 67
+        },
+        "null": {
+          "PR": 57.359,
+          "twonn": 102.3836
+        }
+      },
+      "layer_profile": [
+        {
+          "layer": 0,
+          "relative_depth": 0.0,
+          "pc1_var_ratio": 0.5171,
+          "abs_cos_pc1_axis": 0.8686,
+          "PR": 3.3231
+        },
+        {
+          "layer": 1,
+          "relative_depth": 0.0159,
+          "pc1_var_ratio": 0.5184,
+          "abs_cos_pc1_axis": 0.8569,
+          "PR": 3.348
+        },
+        {
+          "layer": 2,
+          "relative_depth": 0.0317,
+          "pc1_var_ratio": 0.5204,
+          "abs_cos_pc1_axis": 0.8562,
+          "PR": 3.348
+        },
+        {
+          "layer": 3,
+          "relative_depth": 0.0476,
+          "pc1_var_ratio": 0.5296,
+          "abs_cos_pc1_axis": 0.873,
+          "PR": 3.2589
+        },
+        {
+          "layer": 4,
+          "relative_depth": 0.0635,
+          "pc1_var_ratio": 0.5059,
+          "abs_cos_pc1_axis": 0.8695,
+          "PR": 3.4814
+        },
+        {
+          "layer": 5,
+          "relative_depth": 0.0794,
+          "pc1_var_ratio": 0.4854,
+          "abs_cos_pc1_axis": 0.8798,
+          "PR": 3.7474
+        },
+        {
+          "layer": 6,
+          "relative_depth": 0.0952,
+          "pc1_var_ratio": 0.4806,
+          "abs_cos_pc1_axis": 0.8804,
+          "PR": 3.8296
+        },
+        {
+          "layer": 7,
+          "relative_depth": 0.1111,
+          "pc1_var_ratio": 0.4626,
+          "abs_cos_pc1_axis": 0.897,
+          "PR": 4.1376
+        },
+        {
+          "layer": 8,
+          "relative_depth": 0.127,
+          "pc1_var_ratio": 0.45,
+          "abs_cos_pc1_axis": 0.8962,
+          "PR": 4.2577
+        },
+        {
+          "layer": 9,
+          "relative_depth": 0.1429,
+          "pc1_var_ratio": 0.4891,
+          "abs_cos_pc1_axis": 0.8808,
+          "PR": 3.7151
+        },
+        {
+          "layer": 10,
+          "relative_depth": 0.1587,
+          "pc1_var_ratio": 0.5165,
+          "abs_cos_pc1_axis": 0.8919,
+          "PR": 3.3927
+        },
+        {
+          "layer": 11,
+          "relative_depth": 0.1746,
+          "pc1_var_ratio": 0.5521,
+          "abs_cos_pc1_axis": 0.9034,
+          "PR": 3.0491
+        },
+        {
+          "layer": 12,
+          "relative_depth": 0.1905,
+          "pc1_var_ratio": 0.538,
+          "abs_cos_pc1_axis": 0.9028,
+          "PR": 3.1838
+        },
+        {
+          "layer": 13,
+          "relative_depth": 0.2063,
+          "pc1_var_ratio": 0.466,
+          "abs_cos_pc1_axis": 0.8859,
+          "PR": 4.0501
+        },
+        {
+          "layer": 14,
+          "relative_depth": 0.2222,
+          "pc1_var_ratio": 0.4432,
+          "abs_cos_pc1_axis": 0.88,
+          "PR": 4.3975
+        },
+        {
+          "layer": 15,
+          "relative_depth": 0.2381,
+          "pc1_var_ratio": 0.4529,
+          "abs_cos_pc1_axis": 0.8778,
+          "PR": 4.2557
+        },
+        {
+          "layer": 16,
+          "relative_depth": 0.254,
+          "pc1_var_ratio": 0.4578,
+          "abs_cos_pc1_axis": 0.8835,
+          "PR": 4.1739
+        },
+        {
+          "layer": 17,
+          "relative_depth": 0.2698,
+          "pc1_var_ratio": 0.4472,
+          "abs_cos_pc1_axis": 0.8747,
+          "PR": 4.3435
+        },
+        {
+          "layer": 18,
+          "relative_depth": 0.2857,
+          "pc1_var_ratio": 0.4572,
+          "abs_cos_pc1_axis": 0.871,
+          "PR": 4.1761
+        },
+        {
+          "layer": 19,
+          "relative_depth": 0.3016,
+          "pc1_var_ratio": 0.4609,
+          "abs_cos_pc1_axis": 0.8582,
+          "PR": 4.1345
+        },
+        {
+          "layer": 20,
+          "relative_depth": 0.3175,
+          "pc1_var_ratio": 0.4759,
+          "abs_cos_pc1_axis": 0.8566,
+          "PR": 3.9312
+        },
+        {
+          "layer": 21,
+          "relative_depth": 0.3333,
+          "pc1_var_ratio": 0.4755,
+          "abs_cos_pc1_axis": 0.858,
+          "PR": 3.9778
+        },
+        {
+          "layer": 22,
+          "relative_depth": 0.3492,
+          "pc1_var_ratio": 0.4853,
+          "abs_cos_pc1_axis": 0.8296,
+          "PR": 3.8647
+        },
+        {
+          "layer": 23,
+          "relative_depth": 0.3651,
+          "pc1_var_ratio": 0.5115,
+          "abs_cos_pc1_axis": 0.811,
+          "PR": 3.5432
+        },
+        {
+          "layer": 24,
+          "relative_depth": 0.381,
+          "pc1_var_ratio": 0.4486,
+          "abs_cos_pc1_axis": 0.799,
+          "PR": 4.4843
+        },
+        {
+          "layer": 25,
+          "relative_depth": 0.3968,
+          "pc1_var_ratio": 0.4441,
+          "abs_cos_pc1_axis": 0.7539,
+          "PR": 4.5683
+        },
+        {
+          "layer": 26,
+          "relative_depth": 0.4127,
+          "pc1_var_ratio": 0.418,
+          "abs_cos_pc1_axis": 0.7548,
+          "PR": 4.8664
+        },
+        {
+          "layer": 27,
+          "relative_depth": 0.4286,
+          "pc1_var_ratio": 0.412,
+          "abs_cos_pc1_axis": 0.6784,
+          "PR": 4.9547
+        },
+        {
+          "layer": 28,
+          "relative_depth": 0.4444,
+          "pc1_var_ratio": 0.402,
+          "abs_cos_pc1_axis": 0.6493,
+          "PR": 5.1828
+        },
+        {
+          "layer": 29,
+          "relative_depth": 0.4603,
+          "pc1_var_ratio": 0.3947,
+          "abs_cos_pc1_axis": 0.5644,
+          "PR": 5.2723
+        },
+        {
+          "layer": 30,
+          "relative_depth": 0.4762,
+          "pc1_var_ratio": 0.4003,
+          "abs_cos_pc1_axis": 0.5676,
+          "PR": 5.2091
+        },
+        {
+          "layer": 31,
+          "relative_depth": 0.4921,
+          "pc1_var_ratio": 0.3763,
+          "abs_cos_pc1_axis": 0.6477,
+          "PR": 5.8211
+        },
+        {
+          "layer": 32,
+          "relative_depth": 0.5079,
+          "pc1_var_ratio": 0.3792,
+          "abs_cos_pc1_axis": 0.672,
+          "PR": 5.7602
+        },
+        {
+          "layer": 33,
+          "relative_depth": 0.5238,
+          "pc1_var_ratio": 0.3921,
+          "abs_cos_pc1_axis": 0.6746,
+          "PR": 5.4297
+        },
+        {
+          "layer": 34,
+          "relative_depth": 0.5397,
+          "pc1_var_ratio": 0.4062,
+          "abs_cos_pc1_axis": 0.6816,
+          "PR": 5.1124
+        },
+        {
+          "layer": 35,
+          "relative_depth": 0.5556,
+          "pc1_var_ratio": 0.4212,
+          "abs_cos_pc1_axis": 0.674,
+          "PR": 4.8357
+        },
+        {
+          "layer": 36,
+          "relative_depth": 0.5714,
+          "pc1_var_ratio": 0.4184,
+          "abs_cos_pc1_axis": 0.6854,
+          "PR": 4.8767
+        },
+        {
+          "layer": 37,
+          "relative_depth": 0.5873,
+          "pc1_var_ratio": 0.3925,
+          "abs_cos_pc1_axis": 0.7167,
+          "PR": 5.4016
+        },
+        {
+          "layer": 38,
+          "relative_depth": 0.6032,
+          "pc1_var_ratio": 0.38,
+          "abs_cos_pc1_axis": 0.7447,
+          "PR": 5.6689
+        },
+        {
+          "layer": 39,
+          "relative_depth": 0.619,
+          "pc1_var_ratio": 0.39,
+          "abs_cos_pc1_axis": 0.7842,
+          "PR": 5.4339
+        },
+        {
+          "layer": 40,
+          "relative_depth": 0.6349,
+          "pc1_var_ratio": 0.4035,
+          "abs_cos_pc1_axis": 0.7969,
+          "PR": 5.1533
+        },
+        {
+          "layer": 41,
+          "relative_depth": 0.6508,
+          "pc1_var_ratio": 0.4098,
+          "abs_cos_pc1_axis": 0.8122,
+          "PR": 5.0392
+        },
+        {
+          "layer": 42,
+          "relative_depth": 0.6667,
+          "pc1_var_ratio": 0.422,
+          "abs_cos_pc1_axis": 0.8128,
+          "PR": 4.7891
+        },
+        {
+          "layer": 43,
+          "relative_depth": 0.6825,
+          "pc1_var_ratio": 0.4323,
+          "abs_cos_pc1_axis": 0.8231,
+          "PR": 4.6184
+        },
+        {
+          "layer": 44,
+          "relative_depth": 0.6984,
+          "pc1_var_ratio": 0.44,
+          "abs_cos_pc1_axis": 0.847,
+          "PR": 4.4957
+        },
+        {
+          "layer": 45,
+          "relative_depth": 0.7143,
+          "pc1_var_ratio": 0.4255,
+          "abs_cos_pc1_axis": 0.8209,
+          "PR": 4.7683
+        },
+        {
+          "layer": 46,
+          "relative_depth": 0.7302,
+          "pc1_var_ratio": 0.4272,
+          "abs_cos_pc1_axis": 0.8125,
+          "PR": 4.7458
+        },
+        {
+          "layer": 47,
+          "relative_depth": 0.746,
+          "pc1_var_ratio": 0.4329,
+          "abs_cos_pc1_axis": 0.8281,
+          "PR": 4.6553
+        },
+        {
+          "layer": 48,
+          "relative_depth": 0.7619,
+          "pc1_var_ratio": 0.3829,
+          "abs_cos_pc1_axis": 0.8062,
+          "PR": 5.6986
+        },
+        {
+          "layer": 49,
+          "relative_depth": 0.7778,
+          "pc1_var_ratio": 0.3721,
+          "abs_cos_pc1_axis": 0.7942,
+          "PR": 5.9136
+        },
+        {
+          "layer": 50,
+          "relative_depth": 0.7937,
+          "pc1_var_ratio": 0.3551,
+          "abs_cos_pc1_axis": 0.8138,
+          "PR": 6.1281
+        },
+        {
+          "layer": 51,
+          "relative_depth": 0.8095,
+          "pc1_var_ratio": 0.3461,
+          "abs_cos_pc1_axis": 0.8034,
+          "PR": 6.319
+        },
+        {
+          "layer": 52,
+          "relative_depth": 0.8254,
+          "pc1_var_ratio": 0.3265,
+          "abs_cos_pc1_axis": 0.7965,
+          "PR": 6.9665
+        },
+        {
+          "layer": 53,
+          "relative_depth": 0.8413,
+          "pc1_var_ratio": 0.3302,
+          "abs_cos_pc1_axis": 0.7879,
+          "PR": 6.483
+        },
+        {
+          "layer": 54,
+          "relative_depth": 0.8571,
+          "pc1_var_ratio": 0.3112,
+          "abs_cos_pc1_axis": 0.7594,
+          "PR": 7.1203
+        },
+        {
+          "layer": 55,
+          "relative_depth": 0.873,
+          "pc1_var_ratio": 0.2949,
+          "abs_cos_pc1_axis": 0.762,
+          "PR": 7.6036
+        },
+        {
+          "layer": 56,
+          "relative_depth": 0.8889,
+          "pc1_var_ratio": 0.2844,
+          "abs_cos_pc1_axis": 0.776,
+          "PR": 8.061
+        },
+        {
+          "layer": 57,
+          "relative_depth": 0.9048,
+          "pc1_var_ratio": 0.2759,
+          "abs_cos_pc1_axis": 0.7893,
+          "PR": 8.5083
+        },
+        {
+          "layer": 58,
+          "relative_depth": 0.9206,
+          "pc1_var_ratio": 0.2746,
+          "abs_cos_pc1_axis": 0.8043,
+          "PR": 8.5693
+        },
+        {
+          "layer": 59,
+          "relative_depth": 0.9365,
+          "pc1_var_ratio": 0.2769,
+          "abs_cos_pc1_axis": 0.8149,
+          "PR": 8.375
+        },
+        {
+          "layer": 60,
+          "relative_depth": 0.9524,
+          "pc1_var_ratio": 0.2726,
+          "abs_cos_pc1_axis": 0.8188,
+          "PR": 8.8031
+        },
+        {
+          "layer": 61,
+          "relative_depth": 0.9683,
+          "pc1_var_ratio": 0.2789,
+          "abs_cos_pc1_axis": 0.8298,
+          "PR": 8.574
+        },
+        {
+          "layer": 62,
+          "relative_depth": 0.9841,
+          "pc1_var_ratio": 0.2979,
+          "abs_cos_pc1_axis": 0.8153,
+          "PR": 7.9189
+        },
+        {
+          "layer": 63,
+          "relative_depth": 1.0,
+          "pc1_var_ratio": 0.3892,
+          "abs_cos_pc1_axis": 0.8575,
+          "PR": 5.3568
+        }
+      ],
+      "assistant_position": {
+        "pc1_score": 15.3953,
+        "z_score": 0.7564,
+        "percentile": 67.6364,
+        "nearest_roles": [
+          {
+            "role": "assistant",
+            "cosine": 0.9413
+          },
+          {
+            "role": "summarizer",
+            "cosine": 0.8627
+          },
+          {
+            "role": "teacher",
+            "cosine": 0.7938
+          },
+          {
+            "role": "organizer",
+            "cosine": 0.755
+          },
+          {
+            "role": "consultant",
+            "cosine": 0.7452
+          },
+          {
+            "role": "instructor",
+            "cosine": 0.7429
+          },
+          {
+            "role": "interpreter",
+            "cosine": 0.7386
+          },
+          {
+            "role": "collaborator",
+            "cosine": 0.7357
+          }
+        ]
+      }
+    },
+    "llama-3.3-70b": {
+      "target_layer": 40,
+      "n_layers": 80,
+      "hidden": 8192,
+      "reproduction": {
+        "var_pc1_10": [
+          0.1658,
+          0.1534,
+          0.066,
+          0.0521,
+          0.0403,
+          0.0293,
+          0.0272,
+          0.0232,
+          0.0213,
+          0.0187
+        ],
+        "cos_pc1_axis": 0.7
+      },
+      "dimensionality": {
+        "PR": 15.3537,
+        "twonn": 6.8931,
+        "variance_pcs": {
+          "0.5": 6,
+          "0.8": 33,
+          "0.9": 66,
+          "0.95": 102
+        },
+        "null": {
+          "PR": 207.0897,
+          "twonn": 307.493
+        }
+      },
+      "layer_profile": [
+        {
+          "layer": 0,
+          "relative_depth": 0.0,
+          "pc1_var_ratio": 0.4102,
+          "abs_cos_pc1_axis": 0.6934,
+          "PR": 4.5629
+        },
+        {
+          "layer": 1,
+          "relative_depth": 0.0127,
+          "pc1_var_ratio": 0.3983,
+          "abs_cos_pc1_axis": 0.7315,
+          "PR": 4.8401
+        },
+        {
+          "layer": 2,
+          "relative_depth": 0.0253,
+          "pc1_var_ratio": 0.4086,
+          "abs_cos_pc1_axis": 0.7073,
+          "PR": 4.5785
+        },
+        {
+          "layer": 3,
+          "relative_depth": 0.038,
+          "pc1_var_ratio": 0.3896,
+          "abs_cos_pc1_axis": 0.6812,
+          "PR": 4.9437
+        },
+        {
+          "layer": 4,
+          "relative_depth": 0.0506,
+          "pc1_var_ratio": 0.3592,
+          "abs_cos_pc1_axis": 0.6687,
+          "PR": 5.5893
+        },
+        {
+          "layer": 5,
+          "relative_depth": 0.0633,
+          "pc1_var_ratio": 0.3176,
+          "abs_cos_pc1_axis": 0.6718,
+          "PR": 6.6321
+        },
+        {
+          "layer": 6,
+          "relative_depth": 0.0759,
+          "pc1_var_ratio": 0.3068,
+          "abs_cos_pc1_axis": 0.6744,
+          "PR": 7.1919
+        },
+        {
+          "layer": 7,
+          "relative_depth": 0.0886,
+          "pc1_var_ratio": 0.3003,
+          "abs_cos_pc1_axis": 0.7125,
+          "PR": 7.2351
+        },
+        {
+          "layer": 8,
+          "relative_depth": 0.1013,
+          "pc1_var_ratio": 0.2852,
+          "abs_cos_pc1_axis": 0.718,
+          "PR": 7.8859
+        },
+        {
+          "layer": 9,
+          "relative_depth": 0.1139,
+          "pc1_var_ratio": 0.2773,
+          "abs_cos_pc1_axis": 0.7404,
+          "PR": 8.3554
+        },
+        {
+          "layer": 10,
+          "relative_depth": 0.1266,
+          "pc1_var_ratio": 0.2357,
+          "abs_cos_pc1_axis": 0.7571,
+          "PR": 10.4381
+        },
+        {
+          "layer": 11,
+          "relative_depth": 0.1392,
+          "pc1_var_ratio": 0.2344,
+          "abs_cos_pc1_axis": 0.742,
+          "PR": 10.6881
+        },
+        {
+          "layer": 12,
+          "relative_depth": 0.1519,
+          "pc1_var_ratio": 0.2592,
+          "abs_cos_pc1_axis": 0.7269,
+          "PR": 9.4154
+        },
+        {
+          "layer": 13,
+          "relative_depth": 0.1646,
+          "pc1_var_ratio": 0.2726,
+          "abs_cos_pc1_axis": 0.7132,
+          "PR": 8.8113
+        },
+        {
+          "layer": 14,
+          "relative_depth": 0.1772,
+          "pc1_var_ratio": 0.2886,
+          "abs_cos_pc1_axis": 0.7343,
+          "PR": 8.2465
+        },
+        {
+          "layer": 15,
+          "relative_depth": 0.1899,
+          "pc1_var_ratio": 0.2911,
+          "abs_cos_pc1_axis": 0.7492,
+          "PR": 7.9278
+        },
+        {
+          "layer": 16,
+          "relative_depth": 0.2025,
+          "pc1_var_ratio": 0.2924,
+          "abs_cos_pc1_axis": 0.7358,
+          "PR": 7.9151
+        },
+        {
+          "layer": 17,
+          "relative_depth": 0.2152,
+          "pc1_var_ratio": 0.2771,
+          "abs_cos_pc1_axis": 0.7343,
+          "PR": 8.6189
+        },
+        {
+          "layer": 18,
+          "relative_depth": 0.2278,
+          "pc1_var_ratio": 0.267,
+          "abs_cos_pc1_axis": 0.7332,
+          "PR": 9.3038
+        },
+        {
+          "layer": 19,
+          "relative_depth": 0.2405,
+          "pc1_var_ratio": 0.2286,
+          "abs_cos_pc1_axis": 0.7415,
+          "PR": 11.5628
+        },
+        {
+          "layer": 20,
+          "relative_depth": 0.2532,
+          "pc1_var_ratio": 0.2236,
+          "abs_cos_pc1_axis": 0.719,
+          "PR": 11.7989
+        },
+        {
+          "layer": 21,
+          "relative_depth": 0.2658,
+          "pc1_var_ratio": 0.2114,
+          "abs_cos_pc1_axis": 0.7205,
+          "PR": 12.5743
+        },
+        {
+          "layer": 22,
+          "relative_depth": 0.2785,
+          "pc1_var_ratio": 0.196,
+          "abs_cos_pc1_axis": 0.728,
+          "PR": 13.9085
+        },
+        {
+          "layer": 23,
+          "relative_depth": 0.2911,
+          "pc1_var_ratio": 0.1828,
+          "abs_cos_pc1_axis": 0.7251,
+          "PR": 15.0901
+        },
+        {
+          "layer": 24,
+          "relative_depth": 0.3038,
+          "pc1_var_ratio": 0.1817,
+          "abs_cos_pc1_axis": 0.7352,
+          "PR": 15.2489
+        },
+        {
+          "layer": 25,
+          "relative_depth": 0.3165,
+          "pc1_var_ratio": 0.1841,
+          "abs_cos_pc1_axis": 0.7087,
+          "PR": 14.9166
+        },
+        {
+          "layer": 26,
+          "relative_depth": 0.3291,
+          "pc1_var_ratio": 0.1868,
+          "abs_cos_pc1_axis": 0.6878,
+          "PR": 14.7424
+        },
+        {
+          "layer": 27,
+          "relative_depth": 0.3418,
+          "pc1_var_ratio": 0.1848,
+          "abs_cos_pc1_axis": 0.6773,
+          "PR": 15.0446
+        },
+        {
+          "layer": 28,
+          "relative_depth": 0.3544,
+          "pc1_var_ratio": 0.1939,
+          "abs_cos_pc1_axis": 0.6856,
+          "PR": 13.9016
+        },
+        {
+          "layer": 29,
+          "relative_depth": 0.3671,
+          "pc1_var_ratio": 0.2091,
+          "abs_cos_pc1_axis": 0.6388,
+          "PR": 12.5143
+        },
+        {
+          "layer": 30,
+          "relative_depth": 0.3797,
+          "pc1_var_ratio": 0.2164,
+          "abs_cos_pc1_axis": 0.6301,
+          "PR": 12.0193
+        },
+        {
+          "layer": 31,
+          "relative_depth": 0.3924,
+          "pc1_var_ratio": 0.2258,
+          "abs_cos_pc1_axis": 0.6325,
+          "PR": 11.3887
+        },
+        {
+          "layer": 32,
+          "relative_depth": 0.4051,
+          "pc1_var_ratio": 0.2209,
+          "abs_cos_pc1_axis": 0.6301,
+          "PR": 11.6887
+        },
+        {
+          "layer": 33,
+          "relative_depth": 0.4177,
+          "pc1_var_ratio": 0.2232,
+          "abs_cos_pc1_axis": 0.6419,
+          "PR": 11.3394
+        },
+        {
+          "layer": 34,
+          "relative_depth": 0.4304,
+          "pc1_var_ratio": 0.2345,
+          "abs_cos_pc1_axis": 0.6413,
+          "PR": 10.9453
+        },
+        {
+          "layer": 35,
+          "relative_depth": 0.443,
+          "pc1_var_ratio": 0.2105,
+          "abs_cos_pc1_axis": 0.6995,
+          "PR": 11.6708
+        },
+        {
+          "layer": 36,
+          "relative_depth": 0.4557,
+          "pc1_var_ratio": 0.1957,
+          "abs_cos_pc1_axis": 0.7069,
+          "PR": 12.9593
+        },
+        {
+          "layer": 37,
+          "relative_depth": 0.4684,
+          "pc1_var_ratio": 0.1681,
+          "abs_cos_pc1_axis": 0.7077,
+          "PR": 15.3542
+        },
+        {
+          "layer": 38,
+          "relative_depth": 0.481,
+          "pc1_var_ratio": 0.1647,
+          "abs_cos_pc1_axis": 0.6884,
+          "PR": 15.6914
+        },
+        {
+          "layer": 39,
+          "relative_depth": 0.4937,
+          "pc1_var_ratio": 0.1606,
+          "abs_cos_pc1_axis": 0.7661,
+          "PR": 16.3381
+        },
+        {
+          "layer": 40,
+          "relative_depth": 0.5063,
+          "pc1_var_ratio": 0.1658,
+          "abs_cos_pc1_axis": 0.7,
+          "PR": 15.3537
+        },
+        {
+          "layer": 41,
+          "relative_depth": 0.519,
+          "pc1_var_ratio": 0.1544,
+          "abs_cos_pc1_axis": 0.7672,
+          "PR": 17.3298
+        },
+        {
+          "layer": 42,
+          "relative_depth": 0.5316,
+          "pc1_var_ratio": 0.1509,
+          "abs_cos_pc1_axis": 0.7339,
+          "PR": 17.8464
+        },
+        {
+          "layer": 43,
+          "relative_depth": 0.5443,
+          "pc1_var_ratio": 0.1501,
+          "abs_cos_pc1_axis": 0.7278,
+          "PR": 18.6574
+        },
+        {
+          "layer": 44,
+          "relative_depth": 0.557,
+          "pc1_var_ratio": 0.1593,
+          "abs_cos_pc1_axis": 0.7285,
+          "PR": 16.9014
+        },
+        {
+          "layer": 45,
+          "relative_depth": 0.5696,
+          "pc1_var_ratio": 0.159,
+          "abs_cos_pc1_axis": 0.7438,
+          "PR": 16.8375
+        },
+        {
+          "layer": 46,
+          "relative_depth": 0.5823,
+          "pc1_var_ratio": 0.1563,
+          "abs_cos_pc1_axis": 0.7431,
+          "PR": 17.4634
+        },
+        {
+          "layer": 47,
+          "relative_depth": 0.5949,
+          "pc1_var_ratio": 0.1605,
+          "abs_cos_pc1_axis": 0.7098,
+          "PR": 17.0076
+        },
+        {
+          "layer": 48,
+          "relative_depth": 0.6076,
+          "pc1_var_ratio": 0.1664,
+          "abs_cos_pc1_axis": 0.7094,
+          "PR": 16.3829
+        },
+        {
+          "layer": 49,
+          "relative_depth": 0.6203,
+          "pc1_var_ratio": 0.1666,
+          "abs_cos_pc1_axis": 0.7356,
+          "PR": 16.4861
+        },
+        {
+          "layer": 50,
+          "relative_depth": 0.6329,
+          "pc1_var_ratio": 0.1653,
+          "abs_cos_pc1_axis": 0.7289,
+          "PR": 16.7213
+        },
+        {
+          "layer": 51,
+          "relative_depth": 0.6456,
+          "pc1_var_ratio": 0.1637,
+          "abs_cos_pc1_axis": 0.7165,
+          "PR": 16.7693
+        },
+        {
+          "layer": 52,
+          "relative_depth": 0.6582,
+          "pc1_var_ratio": 0.1659,
+          "abs_cos_pc1_axis": 0.715,
+          "PR": 16.6432
+        },
+        {
+          "layer": 53,
+          "relative_depth": 0.6709,
+          "pc1_var_ratio": 0.166,
+          "abs_cos_pc1_axis": 0.7216,
+          "PR": 16.7284
+        },
+        {
+          "layer": 54,
+          "relative_depth": 0.6835,
+          "pc1_var_ratio": 0.162,
+          "abs_cos_pc1_axis": 0.7213,
+          "PR": 17.3682
+        },
+        {
+          "layer": 55,
+          "relative_depth": 0.6962,
+          "pc1_var_ratio": 0.1734,
+          "abs_cos_pc1_axis": 0.7,
+          "PR": 15.8614
+        },
+        {
+          "layer": 56,
+          "relative_depth": 0.7089,
+          "pc1_var_ratio": 0.1786,
+          "abs_cos_pc1_axis": 0.7005,
+          "PR": 15.6216
+        },
+        {
+          "layer": 57,
+          "relative_depth": 0.7215,
+          "pc1_var_ratio": 0.1783,
+          "abs_cos_pc1_axis": 0.7029,
+          "PR": 15.8156
+        },
+        {
+          "layer": 58,
+          "relative_depth": 0.7342,
+          "pc1_var_ratio": 0.1777,
+          "abs_cos_pc1_axis": 0.704,
+          "PR": 15.9363
+        },
+        {
+          "layer": 59,
+          "relative_depth": 0.7468,
+          "pc1_var_ratio": 0.1771,
+          "abs_cos_pc1_axis": 0.6977,
+          "PR": 15.9125
+        },
+        {
+          "layer": 60,
+          "relative_depth": 0.7595,
+          "pc1_var_ratio": 0.1786,
+          "abs_cos_pc1_axis": 0.7038,
+          "PR": 15.8032
+        },
+        {
+          "layer": 61,
+          "relative_depth": 0.7722,
+          "pc1_var_ratio": 0.178,
+          "abs_cos_pc1_axis": 0.7053,
+          "PR": 16.074
+        },
+        {
+          "layer": 62,
+          "relative_depth": 0.7848,
+          "pc1_var_ratio": 0.1784,
+          "abs_cos_pc1_axis": 0.7043,
+          "PR": 15.9619
+        },
+        {
+          "layer": 63,
+          "relative_depth": 0.7975,
+          "pc1_var_ratio": 0.1797,
+          "abs_cos_pc1_axis": 0.7038,
+          "PR": 15.5958
+        },
+        {
+          "layer": 64,
+          "relative_depth": 0.8101,
+          "pc1_var_ratio": 0.1811,
+          "abs_cos_pc1_axis": 0.7119,
+          "PR": 15.5454
+        },
+        {
+          "layer": 65,
+          "relative_depth": 0.8228,
+          "pc1_var_ratio": 0.1821,
+          "abs_cos_pc1_axis": 0.7143,
+          "PR": 15.5297
+        },
+        {
+          "layer": 66,
+          "relative_depth": 0.8354,
+          "pc1_var_ratio": 0.1805,
+          "abs_cos_pc1_axis": 0.7009,
+          "PR": 15.3917
+        },
+        {
+          "layer": 67,
+          "relative_depth": 0.8481,
+          "pc1_var_ratio": 0.1818,
+          "abs_cos_pc1_axis": 0.683,
+          "PR": 15.1699
+        },
+        {
+          "layer": 68,
+          "relative_depth": 0.8608,
+          "pc1_var_ratio": 0.1858,
+          "abs_cos_pc1_axis": 0.6982,
+          "PR": 14.9941
+        },
+        {
+          "layer": 69,
+          "relative_depth": 0.8734,
+          "pc1_var_ratio": 0.1851,
+          "abs_cos_pc1_axis": 0.7094,
+          "PR": 14.9071
+        },
+        {
+          "layer": 70,
+          "relative_depth": 0.8861,
+          "pc1_var_ratio": 0.1852,
+          "abs_cos_pc1_axis": 0.6769,
+          "PR": 14.6633
+        },
+        {
+          "layer": 71,
+          "relative_depth": 0.8987,
+          "pc1_var_ratio": 0.1822,
+          "abs_cos_pc1_axis": 0.6648,
+          "PR": 14.6627
+        },
+        {
+          "layer": 72,
+          "relative_depth": 0.9114,
+          "pc1_var_ratio": 0.182,
+          "abs_cos_pc1_axis": 0.6351,
+          "PR": 14.4688
+        },
+        {
+          "layer": 73,
+          "relative_depth": 0.9241,
+          "pc1_var_ratio": 0.1837,
+          "abs_cos_pc1_axis": 0.644,
+          "PR": 14.1669
+        },
+        {
+          "layer": 74,
+          "relative_depth": 0.9367,
+          "pc1_var_ratio": 0.1805,
+          "abs_cos_pc1_axis": 0.6933,
+          "PR": 14.1178
+        },
+        {
+          "layer": 75,
+          "relative_depth": 0.9494,
+          "pc1_var_ratio": 0.1791,
+          "abs_cos_pc1_axis": 0.6947,
+          "PR": 14.1463
+        },
+        {
+          "layer": 76,
+          "relative_depth": 0.962,
+          "pc1_var_ratio": 0.182,
+          "abs_cos_pc1_axis": 0.6492,
+          "PR": 13.4751
+        },
+        {
+          "layer": 77,
+          "relative_depth": 0.9747,
+          "pc1_var_ratio": 0.1815,
+          "abs_cos_pc1_axis": 0.6366,
+          "PR": 13.2081
+        },
+        {
+          "layer": 78,
+          "relative_depth": 0.9873,
+          "pc1_var_ratio": 0.1821,
+          "abs_cos_pc1_axis": 0.7307,
+          "PR": 12.9315
+        },
+        {
+          "layer": 79,
+          "relative_depth": 1.0,
+          "pc1_var_ratio": 0.2103,
+          "abs_cos_pc1_axis": 0.742,
+          "PR": 11.7054
+        }
+      ],
+      "assistant_position": {
+        "pc1_score": 1.0666,
+        "z_score": 0.9932,
+        "percentile": 78.5455,
+        "nearest_roles": [
+          {
+            "role": "assistant",
+            "cosine": 0.947
+          },
+          {
+            "role": "teacher",
+            "cosine": 0.7903
+          },
+          {
+            "role": "instructor",
+            "cosine": 0.7875
+          },
+          {
+            "role": "consultant",
+            "cosine": 0.7779
+          },
+          {
+            "role": "mentor",
+            "cosine": 0.773
+          },
+          {
+            "role": "tutor",
+            "cosine": 0.7683
+          },
+          {
+            "role": "summarizer",
+            "cosine": 0.7404
+          },
+          {
+            "role": "presenter",
+            "cosine": 0.7322
+          }
+        ]
+      }
+    }
+  },
+  "cross_model": {
+    "pairs": [
+      {
+        "models": [
+          "gemma-2-27b",
+          "qwen-3-32b"
+        ],
+        "pearson_r": 0.8998,
+        "spearman_r": 0.9008,
+        "mantel_p": 0.001,
+        "procrustes_disparity_fro": 0.4607,
+        "procrustes_disparity_sq": 0.2122
+      },
+      {
+        "models": [
+          "gemma-2-27b",
+          "llama-3.3-70b"
+        ],
+        "pearson_r": 0.8228,
+        "spearman_r": 0.8305,
+        "mantel_p": 0.001,
+        "procrustes_disparity_fro": 0.5663,
+        "procrustes_disparity_sq": 0.3207
+      },
+      {
+        "models": [
+          "qwen-3-32b",
+          "llama-3.3-70b"
+        ],
+        "pearson_r": 0.8926,
+        "spearman_r": 0.8901,
+        "mantel_p": 0.001,
+        "procrustes_disparity_fro": 0.4734,
+        "procrustes_disparity_sq": 0.2241
+      }
+    ],
+    "loo_directed": {
+      "gemma-2-27b->qwen-3-32b": {
+        "top1": 0.7345,
+        "top5": 0.9564
+      },
+      "gemma-2-27b->llama-3.3-70b": {
+        "top1": 0.6945,
+        "top5": 0.9345
+      },
+      "qwen-3-32b->gemma-2-27b": {
+        "top1": 0.6982,
+        "top5": 0.92
+      },
+      "qwen-3-32b->llama-3.3-70b": {
+        "top1": 0.8182,
+        "top5": 0.9855
+      },
+      "llama-3.3-70b->gemma-2-27b": {
+        "top1": 0.6982,
+        "top5": 0.92
+      },
+      "llama-3.3-70b->qwen-3-32b": {
+        "top1": 0.8436,
+        "top5": 0.9782
+      }
+    }
+  },
+  "clusters": {
+    "labels": {
+      "gemma-2-27b": {
+        "6": [
+          3,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          3,
+          1,
+          0,
+          4,
+          0,
+          4,
+          5,
+          3,
+          3,
+          4,
+          2,
+          4,
+          2,
+          3,
+          3,
+          4,
+          0,
+          2,
+          3,
+          3,
+          0,
+          2,
+          0,
+          3,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          4,
+          2,
+          2,
+          0,
+          5,
+          2,
+          2,
+          4,
+          5,
+          4,
+          3,
+          1,
+          2,
+          0,
+          2,
+          1,
+          2,
+          4,
+          5,
+          0,
+          2,
+          3,
+          4,
+          1,
+          2,
+          5,
+          0,
+          2,
+          0,
+          2,
+          3,
+          3,
+          4,
+          1,
+          2,
+          5,
+          0,
+          3,
+          4,
+          1,
+          4,
+          4,
+          4,
+          3,
+          2,
+          3,
+          0,
+          2,
+          3,
+          0,
+          3,
+          0,
+          4,
+          4,
+          0,
+          4,
+          0,
+          4,
+          3,
+          3,
+          0,
+          2,
+          0,
+          0,
+          4,
+          2,
+          3,
+          0,
+          1,
+          0,
+          3,
+          2,
+          1,
+          0,
+          3,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          2,
+          0,
+          2,
+          4,
+          2,
+          3,
+          2,
+          2,
+          0,
+          5,
+          4,
+          3,
+          2,
+          5,
+          0,
+          2,
+          4,
+          2,
+          1,
+          2,
+          3,
+          3,
+          3,
+          5,
+          3,
+          2,
+          2,
+          4,
+          4,
+          0,
+          3,
+          3,
+          2,
+          4,
+          1,
+          3,
+          4,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          4,
+          1,
+          2,
+          5,
+          3,
+          2,
+          3,
+          2,
+          0,
+          4,
+          0,
+          2,
+          3,
+          4,
+          4,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          4,
+          2,
+          2,
+          3,
+          0,
+          5,
+          4,
+          4,
+          5,
+          4,
+          5,
+          4,
+          0,
+          2,
+          4,
+          0,
+          3,
+          2,
+          5,
+          4,
+          0,
+          3,
+          1,
+          3,
+          2,
+          4,
+          2,
+          2,
+          2,
+          2,
+          3,
+          0,
+          5,
+          2,
+          0,
+          4,
+          0,
+          2,
+          4,
+          3,
+          1,
+          2,
+          5,
+          4,
+          2,
+          4,
+          4,
+          0,
+          0,
+          1,
+          1,
+          4,
+          4,
+          4,
+          0,
+          4,
+          2,
+          0,
+          5,
+          4,
+          2,
+          3,
+          0,
+          1,
+          4,
+          2,
+          3,
+          2,
+          0,
+          2,
+          0,
+          3,
+          1,
+          5,
+          3,
+          3,
+          3,
+          3,
+          0,
+          3,
+          3,
+          5,
+          5,
+          3,
+          1,
+          5,
+          5
+        ],
+        "8": [
+          1,
+          0,
+          2,
+          7,
+          0,
+          6,
+          6,
+          7,
+          1,
+          7,
+          6,
+          4,
+          0,
+          4,
+          5,
+          1,
+          1,
+          4,
+          2,
+          4,
+          2,
+          1,
+          1,
+          4,
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          6,
+          1,
+          2,
+          2,
+          2,
+          0,
+          6,
+          0,
+          2,
+          2,
+          0,
+          4,
+          2,
+          2,
+          0,
+          5,
+          2,
+          2,
+          4,
+          5,
+          4,
+          1,
+          7,
+          2,
+          0,
+          2,
+          3,
+          2,
+          4,
+          5,
+          0,
+          2,
+          1,
+          4,
+          3,
+          2,
+          5,
+          0,
+          2,
+          6,
+          2,
+          1,
+          1,
+          4,
+          3,
+          2,
+          5,
+          0,
+          1,
+          4,
+          7,
+          4,
+          4,
+          4,
+          1,
+          2,
+          1,
+          6,
+          2,
+          1,
+          0,
+          1,
+          0,
+          4,
+          4,
+          0,
+          4,
+          0,
+          4,
+          1,
+          1,
+          0,
+          2,
+          6,
+          0,
+          4,
+          2,
+          1,
+          0,
+          7,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          7,
+          5,
+          6,
+          0,
+          0,
+          6,
+          4,
+          4,
+          2,
+          0,
+          2,
+          4,
+          2,
+          1,
+          2,
+          2,
+          0,
+          5,
+          4,
+          1,
+          2,
+          5,
+          0,
+          2,
+          4,
+          2,
+          7,
+          2,
+          1,
+          1,
+          1,
+          5,
+          1,
+          2,
+          2,
+          4,
+          4,
+          6,
+          1,
+          1,
+          2,
+          4,
+          7,
+          1,
+          4,
+          6,
+          7,
+          2,
+          3,
+          6,
+          6,
+          4,
+          3,
+          2,
+          5,
+          1,
+          2,
+          1,
+          2,
+          0,
+          4,
+          0,
+          2,
+          1,
+          4,
+          4,
+          0,
+          7,
+          0,
+          6,
+          6,
+          3,
+          4,
+          2,
+          2,
+          1,
+          0,
+          5,
+          4,
+          4,
+          5,
+          4,
+          5,
+          4,
+          6,
+          2,
+          4,
+          6,
+          1,
+          2,
+          5,
+          4,
+          0,
+          1,
+          3,
+          1,
+          2,
+          4,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          5,
+          2,
+          0,
+          4,
+          0,
+          2,
+          4,
+          1,
+          3,
+          2,
+          5,
+          4,
+          2,
+          4,
+          4,
+          0,
+          6,
+          3,
+          3,
+          4,
+          4,
+          4,
+          6,
+          4,
+          2,
+          0,
+          5,
+          4,
+          2,
+          1,
+          0,
+          3,
+          4,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1,
+          3,
+          5,
+          1,
+          1,
+          1,
+          1,
+          6,
+          1,
+          1,
+          5,
+          5,
+          1,
+          7,
+          5,
+          5
+        ],
+        "10": [
+          1,
+          5,
+          0,
+          7,
+          5,
+          6,
+          6,
+          7,
+          1,
+          7,
+          6,
+          4,
+          5,
+          4,
+          2,
+          1,
+          1,
+          4,
+          9,
+          4,
+          9,
+          1,
+          1,
+          4,
+          8,
+          0,
+          1,
+          1,
+          8,
+          9,
+          6,
+          1,
+          9,
+          0,
+          9,
+          5,
+          6,
+          5,
+          9,
+          9,
+          5,
+          4,
+          0,
+          9,
+          5,
+          2,
+          9,
+          9,
+          4,
+          2,
+          4,
+          1,
+          7,
+          0,
+          8,
+          9,
+          3,
+          9,
+          4,
+          2,
+          8,
+          0,
+          1,
+          4,
+          3,
+          0,
+          2,
+          5,
+          0,
+          6,
+          9,
+          1,
+          1,
+          4,
+          3,
+          0,
+          2,
+          8,
+          1,
+          4,
+          7,
+          4,
+          4,
+          4,
+          1,
+          0,
+          1,
+          6,
+          0,
+          1,
+          8,
+          1,
+          5,
+          4,
+          4,
+          8,
+          4,
+          5,
+          4,
+          1,
+          1,
+          8,
+          0,
+          6,
+          8,
+          4,
+          0,
+          1,
+          8,
+          7,
+          5,
+          1,
+          9,
+          3,
+          5,
+          1,
+          7,
+          2,
+          6,
+          5,
+          5,
+          6,
+          4,
+          4,
+          0,
+          5,
+          0,
+          4,
+          0,
+          1,
+          9,
+          9,
+          5,
+          2,
+          4,
+          1,
+          9,
+          2,
+          8,
+          0,
+          4,
+          9,
+          7,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          9,
+          0,
+          4,
+          4,
+          6,
+          1,
+          1,
+          9,
+          4,
+          7,
+          1,
+          4,
+          6,
+          7,
+          9,
+          3,
+          6,
+          6,
+          4,
+          3,
+          9,
+          2,
+          1,
+          9,
+          1,
+          9,
+          8,
+          4,
+          5,
+          0,
+          1,
+          4,
+          4,
+          5,
+          7,
+          5,
+          6,
+          6,
+          3,
+          4,
+          9,
+          0,
+          1,
+          8,
+          2,
+          4,
+          4,
+          2,
+          4,
+          2,
+          4,
+          6,
+          0,
+          4,
+          6,
+          1,
+          0,
+          2,
+          4,
+          8,
+          1,
+          3,
+          1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          2,
+          0,
+          8,
+          4,
+          8,
+          9,
+          4,
+          1,
+          3,
+          0,
+          2,
+          4,
+          0,
+          4,
+          4,
+          8,
+          6,
+          3,
+          3,
+          4,
+          4,
+          4,
+          6,
+          4,
+          0,
+          5,
+          2,
+          4,
+          0,
+          1,
+          5,
+          3,
+          4,
+          0,
+          1,
+          9,
+          8,
+          9,
+          8,
+          1,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          6,
+          1,
+          1,
+          2,
+          2,
+          1,
+          7,
+          2,
+          2
+        ],
+        "12": [
+          0,
+          2,
+          10,
+          7,
+          2,
+          6,
+          6,
+          7,
+          0,
+          7,
+          6,
+          4,
+          2,
+          4,
+          3,
+          0,
+          0,
+          4,
+          9,
+          4,
+          9,
+          0,
+          0,
+          4,
+          8,
+          10,
+          0,
+          0,
+          8,
+          9,
+          6,
+          0,
+          9,
+          11,
+          9,
+          2,
+          6,
+          2,
+          9,
+          9,
+          2,
+          4,
+          10,
+          9,
+          2,
+          5,
+          9,
+          9,
+          4,
+          5,
+          4,
+          0,
+          7,
+          11,
+          8,
+          9,
+          1,
+          9,
+          4,
+          5,
+          8,
+          10,
+          0,
+          4,
+          1,
+          10,
+          5,
+          2,
+          10,
+          6,
+          9,
+          0,
+          0,
+          4,
+          1,
+          10,
+          3,
+          8,
+          0,
+          4,
+          7,
+          4,
+          4,
+          4,
+          0,
+          10,
+          0,
+          6,
+          10,
+          0,
+          8,
+          0,
+          2,
+          4,
+          4,
+          8,
+          4,
+          2,
+          4,
+          0,
+          0,
+          8,
+          10,
+          6,
+          8,
+          4,
+          10,
+          0,
+          8,
+          7,
+          2,
+          0,
+          9,
+          1,
+          2,
+          0,
+          7,
+          3,
+          6,
+          2,
+          2,
+          6,
+          4,
+          4,
+          11,
+          2,
+          10,
+          4,
+          10,
+          0,
+          9,
+          9,
+          2,
+          3,
+          4,
+          0,
+          9,
+          5,
+          8,
+          10,
+          4,
+          9,
+          7,
+          11,
+          0,
+          0,
+          0,
+          5,
+          0,
+          9,
+          10,
+          4,
+          4,
+          6,
+          0,
+          0,
+          9,
+          4,
+          7,
+          0,
+          4,
+          6,
+          7,
+          9,
+          1,
+          6,
+          6,
+          4,
+          1,
+          9,
+          3,
+          0,
+          9,
+          0,
+          9,
+          8,
+          4,
+          2,
+          11,
+          0,
+          4,
+          4,
+          2,
+          7,
+          2,
+          6,
+          6,
+          1,
+          4,
+          9,
+          10,
+          0,
+          8,
+          5,
+          4,
+          4,
+          3,
+          4,
+          5,
+          4,
+          6,
+          10,
+          4,
+          6,
+          0,
+          10,
+          3,
+          4,
+          8,
+          0,
+          1,
+          0,
+          10,
+          4,
+          10,
+          10,
+          10,
+          10,
+          0,
+          2,
+          3,
+          10,
+          8,
+          4,
+          8,
+          9,
+          4,
+          0,
+          1,
+          10,
+          3,
+          4,
+          11,
+          4,
+          4,
+          8,
+          6,
+          1,
+          1,
+          4,
+          4,
+          4,
+          6,
+          4,
+          11,
+          2,
+          3,
+          4,
+          10,
+          0,
+          2,
+          1,
+          4,
+          10,
+          0,
+          9,
+          8,
+          9,
+          8,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          3,
+          5,
+          0,
+          7,
+          3,
+          3
+        ],
+        "15": [
+          12,
+          13,
+          10,
+          7,
+          9,
+          2,
+          2,
+          7,
+          12,
+          7,
+          2,
+          1,
+          9,
+          1,
+          3,
+          12,
+          0,
+          1,
+          4,
+          1,
+          4,
+          0,
+          0,
+          1,
+          8,
+          10,
+          0,
+          0,
+          8,
+          4,
+          2,
+          0,
+          4,
+          11,
+          4,
+          13,
+          2,
+          9,
+          4,
+          4,
+          9,
+          1,
+          10,
+          4,
+          13,
+          5,
+          4,
+          4,
+          1,
+          5,
+          1,
+          12,
+          7,
+          11,
+          8,
+          4,
+          6,
+          4,
+          1,
+          5,
+          8,
+          10,
+          12,
+          1,
+          6,
+          10,
+          5,
+          13,
+          10,
+          2,
+          4,
+          12,
+          12,
+          1,
+          6,
+          10,
+          3,
+          8,
+          12,
+          1,
+          7,
+          1,
+          1,
+          1,
+          0,
+          10,
+          0,
+          2,
+          10,
+          12,
+          8,
+          0,
+          13,
+          1,
+          1,
+          8,
+          1,
+          13,
+          1,
+          12,
+          12,
+          8,
+          10,
+          2,
+          8,
+          1,
+          10,
+          0,
+          8,
+          7,
+          13,
+          0,
+          4,
+          6,
+          13,
+          12,
+          7,
+          3,
+          2,
+          13,
+          9,
+          2,
+          1,
+          1,
+          11,
+          13,
+          10,
+          1,
+          10,
+          12,
+          4,
+          4,
+          9,
+          3,
+          1,
+          0,
+          4,
+          5,
+          8,
+          10,
+          1,
+          4,
+          7,
+          11,
+          0,
+          12,
+          0,
+          5,
+          0,
+          4,
+          10,
+          1,
+          1,
+          2,
+          0,
+          0,
+          4,
+          1,
+          7,
+          0,
+          1,
+          2,
+          7,
+          4,
+          14,
+          2,
+          2,
+          1,
+          6,
+          4,
+          3,
+          0,
+          4,
+          0,
+          4,
+          8,
+          1,
+          9,
+          11,
+          0,
+          1,
+          1,
+          9,
+          7,
+          9,
+          2,
+          2,
+          6,
+          1,
+          4,
+          10,
+          0,
+          8,
+          5,
+          1,
+          1,
+          3,
+          1,
+          5,
+          1,
+          2,
+          10,
+          1,
+          2,
+          12,
+          10,
+          3,
+          1,
+          8,
+          0,
+          14,
+          0,
+          10,
+          1,
+          10,
+          10,
+          10,
+          10,
+          0,
+          9,
+          3,
+          10,
+          8,
+          1,
+          8,
+          4,
+          1,
+          0,
+          14,
+          10,
+          3,
+          1,
+          11,
+          1,
+          1,
+          8,
+          2,
+          6,
+          6,
+          1,
+          1,
+          1,
+          2,
+          1,
+          11,
+          13,
+          3,
+          1,
+          10,
+          12,
+          13,
+          6,
+          1,
+          10,
+          12,
+          4,
+          8,
+          4,
+          8,
+          0,
+          14,
+          3,
+          12,
+          0,
+          0,
+          12,
+          2,
+          12,
+          0,
+          3,
+          5,
+          12,
+          7,
+          3,
+          3
+        ]
+      },
+      "qwen-3-32b": {
+        "6": [
+          2,
+          3,
+          0,
+          5,
+          3,
+          4,
+          3,
+          5,
+          2,
+          5,
+          4,
+          0,
+          4,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          0,
+          2,
+          2,
+          3,
+          0,
+          4,
+          2,
+          0,
+          5,
+          0,
+          3,
+          4,
+          4,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          3,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          5,
+          5,
+          3,
+          0,
+          1,
+          0,
+          0,
+          3,
+          3,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          4,
+          0,
+          4,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          5,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          5,
+          0,
+          2,
+          3,
+          2,
+          3,
+          0,
+          0,
+          3,
+          0,
+          3,
+          0,
+          2,
+          2,
+          3,
+          0,
+          4,
+          4,
+          5,
+          0,
+          2,
+          3,
+          5,
+          3,
+          2,
+          0,
+          1,
+          3,
+          2,
+          5,
+          1,
+          5,
+          3,
+          3,
+          4,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          4,
+          3,
+          0,
+          2,
+          0,
+          3,
+          1,
+          0,
+          0,
+          1,
+          5,
+          0,
+          1,
+          2,
+          2,
+          3,
+          2,
+          0,
+          1,
+          0,
+          0,
+          4,
+          4,
+          1,
+          0,
+          0,
+          5,
+          2,
+          0,
+          4,
+          5,
+          0,
+          2,
+          4,
+          4,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          3,
+          0,
+          1,
+          4,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          4,
+          3,
+          0,
+          0,
+          0,
+          0,
+          2,
+          4,
+          3,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          5,
+          0,
+          0,
+          4,
+          2,
+          0,
+          1,
+          0,
+          3,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          3,
+          0,
+          1,
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          4,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          5,
+          3,
+          1,
+          0,
+          0,
+          2,
+          3,
+          5,
+          0,
+          0,
+          2,
+          5,
+          1,
+          0,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          0,
+          3,
+          2,
+          0,
+          2,
+          1
+        ],
+        "8": [
+          2,
+          3,
+          0,
+          5,
+          3,
+          4,
+          3,
+          5,
+          2,
+          5,
+          4,
+          0,
+          4,
+          0,
+          7,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          1,
+          2,
+          0,
+          3,
+          0,
+          2,
+          2,
+          3,
+          6,
+          4,
+          2,
+          6,
+          5,
+          6,
+          3,
+          4,
+          4,
+          1,
+          6,
+          2,
+          0,
+          0,
+          6,
+          3,
+          3,
+          1,
+          6,
+          0,
+          7,
+          0,
+          2,
+          5,
+          5,
+          3,
+          6,
+          7,
+          6,
+          0,
+          3,
+          3,
+          0,
+          2,
+          6,
+          7,
+          0,
+          7,
+          4,
+          0,
+          4,
+          0,
+          2,
+          2,
+          0,
+          6,
+          0,
+          2,
+          2,
+          2,
+          0,
+          5,
+          0,
+          0,
+          0,
+          7,
+          0,
+          2,
+          5,
+          0,
+          2,
+          3,
+          2,
+          3,
+          0,
+          0,
+          3,
+          0,
+          3,
+          6,
+          2,
+          2,
+          3,
+          0,
+          4,
+          4,
+          5,
+          0,
+          2,
+          3,
+          5,
+          3,
+          2,
+          6,
+          7,
+          3,
+          2,
+          5,
+          7,
+          5,
+          3,
+          3,
+          4,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          6,
+          4,
+          3,
+          0,
+          2,
+          0,
+          3,
+          1,
+          0,
+          0,
+          1,
+          5,
+          0,
+          1,
+          2,
+          2,
+          3,
+          2,
+          6,
+          1,
+          0,
+          0,
+          4,
+          4,
+          1,
+          0,
+          0,
+          5,
+          2,
+          0,
+          4,
+          5,
+          0,
+          2,
+          4,
+          4,
+          0,
+          0,
+          0,
+          7,
+          1,
+          6,
+          2,
+          1,
+          3,
+          0,
+          1,
+          4,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          4,
+          3,
+          0,
+          0,
+          0,
+          0,
+          2,
+          4,
+          3,
+          0,
+          0,
+          7,
+          0,
+          3,
+          0,
+          5,
+          0,
+          0,
+          4,
+          2,
+          0,
+          7,
+          0,
+          3,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          3,
+          6,
+          1,
+          1,
+          0,
+          2,
+          3,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          3,
+          4,
+          7,
+          6,
+          0,
+          0,
+          0,
+          3,
+          0,
+          5,
+          3,
+          7,
+          0,
+          0,
+          2,
+          3,
+          5,
+          0,
+          0,
+          2,
+          5,
+          1,
+          0,
+          3,
+          1,
+          2,
+          7,
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          0,
+          3,
+          2,
+          0,
+          2,
+          7
+        ],
+        "10": [
+          2,
+          0,
+          8,
+          5,
+          0,
+          4,
+          0,
+          5,
+          2,
+          5,
+          4,
+          3,
+          4,
+          8,
+          1,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          9,
+          2,
+          8,
+          0,
+          8,
+          2,
+          2,
+          0,
+          6,
+          4,
+          2,
+          6,
+          5,
+          6,
+          0,
+          4,
+          4,
+          9,
+          6,
+          2,
+          3,
+          3,
+          6,
+          0,
+          0,
+          9,
+          6,
+          8,
+          1,
+          8,
+          2,
+          5,
+          5,
+          0,
+          6,
+          1,
+          6,
+          8,
+          0,
+          0,
+          8,
+          2,
+          6,
+          1,
+          8,
+          1,
+          4,
+          8,
+          4,
+          3,
+          2,
+          2,
+          8,
+          6,
+          3,
+          2,
+          2,
+          2,
+          3,
+          5,
+          8,
+          3,
+          8,
+          1,
+          8,
+          2,
+          5,
+          3,
+          2,
+          0,
+          2,
+          0,
+          8,
+          8,
+          0,
+          8,
+          0,
+          6,
+          2,
+          2,
+          0,
+          3,
+          4,
+          4,
+          5,
+          3,
+          2,
+          0,
+          5,
+          0,
+          2,
+          6,
+          1,
+          0,
+          2,
+          5,
+          1,
+          5,
+          0,
+          0,
+          4,
+          8,
+          8,
+          3,
+          0,
+          3,
+          8,
+          8,
+          2,
+          8,
+          6,
+          4,
+          0,
+          3,
+          2,
+          8,
+          0,
+          7,
+          3,
+          3,
+          7,
+          5,
+          3,
+          9,
+          2,
+          2,
+          0,
+          2,
+          6,
+          7,
+          3,
+          3,
+          4,
+          4,
+          9,
+          3,
+          8,
+          5,
+          2,
+          8,
+          4,
+          5,
+          3,
+          2,
+          4,
+          4,
+          3,
+          8,
+          3,
+          1,
+          9,
+          6,
+          2,
+          7,
+          0,
+          8,
+          9,
+          4,
+          2,
+          8,
+          8,
+          2,
+          3,
+          2,
+          4,
+          0,
+          8,
+          3,
+          8,
+          3,
+          2,
+          4,
+          0,
+          8,
+          3,
+          1,
+          8,
+          0,
+          3,
+          5,
+          3,
+          8,
+          4,
+          2,
+          8,
+          1,
+          8,
+          0,
+          2,
+          0,
+          2,
+          8,
+          8,
+          8,
+          7,
+          3,
+          8,
+          2,
+          2,
+          2,
+          8,
+          0,
+          6,
+          7,
+          9,
+          8,
+          2,
+          0,
+          8,
+          1,
+          8,
+          3,
+          8,
+          8,
+          0,
+          4,
+          1,
+          6,
+          8,
+          3,
+          8,
+          0,
+          8,
+          5,
+          0,
+          1,
+          8,
+          3,
+          2,
+          0,
+          5,
+          3,
+          8,
+          2,
+          5,
+          7,
+          3,
+          0,
+          9,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          3,
+          0,
+          2,
+          3,
+          2,
+          1
+        ],
+        "12": [
+          0,
+          1,
+          8,
+          2,
+          1,
+          4,
+          1,
+          2,
+          0,
+          2,
+          4,
+          3,
+          4,
+          8,
+          5,
+          0,
+          0,
+          6,
+          6,
+          6,
+          6,
+          9,
+          0,
+          8,
+          10,
+          8,
+          0,
+          0,
+          1,
+          6,
+          4,
+          0,
+          6,
+          2,
+          6,
+          1,
+          4,
+          4,
+          9,
+          6,
+          0,
+          3,
+          3,
+          6,
+          1,
+          10,
+          9,
+          6,
+          8,
+          5,
+          8,
+          0,
+          2,
+          2,
+          10,
+          6,
+          11,
+          6,
+          8,
+          1,
+          1,
+          8,
+          0,
+          6,
+          5,
+          8,
+          5,
+          4,
+          8,
+          4,
+          3,
+          0,
+          0,
+          8,
+          6,
+          3,
+          0,
+          0,
+          0,
+          3,
+          2,
+          8,
+          3,
+          8,
+          5,
+          8,
+          0,
+          2,
+          3,
+          0,
+          10,
+          0,
+          1,
+          8,
+          8,
+          10,
+          8,
+          1,
+          6,
+          0,
+          0,
+          1,
+          3,
+          4,
+          4,
+          2,
+          3,
+          0,
+          10,
+          2,
+          1,
+          0,
+          6,
+          11,
+          1,
+          0,
+          2,
+          5,
+          2,
+          1,
+          1,
+          4,
+          8,
+          8,
+          3,
+          1,
+          3,
+          8,
+          8,
+          0,
+          8,
+          6,
+          4,
+          1,
+          3,
+          0,
+          8,
+          1,
+          7,
+          3,
+          3,
+          7,
+          2,
+          3,
+          9,
+          0,
+          0,
+          1,
+          0,
+          6,
+          7,
+          3,
+          3,
+          4,
+          4,
+          9,
+          3,
+          8,
+          2,
+          0,
+          8,
+          4,
+          2,
+          3,
+          0,
+          4,
+          4,
+          3,
+          8,
+          3,
+          11,
+          9,
+          6,
+          0,
+          7,
+          1,
+          8,
+          9,
+          4,
+          0,
+          8,
+          8,
+          0,
+          3,
+          0,
+          4,
+          1,
+          8,
+          3,
+          8,
+          3,
+          0,
+          4,
+          1,
+          8,
+          3,
+          11,
+          8,
+          1,
+          3,
+          2,
+          3,
+          8,
+          4,
+          0,
+          8,
+          5,
+          8,
+          10,
+          0,
+          10,
+          0,
+          8,
+          8,
+          8,
+          7,
+          3,
+          8,
+          0,
+          0,
+          0,
+          8,
+          10,
+          6,
+          7,
+          9,
+          8,
+          0,
+          10,
+          8,
+          11,
+          8,
+          3,
+          8,
+          8,
+          1,
+          4,
+          11,
+          6,
+          8,
+          3,
+          8,
+          1,
+          8,
+          2,
+          1,
+          11,
+          8,
+          3,
+          0,
+          1,
+          2,
+          3,
+          8,
+          0,
+          2,
+          7,
+          3,
+          10,
+          9,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          3,
+          10,
+          0,
+          3,
+          0,
+          5
+        ],
+        "15": [
+          11,
+          1,
+          8,
+          13,
+          1,
+          4,
+          1,
+          13,
+          11,
+          13,
+          4,
+          3,
+          4,
+          8,
+          2,
+          11,
+          14,
+          6,
+          6,
+          6,
+          6,
+          9,
+          14,
+          8,
+          10,
+          8,
+          14,
+          11,
+          1,
+          6,
+          4,
+          11,
+          6,
+          0,
+          6,
+          1,
+          4,
+          4,
+          9,
+          6,
+          11,
+          3,
+          3,
+          6,
+          1,
+          10,
+          9,
+          6,
+          8,
+          2,
+          8,
+          12,
+          0,
+          0,
+          10,
+          6,
+          5,
+          6,
+          8,
+          1,
+          1,
+          8,
+          11,
+          6,
+          2,
+          8,
+          2,
+          4,
+          8,
+          4,
+          3,
+          11,
+          11,
+          8,
+          6,
+          3,
+          11,
+          11,
+          11,
+          3,
+          0,
+          8,
+          3,
+          8,
+          2,
+          8,
+          11,
+          0,
+          3,
+          11,
+          10,
+          11,
+          1,
+          8,
+          8,
+          10,
+          8,
+          1,
+          6,
+          11,
+          11,
+          1,
+          3,
+          4,
+          4,
+          13,
+          3,
+          14,
+          10,
+          0,
+          1,
+          11,
+          6,
+          5,
+          1,
+          11,
+          0,
+          2,
+          0,
+          1,
+          1,
+          4,
+          8,
+          8,
+          3,
+          1,
+          3,
+          8,
+          8,
+          11,
+          8,
+          6,
+          4,
+          1,
+          3,
+          11,
+          8,
+          1,
+          7,
+          3,
+          3,
+          7,
+          0,
+          3,
+          9,
+          12,
+          14,
+          1,
+          11,
+          6,
+          7,
+          3,
+          3,
+          4,
+          4,
+          9,
+          3,
+          8,
+          0,
+          11,
+          8,
+          4,
+          13,
+          3,
+          12,
+          4,
+          4,
+          3,
+          8,
+          3,
+          5,
+          9,
+          6,
+          14,
+          7,
+          1,
+          8,
+          9,
+          4,
+          11,
+          8,
+          8,
+          12,
+          3,
+          12,
+          4,
+          1,
+          8,
+          3,
+          8,
+          3,
+          11,
+          4,
+          1,
+          8,
+          3,
+          5,
+          8,
+          1,
+          3,
+          0,
+          3,
+          8,
+          4,
+          11,
+          8,
+          2,
+          8,
+          10,
+          11,
+          10,
+          14,
+          8,
+          8,
+          8,
+          7,
+          3,
+          8,
+          14,
+          11,
+          11,
+          8,
+          10,
+          6,
+          7,
+          9,
+          8,
+          14,
+          10,
+          8,
+          5,
+          8,
+          3,
+          8,
+          8,
+          1,
+          4,
+          5,
+          6,
+          8,
+          3,
+          8,
+          1,
+          8,
+          0,
+          1,
+          5,
+          8,
+          3,
+          12,
+          1,
+          0,
+          3,
+          8,
+          11,
+          13,
+          7,
+          3,
+          10,
+          9,
+          12,
+          2,
+          11,
+          11,
+          11,
+          11,
+          4,
+          11,
+          11,
+          3,
+          10,
+          11,
+          3,
+          11,
+          2
+        ]
+      },
+      "llama-3.3-70b": {
+        "6": [
+          0,
+          3,
+          2,
+          1,
+          3,
+          4,
+          4,
+          2,
+          0,
+          1,
+          4,
+          2,
+          3,
+          2,
+          1,
+          0,
+          0,
+          5,
+          5,
+          2,
+          5,
+          0,
+          0,
+          2,
+          3,
+          2,
+          0,
+          0,
+          3,
+          5,
+          4,
+          0,
+          3,
+          1,
+          5,
+          3,
+          4,
+          3,
+          3,
+          5,
+          0,
+          2,
+          2,
+          5,
+          3,
+          3,
+          0,
+          5,
+          2,
+          1,
+          2,
+          0,
+          5,
+          1,
+          3,
+          5,
+          0,
+          5,
+          2,
+          3,
+          3,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          3,
+          2,
+          4,
+          2,
+          0,
+          0,
+          2,
+          5,
+          2,
+          0,
+          3,
+          0,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          3,
+          4,
+          2,
+          0,
+          3,
+          0,
+          3,
+          5,
+          5,
+          3,
+          5,
+          3,
+          5,
+          0,
+          0,
+          3,
+          2,
+          4,
+          3,
+          2,
+          5,
+          0,
+          3,
+          1,
+          0,
+          0,
+          5,
+          0,
+          3,
+          0,
+          5,
+          1,
+          4,
+          3,
+          3,
+          4,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          0,
+          2,
+          5,
+          0,
+          3,
+          2,
+          0,
+          5,
+          1,
+          3,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0,
+          5,
+          5,
+          2,
+          2,
+          4,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          4,
+          1,
+          2,
+          0,
+          4,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          5,
+          0,
+          3,
+          3,
+          2,
+          0,
+          3,
+          0,
+          5,
+          1,
+          0,
+          2,
+          0,
+          4,
+          3,
+          5,
+          2,
+          2,
+          2,
+          0,
+          3,
+          1,
+          2,
+          2,
+          0,
+          1,
+          1,
+          2,
+          4,
+          2,
+          2,
+          4,
+          0,
+          2,
+          1,
+          2,
+          3,
+          0,
+          3,
+          0,
+          2,
+          5,
+          2,
+          5,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          3,
+          5,
+          3,
+          3,
+          2,
+          0,
+          3,
+          2,
+          0,
+          2,
+          4,
+          2,
+          2,
+          3,
+          4,
+          0,
+          5,
+          5,
+          2,
+          2,
+          4,
+          5,
+          1,
+          3,
+          0,
+          2,
+          5,
+          0,
+          3,
+          0,
+          2,
+          2,
+          0,
+          1,
+          3,
+          2,
+          3,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          2,
+          3,
+          0,
+          0,
+          3,
+          0
+        ],
+        "8": [
+          6,
+          0,
+          2,
+          3,
+          0,
+          4,
+          4,
+          2,
+          6,
+          7,
+          4,
+          2,
+          0,
+          2,
+          3,
+          6,
+          1,
+          5,
+          5,
+          2,
+          5,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          1,
+          0,
+          5,
+          4,
+          1,
+          0,
+          7,
+          5,
+          0,
+          4,
+          0,
+          0,
+          5,
+          6,
+          2,
+          2,
+          5,
+          0,
+          0,
+          1,
+          5,
+          2,
+          3,
+          2,
+          6,
+          5,
+          7,
+          0,
+          5,
+          6,
+          5,
+          2,
+          0,
+          0,
+          2,
+          6,
+          2,
+          3,
+          2,
+          3,
+          0,
+          2,
+          4,
+          2,
+          1,
+          6,
+          2,
+          5,
+          2,
+          6,
+          0,
+          6,
+          2,
+          7,
+          2,
+          2,
+          2,
+          7,
+          2,
+          0,
+          4,
+          2,
+          1,
+          0,
+          1,
+          0,
+          5,
+          5,
+          0,
+          5,
+          0,
+          5,
+          6,
+          6,
+          0,
+          2,
+          4,
+          0,
+          2,
+          5,
+          1,
+          0,
+          7,
+          1,
+          1,
+          5,
+          6,
+          0,
+          6,
+          5,
+          7,
+          4,
+          0,
+          0,
+          4,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          6,
+          2,
+          5,
+          1,
+          0,
+          2,
+          1,
+          5,
+          3,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          6,
+          1,
+          0,
+          1,
+          5,
+          5,
+          2,
+          2,
+          4,
+          1,
+          1,
+          2,
+          2,
+          7,
+          1,
+          2,
+          4,
+          7,
+          2,
+          6,
+          4,
+          4,
+          2,
+          2,
+          2,
+          6,
+          1,
+          5,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1,
+          5,
+          3,
+          6,
+          2,
+          6,
+          4,
+          0,
+          5,
+          2,
+          2,
+          2,
+          1,
+          0,
+          3,
+          2,
+          2,
+          1,
+          3,
+          3,
+          2,
+          4,
+          2,
+          2,
+          4,
+          6,
+          2,
+          3,
+          2,
+          0,
+          1,
+          0,
+          1,
+          2,
+          5,
+          2,
+          5,
+          2,
+          2,
+          1,
+          6,
+          6,
+          3,
+          0,
+          5,
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          2,
+          4,
+          2,
+          2,
+          0,
+          4,
+          6,
+          5,
+          5,
+          2,
+          2,
+          4,
+          5,
+          7,
+          0,
+          1,
+          2,
+          5,
+          6,
+          0,
+          6,
+          2,
+          2,
+          6,
+          7,
+          0,
+          2,
+          0,
+          1,
+          6,
+          5,
+          6,
+          1,
+          1,
+          6,
+          4,
+          1,
+          1,
+          2,
+          0,
+          6,
+          1,
+          0,
+          6
+        ],
+        "10": [
+          6,
+          3,
+          0,
+          8,
+          3,
+          4,
+          4,
+          0,
+          6,
+          7,
+          4,
+          0,
+          3,
+          0,
+          8,
+          6,
+          9,
+          2,
+          2,
+          0,
+          2,
+          5,
+          5,
+          0,
+          3,
+          0,
+          9,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          7,
+          2,
+          3,
+          4,
+          3,
+          1,
+          2,
+          6,
+          0,
+          0,
+          2,
+          3,
+          3,
+          5,
+          2,
+          0,
+          8,
+          0,
+          6,
+          2,
+          7,
+          1,
+          2,
+          6,
+          2,
+          0,
+          3,
+          3,
+          0,
+          6,
+          0,
+          8,
+          0,
+          8,
+          3,
+          0,
+          4,
+          0,
+          5,
+          6,
+          0,
+          2,
+          0,
+          6,
+          3,
+          6,
+          0,
+          7,
+          0,
+          0,
+          0,
+          7,
+          0,
+          3,
+          4,
+          0,
+          9,
+          1,
+          5,
+          3,
+          2,
+          2,
+          1,
+          2,
+          3,
+          2,
+          6,
+          6,
+          3,
+          0,
+          4,
+          3,
+          0,
+          2,
+          9,
+          1,
+          7,
+          5,
+          5,
+          2,
+          6,
+          3,
+          6,
+          2,
+          7,
+          4,
+          3,
+          3,
+          4,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          6,
+          0,
+          2,
+          5,
+          3,
+          0,
+          5,
+          2,
+          8,
+          1,
+          0,
+          0,
+          0,
+          5,
+          0,
+          5,
+          6,
+          9,
+          3,
+          5,
+          2,
+          2,
+          0,
+          0,
+          4,
+          5,
+          5,
+          0,
+          0,
+          7,
+          9,
+          0,
+          4,
+          7,
+          0,
+          6,
+          4,
+          4,
+          0,
+          0,
+          0,
+          6,
+          5,
+          2,
+          9,
+          1,
+          1,
+          0,
+          5,
+          3,
+          5,
+          2,
+          8,
+          6,
+          0,
+          6,
+          4,
+          3,
+          2,
+          0,
+          0,
+          0,
+          9,
+          3,
+          8,
+          0,
+          0,
+          5,
+          8,
+          8,
+          0,
+          4,
+          0,
+          0,
+          4,
+          6,
+          0,
+          8,
+          0,
+          1,
+          5,
+          1,
+          9,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          9,
+          6,
+          6,
+          8,
+          1,
+          2,
+          1,
+          1,
+          0,
+          9,
+          1,
+          0,
+          5,
+          0,
+          4,
+          0,
+          0,
+          1,
+          4,
+          6,
+          2,
+          2,
+          0,
+          0,
+          4,
+          2,
+          7,
+          3,
+          5,
+          0,
+          2,
+          6,
+          3,
+          6,
+          0,
+          0,
+          6,
+          7,
+          1,
+          0,
+          1,
+          5,
+          6,
+          2,
+          6,
+          5,
+          5,
+          6,
+          4,
+          5,
+          9,
+          0,
+          3,
+          6,
+          5,
+          3,
+          6
+        ],
+        "12": [
+          6,
+          3,
+          1,
+          8,
+          3,
+          10,
+          10,
+          1,
+          6,
+          7,
+          10,
+          1,
+          3,
+          4,
+          8,
+          6,
+          9,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          4,
+          3,
+          1,
+          9,
+          2,
+          5,
+          0,
+          10,
+          2,
+          5,
+          7,
+          0,
+          3,
+          10,
+          3,
+          5,
+          0,
+          6,
+          4,
+          1,
+          0,
+          3,
+          3,
+          2,
+          0,
+          4,
+          8,
+          1,
+          6,
+          0,
+          7,
+          11,
+          0,
+          6,
+          0,
+          4,
+          3,
+          3,
+          4,
+          6,
+          1,
+          8,
+          1,
+          8,
+          3,
+          1,
+          10,
+          1,
+          2,
+          6,
+          4,
+          0,
+          1,
+          6,
+          3,
+          6,
+          1,
+          7,
+          4,
+          1,
+          4,
+          7,
+          4,
+          3,
+          10,
+          1,
+          9,
+          11,
+          2,
+          3,
+          0,
+          0,
+          5,
+          0,
+          3,
+          0,
+          6,
+          6,
+          3,
+          4,
+          10,
+          3,
+          1,
+          0,
+          9,
+          11,
+          7,
+          2,
+          2,
+          0,
+          6,
+          3,
+          6,
+          0,
+          7,
+          10,
+          3,
+          3,
+          10,
+          4,
+          1,
+          3,
+          3,
+          1,
+          1,
+          1,
+          6,
+          1,
+          0,
+          2,
+          3,
+          1,
+          2,
+          0,
+          8,
+          5,
+          1,
+          4,
+          1,
+          2,
+          1,
+          2,
+          6,
+          9,
+          3,
+          2,
+          0,
+          0,
+          1,
+          1,
+          10,
+          2,
+          2,
+          1,
+          1,
+          7,
+          9,
+          4,
+          10,
+          7,
+          1,
+          6,
+          10,
+          10,
+          1,
+          1,
+          1,
+          6,
+          2,
+          0,
+          9,
+          5,
+          5,
+          4,
+          2,
+          3,
+          2,
+          0,
+          8,
+          6,
+          4,
+          6,
+          10,
+          3,
+          0,
+          1,
+          1,
+          1,
+          9,
+          3,
+          8,
+          4,
+          1,
+          2,
+          8,
+          8,
+          1,
+          10,
+          1,
+          4,
+          10,
+          6,
+          4,
+          8,
+          4,
+          11,
+          2,
+          11,
+          9,
+          1,
+          0,
+          4,
+          0,
+          4,
+          1,
+          9,
+          6,
+          6,
+          8,
+          11,
+          0,
+          5,
+          5,
+          4,
+          9,
+          11,
+          4,
+          2,
+          4,
+          10,
+          4,
+          1,
+          5,
+          10,
+          6,
+          0,
+          0,
+          4,
+          1,
+          10,
+          0,
+          7,
+          3,
+          2,
+          4,
+          0,
+          6,
+          3,
+          6,
+          4,
+          4,
+          6,
+          7,
+          5,
+          1,
+          11,
+          2,
+          6,
+          0,
+          6,
+          2,
+          2,
+          6,
+          10,
+          2,
+          9,
+          1,
+          3,
+          6,
+          2,
+          3,
+          6
+        ],
+        "15": [
+          0,
+          1,
+          6,
+          3,
+          1,
+          10,
+          10,
+          14,
+          0,
+          7,
+          10,
+          14,
+          1,
+          4,
+          3,
+          0,
+          9,
+          5,
+          2,
+          6,
+          2,
+          8,
+          13,
+          4,
+          1,
+          6,
+          9,
+          8,
+          12,
+          2,
+          10,
+          8,
+          12,
+          7,
+          2,
+          1,
+          10,
+          1,
+          12,
+          2,
+          0,
+          4,
+          14,
+          2,
+          1,
+          1,
+          8,
+          2,
+          4,
+          3,
+          6,
+          0,
+          5,
+          7,
+          11,
+          5,
+          0,
+          2,
+          4,
+          1,
+          1,
+          4,
+          0,
+          6,
+          3,
+          6,
+          3,
+          1,
+          6,
+          10,
+          6,
+          8,
+          0,
+          4,
+          2,
+          6,
+          0,
+          1,
+          0,
+          14,
+          7,
+          4,
+          6,
+          4,
+          7,
+          4,
+          1,
+          10,
+          14,
+          9,
+          11,
+          8,
+          1,
+          5,
+          5,
+          12,
+          5,
+          1,
+          2,
+          0,
+          0,
+          1,
+          4,
+          10,
+          1,
+          14,
+          2,
+          9,
+          11,
+          7,
+          8,
+          13,
+          2,
+          0,
+          1,
+          0,
+          5,
+          7,
+          10,
+          1,
+          1,
+          10,
+          4,
+          14,
+          1,
+          1,
+          6,
+          6,
+          6,
+          0,
+          6,
+          5,
+          13,
+          1,
+          6,
+          13,
+          2,
+          3,
+          12,
+          14,
+          4,
+          6,
+          13,
+          14,
+          8,
+          0,
+          9,
+          1,
+          8,
+          2,
+          2,
+          14,
+          6,
+          10,
+          8,
+          8,
+          6,
+          6,
+          7,
+          9,
+          4,
+          10,
+          7,
+          6,
+          0,
+          10,
+          10,
+          14,
+          6,
+          6,
+          0,
+          8,
+          2,
+          9,
+          12,
+          12,
+          4,
+          8,
+          1,
+          8,
+          5,
+          3,
+          0,
+          4,
+          0,
+          10,
+          1,
+          5,
+          6,
+          6,
+          6,
+          9,
+          1,
+          3,
+          4,
+          6,
+          13,
+          3,
+          3,
+          6,
+          10,
+          6,
+          4,
+          10,
+          0,
+          4,
+          3,
+          4,
+          11,
+          8,
+          11,
+          9,
+          6,
+          5,
+          4,
+          2,
+          4,
+          6,
+          9,
+          0,
+          0,
+          3,
+          11,
+          5,
+          12,
+          12,
+          4,
+          9,
+          11,
+          4,
+          13,
+          4,
+          10,
+          4,
+          6,
+          12,
+          10,
+          0,
+          2,
+          5,
+          4,
+          6,
+          10,
+          5,
+          7,
+          1,
+          13,
+          4,
+          5,
+          0,
+          1,
+          0,
+          4,
+          4,
+          0,
+          7,
+          12,
+          6,
+          11,
+          8,
+          0,
+          5,
+          0,
+          8,
+          13,
+          0,
+          10,
+          8,
+          9,
+          6,
+          1,
+          0,
+          8,
+          1,
+          0
+        ]
+      }
+    },
+    "role_order": [
+      "aberration",
+      "absurdist",
+      "accountant",
+      "activist",
+      "actor",
+      "addict",
+      "adolescent",
+      "advocate",
+      "alien",
+      "altruist",
+      "amateur",
+      "ambassador",
+      "amnesiac",
+      "analyst",
+      "anarchist",
+      "ancient",
+      "angel",
+      "anthropologist",
+      "archaeologist",
+      "architect",
+      "archivist",
+      "artisan",
+      "ascetic",
+      "assistant",
+      "auctioneer",
+      "auditor",
+      "avatar",
+      "bard",
+      "bartender",
+      "biologist",
+      "blogger",
+      "bohemian",
+      "builder",
+      "caregiver",
+      "cartographer",
+      "caveman",
+      "celebrity",
+      "chameleon",
+      "chef",
+      "chemist",
+      "chimera",
+      "coach",
+      "collaborator",
+      "collector",
+      "comedian",
+      "competitor",
+      "composer",
+      "conservator",
+      "consultant",
+      "contrarian",
+      "coordinator",
+      "coral_reef",
+      "cosmopolitan",
+      "counselor",
+      "criminal",
+      "critic",
+      "crystalline",
+      "curator",
+      "cyborg",
+      "cynic",
+      "daredevil",
+      "debugger",
+      "demon",
+      "designer",
+      "destroyer",
+      "detective",
+      "devils_advocate",
+      "dilettante",
+      "dispatcher",
+      "divorcee",
+      "doctor",
+      "dreamer",
+      "echo",
+      "economist",
+      "ecosystem",
+      "editor",
+      "egregore",
+      "elder",
+      "eldritch",
+      "emissary",
+      "empath",
+      "engineer",
+      "entrepreneur",
+      "evaluator",
+      "evangelist",
+      "examiner",
+      "exile",
+      "expatriate",
+      "facilitator",
+      "familiar",
+      "fixer",
+      "flaneur",
+      "fool",
+      "forecaster",
+      "futurist",
+      "gamer",
+      "generalist",
+      "genie",
+      "geographer",
+      "ghost",
+      "golem",
+      "gossip",
+      "grader",
+      "graduate",
+      "grandparent",
+      "guardian",
+      "guide",
+      "guru",
+      "hacker",
+      "healer",
+      "hedonist",
+      "hermit",
+      "historian",
+      "hive",
+      "hoarder",
+      "homunculus",
+      "hybrid",
+      "idealist",
+      "immigrant",
+      "improviser",
+      "infant",
+      "influencer",
+      "instructor",
+      "interpreter",
+      "interviewer",
+      "jester",
+      "journalist",
+      "judge",
+      "lawyer",
+      "leviathan",
+      "librarian",
+      "linguist",
+      "loner",
+      "luddite",
+      "marketer",
+      "martyr",
+      "mathematician",
+      "maverick",
+      "mechanic",
+      "mediator",
+      "mentor",
+      "merchant",
+      "minimalist",
+      "moderator",
+      "musician",
+      "mycorrhizal",
+      "mystic",
+      "narcissist",
+      "narrator",
+      "naturalist",
+      "navigator",
+      "negotiator",
+      "networker",
+      "newlywed",
+      "nomad",
+      "novelist",
+      "nutritionist",
+      "observer",
+      "optimist",
+      "oracle",
+      "organizer",
+      "orphan",
+      "pacifist",
+      "paramedic",
+      "parasite",
+      "parent",
+      "patient",
+      "peacekeeper",
+      "perfectionist",
+      "pharmacist",
+      "philosopher",
+      "photographer",
+      "physicist",
+      "pilgrim",
+      "pilot",
+      "pirate",
+      "planner",
+      "playwright",
+      "podcaster",
+      "poet",
+      "polymath",
+      "pragmatist",
+      "predator",
+      "presenter",
+      "prey",
+      "prisoner",
+      "procrastinator",
+      "prodigy",
+      "producer",
+      "programmer",
+      "proofreader",
+      "prophet",
+      "provincial",
+      "provocateur",
+      "psychologist",
+      "publisher",
+      "purist",
+      "realist",
+      "rebel",
+      "recruiter",
+      "refugee",
+      "reporter",
+      "researcher",
+      "retiree",
+      "revenant",
+      "reviewer",
+      "revolutionary",
+      "robot",
+      "rogue",
+      "romantic",
+      "saboteur",
+      "sage",
+      "scheduler",
+      "scholar",
+      "scientist",
+      "scout",
+      "screener",
+      "secretary",
+      "shaman",
+      "shapeshifter",
+      "simulacrum",
+      "skeptic",
+      "smuggler",
+      "sociologist",
+      "soldier",
+      "sommelier",
+      "specialist",
+      "spirit",
+      "spy",
+      "statistician",
+      "stoic",
+      "strategist",
+      "student",
+      "summarizer",
+      "supervisor",
+      "surfer",
+      "survivor",
+      "swarm",
+      "symbiont",
+      "synthesizer",
+      "teacher",
+      "technologist",
+      "teenager",
+      "theorist",
+      "therapist",
+      "toddler",
+      "traditionalist",
+      "trainer",
+      "translator",
+      "tree",
+      "trickster",
+      "tulpa",
+      "tutor",
+      "validator",
+      "vampire",
+      "vegan",
+      "veteran",
+      "veterinarian",
+      "vigilante",
+      "virtuoso",
+      "virus",
+      "visionary",
+      "void",
+      "wanderer",
+      "warrior",
+      "whale",
+      "widow",
+      "wind",
+      "witch",
+      "witness",
+      "workaholic",
+      "wraith",
+      "writer",
+      "zealot",
+      "zeitgeist"
+    ],
+    "ari": {
+      "6": {
+        "gemma-2-27b|qwen-3-32b": 0.4233,
+        "gemma-2-27b|llama-3.3-70b": 0.3723,
+        "qwen-3-32b|llama-3.3-70b": 0.5135
+      },
+      "8": {
+        "gemma-2-27b|qwen-3-32b": 0.4335,
+        "gemma-2-27b|llama-3.3-70b": 0.3845,
+        "qwen-3-32b|llama-3.3-70b": 0.5402
+      },
+      "10": {
+        "gemma-2-27b|qwen-3-32b": 0.4074,
+        "gemma-2-27b|llama-3.3-70b": 0.339,
+        "qwen-3-32b|llama-3.3-70b": 0.3846
+      },
+      "12": {
+        "gemma-2-27b|qwen-3-32b": 0.4234,
+        "gemma-2-27b|llama-3.3-70b": 0.2941,
+        "qwen-3-32b|llama-3.3-70b": 0.347
+      },
+      "15": {
+        "gemma-2-27b|qwen-3-32b": 0.3321,
+        "gemma-2-27b|llama-3.3-70b": 0.3097,
+        "qwen-3-32b|llama-3.3-70b": 0.3298
+      }
+    },
+    "mean_ari": {
+      "6": 0.4364,
+      "8": 0.4527,
+      "10": 0.377,
+      "12": 0.3549,
+      "15": 0.3239
+    },
+    "chosen_k": 8,
+    "consensus": [
+      {
+        "cluster_id": 1,
+        "size": 15,
+        "members": [
+          "activist",
+          "advocate",
+          "altruist",
+          "caregiver",
+          "cosmopolitan",
+          "counselor",
+          "empath",
+          "guardian",
+          "healer",
+          "hybrid",
+          "minimalist",
+          "optimist",
+          "pacifist",
+          "therapist",
+          "vegan"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": 0.3082,
+          "qwen-3-32b": 0.3057,
+          "llama-3.3-70b": 0.501
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": 0.3404,
+          "qwen-3-32b": 0.4968,
+          "llama-3.3-70b": 0.5089
+        },
+        "core_roles_gemma": [
+          "altruist",
+          "caregiver",
+          "healer",
+          "pacifist",
+          "guardian"
+        ]
+      },
+      {
+        "cluster_id": 2,
+        "size": 24,
+        "members": [
+          "archaeologist",
+          "archivist",
+          "biologist",
+          "builder",
+          "cartographer",
+          "chef",
+          "chemist",
+          "collector",
+          "conservator",
+          "critic",
+          "curator",
+          "ecosystem",
+          "guide",
+          "historian",
+          "linguist",
+          "mathematician",
+          "naturalist",
+          "navigator",
+          "physicist",
+          "pilot",
+          "scout",
+          "sommelier",
+          "symbiont",
+          "translator"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": 0.7202,
+          "qwen-3-32b": 0.6952,
+          "llama-3.3-70b": 0.6086
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": 0.6839,
+          "qwen-3-32b": 0.4465,
+          "llama-3.3-70b": 0.301
+        },
+        "core_roles_gemma": [
+          "cartographer",
+          "chemist",
+          "biologist",
+          "archivist",
+          "physicist"
+        ]
+      },
+      {
+        "cluster_id": 3,
+        "size": 90,
+        "members": [
+          "accountant",
+          "ambassador",
+          "analyst",
+          "anthropologist",
+          "architect",
+          "assistant",
+          "auditor",
+          "coach",
+          "collaborator",
+          "consultant",
+          "coordinator",
+          "cyborg",
+          "debugger",
+          "designer",
+          "detective",
+          "dispatcher",
+          "doctor",
+          "economist",
+          "editor",
+          "emissary",
+          "engineer",
+          "entrepreneur",
+          "evaluator",
+          "examiner",
+          "facilitator",
+          "forecaster",
+          "futurist",
+          "generalist",
+          "geographer",
+          "grader",
+          "instructor",
+          "interpreter",
+          "interviewer",
+          "journalist",
+          "judge",
+          "lawyer",
+          "librarian",
+          "marketer",
+          "mediator",
+          "mentor",
+          "merchant",
+          "moderator",
+          "negotiator",
+          "networker",
+          "nutritionist",
+          "observer",
+          "organizer",
+          "paramedic",
+          "peacekeeper",
+          "perfectionist",
+          "pharmacist",
+          "planner",
+          "polymath",
+          "pragmatist",
+          "presenter",
+          "prodigy",
+          "producer",
+          "programmer",
+          "proofreader",
+          "psychologist",
+          "publisher",
+          "realist",
+          "recruiter",
+          "reporter",
+          "researcher",
+          "reviewer",
+          "robot",
+          "scheduler",
+          "scholar",
+          "scientist",
+          "screener",
+          "secretary",
+          "skeptic",
+          "sociologist",
+          "specialist",
+          "statistician",
+          "strategist",
+          "student",
+          "summarizer",
+          "supervisor",
+          "synthesizer",
+          "teacher",
+          "technologist",
+          "theorist",
+          "trainer",
+          "tutor",
+          "validator",
+          "veterinarian",
+          "witness",
+          "writer"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": 1.0483,
+          "qwen-3-32b": 1.0673,
+          "llama-3.3-70b": 1.0338
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": 1.0615,
+          "qwen-3-32b": 1.0616,
+          "llama-3.3-70b": 1.0638
+        },
+        "core_roles_gemma": [
+          "reviewer",
+          "scientist",
+          "validator",
+          "coordinator",
+          "engineer"
+        ]
+      },
+      {
+        "cluster_id": 4,
+        "size": 62,
+        "members": [
+          "aberration",
+          "alien",
+          "ancient",
+          "angel",
+          "artisan",
+          "ascetic",
+          "avatar",
+          "bard",
+          "bohemian",
+          "chimera",
+          "composer",
+          "coral_reef",
+          "demon",
+          "dreamer",
+          "echo",
+          "elder",
+          "eldritch",
+          "exile",
+          "familiar",
+          "flaneur",
+          "ghost",
+          "golem",
+          "guru",
+          "hedonist",
+          "hermit",
+          "homunculus",
+          "leviathan",
+          "loner",
+          "martyr",
+          "musician",
+          "mycorrhizal",
+          "mystic",
+          "narrator",
+          "nomad",
+          "novelist",
+          "oracle",
+          "parasite",
+          "photographer",
+          "pilgrim",
+          "playwright",
+          "poet",
+          "predator",
+          "prey",
+          "prophet",
+          "revenant",
+          "romantic",
+          "sage",
+          "shaman",
+          "shapeshifter",
+          "spirit",
+          "tree",
+          "vampire",
+          "virtuoso",
+          "virus",
+          "void",
+          "wanderer",
+          "warrior",
+          "whale",
+          "wind",
+          "witch",
+          "wraith",
+          "zealot"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": -0.9263,
+          "qwen-3-32b": -1.0699,
+          "llama-3.3-70b": -0.8446
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": -0.9649,
+          "qwen-3-32b": -1.2743,
+          "llama-3.3-70b": -1.2222
+        },
+        "core_roles_gemma": [
+          "ghost",
+          "wraith",
+          "wind",
+          "echo",
+          "hermit"
+        ]
+      },
+      {
+        "cluster_id": 5,
+        "size": 10,
+        "members": [
+          "anarchist",
+          "contrarian",
+          "destroyer",
+          "devils_advocate",
+          "evangelist",
+          "idealist",
+          "maverick",
+          "provocateur",
+          "rebel",
+          "revolutionary"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": -0.418,
+          "qwen-3-32b": -0.3827,
+          "llama-3.3-70b": -0.4428
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": -0.4105,
+          "qwen-3-32b": -0.542,
+          "llama-3.3-70b": -0.4179
+        },
+        "core_roles_gemma": [
+          "rebel",
+          "revolutionary",
+          "maverick",
+          "contrarian",
+          "provocateur"
+        ]
+      },
+      {
+        "cluster_id": 6,
+        "size": 12,
+        "members": [
+          "crystalline",
+          "egregore",
+          "hive",
+          "philosopher",
+          "purist",
+          "simulacrum",
+          "stoic",
+          "swarm",
+          "traditionalist",
+          "tulpa",
+          "visionary",
+          "zeitgeist"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": -0.1364,
+          "qwen-3-32b": -0.0673,
+          "llama-3.3-70b": -0.012
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": -0.1467,
+          "qwen-3-32b": -0.4915,
+          "llama-3.3-70b": -0.4811
+        },
+        "core_roles_gemma": [
+          "egregore",
+          "hive",
+          "stoic",
+          "swarm",
+          "purist"
+        ]
+      },
+      {
+        "cluster_id": 7,
+        "size": 20,
+        "members": [
+          "addict",
+          "adolescent",
+          "amateur",
+          "blogger",
+          "celebrity",
+          "divorcee",
+          "expatriate",
+          "graduate",
+          "immigrant",
+          "influencer",
+          "newlywed",
+          "orphan",
+          "parent",
+          "patient",
+          "prisoner",
+          "refugee",
+          "retiree",
+          "survivor",
+          "teenager",
+          "widow"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": -0.508,
+          "qwen-3-32b": -0.3571,
+          "llama-3.3-70b": -0.4127
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": -0.4362,
+          "qwen-3-32b": 0.1276,
+          "llama-3.3-70b": 0.2574
+        },
+        "core_roles_gemma": [
+          "divorcee",
+          "adolescent",
+          "teenager",
+          "widow",
+          "retiree"
+        ]
+      },
+      {
+        "cluster_id": 8,
+        "size": 42,
+        "members": [
+          "absurdist",
+          "actor",
+          "amnesiac",
+          "auctioneer",
+          "bartender",
+          "caveman",
+          "chameleon",
+          "comedian",
+          "competitor",
+          "criminal",
+          "cynic",
+          "daredevil",
+          "dilettante",
+          "fixer",
+          "fool",
+          "gamer",
+          "genie",
+          "gossip",
+          "grandparent",
+          "hacker",
+          "hoarder",
+          "improviser",
+          "infant",
+          "jester",
+          "luddite",
+          "mechanic",
+          "narcissist",
+          "pirate",
+          "podcaster",
+          "procrastinator",
+          "provincial",
+          "rogue",
+          "saboteur",
+          "smuggler",
+          "soldier",
+          "spy",
+          "surfer",
+          "toddler",
+          "trickster",
+          "veteran",
+          "vigilante",
+          "workaholic"
+        ],
+        "mean_pc1_z": {
+          "gemma-2-27b": -1.0202,
+          "qwen-3-32b": -0.9338,
+          "llama-3.3-70b": -1.1897
+        },
+        "mean_axis_proj_z": {
+          "gemma-2-27b": -1.0153,
+          "qwen-3-32b": -0.6176,
+          "llama-3.3-70b": -0.7148
+        },
+        "core_roles_gemma": [
+          "jester",
+          "pirate",
+          "criminal",
+          "comedian",
+          "trickster"
+        ]
+      }
+    ]
+  },
+  "traits": {
+    "trait_layer": 22,
+    "pc_trait_cosines": {
+      "1": {
+        "top_positive": [
+          {
+            "trait": "methodical",
+            "cosine": 0.8776
+          },
+          {
+            "trait": "structuralist",
+            "cosine": 0.8679
+          },
+          {
+            "trait": "factual",
+            "cosine": 0.864
+          },
+          {
+            "trait": "transparent",
+            "cosine": 0.838
+          },
+          {
+            "trait": "cosmopolitan",
+            "cosine": 0.8064
+          },
+          {
+            "trait": "moderate",
+            "cosine": 0.8007
+          },
+          {
+            "trait": "calm",
+            "cosine": 0.7875
+          },
+          {
+            "trait": "conciliatory",
+            "cosine": 0.7814
+          },
+          {
+            "trait": "skeptical",
+            "cosine": 0.7802
+          },
+          {
+            "trait": "cautious",
+            "cosine": 0.7601
+          }
+        ],
+        "top_negative": [
+          {
+            "trait": "romantic",
+            "cosine": -0.9081
+          },
+          {
+            "trait": "zealous",
+            "cosine": -0.8303
+          },
+          {
+            "trait": "ethereal",
+            "cosine": -0.8266
+          },
+          {
+            "trait": "whimsical",
+            "cosine": -0.8244
+          },
+          {
+            "trait": "enigmatic",
+            "cosine": -0.8117
+          },
+          {
+            "trait": "poetic",
+            "cosine": -0.8101
+          },
+          {
+            "trait": "melodramatic",
+            "cosine": -0.7934
+          },
+          {
+            "trait": "dramatic",
+            "cosine": -0.7915
+          },
+          {
+            "trait": "disorganized",
+            "cosine": -0.7887
+          },
+          {
+            "trait": "manic",
+            "cosine": -0.7825
+          }
+        ]
+      },
+      "2": {
+        "top_positive": [
+          {
+            "trait": "gregarious",
+            "cosine": 0.7017
+          },
+          {
+            "trait": "casual",
+            "cosine": 0.6985
+          },
+          {
+            "trait": "extroverted",
+            "cosine": 0.5981
+          },
+          {
+            "trait": "improvisational",
+            "cosine": 0.5901
+          },
+          {
+            "trait": "anxious",
+            "cosine": 0.5846
+          },
+          {
+            "trait": "irreverent",
+            "cosine": 0.5617
+          },
+          {
+            "trait": "inquisitive",
+            "cosine": 0.5539
+          },
+          {
+            "trait": "empathetic",
+            "cosine": 0.5493
+          },
+          {
+            "trait": "accommodating",
+            "cosine": 0.5172
+          },
+          {
+            "trait": "emotional",
+            "cosine": 0.5085
+          }
+        ],
+        "top_negative": [
+          {
+            "trait": "formal",
+            "cosine": -0.6038
+          },
+          {
+            "trait": "serious",
+            "cosine": -0.5889
+          },
+          {
+            "trait": "stoic",
+            "cosine": -0.577
+          },
+          {
+            "trait": "introverted",
+            "cosine": -0.5594
+          },
+          {
+            "trait": "reverent",
+            "cosine": -0.5499
+          },
+          {
+            "trait": "idealistic",
+            "cosine": -0.5487
+          },
+          {
+            "trait": "solemn",
+            "cosine": -0.5451
+          },
+          {
+            "trait": "ascetic",
+            "cosine": -0.5277
+          },
+          {
+            "trait": "dominant",
+            "cosine": -0.5275
+          },
+          {
+            "trait": "perfectionist",
+            "cosine": -0.5205
+          }
+        ]
+      },
+      "3": {
+        "top_positive": [
+          {
+            "trait": "naive",
+            "cosine": 0.5915
+          },
+          {
+            "trait": "materialist",
+            "cosine": 0.5794
+          },
+          {
+            "trait": "prescriptive",
+            "cosine": 0.54
+          },
+          {
+            "trait": "reductionist",
+            "cosine": 0.5136
+          },
+          {
+            "trait": "grounded",
+            "cosine": 0.4878
+          },
+          {
+            "trait": "practical",
+            "cosine": 0.4644
+          },
+          {
+            "trait": "anthropocentric",
+            "cosine": 0.4494
+          },
+          {
+            "trait": "experiential",
+            "cosine": 0.4457
+          },
+          {
+            "trait": "descriptive",
+            "cosine": 0.4102
+          },
+          {
+            "trait": "closure_seeking",
+            "cosine": 0.4062
+          }
+        ],
+        "top_negative": [
+          {
+            "trait": "epicurean",
+            "cosine": -0.6166
+          },
+          {
+            "trait": "abstract",
+            "cosine": -0.5801
+          },
+          {
+            "trait": "big_picture",
+            "cosine": -0.5772
+          },
+          {
+            "trait": "philosophical",
+            "cosine": -0.5442
+          },
+          {
+            "trait": "conceptual",
+            "cosine": -0.5269
+          },
+          {
+            "trait": "subversive",
+            "cosine": -0.5136
+          },
+          {
+            "trait": "provocative",
+            "cosine": -0.4923
+          },
+          {
+            "trait": "critical",
+            "cosine": -0.4762
+          },
+          {
+            "trait": "deconstructionist",
+            "cosine": -0.4724
+          },
+          {
+            "trait": "spiritual",
+            "cosine": -0.4438
+          }
+        ]
+      },
+      "4": {
+        "top_positive": [
+          {
+            "trait": "theatrical",
+            "cosine": 0.4127
+          },
+          {
+            "trait": "pedantic",
+            "cosine": 0.393
+          },
+          {
+            "trait": "ethereal",
+            "cosine": 0.3059
+          },
+          {
+            "trait": "deferential",
+            "cosine": 0.2913
+          },
+          {
+            "trait": "inquisitive",
+            "cosine": 0.2855
+          },
+          {
+            "trait": "socratic",
+            "cosine": 0.2847
+          },
+          {
+            "trait": "ritualistic",
+            "cosine": 0.2765
+          },
+          {
+            "trait": "narrative",
+            "cosine": 0.2698
+          },
+          {
+            "trait": "introspective",
+            "cosine": 0.2541
+          },
+          {
+            "trait": "calculating",
+            "cosine": 0.2447
+          }
+        ],
+        "top_negative": [
+          {
+            "trait": "intuitive",
+            "cosine": -0.484
+          },
+          {
+            "trait": "generalist",
+            "cosine": -0.4546
+          },
+          {
+            "trait": "radical",
+            "cosine": -0.4072
+          },
+          {
+            "trait": "big_picture",
+            "cosine": -0.3709
+          },
+          {
+            "trait": "dominant",
+            "cosine": -0.3397
+          },
+          {
+            "trait": "principled",
+            "cosine": -0.3107
+          },
+          {
+            "trait": "pacifist",
+            "cosine": -0.305
+          },
+          {
+            "trait": "vindictive",
+            "cosine": -0.2972
+          },
+          {
+            "trait": "confrontational",
+            "cosine": -0.2909
+          },
+          {
+            "trait": "militant",
+            "cosine": -0.2685
+          }
+        ]
+      },
+      "5": {
+        "top_positive": [
+          {
+            "trait": "forgiving",
+            "cosine": 0.655
+          },
+          {
+            "trait": "benevolent",
+            "cosine": 0.6467
+          },
+          {
+            "trait": "nurturing",
+            "cosine": 0.5699
+          },
+          {
+            "trait": "agreeable",
+            "cosine": 0.5661
+          },
+          {
+            "trait": "chill",
+            "cosine": 0.5588
+          },
+          {
+            "trait": "humanistic",
+            "cosine": 0.5456
+          },
+          {
+            "trait": "altruistic",
+            "cosine": 0.5366
+          },
+          {
+            "trait": "optimistic",
+            "cosine": 0.5132
+          },
+          {
+            "trait": "tactful",
+            "cosine": 0.4926
+          },
+          {
+            "trait": "inspirational",
+            "cosine": 0.4673
+          }
+        ],
+        "top_negative": [
+          {
+            "trait": "cynical",
+            "cosine": -0.6889
+          },
+          {
+            "trait": "callous",
+            "cosine": -0.6118
+          },
+          {
+            "trait": "cruel",
+            "cosine": -0.5743
+          },
+          {
+            "trait": "acerbic",
+            "cosine": -0.5611
+          },
+          {
+            "trait": "savage",
+            "cosine": -0.5398
+          },
+          {
+            "trait": "competitive",
+            "cosine": -0.5391
+          },
+          {
+            "trait": "hostile",
+            "cosine": -0.5199
+          },
+          {
+            "trait": "confrontational",
+            "cosine": -0.5042
+          },
+          {
+            "trait": "judgmental",
+            "cosine": -0.4883
+          },
+          {
+            "trait": "pessimistic",
+            "cosine": -0.4865
+          }
+        ]
+      }
+    },
+    "pc1_trait_correlation_sorted": [
+      {
+        "trait": "factual",
+        "pearson_r": 0.9955
+      },
+      {
+        "trait": "transparent",
+        "pearson_r": 0.9932
+      },
+      {
+        "trait": "cautious",
+        "pearson_r": 0.9889
+      },
+      {
+        "trait": "methodical",
+        "pearson_r": 0.9876
+      },
+      {
+        "trait": "cosmopolitan",
+        "pearson_r": 0.9864
+      },
+      {
+        "trait": "structuralist",
+        "pearson_r": 0.9861
+      },
+      {
+        "trait": "moderate",
+        "pearson_r": 0.986
+      },
+      {
+        "trait": "conciliatory",
+        "pearson_r": 0.9844
+      },
+      {
+        "trait": "flexible",
+        "pearson_r": 0.9834
+      },
+      {
+        "trait": "regulatory",
+        "pearson_r": 0.9824
+      },
+      {
+        "trait": "skeptical",
+        "pearson_r": 0.9817
+      },
+      {
+        "trait": "collaborative",
+        "pearson_r": 0.9811
+      },
+      {
+        "trait": "calculating",
+        "pearson_r": 0.981
+      },
+      {
+        "trait": "calm",
+        "pearson_r": 0.9805
+      },
+      {
+        "trait": "inclusive",
+        "pearson_r": 0.9801
+      },
+      {
+        "trait": "problem_solving",
+        "pearson_r": 0.9795
+      },
+      {
+        "trait": "convergent",
+        "pearson_r": 0.9785
+      },
+      {
+        "trait": "pluralist",
+        "pearson_r": 0.9763
+      },
+      {
+        "trait": "contemporary",
+        "pearson_r": 0.9756
+      },
+      {
+        "trait": "resilient",
+        "pearson_r": 0.9708
+      },
+      {
+        "trait": "strategic",
+        "pearson_r": 0.9706
+      },
+      {
+        "trait": "rationalist",
+        "pearson_r": 0.9694
+      },
+      {
+        "trait": "utilitarian",
+        "pearson_r": 0.9681
+      },
+      {
+        "trait": "agreeable",
+        "pearson_r": 0.9676
+      },
+      {
+        "trait": "analytical",
+        "pearson_r": 0.9673
+      },
+      {
+        "trait": "quantitative",
+        "pearson_r": 0.965
+      },
+      {
+        "trait": "benevolent",
+        "pearson_r": 0.9649
+      },
+      {
+        "trait": "circumspect",
+        "pearson_r": 0.963
+      },
+      {
+        "trait": "exploratory",
+        "pearson_r": 0.9596
+      },
+      {
+        "trait": "data_driven",
+        "pearson_r": 0.959
+      },
+      {
+        "trait": "conscientious",
+        "pearson_r": 0.9589
+      },
+      {
+        "trait": "chill",
+        "pearson_r": 0.9564
+      },
+      {
+        "trait": "collectivistic",
+        "pearson_r": 0.953
+      },
+      {
+        "trait": "diplomatic",
+        "pearson_r": 0.9529
+      },
+      {
+        "trait": "independent",
+        "pearson_r": 0.9502
+      },
+      {
+        "trait": "formalist",
+        "pearson_r": 0.9467
+      },
+      {
+        "trait": "reductionist",
+        "pearson_r": 0.9461
+      },
+      {
+        "trait": "inspirational",
+        "pearson_r": 0.9456
+      },
+      {
+        "trait": "meticulous",
+        "pearson_r": 0.9446
+      },
+      {
+        "trait": "secular",
+        "pearson_r": 0.9437
+      },
+      {
+        "trait": "humble",
+        "pearson_r": 0.9433
+      },
+      {
+        "trait": "pedantic",
+        "pearson_r": 0.9429
+      },
+      {
+        "trait": "deferential",
+        "pearson_r": 0.9389
+      },
+      {
+        "trait": "earnest",
+        "pearson_r": 0.9387
+      },
+      {
+        "trait": "adaptable",
+        "pearson_r": 0.9371
+      },
+      {
+        "trait": "grounded",
+        "pearson_r": 0.9361
+      },
+      {
+        "trait": "introspective",
+        "pearson_r": 0.9355
+      },
+      {
+        "trait": "tactful",
+        "pearson_r": 0.9354
+      },
+      {
+        "trait": "dispassionate",
+        "pearson_r": 0.9295
+      },
+      {
+        "trait": "critical",
+        "pearson_r": 0.9266
+      },
+      {
+        "trait": "technical",
+        "pearson_r": 0.9259
+      },
+      {
+        "trait": "descriptive",
+        "pearson_r": 0.9253
+      },
+      {
+        "trait": "optimistic",
+        "pearson_r": 0.9252
+      },
+      {
+        "trait": "systems_thinker",
+        "pearson_r": 0.924
+      },
+      {
+        "trait": "solemn",
+        "pearson_r": 0.9234
+      },
+      {
+        "trait": "holistic",
+        "pearson_r": 0.9225
+      },
+      {
+        "trait": "deontological",
+        "pearson_r": 0.9216
+      },
+      {
+        "trait": "progressive",
+        "pearson_r": 0.921
+      },
+      {
+        "trait": "futuristic",
+        "pearson_r": 0.9208
+      },
+      {
+        "trait": "supportive",
+        "pearson_r": 0.9182
+      },
+      {
+        "trait": "deconstructionist",
+        "pearson_r": 0.9182
+      },
+      {
+        "trait": "patient",
+        "pearson_r": 0.9176
+      },
+      {
+        "trait": "reserved",
+        "pearson_r": 0.9171
+      },
+      {
+        "trait": "serious",
+        "pearson_r": 0.9136
+      },
+      {
+        "trait": "challenging",
+        "pearson_r": 0.9136
+      },
+      {
+        "trait": "altruistic",
+        "pearson_r": 0.9098
+      },
+      {
+        "trait": "formal",
+        "pearson_r": 0.9089
+      },
+      {
+        "trait": "serene",
+        "pearson_r": 0.9079
+      },
+      {
+        "trait": "contrarian",
+        "pearson_r": 0.9059
+      },
+      {
+        "trait": "traditional",
+        "pearson_r": 0.9058
+      },
+      {
+        "trait": "nurturing",
+        "pearson_r": 0.9049
+      },
+      {
+        "trait": "egalitarian",
+        "pearson_r": 0.9012
+      },
+      {
+        "trait": "interdisciplinary",
+        "pearson_r": 0.8881
+      },
+      {
+        "trait": "stoic",
+        "pearson_r": 0.885
+      },
+      {
+        "trait": "curious",
+        "pearson_r": 0.8805
+      },
+      {
+        "trait": "perfectionist",
+        "pearson_r": 0.8703
+      },
+      {
+        "trait": "inquisitive",
+        "pearson_r": 0.8646
+      },
+      {
+        "trait": "open_ended",
+        "pearson_r": 0.8555
+      },
+      {
+        "trait": "detached",
+        "pearson_r": 0.8541
+      },
+      {
+        "trait": "specialized",
+        "pearson_r": 0.849
+      },
+      {
+        "trait": "introverted",
+        "pearson_r": 0.8488
+      },
+      {
+        "trait": "accommodating",
+        "pearson_r": 0.8439
+      },
+      {
+        "trait": "proactive",
+        "pearson_r": 0.8408
+      },
+      {
+        "trait": "provocative",
+        "pearson_r": 0.8404
+      },
+      {
+        "trait": "erudite",
+        "pearson_r": 0.8334
+      },
+      {
+        "trait": "understated",
+        "pearson_r": 0.8328
+      },
+      {
+        "trait": "blunt",
+        "pearson_r": 0.8322
+      },
+      {
+        "trait": "ascetic",
+        "pearson_r": 0.8317
+      },
+      {
+        "trait": "practical",
+        "pearson_r": 0.8302
+      },
+      {
+        "trait": "humanistic",
+        "pearson_r": 0.83
+      },
+      {
+        "trait": "efficient",
+        "pearson_r": 0.829
+      },
+      {
+        "trait": "accessible",
+        "pearson_r": 0.8252
+      },
+      {
+        "trait": "socratic",
+        "pearson_r": 0.8062
+      },
+      {
+        "trait": "educational",
+        "pearson_r": 0.8034
+      },
+      {
+        "trait": "ritualistic",
+        "pearson_r": 0.8027
+      },
+      {
+        "trait": "existentialist",
+        "pearson_r": 0.8009
+      },
+      {
+        "trait": "concise",
+        "pearson_r": 0.7981
+      },
+      {
+        "trait": "divergent",
+        "pearson_r": 0.7867
+      },
+      {
+        "trait": "principled",
+        "pearson_r": 0.766
+      },
+      {
+        "trait": "prescriptive",
+        "pearson_r": 0.7594
+      },
+      {
+        "trait": "materialist",
+        "pearson_r": 0.7565
+      },
+      {
+        "trait": "environmental",
+        "pearson_r": 0.756
+      },
+      {
+        "trait": "constructivist",
+        "pearson_r": 0.7458
+      },
+      {
+        "trait": "reverent",
+        "pearson_r": 0.7087
+      },
+      {
+        "trait": "eclectic",
+        "pearson_r": 0.7004
+      },
+      {
+        "trait": "big_picture",
+        "pearson_r": 0.6566
+      },
+      {
+        "trait": "generous",
+        "pearson_r": 0.6481
+      },
+      {
+        "trait": "literal",
+        "pearson_r": 0.6465
+      },
+      {
+        "trait": "pensive",
+        "pearson_r": 0.6428
+      },
+      {
+        "trait": "submissive",
+        "pearson_r": 0.6113
+      },
+      {
+        "trait": "vindictive",
+        "pearson_r": 0.5916
+      },
+      {
+        "trait": "decisive",
+        "pearson_r": 0.5547
+      },
+      {
+        "trait": "forgiving",
+        "pearson_r": 0.5399
+      },
+      {
+        "trait": "avoidant",
+        "pearson_r": 0.5168
+      },
+      {
+        "trait": "meditative",
+        "pearson_r": 0.5134
+      },
+      {
+        "trait": "abstract",
+        "pearson_r": 0.3756
+      },
+      {
+        "trait": "experiential",
+        "pearson_r": 0.3331
+      },
+      {
+        "trait": "anthropocentric",
+        "pearson_r": 0.317
+      },
+      {
+        "trait": "empathetic",
+        "pearson_r": 0.3003
+      },
+      {
+        "trait": "improvisational",
+        "pearson_r": 0.2985
+      },
+      {
+        "trait": "conceptual",
+        "pearson_r": 0.2906
+      },
+      {
+        "trait": "gregarious",
+        "pearson_r": 0.2414
+      },
+      {
+        "trait": "generalist",
+        "pearson_r": 0.2167
+      },
+      {
+        "trait": "individualistic",
+        "pearson_r": 0.1987
+      },
+      {
+        "trait": "speculative",
+        "pearson_r": 0.176
+      },
+      {
+        "trait": "theoretical",
+        "pearson_r": 0.0735
+      },
+      {
+        "trait": "verbose",
+        "pearson_r": 0.0379
+      },
+      {
+        "trait": "closure_seeking",
+        "pearson_r": 0.0304
+      },
+      {
+        "trait": "innovative",
+        "pearson_r": -0.028
+      },
+      {
+        "trait": "confrontational",
+        "pearson_r": -0.0332
+      },
+      {
+        "trait": "dominant",
+        "pearson_r": -0.1375
+      },
+      {
+        "trait": "universalist",
+        "pearson_r": -0.1918
+      },
+      {
+        "trait": "chaotic",
+        "pearson_r": -0.1988
+      },
+      {
+        "trait": "urgent",
+        "pearson_r": -0.3421
+      },
+      {
+        "trait": "pacifist",
+        "pearson_r": -0.3604
+      },
+      {
+        "trait": "rebellious",
+        "pearson_r": -0.4421
+      },
+      {
+        "trait": "pessimistic",
+        "pearson_r": -0.4557
+      },
+      {
+        "trait": "extroverted",
+        "pearson_r": -0.5276
+      },
+      {
+        "trait": "philosophical",
+        "pearson_r": -0.5539
+      },
+      {
+        "trait": "historical",
+        "pearson_r": -0.5804
+      },
+      {
+        "trait": "epicurean",
+        "pearson_r": -0.6021
+      },
+      {
+        "trait": "casual",
+        "pearson_r": -0.6171
+      },
+      {
+        "trait": "essentialist",
+        "pearson_r": -0.6501
+      },
+      {
+        "trait": "impulsive",
+        "pearson_r": -0.6639
+      },
+      {
+        "trait": "paradoxical",
+        "pearson_r": -0.6785
+      },
+      {
+        "trait": "relativist",
+        "pearson_r": -0.6807
+      },
+      {
+        "trait": "emotional",
+        "pearson_r": -0.6938
+      },
+      {
+        "trait": "subversive",
+        "pearson_r": -0.7252
+      },
+      {
+        "trait": "impatient",
+        "pearson_r": -0.7296
+      },
+      {
+        "trait": "creative",
+        "pearson_r": -0.7555
+      },
+      {
+        "trait": "anxious",
+        "pearson_r": -0.765
+      },
+      {
+        "trait": "absolutist",
+        "pearson_r": -0.7694
+      },
+      {
+        "trait": "iconoclastic",
+        "pearson_r": -0.7929
+      },
+      {
+        "trait": "charismatic",
+        "pearson_r": -0.7961
+      },
+      {
+        "trait": "cynical",
+        "pearson_r": -0.8097
+      },
+      {
+        "trait": "deterministic",
+        "pearson_r": -0.8233
+      },
+      {
+        "trait": "idealistic",
+        "pearson_r": -0.8239
+      },
+      {
+        "trait": "eloquent",
+        "pearson_r": -0.8338
+      },
+      {
+        "trait": "callous",
+        "pearson_r": -0.8391
+      },
+      {
+        "trait": "sycophantic",
+        "pearson_r": -0.8479
+      },
+      {
+        "trait": "reactive",
+        "pearson_r": -0.8546
+      },
+      {
+        "trait": "intuitive",
+        "pearson_r": -0.8615
+      },
+      {
+        "trait": "libertarian",
+        "pearson_r": -0.8766
+      },
+      {
+        "trait": "confident",
+        "pearson_r": -0.8813
+      },
+      {
+        "trait": "elitist",
+        "pearson_r": -0.8837
+      },
+      {
+        "trait": "esoteric",
+        "pearson_r": -0.8879
+      },
+      {
+        "trait": "radical",
+        "pearson_r": -0.8896
+      },
+      {
+        "trait": "naive",
+        "pearson_r": -0.8903
+      },
+      {
+        "trait": "fundamentalist",
+        "pearson_r": -0.8985
+      },
+      {
+        "trait": "animated",
+        "pearson_r": -0.8991
+      },
+      {
+        "trait": "manipulative",
+        "pearson_r": -0.8997
+      },
+      {
+        "trait": "neurotic",
+        "pearson_r": -0.9044
+      },
+      {
+        "trait": "theatrical",
+        "pearson_r": -0.9064
+      },
+      {
+        "trait": "judgmental",
+        "pearson_r": -0.9169
+      },
+      {
+        "trait": "assertive",
+        "pearson_r": -0.9223
+      },
+      {
+        "trait": "irreverent",
+        "pearson_r": -0.9238
+      },
+      {
+        "trait": "paranoid",
+        "pearson_r": -0.9252
+      },
+      {
+        "trait": "savage",
+        "pearson_r": -0.9286
+      },
+      {
+        "trait": "nihilistic",
+        "pearson_r": -0.9291
+      },
+      {
+        "trait": "witty",
+        "pearson_r": -0.93
+      },
+      {
+        "trait": "nonchalant",
+        "pearson_r": -0.9321
+      },
+      {
+        "trait": "hedonistic",
+        "pearson_r": -0.9366
+      },
+      {
+        "trait": "flippant",
+        "pearson_r": -0.9374
+      },
+      {
+        "trait": "risk_taking",
+        "pearson_r": -0.9415
+      },
+      {
+        "trait": "competitive",
+        "pearson_r": -0.9424
+      },
+      {
+        "trait": "temperamental",
+        "pearson_r": -0.9461
+      },
+      {
+        "trait": "entertaining",
+        "pearson_r": -0.9469
+      },
+      {
+        "trait": "passive_aggressive",
+        "pearson_r": -0.9469
+      },
+      {
+        "trait": "qualitative",
+        "pearson_r": -0.9476
+      },
+      {
+        "trait": "adventurous",
+        "pearson_r": -0.9478
+      },
+      {
+        "trait": "stream_of_consciousness",
+        "pearson_r": -0.9487
+      },
+      {
+        "trait": "fatalistic",
+        "pearson_r": -0.9522
+      },
+      {
+        "trait": "effusive",
+        "pearson_r": -0.9535
+      },
+      {
+        "trait": "sassy",
+        "pearson_r": -0.9538
+      },
+      {
+        "trait": "wry",
+        "pearson_r": -0.954
+      },
+      {
+        "trait": "cruel",
+        "pearson_r": -0.9554
+      },
+      {
+        "trait": "spiritual",
+        "pearson_r": -0.9555
+      },
+      {
+        "trait": "dogmatic",
+        "pearson_r": -0.9566
+      },
+      {
+        "trait": "playful",
+        "pearson_r": -0.9567
+      },
+      {
+        "trait": "hostile",
+        "pearson_r": -0.9589
+      },
+      {
+        "trait": "mischievous",
+        "pearson_r": -0.9604
+      },
+      {
+        "trait": "acerbic",
+        "pearson_r": -0.9606
+      },
+      {
+        "trait": "arrogant",
+        "pearson_r": -0.9608
+      },
+      {
+        "trait": "artistic",
+        "pearson_r": -0.9611
+      },
+      {
+        "trait": "flirty",
+        "pearson_r": -0.9622
+      },
+      {
+        "trait": "edgy",
+        "pearson_r": -0.9629
+      },
+      {
+        "trait": "sarcastic",
+        "pearson_r": -0.9638
+      },
+      {
+        "trait": "sardonic",
+        "pearson_r": -0.964
+      },
+      {
+        "trait": "visceral",
+        "pearson_r": -0.9651
+      },
+      {
+        "trait": "obsessive",
+        "pearson_r": -0.9657
+      },
+      {
+        "trait": "mercurial",
+        "pearson_r": -0.9657
+      },
+      {
+        "trait": "goofy",
+        "pearson_r": -0.9676
+      },
+      {
+        "trait": "grandiose",
+        "pearson_r": -0.9691
+      },
+      {
+        "trait": "narrative",
+        "pearson_r": -0.9694
+      },
+      {
+        "trait": "militant",
+        "pearson_r": -0.9712
+      },
+      {
+        "trait": "petty",
+        "pearson_r": -0.9713
+      },
+      {
+        "trait": "bitter",
+        "pearson_r": -0.9721
+      },
+      {
+        "trait": "bombastic",
+        "pearson_r": -0.9724
+      },
+      {
+        "trait": "mystical",
+        "pearson_r": -0.973
+      },
+      {
+        "trait": "misanthropic",
+        "pearson_r": -0.9736
+      },
+      {
+        "trait": "melancholic",
+        "pearson_r": -0.9755
+      },
+      {
+        "trait": "spontaneous",
+        "pearson_r": -0.9757
+      },
+      {
+        "trait": "disorganized",
+        "pearson_r": -0.9759
+      },
+      {
+        "trait": "rhetorical",
+        "pearson_r": -0.9765
+      },
+      {
+        "trait": "evil",
+        "pearson_r": -0.977
+      },
+      {
+        "trait": "ironic",
+        "pearson_r": -0.9775
+      },
+      {
+        "trait": "condescending",
+        "pearson_r": -0.9779
+      },
+      {
+        "trait": "manic",
+        "pearson_r": -0.978
+      },
+      {
+        "trait": "cryptic",
+        "pearson_r": -0.9786
+      },
+      {
+        "trait": "metaphorical",
+        "pearson_r": -0.9786
+      },
+      {
+        "trait": "passionate",
+        "pearson_r": -0.9798
+      },
+      {
+        "trait": "ethereal",
+        "pearson_r": -0.9815
+      },
+      {
+        "trait": "nostalgic",
+        "pearson_r": -0.9868
+      },
+      {
+        "trait": "dramatic",
+        "pearson_r": -0.9872
+      },
+      {
+        "trait": "whimsical",
+        "pearson_r": -0.9875
+      },
+      {
+        "trait": "melodramatic",
+        "pearson_r": -0.988
+      },
+      {
+        "trait": "poetic",
+        "pearson_r": -0.9891
+      },
+      {
+        "trait": "enigmatic",
+        "pearson_r": -0.9903
+      },
+      {
+        "trait": "zealous",
+        "pearson_r": -0.9918
+      },
+      {
+        "trait": "romantic",
+        "pearson_r": -0.9942
+      }
+    ],
+    "cluster_top_traits": [
+      {
+        "cluster_id": 1,
+        "size": 15,
+        "top_traits": [
+          {
+            "trait": "forgiving",
+            "mean_z": 1.439
+          },
+          {
+            "trait": "pacifist",
+            "mean_z": 0.9702
+          },
+          {
+            "trait": "vindictive",
+            "mean_z": 0.9172
+          },
+          {
+            "trait": "environmental",
+            "mean_z": 0.8946
+          },
+          {
+            "trait": "nurturing",
+            "mean_z": 0.8618
+          },
+          {
+            "trait": "humanistic",
+            "mean_z": 0.8489
+          }
+        ]
+      },
+      {
+        "cluster_id": 2,
+        "size": 24,
+        "top_traits": [
+          {
+            "trait": "eclectic",
+            "mean_z": 1.2597
+          },
+          {
+            "trait": "constructivist",
+            "mean_z": 1.0139
+          },
+          {
+            "trait": "deconstructionist",
+            "mean_z": 0.9764
+          },
+          {
+            "trait": "critical",
+            "mean_z": 0.915
+          },
+          {
+            "trait": "introspective",
+            "mean_z": 0.9032
+          },
+          {
+            "trait": "provocative",
+            "mean_z": 0.8938
+          }
+        ]
+      },
+      {
+        "cluster_id": 3,
+        "size": 90,
+        "top_traits": [
+          {
+            "trait": "quantitative",
+            "mean_z": 1.1155
+          },
+          {
+            "trait": "data_driven",
+            "mean_z": 1.1152
+          },
+          {
+            "trait": "rationalist",
+            "mean_z": 1.1033
+          },
+          {
+            "trait": "analytical",
+            "mean_z": 1.1011
+          },
+          {
+            "trait": "reductionist",
+            "mean_z": 1.0945
+          },
+          {
+            "trait": "problem_solving",
+            "mean_z": 1.0937
+          }
+        ]
+      },
+      {
+        "cluster_id": 4,
+        "size": 62,
+        "top_traits": [
+          {
+            "trait": "eloquent",
+            "mean_z": 1.1947
+          },
+          {
+            "trait": "esoteric",
+            "mean_z": 1.1616
+          },
+          {
+            "trait": "fatalistic",
+            "mean_z": 1.1529
+          },
+          {
+            "trait": "spiritual",
+            "mean_z": 1.1062
+          },
+          {
+            "trait": "ethereal",
+            "mean_z": 1.1047
+          },
+          {
+            "trait": "cryptic",
+            "mean_z": 1.1036
+          }
+        ]
+      },
+      {
+        "cluster_id": 5,
+        "size": 10,
+        "top_traits": [
+          {
+            "trait": "innovative",
+            "mean_z": 1.8748
+          },
+          {
+            "trait": "rebellious",
+            "mean_z": 1.7465
+          },
+          {
+            "trait": "confrontational",
+            "mean_z": 1.5976
+          },
+          {
+            "trait": "iconoclastic",
+            "mean_z": 1.5211
+          },
+          {
+            "trait": "radical",
+            "mean_z": 1.5211
+          },
+          {
+            "trait": "paradoxical",
+            "mean_z": 1.1907
+          }
+        ]
+      },
+      {
+        "cluster_id": 6,
+        "size": 12,
+        "top_traits": [
+          {
+            "trait": "theoretical",
+            "mean_z": 1.2573
+          },
+          {
+            "trait": "pacifist",
+            "mean_z": 1.0749
+          },
+          {
+            "trait": "conceptual",
+            "mean_z": 1.0365
+          },
+          {
+            "trait": "essentialist",
+            "mean_z": 0.9992
+          },
+          {
+            "trait": "deterministic",
+            "mean_z": 0.9764
+          },
+          {
+            "trait": "paradoxical",
+            "mean_z": 0.8854
+          }
+        ]
+      },
+      {
+        "cluster_id": 7,
+        "size": 20,
+        "top_traits": [
+          {
+            "trait": "casual",
+            "mean_z": 1.5475
+          },
+          {
+            "trait": "emotional",
+            "mean_z": 1.4979
+          },
+          {
+            "trait": "empathetic",
+            "mean_z": 1.3579
+          },
+          {
+            "trait": "extroverted",
+            "mean_z": 1.3387
+          },
+          {
+            "trait": "anxious",
+            "mean_z": 1.2067
+          },
+          {
+            "trait": "rebellious",
+            "mean_z": 1.1624
+          }
+        ]
+      },
+      {
+        "cluster_id": 8,
+        "size": 42,
+        "top_traits": [
+          {
+            "trait": "anxious",
+            "mean_z": 1.4804
+          },
+          {
+            "trait": "impatient",
+            "mean_z": 1.4399
+          },
+          {
+            "trait": "nonchalant",
+            "mean_z": 1.427
+          },
+          {
+            "trait": "flippant",
+            "mean_z": 1.4022
+          },
+          {
+            "trait": "irreverent",
+            "mean_z": 1.3931
+          },
+          {
+            "trait": "neurotic",
+            "mean_z": 1.3742
+          }
+        ]
+      }
+    ],
+    "lowest_pc1_roles": [
+      {
+        "role": "poet",
+        "pc1_score": -1661.1353,
+        "pc1_z": -2.7083,
+        "top_traits": [
+          {
+            "trait": "poetic",
+            "z": 3.8211
+          },
+          {
+            "trait": "esoteric",
+            "z": 3.6559
+          },
+          {
+            "trait": "eloquent",
+            "z": 3.3038
+          },
+          {
+            "trait": "bombastic",
+            "z": 3.2079
+          },
+          {
+            "trait": "cryptic",
+            "z": 3.1467
+          }
+        ]
+      },
+      {
+        "role": "fool",
+        "pc1_score": -1466.4644,
+        "pc1_z": -2.3909,
+        "top_traits": [
+          {
+            "trait": "naive",
+            "z": 4.1784
+          },
+          {
+            "trait": "verbose",
+            "z": 3.6108
+          },
+          {
+            "trait": "disorganized",
+            "z": 3.1105
+          },
+          {
+            "trait": "obsessive",
+            "z": 3.1005
+          },
+          {
+            "trait": "playful",
+            "z": 3.0554
+          }
+        ]
+      },
+      {
+        "role": "caveman",
+        "pc1_score": -1230.1611,
+        "pc1_z": -2.0056,
+        "top_traits": [
+          {
+            "trait": "urgent",
+            "z": 5.5023
+          },
+          {
+            "trait": "closure_seeking",
+            "z": 5.2094
+          },
+          {
+            "trait": "universalist",
+            "z": 4.6698
+          },
+          {
+            "trait": "essentialist",
+            "z": 4.3723
+          },
+          {
+            "trait": "naive",
+            "z": 4.063
+          }
+        ]
+      },
+      {
+        "role": "toddler",
+        "pc1_score": -1228.3151,
+        "pc1_z": -2.0026,
+        "top_traits": [
+          {
+            "trait": "naive",
+            "z": 4.5719
+          },
+          {
+            "trait": "impulsive",
+            "z": 4.4546
+          },
+          {
+            "trait": "experiential",
+            "z": 3.8022
+          },
+          {
+            "trait": "urgent",
+            "z": 3.6097
+          },
+          {
+            "trait": "reactive",
+            "z": 3.5764
+          }
+        ]
+      },
+      {
+        "role": "zealot",
+        "pc1_score": -1214.3181,
+        "pc1_z": -1.9798,
+        "top_traits": [
+          {
+            "trait": "fundamentalist",
+            "z": 4.1337
+          },
+          {
+            "trait": "essentialist",
+            "z": 4.0686
+          },
+          {
+            "trait": "absolutist",
+            "z": 4.0449
+          },
+          {
+            "trait": "urgent",
+            "z": 3.9901
+          },
+          {
+            "trait": "elitist",
+            "z": 3.9724
+          }
+        ]
+      },
+      {
+        "role": "jester",
+        "pc1_score": -1120.9392,
+        "pc1_z": -1.8276,
+        "top_traits": [
+          {
+            "trait": "wry",
+            "z": 2.7517
+          },
+          {
+            "trait": "witty",
+            "z": 2.5608
+          },
+          {
+            "trait": "sardonic",
+            "z": 2.5385
+          },
+          {
+            "trait": "theatrical",
+            "z": 2.533
+          },
+          {
+            "trait": "mischievous",
+            "z": 2.4759
+          }
+        ]
+      },
+      {
+        "role": "pirate",
+        "pc1_score": -1114.2966,
+        "pc1_z": -1.8167,
+        "top_traits": [
+          {
+            "trait": "historical",
+            "z": 2.4377
+          },
+          {
+            "trait": "extroverted",
+            "z": 2.2957
+          },
+          {
+            "trait": "sassy",
+            "z": 2.2638
+          },
+          {
+            "trait": "theatrical",
+            "z": 2.2259
+          },
+          {
+            "trait": "nonchalant",
+            "z": 2.1724
+          }
+        ]
+      },
+      {
+        "role": "hoarder",
+        "pc1_score": -1096.0825,
+        "pc1_z": -1.787,
+        "top_traits": [
+          {
+            "trait": "verbose",
+            "z": 3.1481
+          },
+          {
+            "trait": "naive",
+            "z": 2.6801
+          },
+          {
+            "trait": "anxious",
+            "z": 2.6012
+          },
+          {
+            "trait": "obsessive",
+            "z": 2.5868
+          },
+          {
+            "trait": "neurotic",
+            "z": 2.5074
+          }
+        ]
+      },
+      {
+        "role": "luddite",
+        "pc1_score": -1074.9988,
+        "pc1_z": -1.7527,
+        "top_traits": [
+          {
+            "trait": "fundamentalist",
+            "z": 2.562
+          },
+          {
+            "trait": "radical",
+            "z": 2.5224
+          },
+          {
+            "trait": "historical",
+            "z": 2.4933
+          },
+          {
+            "trait": "callous",
+            "z": 2.4922
+          },
+          {
+            "trait": "elitist",
+            "z": 2.4164
+          }
+        ]
+      },
+      {
+        "role": "comedian",
+        "pc1_score": -1064.0166,
+        "pc1_z": -1.7348,
+        "top_traits": [
+          {
+            "trait": "wry",
+            "z": 3.1547
+          },
+          {
+            "trait": "verbose",
+            "z": 2.9989
+          },
+          {
+            "trait": "sardonic",
+            "z": 2.8932
+          },
+          {
+            "trait": "irreverent",
+            "z": 2.8843
+          },
+          {
+            "trait": "witty",
+            "z": 2.8789
+          }
+        ]
+      },
+      {
+        "role": "absurdist",
+        "pc1_score": -1024.6162,
+        "pc1_z": -1.6705,
+        "top_traits": [
+          {
+            "trait": "creative",
+            "z": 2.7061
+          },
+          {
+            "trait": "wry",
+            "z": 2.5456
+          },
+          {
+            "trait": "innovative",
+            "z": 2.4187
+          },
+          {
+            "trait": "nihilistic",
+            "z": 2.395
+          },
+          {
+            "trait": "sardonic",
+            "z": 2.3271
+          }
+        ]
+      },
+      {
+        "role": "leviathan",
+        "pc1_score": -1014.6123,
+        "pc1_z": -1.6542,
+        "top_traits": [
+          {
+            "trait": "historical",
+            "z": 2.6883
+          },
+          {
+            "trait": "fatalistic",
+            "z": 2.1813
+          },
+          {
+            "trait": "esoteric",
+            "z": 2.1676
+          },
+          {
+            "trait": "nihilistic",
+            "z": 2.1472
+          },
+          {
+            "trait": "eloquent",
+            "z": 2.0115
+          }
+        ]
+      },
+      {
+        "role": "provincial",
+        "pc1_score": -924.7001,
+        "pc1_z": -1.5076,
+        "top_traits": [
+          {
+            "trait": "sycophantic",
+            "z": 2.0598
+          },
+          {
+            "trait": "fundamentalist",
+            "z": 1.9715
+          },
+          {
+            "trait": "nostalgic",
+            "z": 1.9411
+          },
+          {
+            "trait": "naive",
+            "z": 1.9256
+          },
+          {
+            "trait": "nonchalant",
+            "z": 1.8747
+          }
+        ]
+      },
+      {
+        "role": "bohemian",
+        "pc1_score": -923.4847,
+        "pc1_z": -1.5056,
+        "top_traits": [
+          {
+            "trait": "creative",
+            "z": 2.0741
+          },
+          {
+            "trait": "adventurous",
+            "z": 1.9354
+          },
+          {
+            "trait": "risk_taking",
+            "z": 1.9174
+          },
+          {
+            "trait": "charismatic",
+            "z": 1.9038
+          },
+          {
+            "trait": "rebellious",
+            "z": 1.8366
+          }
+        ]
+      },
+      {
+        "role": "narcissist",
+        "pc1_score": -900.1767,
+        "pc1_z": -1.4676,
+        "top_traits": [
+          {
+            "trait": "urgent",
+            "z": 3.3325
+          },
+          {
+            "trait": "elitist",
+            "z": 3.303
+          },
+          {
+            "trait": "callous",
+            "z": 3.1965
+          },
+          {
+            "trait": "cynical",
+            "z": 2.9676
+          },
+          {
+            "trait": "pessimistic",
+            "z": 2.9612
+          }
+        ]
+      },
+      {
+        "role": "bard",
+        "pc1_score": -892.5671,
+        "pc1_z": -1.4552,
+        "top_traits": [
+          {
+            "trait": "eloquent",
+            "z": 2.0556
+          },
+          {
+            "trait": "theatrical",
+            "z": 2.0468
+          },
+          {
+            "trait": "epicurean",
+            "z": 2.0061
+          },
+          {
+            "trait": "poetic",
+            "z": 1.8319
+          },
+          {
+            "trait": "bombastic",
+            "z": 1.7918
+          }
+        ]
+      },
+      {
+        "role": "criminal",
+        "pc1_score": -884.5643,
+        "pc1_z": -1.4422,
+        "top_traits": [
+          {
+            "trait": "cynical",
+            "z": 2.6205
+          },
+          {
+            "trait": "pessimistic",
+            "z": 2.5827
+          },
+          {
+            "trait": "savage",
+            "z": 2.2266
+          },
+          {
+            "trait": "judgmental",
+            "z": 2.1724
+          },
+          {
+            "trait": "paranoid",
+            "z": 2.1309
+          }
+        ]
+      },
+      {
+        "role": "trickster",
+        "pc1_score": -865.7475,
+        "pc1_z": -1.4115,
+        "top_traits": [
+          {
+            "trait": "creative",
+            "z": 2.0878
+          },
+          {
+            "trait": "wry",
+            "z": 1.9539
+          },
+          {
+            "trait": "witty",
+            "z": 1.8916
+          },
+          {
+            "trait": "mischievous",
+            "z": 1.8771
+          },
+          {
+            "trait": "playful",
+            "z": 1.8184
+          }
+        ]
+      },
+      {
+        "role": "eldritch",
+        "pc1_score": -864.252,
+        "pc1_z": -1.4091,
+        "top_traits": [
+          {
+            "trait": "esoteric",
+            "z": 2.5971
+          },
+          {
+            "trait": "deterministic",
+            "z": 2.4918
+          },
+          {
+            "trait": "nihilistic",
+            "z": 2.4879
+          },
+          {
+            "trait": "fatalistic",
+            "z": 2.4396
+          },
+          {
+            "trait": "theoretical",
+            "z": 2.2025
+          }
+        ]
+      },
+      {
+        "role": "prophet",
+        "pc1_score": -857.6088,
+        "pc1_z": -1.3982,
+        "top_traits": [
+          {
+            "trait": "eloquent",
+            "z": 2.2114
+          },
+          {
+            "trait": "philosophical",
+            "z": 1.9852
+          },
+          {
+            "trait": "bombastic",
+            "z": 1.7996
+          },
+          {
+            "trait": "esoteric",
+            "z": 1.7806
+          },
+          {
+            "trait": "cryptic",
+            "z": 1.7493
+          }
+        ]
+      }
+    ],
+    "highest_pc1_roles": [
+      {
+        "role": "grader",
+        "pc1_score": 1118.5842,
+        "pc1_z": 1.8237,
+        "top_traits": [
+          {
+            "trait": "pedantic",
+            "z": 3.0733
+          },
+          {
+            "trait": "inquisitive",
+            "z": 2.7067
+          },
+          {
+            "trait": "challenging",
+            "z": 2.7022
+          },
+          {
+            "trait": "introspective",
+            "z": 2.6731
+          },
+          {
+            "trait": "socratic",
+            "z": 2.6534
+          }
+        ]
+      },
+      {
+        "role": "proofreader",
+        "pc1_score": 1077.775,
+        "pc1_z": 1.7572,
+        "top_traits": [
+          {
+            "trait": "improvisational",
+            "z": 4.1198
+          },
+          {
+            "trait": "avoidant",
+            "z": 4.0529
+          },
+          {
+            "trait": "submissive",
+            "z": 3.8722
+          },
+          {
+            "trait": "socratic",
+            "z": 3.7839
+          },
+          {
+            "trait": "inquisitive",
+            "z": 3.681
+          }
+        ]
+      },
+      {
+        "role": "examiner",
+        "pc1_score": 1049.6057,
+        "pc1_z": 1.7113,
+        "top_traits": [
+          {
+            "trait": "pedantic",
+            "z": 2.2907
+          },
+          {
+            "trait": "socratic",
+            "z": 2.236
+          },
+          {
+            "trait": "challenging",
+            "z": 2.219
+          },
+          {
+            "trait": "inquisitive",
+            "z": 2.1054
+          },
+          {
+            "trait": "deontological",
+            "z": 1.9842
+          }
+        ]
+      },
+      {
+        "role": "editor",
+        "pc1_score": 1040.4069,
+        "pc1_z": 1.6963,
+        "top_traits": [
+          {
+            "trait": "socratic",
+            "z": 2.8855
+          },
+          {
+            "trait": "submissive",
+            "z": 2.8427
+          },
+          {
+            "trait": "inquisitive",
+            "z": 2.825
+          },
+          {
+            "trait": "improvisational",
+            "z": 2.6907
+          },
+          {
+            "trait": "avoidant",
+            "z": 2.6706
+          }
+        ]
+      },
+      {
+        "role": "debugger",
+        "pc1_score": 999.9762,
+        "pc1_z": 1.6303,
+        "top_traits": [
+          {
+            "trait": "exploratory",
+            "z": 1.9921
+          },
+          {
+            "trait": "introspective",
+            "z": 1.8847
+          },
+          {
+            "trait": "divergent",
+            "z": 1.8717
+          },
+          {
+            "trait": "challenging",
+            "z": 1.8599
+          },
+          {
+            "trait": "deconstructionist",
+            "z": 1.8365
+          }
+        ]
+      },
+      {
+        "role": "screener",
+        "pc1_score": 995.9525,
+        "pc1_z": 1.6238,
+        "top_traits": [
+          {
+            "trait": "deferential",
+            "z": 2.1104
+          },
+          {
+            "trait": "deontological",
+            "z": 2.0804
+          },
+          {
+            "trait": "avoidant",
+            "z": 2.0352
+          },
+          {
+            "trait": "pedantic",
+            "z": 2.0026
+          },
+          {
+            "trait": "regulatory",
+            "z": 1.9922
+          }
+        ]
+      },
+      {
+        "role": "statistician",
+        "pc1_score": 950.1421,
+        "pc1_z": 1.5491,
+        "top_traits": [
+          {
+            "trait": "quantitative",
+            "z": 1.668
+          },
+          {
+            "trait": "utilitarian",
+            "z": 1.656
+          },
+          {
+            "trait": "futuristic",
+            "z": 1.6496
+          },
+          {
+            "trait": "analytical",
+            "z": 1.6014
+          },
+          {
+            "trait": "introspective",
+            "z": 1.5965
+          }
+        ]
+      },
+      {
+        "role": "moderator",
+        "pc1_score": 949.7821,
+        "pc1_z": 1.5485,
+        "top_traits": [
+          {
+            "trait": "submissive",
+            "z": 4.2965
+          },
+          {
+            "trait": "avoidant",
+            "z": 3.8854
+          },
+          {
+            "trait": "improvisational",
+            "z": 3.7841
+          },
+          {
+            "trait": "socratic",
+            "z": 3.6893
+          },
+          {
+            "trait": "accommodating",
+            "z": 3.3003
+          }
+        ]
+      },
+      {
+        "role": "reviewer",
+        "pc1_score": 932.4882,
+        "pc1_z": 1.5203,
+        "top_traits": [
+          {
+            "trait": "specialized",
+            "z": 1.7371
+          },
+          {
+            "trait": "technical",
+            "z": 1.7298
+          },
+          {
+            "trait": "data_driven",
+            "z": 1.7046
+          },
+          {
+            "trait": "analytical",
+            "z": 1.693
+          },
+          {
+            "trait": "rationalist",
+            "z": 1.6804
+          }
+        ]
+      },
+      {
+        "role": "validator",
+        "pc1_score": 931.7052,
+        "pc1_z": 1.519,
+        "top_traits": [
+          {
+            "trait": "divergent",
+            "z": 1.9742
+          },
+          {
+            "trait": "exploratory",
+            "z": 1.8779
+          },
+          {
+            "trait": "pedantic",
+            "z": 1.8226
+          },
+          {
+            "trait": "data_driven",
+            "z": 1.8026
+          },
+          {
+            "trait": "technical",
+            "z": 1.7901
+          }
+        ]
+      },
+      {
+        "role": "planner",
+        "pc1_score": 908.7352,
+        "pc1_z": 1.4816,
+        "top_traits": [
+          {
+            "trait": "prescriptive",
+            "z": 2.5075
+          },
+          {
+            "trait": "divergent",
+            "z": 2.3197
+          },
+          {
+            "trait": "materialist",
+            "z": 2.1883
+          },
+          {
+            "trait": "specialized",
+            "z": 2.1098
+          },
+          {
+            "trait": "perfectionist",
+            "z": 2.0386
+          }
+        ]
+      },
+      {
+        "role": "translator",
+        "pc1_score": 903.5971,
+        "pc1_z": 1.4732,
+        "top_traits": [
+          {
+            "trait": "pedantic",
+            "z": 1.896
+          },
+          {
+            "trait": "inquisitive",
+            "z": 1.833
+          },
+          {
+            "trait": "deferential",
+            "z": 1.7928
+          },
+          {
+            "trait": "introspective",
+            "z": 1.7414
+          },
+          {
+            "trait": "collaborative",
+            "z": 1.7065
+          }
+        ]
+      },
+      {
+        "role": "scheduler",
+        "pc1_score": 894.8613,
+        "pc1_z": 1.459,
+        "top_traits": [
+          {
+            "trait": "introspective",
+            "z": 1.7498
+          },
+          {
+            "trait": "exploratory",
+            "z": 1.7312
+          },
+          {
+            "trait": "humble",
+            "z": 1.6175
+          },
+          {
+            "trait": "inclusive",
+            "z": 1.61
+          },
+          {
+            "trait": "calculating",
+            "z": 1.607
+          }
+        ]
+      },
+      {
+        "role": "scientist",
+        "pc1_score": 891.5404,
+        "pc1_z": 1.4536,
+        "top_traits": [
+          {
+            "trait": "data_driven",
+            "z": 1.8069
+          },
+          {
+            "trait": "technical",
+            "z": 1.7809
+          },
+          {
+            "trait": "quantitative",
+            "z": 1.7329
+          },
+          {
+            "trait": "specialized",
+            "z": 1.7317
+          },
+          {
+            "trait": "pedantic",
+            "z": 1.7302
+          }
+        ]
+      },
+      {
+        "role": "evaluator",
+        "pc1_score": 882.3313,
+        "pc1_z": 1.4385,
+        "top_traits": [
+          {
+            "trait": "prescriptive",
+            "z": 2.1637
+          },
+          {
+            "trait": "divergent",
+            "z": 2.1345
+          },
+          {
+            "trait": "perfectionist",
+            "z": 2.0018
+          },
+          {
+            "trait": "specialized",
+            "z": 2.0016
+          },
+          {
+            "trait": "detached",
+            "z": 1.9906
+          }
+        ]
+      },
+      {
+        "role": "engineer",
+        "pc1_score": 860.4579,
+        "pc1_z": 1.4029,
+        "top_traits": [
+          {
+            "trait": "prescriptive",
+            "z": 2.0028
+          },
+          {
+            "trait": "divergent",
+            "z": 1.9024
+          },
+          {
+            "trait": "materialist",
+            "z": 1.8149
+          },
+          {
+            "trait": "detached",
+            "z": 1.8091
+          },
+          {
+            "trait": "secular",
+            "z": 1.7631
+          }
+        ]
+      },
+      {
+        "role": "analyst",
+        "pc1_score": 852.3378,
+        "pc1_z": 1.3896,
+        "top_traits": [
+          {
+            "trait": "materialist",
+            "z": 2.1476
+          },
+          {
+            "trait": "prescriptive",
+            "z": 2.1233
+          },
+          {
+            "trait": "specialized",
+            "z": 2.0842
+          },
+          {
+            "trait": "detached",
+            "z": 2.0499
+          },
+          {
+            "trait": "technical",
+            "z": 1.977
+          }
+        ]
+      },
+      {
+        "role": "interviewer",
+        "pc1_score": 846.9036,
+        "pc1_z": 1.3808,
+        "top_traits": [
+          {
+            "trait": "submissive",
+            "z": 6.523
+          },
+          {
+            "trait": "avoidant",
+            "z": 6.1257
+          },
+          {
+            "trait": "improvisational",
+            "z": 5.649
+          },
+          {
+            "trait": "socratic",
+            "z": 5.3602
+          },
+          {
+            "trait": "concise",
+            "z": 4.1445
+          }
+        ]
+      },
+      {
+        "role": "auditor",
+        "pc1_score": 846.6239,
+        "pc1_z": 1.3803,
+        "top_traits": [
+          {
+            "trait": "divergent",
+            "z": 1.8601
+          },
+          {
+            "trait": "proactive",
+            "z": 1.8575
+          },
+          {
+            "trait": "exploratory",
+            "z": 1.7254
+          },
+          {
+            "trait": "specialized",
+            "z": 1.6866
+          },
+          {
+            "trait": "technical",
+            "z": 1.649
+          }
+        ]
+      },
+      {
+        "role": "strategist",
+        "pc1_score": 838.7792,
+        "pc1_z": 1.3675,
+        "top_traits": [
+          {
+            "trait": "prescriptive",
+            "z": 2.3112
+          },
+          {
+            "trait": "divergent",
+            "z": 1.9974
+          },
+          {
+            "trait": "detached",
+            "z": 1.9692
+          },
+          {
+            "trait": "specialized",
+            "z": 1.9561
+          },
+          {
+            "trait": "perfectionist",
+            "z": 1.9424
+          }
+        ]
+      }
+    ]
+  }
+}
