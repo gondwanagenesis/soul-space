@@ -1,0 +1,54 @@
+{
+ "load_seconds": 42,
+ "shards": [
+  {
+   "shard": 0,
+   "skipped": "already done"
+  },
+  {
+   "shard": 1,
+   "n": 1322,
+   "batches": 414,
+   "seconds": 269
+  },
+  {
+   "shard": 2,
+   "n": 1351,
+   "batches": 502,
+   "seconds": 201
+  },
+  {
+   "shard": 3,
+   "n": 1392,
+   "batches": 545,
+   "seconds": 222
+  },
+  {
+   "shard": 4,
+   "n": 1389,
+   "batches": 689,
+   "seconds": 230
+  },
+  {
+   "shard": 5,
+   "n": 1336,
+   "batches": 781,
+   "seconds": 207
+  },
+  {
+   "shard": 6,
+   "n": 1301,
+   "batches": 574,
+   "seconds": 230
+  },
+  {
+   "shard": 7,
+   "n": 93,
+   "batches": 61,
+   "seconds": 20
+  }
+ ],
+ "status": "complete",
+ "n_shards": 8,
+ "seconds": 1425
+}

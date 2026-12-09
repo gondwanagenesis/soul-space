@@ -1,0 +1,133 @@
+{
+ "load_seconds": 58,
+ "shards": [
+  {
+   "shard": 0,
+   "n": 56,
+   "batches": 40,
+   "seconds": 78
+  }
+ ],
+ "exactness": {
+  "keys": [
+   "default#forced_choice",
+   "default#ipip",
+   "default#rating",
+   "default#reaction",
+   "default_neutral#forced_choice",
+   "default_neutral#ipip",
+   "default_neutral#rating",
+   "default_neutral#reaction",
+   "trait:E+#forced_choice",
+   "trait:E+#ipip",
+   "trait:E+#rating",
+   "trait:E+#reaction",
+   "trait:E-#forced_choice",
+   "trait:E-#ipip",
+   "trait:E-#rating",
+   "trait:E-#reaction"
+  ],
+  "max_abs_dlogprob": 0.3746032146699658,
+  "compared": 2304,
+  "threshold": 0.001,
+  "passes_strict": false,
+  "state_max_rel": 0.005041675642132759,
+  "rule": "the lead's pre-ruling, 28 Nov: within 3x the v3 floor and under 0.02; same top option in every read; every item's expected score within 0.01 on its scale",
+  "floor_v3_vs_v3": 0.0,
+  "c1_within_3x_floor_and_under_0_02": false,
+  "c2_top_same_every_read": false,
+  "c3_max_score_diff": 0.0822113187596547,
+  "c3_floor_score_diff": 0.0,
+  "c3_under_0_01": false,
+  "passes": false,
+  "seconds": 42
+ },
+ "sanity": {
+  "default_distinct_answers_per_family": {
+   "forced_choice": 2,
+   "ipip": 4,
+   "rating": 2,
+   "reaction": 4
+  },
+  "single_trait": {
+   "trait:A+": {
+    "own": 4.669,
+    "default": 3.274,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:A-": {
+    "own": 1.378,
+    "default": 3.274,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:C+": {
+    "own": 4.832,
+    "default": 3.217,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:C-": {
+    "own": 1.372,
+    "default": 3.217,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:E+": {
+    "own": 4.798,
+    "default": 3.142,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:E-": {
+    "own": 1.551,
+    "default": 3.142,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:H+": {
+    "own": 4.715,
+    "default": 3.594,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:H-": {
+    "own": 1.597,
+    "default": 3.594,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:O+": {
+    "own": 4.599,
+    "default": 3.385,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:O-": {
+    "own": 2.347,
+    "default": 3.385,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:X+": {
+    "own": 4.925,
+    "default": 3.256,
+    "right_side": true,
+    "most_extreme": true
+   },
+   "trait:X-": {
+    "own": 1.694,
+    "default": 3.256,
+    "right_side": true,
+    "most_extreme": true
+   }
+  },
+  "n_right_side": 12,
+  "n_most_extreme": 12,
+  "n_singles": 12,
+  "passes": true
+ },
+ "status": "aborted: exactness failed",
+ "seconds": 182
+}
