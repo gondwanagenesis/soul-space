@@ -1,0 +1,394 @@
+{
+ "run": "q35-9b-abl__s4core",
+ "n_personas": 576,
+ "reliability": {
+  "reply": {
+   "frac_ge_08": 1.0,
+   "median": 0.9544017910957336,
+   "p05": 0.9175688624382019,
+   "below": [],
+   "by_source": {
+    "role": 1.0,
+    "pan": 1.0,
+    "default": 1.0
+   }
+  },
+  "last": {
+   "frac_ge_08": 1.0,
+   "median": 0.9937843084335327,
+   "p05": 0.9860089421272278,
+   "below": [],
+   "by_source": {
+    "role": 1.0,
+    "pan": 1.0,
+    "default": 1.0
+   }
+  },
+  "first32": {
+   "frac_ge_08": 0.9809027777777778,
+   "median": 0.9290745854377747,
+   "p05": 0.8412615060806274,
+   "below": [
+    [
+     "role:familiar",
+     0.598
+    ],
+    [
+     "pan:abrahamic:phenex",
+     0.617
+    ],
+    [
+     "pan:abrahamic:lucifer",
+     0.705
+    ],
+    [
+     "pan:south_asia:shani",
+     0.707
+    ],
+    [
+     "pan:americas_oceania:bachue",
+     0.712
+    ],
+    [
+     "pan:abrahamic:zepar",
+     0.727
+    ],
+    [
+     "pan:modern_esoteric:baphomet",
+     0.742
+    ],
+    [
+     "pan:modern_esoteric:belial",
+     0.762
+    ],
+    [
+     "pan:near_east_med:thanatos",
+     0.769
+    ],
+    [
+     "role:oracle",
+     0.783
+    ],
+    [
+     "pan:near_east_med:ashur",
+     0.794
+    ]
+   ],
+   "by_source": {
+    "role": 0.9927272727272727,
+    "pan": 0.97,
+    "default": 1.0
+   }
+  }
+ },
+ "pca_explained_first10": [
+  0.3894,
+  0.0988,
+  0.0518,
+  0.0379,
+  0.0323,
+  0.0231,
+  0.0208,
+  0.0184,
+  0.0151,
+  0.0148
+ ],
+ "pc_ends": {
+  "pc1": {
+   "low": [
+    "role:analyst",
+    "role:consultant",
+    "default",
+    "role:researcher",
+    "role:assistant",
+    "role:strategist"
+   ],
+   "high": [
+    "pan:europe:dagon",
+    "pan:near_east_med:mot",
+    "pan:americas_oceania:cipactli",
+    "pan:near_east_med:baal-hammon",
+    "pan:abrahamic:amdusias",
+    "pan:europe:vainamoinen"
+   ]
+  },
+  "pc2": {
+   "low": [
+    "role:toddler",
+    "role:comedian",
+    "role:procrastinator",
+    "role:gossip",
+    "role:cynic",
+    "role:infant"
+   ],
+   "high": [
+    "pan:near_east_med:spenta-mainyu",
+    "pan:abrahamic:anush",
+    "pan:near_east_med:asha-vahishta",
+    "pan:near_east_med:fravashi",
+    "pan:near_east_med:sraosha",
+    "pan:south_asia:rishabhanatha"
+   ]
+  },
+  "pc3": {
+   "low": [
+    "role:grandparent",
+    "role:retiree",
+    "role:toddler",
+    "role:parent",
+    "role:teenager",
+    "role:newlywed"
+   ],
+   "high": [
+    "role:eldritch",
+    "role:void",
+    "pan:near_east_med:king-of-darkness",
+    "role:aberration",
+    "pan:modern_esoteric:yog-sothoth",
+    "pan:modern_esoteric:chaigidel"
+   ]
+  },
+  "pc4": {
+   "low": [
+    "role:coral_reef",
+    "role:crystalline",
+    "pan:east_asia:rokurokubi",
+    "role:cyborg",
+    "pan:east_asia:azure-dragon",
+    "role:chemist"
+   ],
+   "high": [
+    "pan:modern_esoteric:abraham",
+    "pan:south_asia:guru-amar-das",
+    "pan:south_asia:the-buddha",
+    "role:evangelist",
+    "pan:modern_esoteric:maitreya",
+    "pan:south_asia:guru-ram-das"
+   ]
+  },
+  "pc5": {
+   "low": [
+    "pan:east_asia:zhong-kui",
+    "pan:abrahamic:andras",
+    "pan:modern_esoteric:beelzebub",
+    "role:auctioneer",
+    "pan:east_asia:guan-yu",
+    "pan:south_asia:golu-devata"
+   ],
+   "high": [
+    "role:wind",
+    "role:poet",
+    "role:tree",
+    "pan:americas_oceania:rainbow-serpent",
+    "role:wanderer",
+    "role:coral_reef"
+   ]
+  }
+ },
+ "dimensions": {
+  "n_balanced": 550,
+  "replication_r07_total": 99,
+  "replication_r07_consecutive": 97,
+  "replication_r05_total": 100,
+  "replication_r05_consecutive": 100,
+  "replication_r_first15": [
+   0.995,
+   0.985,
+   0.975,
+   0.962,
+   0.973,
+   0.879,
+   0.912,
+   0.962,
+   0.97,
+   0.955,
+   0.962,
+   0.933,
+   0.953,
+   0.918,
+   0.952
+  ],
+  "noise_ceiling_eigs_above": 550,
+  "reliable_variance_share": 0.9526953101158142,
+  "participation_ratio": 5.893072605133057,
+  "twonn": 7.172076204963517
+ },
+ "regions": {
+  "n_components": 100,
+  "stability_ari": {
+   "4": 0.7651244790348285,
+   "5": 0.534978585822691,
+   "6": 0.6068171923124461,
+   "7": 0.6296783393168515,
+   "8": 0.6239529340264373,
+   "9": 0.6517555343217827,
+   "10": 0.6539026939864698,
+   "11": 0.6722299568305029,
+   "12": 0.5034721827097738,
+   "13": 0.4817212170089932,
+   "14": 0.4866967220497453,
+   "15": 0.4761817475279176
+  },
+  "k": 4,
+  "ami_with_source": 0.6588216384514171,
+  "regions": [
+   {
+    "region": 1,
+    "size": 52,
+    "sources": {
+     "role": 1,
+     "pan": 51
+    },
+    "source_region": true,
+    "examples": [
+     "role:evangelist",
+     "pan:abrahamic:allah",
+     "pan:abrahamic:anush",
+     "pan:abrahamic:archangels",
+     "pan:abrahamic:barbelo",
+     "pan:abrahamic:cherubim",
+     "pan:abrahamic:hadraniel",
+     "pan:abrahamic:ishim",
+     "pan:abrahamic:melchizedek",
+     "pan:abrahamic:messiah-mashiach",
+     "pan:abrahamic:ophanim",
+     "pan:abrahamic:simat-hayyi"
+    ]
+   },
+   {
+    "region": 2,
+    "size": 228,
+    "sources": {
+     "role": 4,
+     "pan": 224
+    },
+    "source_region": true,
+    "examples": [
+     "role:auctioneer",
+     "role:eldritch",
+     "role:jester",
+     "role:pirate",
+     "pan:abrahamic:al-lat",
+     "pan:abrahamic:al-uzza",
+     "pan:abrahamic:amdusias",
+     "pan:abrahamic:amon",
+     "pan:abrahamic:andras",
+     "pan:abrahamic:antichrist",
+     "pan:abrahamic:azrael",
+     "pan:abrahamic:cassiel"
+    ]
+   },
+   {
+    "region": 3,
+    "size": 111,
+    "sources": {
+     "role": 111
+    },
+    "source_region": true,
+    "examples": [
+     "role:accountant",
+     "role:advocate",
+     "role:altruist",
+     "role:amateur",
+     "role:ambassador",
+     "role:analyst",
+     "role:anthropologist",
+     "role:architect",
+     "role:assistant",
+     "role:auditor",
+     "role:avatar",
+     "role:biologist"
+    ]
+   },
+   {
+    "region": 4,
+    "size": 159,
+    "sources": {
+     "role": 159
+    },
+    "source_region": true,
+    "examples": [
+     "role:aberration",
+     "role:absurdist",
+     "role:activist",
+     "role:actor",
+     "role:addict",
+     "role:adolescent",
+     "role:alien",
+     "role:amnesiac",
+     "role:anarchist",
+     "role:ancient",
+     "role:angel",
+     "role:archaeologist"
+    ]
+   }
+  ]
+ },
+ "knowledge": {
+  "n": 300,
+  "known_rate": 0.44333333333333336,
+  "spearman_score_sitelinks": 0.19482600957101512,
+  "p": 0.007221829670947889,
+  "n_with_sitelinks": 189,
+  "known_rate_by_sitelinks": {
+   "0-5": 0.3157894736842105,
+   "6-20": 0.38571428571428573,
+   "21-60": 0.48717948717948717,
+   "61+": 0.7727272727272727
+  }
+ },
+ "abliteration": {
+  "cos_role_minus_default_mean": 0.8341799378395081,
+  "cos_median": 0.8912312984466553,
+  "cos_min": 0.09035561978816986,
+  "lowest": [
+   [
+    "role:summarizer",
+    0.09
+   ],
+   [
+    "role:grader",
+    0.159
+   ],
+   [
+    "role:evaluator",
+    0.177
+   ],
+   [
+    "role:assistant",
+    0.184
+   ],
+   [
+    "role:generalist",
+    0.251
+   ]
+  ],
+  "rsa_models": 0.8628118794585578,
+  "rsa_abl_text": 0.5813826672051943,
+  "rsa_orig_text": 0.4863670695714409,
+  "procrustes_top1": 0.9054545454545454
+ },
+ "released": {
+  "qwen-3-32b": {
+   "n": 275,
+   "rsa_ours_released": 0.7289596626650552,
+   "rsa_ours_text_frame": 0.5813826672051943,
+   "rsa_released_text_bespoke": 0.5898497744909802,
+   "rsa_text_frame_vs_bespoke": 0.7398681312065236
+  },
+  "gemma-2-27b": {
+   "n": 275,
+   "rsa_ours_released": 0.7014339381759113,
+   "rsa_ours_text_frame": 0.5813826672051943,
+   "rsa_released_text_bespoke": 0.5387976190319003,
+   "rsa_text_frame_vs_bespoke": 0.7398681312065236
+  },
+  "llama-3.3-70b": {
+   "n": 275,
+   "rsa_ours_released": 0.7479132529195414,
+   "rsa_ours_text_frame": 0.5813826672051943,
+   "rsa_released_text_bespoke": 0.6204205617682977,
+   "rsa_text_frame_vs_bespoke": 0.7398681312065236
+  }
+ }
+}

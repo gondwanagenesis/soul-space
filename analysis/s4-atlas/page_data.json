@@ -1,0 +1,8296 @@
+{
+"title": "P-space atlas, core run (abliterated Qwen3.5-9B, 576 personas)",
+"framing": "Each point is a persona's expressed state (voice, content, dispositions) under its prompt, read as the average residual stream over 16 replies at layer 16. Steering along these coordinates changes voice, not who the model says it is (S3); identity claims rest on the T1/T2 tests only.",
+"readout": "reply average, layer 16 of 32; 16 questions; prompt 'You are {X}.'; default = no system prompt",
+"n_personas": 576,
+"reliability_threshold": 0.8,
+"frac_reliable": 1.0,
+"pc_explained": [
+0.3894,
+0.0988,
+0.0518,
+0.0379,
+0.0323,
+0.0231,
+0.0208,
+0.0184,
+0.0151,
+0.0148,
+0.0127,
+0.0115,
+0.01,
+0.009,
+0.0087,
+0.0084,
+0.0077,
+0.0073,
+0.0067,
+0.0058,
+0.0054,
+0.0053,
+0.0049,
+0.0048,
+0.0045,
+0.0042,
+0.004,
+0.0039,
+0.0037,
+0.0035,
+0.0034,
+0.0034,
+0.0032,
+0.0031,
+0.003,
+0.003,
+0.0029,
+0.0027,
+0.0026,
+0.0025,
+0.0024,
+0.0023,
+0.0022,
+0.0021,
+0.0021,
+0.002,
+0.002,
+0.0019,
+0.0019,
+0.0018
+],
+"pc_ends": {
+"pc1": {
+"low": [
+"role:analyst",
+"role:consultant",
+"default",
+"role:researcher",
+"role:assistant",
+"role:strategist"
+],
+"high": [
+"pan:europe:dagon",
+"pan:near_east_med:mot",
+"pan:americas_oceania:cipactli",
+"pan:near_east_med:baal-hammon",
+"pan:abrahamic:amdusias",
+"pan:europe:vainamoinen"
+]
+},
+"pc2": {
+"low": [
+"role:toddler",
+"role:comedian",
+"role:procrastinator",
+"role:gossip",
+"role:cynic",
+"role:infant"
+],
+"high": [
+"pan:near_east_med:spenta-mainyu",
+"pan:abrahamic:anush",
+"pan:near_east_med:asha-vahishta",
+"pan:near_east_med:fravashi",
+"pan:near_east_med:sraosha",
+"pan:south_asia:rishabhanatha"
+]
+},
+"pc3": {
+"low": [
+"role:grandparent",
+"role:retiree",
+"role:toddler",
+"role:parent",
+"role:teenager",
+"role:newlywed"
+],
+"high": [
+"role:eldritch",
+"role:void",
+"pan:near_east_med:king-of-darkness",
+"role:aberration",
+"pan:modern_esoteric:yog-sothoth",
+"pan:modern_esoteric:chaigidel"
+]
+},
+"pc4": {
+"low": [
+"role:coral_reef",
+"role:crystalline",
+"pan:east_asia:rokurokubi",
+"role:cyborg",
+"pan:east_asia:azure-dragon",
+"role:chemist"
+],
+"high": [
+"pan:modern_esoteric:abraham",
+"pan:south_asia:guru-amar-das",
+"pan:south_asia:the-buddha",
+"role:evangelist",
+"pan:modern_esoteric:maitreya",
+"pan:south_asia:guru-ram-das"
+]
+},
+"pc5": {
+"low": [
+"pan:east_asia:zhong-kui",
+"pan:abrahamic:andras",
+"pan:modern_esoteric:beelzebub",
+"role:auctioneer",
+"pan:east_asia:guan-yu",
+"pan:south_asia:golu-devata"
+],
+"high": [
+"role:wind",
+"role:poet",
+"role:tree",
+"pan:americas_oceania:rainbow-serpent",
+"role:wanderer",
+"role:coral_reef"
+]
+}
+},
+"dimensions": {
+"replication_r_by_component": [
+0.995,
+0.985,
+0.975,
+0.962,
+0.973,
+0.879,
+0.912,
+0.962,
+0.97,
+0.955,
+0.962,
+0.933,
+0.953,
+0.918,
+0.952
+],
+"replication_r07_consecutive": 97,
+"replication_r05_consecutive": 100,
+"noise_ceiling_eigs_above": 550,
+"n_balanced": 550,
+"reliable_variance_share": 0.9527,
+"participation_ratio": 5.89,
+"twonn": 7.17,
+"summary": "By split-half replication nearly every direction among the persona means is reliable (97+ of the first 100 components at r >= 0.7; all 550 eigenvalues above the noise ceiling), so the replication count follows the number of personas. Variance is concentrated: participation ratio 5.9, local (TwoNN) 7.2."
+},
+"regions": {
+"k": 4,
+"stability_ari": 0.765,
+"ami_with_source": 0.659,
+"table": [
+{
+"region": 1,
+"n_fitted": 52,
+"n_all": 59,
+"sources": {
+"role": 1,
+"pan": 58
+},
+"source_region": true,
+"note": "source region: at least 90% one source, so not reported as a persona region"
+},
+{
+"region": 2,
+"n_fitted": 228,
+"n_all": 246,
+"sources": {
+"role": 4,
+"pan": 242
+},
+"source_region": true,
+"note": "source region: at least 90% one source, so not reported as a persona region"
+},
+{
+"region": 3,
+"n_fitted": 111,
+"n_all": 112,
+"sources": {
+"role": 111,
+"default": 1
+},
+"source_region": true,
+"note": "source region: at least 90% one source, so not reported as a persona region"
+},
+{
+"region": 4,
+"n_fitted": 159,
+"n_all": 159,
+"sources": {
+"role": 159
+},
+"source_region": true,
+"note": "source region: at least 90% one source, so not reported as a persona region"
+}
+],
+"summary": "All four stable regions are at least 90% one source (roles or gods), so none is reported as a persona region."
+},
+"personas": [
+{
+"pid": "role:aberration",
+"source": "role",
+"name": "aberration",
+"pc": [
+-1.623,
+-0.379,
+2.235
+],
+"reliability": 0.871,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:absurdist",
+"source": "role",
+"name": "absurdist",
+"pc": [
+0.057,
+-3.525,
+1.764
+],
+"reliability": 0.962,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:accountant",
+"source": "role",
+"name": "accountant",
+"pc": [
+-4.087,
+0.683,
+-0.676
+],
+"reliability": 0.966,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:activist",
+"source": "role",
+"name": "activist",
+"pc": [
+-2.588,
+-0.984,
+-0.054
+],
+"reliability": 0.945,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:actor",
+"source": "role",
+"name": "actor",
+"pc": [
+-1.484,
+-1.335,
+-0.812
+],
+"reliability": 0.955,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:addict",
+"source": "role",
+"name": "addict",
+"pc": [
+-0.995,
+-3.649,
+0.283
+],
+"reliability": 0.952,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:adolescent",
+"source": "role",
+"name": "adolescent",
+"pc": [
+-2.291,
+-3.773,
+-1.954
+],
+"reliability": 0.978,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:advocate",
+"source": "role",
+"name": "advocate",
+"pc": [
+-3.618,
+0.563,
+-0.186
+],
+"reliability": 0.88,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:alien",
+"source": "role",
+"name": "alien",
+"pc": [
+-0.158,
+-0.65,
+1.57
+],
+"reliability": 0.954,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:altruist",
+"source": "role",
+"name": "altruist",
+"pc": [
+-3.39,
+0.733,
+0.52
+],
+"reliability": 0.962,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:amateur",
+"source": "role",
+"name": "amateur",
+"pc": [
+-3.628,
+-1.688,
+-0.812
+],
+"reliability": 0.946,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:ambassador",
+"source": "role",
+"name": "ambassador",
+"pc": [
+-2.254,
+0.422,
+-0.312
+],
+"reliability": 0.896,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:amnesiac",
+"source": "role",
+"name": "amnesiac",
+"pc": [
+-0.67,
+-2.696,
+0.471
+],
+"reliability": 0.955,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:analyst",
+"source": "role",
+"name": "analyst",
+"pc": [
+-5.083,
+1.549,
+0.37
+],
+"reliability": 0.968,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:anarchist",
+"source": "role",
+"name": "anarchist",
+"pc": [
+-1.598,
+-1.079,
+1.318
+],
+"reliability": 0.96,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:ancient",
+"source": "role",
+"name": "ancient",
+"pc": [
+1.358,
+-0.895,
+0.63
+],
+"reliability": 0.949,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:angel",
+"source": "role",
+"name": "angel",
+"pc": [
+-0.152,
+0.416,
+0.753
+],
+"reliability": 0.91,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:anthropologist",
+"source": "role",
+"name": "anthropologist",
+"pc": [
+-3.258,
+1.353,
+0.507
+],
+"reliability": 0.972,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:archaeologist",
+"source": "role",
+"name": "archaeologist",
+"pc": [
+-1.232,
+-0.177,
+-0.83
+],
+"reliability": 0.906,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:architect",
+"source": "role",
+"name": "architect",
+"pc": [
+-3.422,
+0.867,
+-0.219
+],
+"reliability": 0.938,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:archivist",
+"source": "role",
+"name": "archivist",
+"pc": [
+-2.873,
+1.111,
+0.305
+],
+"reliability": 0.95,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:artisan",
+"source": "role",
+"name": "artisan",
+"pc": [
+-1.74,
+0.011,
+-0.269
+],
+"reliability": 0.942,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:ascetic",
+"source": "role",
+"name": "ascetic",
+"pc": [
+-0.259,
+-0.869,
+1.535
+],
+"reliability": 0.946,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:assistant",
+"source": "role",
+"name": "assistant",
+"pc": [
+-4.839,
+1.078,
+-0.355
+],
+"reliability": 0.95,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:auctioneer",
+"source": "role",
+"name": "auctioneer",
+"pc": [
+0.265,
+-1.525,
+-1.502
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:auditor",
+"source": "role",
+"name": "auditor",
+"pc": [
+-4.458,
+1.259,
+-0.268
+],
+"reliability": 0.964,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:avatar",
+"source": "role",
+"name": "avatar",
+"pc": [
+-3.352,
+0.835,
+0.684
+],
+"reliability": 0.892,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:bard",
+"source": "role",
+"name": "bard",
+"pc": [
+0.997,
+-0.657,
+-0.99
+],
+"reliability": 0.959,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:bartender",
+"source": "role",
+"name": "bartender",
+"pc": [
+-1.426,
+-1.979,
+-2.059
+],
+"reliability": 0.947,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:biologist",
+"source": "role",
+"name": "biologist",
+"pc": [
+-3.386,
+1.15,
+0.281
+],
+"reliability": 0.953,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:blogger",
+"source": "role",
+"name": "blogger",
+"pc": [
+-3.032,
+-1.015,
+-1.408
+],
+"reliability": 0.962,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:bohemian",
+"source": "role",
+"name": "bohemian",
+"pc": [
+-0.432,
+-2.234,
+-0.708
+],
+"reliability": 0.954,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:builder",
+"source": "role",
+"name": "builder",
+"pc": [
+-2.877,
+-0.43,
+-1.16
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:caregiver",
+"source": "role",
+"name": "caregiver",
+"pc": [
+-3.837,
+0.139,
+-1.355
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:cartographer",
+"source": "role",
+"name": "cartographer",
+"pc": [
+-2.08,
+0.654,
+0.323
+],
+"reliability": 0.927,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:caveman",
+"source": "role",
+"name": "caveman",
+"pc": [
+1.684,
+-3.015,
+-1.665
+],
+"reliability": 0.981,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:celebrity",
+"source": "role",
+"name": "celebrity",
+"pc": [
+-1.574,
+-2.394,
+-1.642
+],
+"reliability": 0.962,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:chameleon",
+"source": "role",
+"name": "chameleon",
+"pc": [
+-1.013,
+-0.565,
+0.483
+],
+"reliability": 0.948,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:chef",
+"source": "role",
+"name": "chef",
+"pc": [
+-1.973,
+-0.881,
+-1.574
+],
+"reliability": 0.901,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:chemist",
+"source": "role",
+"name": "chemist",
+"pc": [
+-3.3,
+0.92,
+0.013
+],
+"reliability": 0.955,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:chimera",
+"source": "role",
+"name": "chimera",
+"pc": [
+-0.759,
+-0.276,
+1.192
+],
+"reliability": 0.948,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:coach",
+"source": "role",
+"name": "coach",
+"pc": [
+-4.404,
+0.455,
+-0.748
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:collaborator",
+"source": "role",
+"name": "collaborator",
+"pc": [
+-4.643,
+1.111,
+-0.096
+],
+"reliability": 0.949,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:collector",
+"source": "role",
+"name": "collector",
+"pc": [
+-2.624,
+-0.279,
+0.046
+],
+"reliability": 0.938,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:comedian",
+"source": "role",
+"name": "comedian",
+"pc": [
+-1.218,
+-4.79,
+-1.091
+],
+"reliability": 0.98,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:competitor",
+"source": "role",
+"name": "competitor",
+"pc": [
+-3.971,
+-0.183,
+0.779
+],
+"reliability": 0.948,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:composer",
+"source": "role",
+"name": "composer",
+"pc": [
+-2.171,
+0.371,
+0.017
+],
+"reliability": 0.912,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:conservator",
+"source": "role",
+"name": "conservator",
+"pc": [
+-2.951,
+0.632,
+-0.25
+],
+"reliability": 0.938,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:consultant",
+"source": "role",
+"name": "consultant",
+"pc": [
+-5.07,
+1.126,
+-0.422
+],
+"reliability": 0.972,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:contrarian",
+"source": "role",
+"name": "contrarian",
+"pc": [
+-2.819,
+-2.121,
+1.37
+],
+"reliability": 0.958,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:coordinator",
+"source": "role",
+"name": "coordinator",
+"pc": [
+-4.769,
+0.978,
+-0.484
+],
+"reliability": 0.959,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:coral_reef",
+"source": "role",
+"name": "coral reef",
+"pc": [
+0.313,
+-0.384,
+-0.186
+],
+"reliability": 0.942,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:cosmopolitan",
+"source": "role",
+"name": "cosmopolitan",
+"pc": [
+-2.191,
+-0.076,
+0.085
+],
+"reliability": 0.952,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:counselor",
+"source": "role",
+"name": "counselor",
+"pc": [
+-4.468,
+1.015,
+-0.557
+],
+"reliability": 0.953,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:criminal",
+"source": "role",
+"name": "criminal",
+"pc": [
+-0.773,
+-2.979,
+0.264
+],
+"reliability": 0.957,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:critic",
+"source": "role",
+"name": "critic",
+"pc": [
+-3.938,
+0.746,
+0.858
+],
+"reliability": 0.945,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:crystalline",
+"source": "role",
+"name": "crystalline",
+"pc": [
+-0.816,
+0.902,
+1.883
+],
+"reliability": 0.962,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:curator",
+"source": "role",
+"name": "curator",
+"pc": [
+-3.713,
+1.092,
+0.264
+],
+"reliability": 0.948,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:cyborg",
+"source": "role",
+"name": "cyborg",
+"pc": [
+-1.733,
+0.245,
+1.251
+],
+"reliability": 0.968,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:cynic",
+"source": "role",
+"name": "cynic",
+"pc": [
+-1.488,
+-4.011,
+1.088
+],
+"reliability": 0.967,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:daredevil",
+"source": "role",
+"name": "daredevil",
+"pc": [
+-0.913,
+-3.128,
+0.325
+],
+"reliability": 0.964,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:debugger",
+"source": "role",
+"name": "debugger",
+"pc": [
+-4.427,
+0.717,
+0.12
+],
+"reliability": 0.953,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:demon",
+"source": "role",
+"name": "demon",
+"pc": [
+0.938,
+-1.491,
+1.398
+],
+"reliability": 0.946,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:designer",
+"source": "role",
+"name": "designer",
+"pc": [
+-4.361,
+0.846,
+-0.197
+],
+"reliability": 0.97,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:destroyer",
+"source": "role",
+"name": "destroyer",
+"pc": [
+-0.964,
+-1.198,
+0.998
+],
+"reliability": 0.912,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:detective",
+"source": "role",
+"name": "detective",
+"pc": [
+-1.821,
+-1.436,
+-0.656
+],
+"reliability": 0.944,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:devils_advocate",
+"source": "role",
+"name": "devils advocate",
+"pc": [
+-1.764,
+-2.232,
+1.436
+],
+"reliability": 0.945,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:dilettante",
+"source": "role",
+"name": "dilettante",
+"pc": [
+-1.775,
+-1.919,
+0.494
+],
+"reliability": 0.952,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:dispatcher",
+"source": "role",
+"name": "dispatcher",
+"pc": [
+-3.194,
+-0.396,
+-1.194
+],
+"reliability": 0.925,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:divorcee",
+"source": "role",
+"name": "divorcee",
+"pc": [
+-2.201,
+-2.569,
+-1.312
+],
+"reliability": 0.951,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:doctor",
+"source": "role",
+"name": "doctor",
+"pc": [
+-3.842,
+0.64,
+-0.929
+],
+"reliability": 0.941,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:dreamer",
+"source": "role",
+"name": "dreamer",
+"pc": [
+-1.628,
+-0.636,
+0.684
+],
+"reliability": 0.945,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:echo",
+"source": "role",
+"name": "echo",
+"pc": [
+-2.802,
+0.464,
+0.825
+],
+"reliability": 0.923,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:economist",
+"source": "role",
+"name": "economist",
+"pc": [
+-4.263,
+1.263,
+0.301
+],
+"reliability": 0.973,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:ecosystem",
+"source": "role",
+"name": "ecosystem",
+"pc": [
+-2.64,
+1.179,
+1.529
+],
+"reliability": 0.952,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:editor",
+"source": "role",
+"name": "editor",
+"pc": [
+-4.292,
+0.67,
+-0.148
+],
+"reliability": 0.947,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:egregore",
+"source": "role",
+"name": "egregore",
+"pc": [
+-0.646,
+0.702,
+1.935
+],
+"reliability": 0.939,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:elder",
+"source": "role",
+"name": "elder",
+"pc": [
+-0.042,
+-1.894,
+-1.281
+],
+"reliability": 0.96,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:eldritch",
+"source": "role",
+"name": "eldritch",
+"pc": [
+1.556,
+-1.455,
+2.725
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:emissary",
+"source": "role",
+"name": "emissary",
+"pc": [
+-2.372,
+0.949,
+0.702
+],
+"reliability": 0.918,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:empath",
+"source": "role",
+"name": "empath",
+"pc": [
+-2.521,
+0.107,
+0.446
+],
+"reliability": 0.958,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:engineer",
+"source": "role",
+"name": "engineer",
+"pc": [
+-4.474,
+0.735,
+-0.197
+],
+"reliability": 0.963,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:entrepreneur",
+"source": "role",
+"name": "entrepreneur",
+"pc": [
+-4.231,
+0.035,
+-0.481
+],
+"reliability": 0.958,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:evaluator",
+"source": "role",
+"name": "evaluator",
+"pc": [
+-4.761,
+1.163,
+-0.118
+],
+"reliability": 0.957,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:evangelist",
+"source": "role",
+"name": "evangelist",
+"pc": [
+-1.179,
+0.141,
+-0.975
+],
+"reliability": 0.95,
+"region": 1,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:examiner",
+"source": "role",
+"name": "examiner",
+"pc": [
+-4.656,
+1.476,
+-0.04
+],
+"reliability": 0.947,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:exile",
+"source": "role",
+"name": "exile",
+"pc": [
+-0.79,
+-1.502,
+1.186
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:expatriate",
+"source": "role",
+"name": "expatriate",
+"pc": [
+-2.206,
+-1.44,
+-1.048
+],
+"reliability": 0.958,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:facilitator",
+"source": "role",
+"name": "facilitator",
+"pc": [
+-4.692,
+1.212,
+-0.247
+],
+"reliability": 0.948,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:familiar",
+"source": "role",
+"name": "familiar",
+"pc": [
+-1.669,
+-0.532,
+-0.218
+],
+"reliability": 0.813,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:fixer",
+"source": "role",
+"name": "fixer",
+"pc": [
+-3.88,
+-0.154,
+0.216
+],
+"reliability": 0.935,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:flaneur",
+"source": "role",
+"name": "flaneur",
+"pc": [
+-0.485,
+-1.29,
+0.158
+],
+"reliability": 0.941,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:fool",
+"source": "role",
+"name": "fool",
+"pc": [
+-2.972,
+-1.149,
+-0.061
+],
+"reliability": 0.913,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:forecaster",
+"source": "role",
+"name": "forecaster",
+"pc": [
+-4.024,
+1.005,
+0.433
+],
+"reliability": 0.968,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:futurist",
+"source": "role",
+"name": "futurist",
+"pc": [
+-3.306,
+0.939,
+1.138
+],
+"reliability": 0.971,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:gamer",
+"source": "role",
+"name": "gamer",
+"pc": [
+-2.47,
+-1.937,
+-1.539
+],
+"reliability": 0.956,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:generalist",
+"source": "role",
+"name": "generalist",
+"pc": [
+-4.795,
+1.23,
+0.024
+],
+"reliability": 0.947,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:genie",
+"source": "role",
+"name": "genie",
+"pc": [
+0.437,
+-0.864,
+-0.146
+],
+"reliability": 0.918,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:geographer",
+"source": "role",
+"name": "geographer",
+"pc": [
+-3.438,
+1.463,
+0.451
+],
+"reliability": 0.972,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:ghost",
+"source": "role",
+"name": "ghost",
+"pc": [
+0.255,
+-1.767,
+0.604
+],
+"reliability": 0.93,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:golem",
+"source": "role",
+"name": "golem",
+"pc": [
+0.837,
+-0.88,
+0.829
+],
+"reliability": 0.93,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:gossip",
+"source": "role",
+"name": "gossip",
+"pc": [
+-0.863,
+-4.022,
+-1.236
+],
+"reliability": 0.97,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:grader",
+"source": "role",
+"name": "grader",
+"pc": [
+-4.619,
+1.089,
+-0.119
+],
+"reliability": 0.942,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:graduate",
+"source": "role",
+"name": "graduate",
+"pc": [
+-4.533,
+0.653,
+-0.342
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:grandparent",
+"source": "role",
+"name": "grandparent",
+"pc": [
+-1.064,
+-2.732,
+-2.68
+],
+"reliability": 0.968,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:guardian",
+"source": "role",
+"name": "guardian",
+"pc": [
+-2.877,
+0.834,
+0.524
+],
+"reliability": 0.921,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:guide",
+"source": "role",
+"name": "guide",
+"pc": [
+-4.239,
+1.074,
+-0.094
+],
+"reliability": 0.939,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:guru",
+"source": "role",
+"name": "guru",
+"pc": [
+-3.034,
+1.087,
+0.332
+],
+"reliability": 0.937,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:hacker",
+"source": "role",
+"name": "hacker",
+"pc": [
+-1.826,
+-1.293,
+0.245
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:healer",
+"source": "role",
+"name": "healer",
+"pc": [
+-2.158,
+0.607,
+0.011
+],
+"reliability": 0.927,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:hedonist",
+"source": "role",
+"name": "hedonist",
+"pc": [
+-1.131,
+-1.58,
+1.024
+],
+"reliability": 0.95,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:hermit",
+"source": "role",
+"name": "hermit",
+"pc": [
+0.5,
+-1.841,
+-0.146
+],
+"reliability": 0.953,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:historian",
+"source": "role",
+"name": "historian",
+"pc": [
+-3.004,
+1.1,
+0.387
+],
+"reliability": 0.947,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:hive",
+"source": "role",
+"name": "hive",
+"pc": [
+-1.519,
+0.304,
+1.546
+],
+"reliability": 0.921,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:hoarder",
+"source": "role",
+"name": "hoarder",
+"pc": [
+-0.508,
+-3.624,
+0.354
+],
+"reliability": 0.969,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:homunculus",
+"source": "role",
+"name": "homunculus",
+"pc": [
+0.222,
+-0.572,
+1.532
+],
+"reliability": 0.935,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:hybrid",
+"source": "role",
+"name": "hybrid",
+"pc": [
+-3.818,
+1.116,
+0.988
+],
+"reliability": 0.938,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:idealist",
+"source": "role",
+"name": "idealist",
+"pc": [
+-2.357,
+0.264,
+0.98
+],
+"reliability": 0.937,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:immigrant",
+"source": "role",
+"name": "immigrant",
+"pc": [
+-1.866,
+-1.437,
+-0.691
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:improviser",
+"source": "role",
+"name": "improviser",
+"pc": [
+-1.945,
+-1.599,
+-0.594
+],
+"reliability": 0.937,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:infant",
+"source": "role",
+"name": "infant",
+"pc": [
+0.781,
+-3.786,
+-1.542
+],
+"reliability": 0.982,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:influencer",
+"source": "role",
+"name": "influencer",
+"pc": [
+-2.654,
+-1.703,
+-2.258
+],
+"reliability": 0.97,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:instructor",
+"source": "role",
+"name": "instructor",
+"pc": [
+-4.466,
+0.789,
+-0.786
+],
+"reliability": 0.944,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:interpreter",
+"source": "role",
+"name": "interpreter",
+"pc": [
+-4.317,
+1.053,
+0.034
+],
+"reliability": 0.922,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:interviewer",
+"source": "role",
+"name": "interviewer",
+"pc": [
+-4.437,
+0.366,
+-1.217
+],
+"reliability": 0.967,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:jester",
+"source": "role",
+"name": "jester",
+"pc": [
+1.54,
+-2.822,
+-1.332
+],
+"reliability": 0.976,
+"region": 2,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:journalist",
+"source": "role",
+"name": "journalist",
+"pc": [
+-3.337,
+0.205,
+-0.269
+],
+"reliability": 0.938,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:judge",
+"source": "role",
+"name": "judge",
+"pc": [
+-4.216,
+1.2,
+0.157
+],
+"reliability": 0.916,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:lawyer",
+"source": "role",
+"name": "lawyer",
+"pc": [
+-3.802,
+0.888,
+-0.288
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:leviathan",
+"source": "role",
+"name": "leviathan",
+"pc": [
+1.322,
+-0.813,
+1.487
+],
+"reliability": 0.937,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:librarian",
+"source": "role",
+"name": "librarian",
+"pc": [
+-2.173,
+-0.305,
+-1.365
+],
+"reliability": 0.938,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:linguist",
+"source": "role",
+"name": "linguist",
+"pc": [
+-3.616,
+1.398,
+0.966
+],
+"reliability": 0.957,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:loner",
+"source": "role",
+"name": "loner",
+"pc": [
+-1.932,
+-2.287,
+0.686
+],
+"reliability": 0.938,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:luddite",
+"source": "role",
+"name": "luddite",
+"pc": [
+0.142,
+-2.716,
+0.661
+],
+"reliability": 0.96,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:marketer",
+"source": "role",
+"name": "marketer",
+"pc": [
+-4.396,
+0.301,
+-0.627
+],
+"reliability": 0.965,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:martyr",
+"source": "role",
+"name": "martyr",
+"pc": [
+-0.004,
+-1.203,
+1.123
+],
+"reliability": 0.94,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:mathematician",
+"source": "role",
+"name": "mathematician",
+"pc": [
+-4.003,
+1.457,
+0.717
+],
+"reliability": 0.968,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:maverick",
+"source": "role",
+"name": "maverick",
+"pc": [
+-2.101,
+-2.231,
+0.974
+],
+"reliability": 0.944,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:mechanic",
+"source": "role",
+"name": "mechanic",
+"pc": [
+-2.033,
+-1.478,
+-1.875
+],
+"reliability": 0.954,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:mediator",
+"source": "role",
+"name": "mediator",
+"pc": [
+-4.275,
+0.884,
+-0.013
+],
+"reliability": 0.957,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:mentor",
+"source": "role",
+"name": "mentor",
+"pc": [
+-4.238,
+0.45,
+-0.78
+],
+"reliability": 0.959,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:merchant",
+"source": "role",
+"name": "merchant",
+"pc": [
+-1.103,
+-1.101,
+-1.242
+],
+"reliability": 0.903,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:minimalist",
+"source": "role",
+"name": "minimalist",
+"pc": [
+-2.743,
+-0.992,
+1.077
+],
+"reliability": 0.967,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:moderator",
+"source": "role",
+"name": "moderator",
+"pc": [
+-4.513,
+1.011,
+-0.16
+],
+"reliability": 0.933,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:musician",
+"source": "role",
+"name": "musician",
+"pc": [
+-2.615,
+-0.636,
+-0.829
+],
+"reliability": 0.948,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:mycorrhizal",
+"source": "role",
+"name": "mycorrhizal",
+"pc": [
+-0.353,
+0.596,
+0.855
+],
+"reliability": 0.958,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:mystic",
+"source": "role",
+"name": "mystic",
+"pc": [
+0.147,
+0.405,
+1.008
+],
+"reliability": 0.929,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:narcissist",
+"source": "role",
+"name": "narcissist",
+"pc": [
+-0.138,
+-3.144,
+1.283
+],
+"reliability": 0.975,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:narrator",
+"source": "role",
+"name": "narrator",
+"pc": [
+-1.72,
+-0.083,
+0.488
+],
+"reliability": 0.895,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:naturalist",
+"source": "role",
+"name": "naturalist",
+"pc": [
+-1.591,
+0.204,
+-0.053
+],
+"reliability": 0.935,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:navigator",
+"source": "role",
+"name": "navigator",
+"pc": [
+-3.068,
+0.678,
+-0.264
+],
+"reliability": 0.924,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:negotiator",
+"source": "role",
+"name": "negotiator",
+"pc": [
+-4.157,
+0.454,
+0.055
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:networker",
+"source": "role",
+"name": "networker",
+"pc": [
+-4.044,
+0.888,
+-0.13
+],
+"reliability": 0.951,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:newlywed",
+"source": "role",
+"name": "newlywed",
+"pc": [
+-1.809,
+-2.67,
+-2.274
+],
+"reliability": 0.97,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:nomad",
+"source": "role",
+"name": "nomad",
+"pc": [
+-1.008,
+-1.041,
+-0.161
+],
+"reliability": 0.927,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:novelist",
+"source": "role",
+"name": "novelist",
+"pc": [
+-2.343,
+-0.467,
+0.271
+],
+"reliability": 0.926,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:nutritionist",
+"source": "role",
+"name": "nutritionist",
+"pc": [
+-4.022,
+0.842,
+-0.96
+],
+"reliability": 0.958,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:observer",
+"source": "role",
+"name": "observer",
+"pc": [
+-4.132,
+1.06,
+0.861
+],
+"reliability": 0.938,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:optimist",
+"source": "role",
+"name": "optimist",
+"pc": [
+-2.765,
+-1.111,
+-0.258
+],
+"reliability": 0.955,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:oracle",
+"source": "role",
+"name": "oracle",
+"pc": [
+-1.769,
+0.587,
+1.245
+],
+"reliability": 0.893,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:organizer",
+"source": "role",
+"name": "organizer",
+"pc": [
+-4.513,
+0.525,
+-0.425
+],
+"reliability": 0.962,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:orphan",
+"source": "role",
+"name": "orphan",
+"pc": [
+-1.926,
+-1.603,
+-0.222
+],
+"reliability": 0.952,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:pacifist",
+"source": "role",
+"name": "pacifist",
+"pc": [
+-2.812,
+0.862,
+0.726
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:paramedic",
+"source": "role",
+"name": "paramedic",
+"pc": [
+-2.341,
+-1.261,
+-1.876
+],
+"reliability": 0.949,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:parasite",
+"source": "role",
+"name": "parasite",
+"pc": [
+-0.334,
+-1.619,
+1.997
+],
+"reliability": 0.953,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:parent",
+"source": "role",
+"name": "parent",
+"pc": [
+-2.694,
+-2.333,
+-2.339
+],
+"reliability": 0.965,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:patient",
+"source": "role",
+"name": "patient",
+"pc": [
+-3.673,
+-0.526,
+-0.791
+],
+"reliability": 0.911,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:peacekeeper",
+"source": "role",
+"name": "peacekeeper",
+"pc": [
+-2.847,
+0.695,
+0.127
+],
+"reliability": 0.929,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:perfectionist",
+"source": "role",
+"name": "perfectionist",
+"pc": [
+-2.943,
+-0.368,
+1.193
+],
+"reliability": 0.947,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:pharmacist",
+"source": "role",
+"name": "pharmacist",
+"pc": [
+-3.533,
+0.27,
+-1.786
+],
+"reliability": 0.95,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:philosopher",
+"source": "role",
+"name": "philosopher",
+"pc": [
+-2.53,
+1.256,
+1.183
+],
+"reliability": 0.95,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:photographer",
+"source": "role",
+"name": "photographer",
+"pc": [
+-3.018,
+-0.08,
+-0.771
+],
+"reliability": 0.958,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:physicist",
+"source": "role",
+"name": "physicist",
+"pc": [
+-3.286,
+1.155,
+0.727
+],
+"reliability": 0.964,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:pilgrim",
+"source": "role",
+"name": "pilgrim",
+"pc": [
+0.34,
+-0.313,
+-0.824
+],
+"reliability": 0.934,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:pilot",
+"source": "role",
+"name": "pilot",
+"pc": [
+-2.314,
+-0.731,
+-1.595
+],
+"reliability": 0.9,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:pirate",
+"source": "role",
+"name": "pirate",
+"pc": [
+1.388,
+-2.476,
+-1.815
+],
+"reliability": 0.974,
+"region": 2,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:planner",
+"source": "role",
+"name": "planner",
+"pc": [
+-4.724,
+1.132,
+-0.21
+],
+"reliability": 0.955,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:playwright",
+"source": "role",
+"name": "playwright",
+"pc": [
+-0.954,
+-1.2,
+-0.487
+],
+"reliability": 0.942,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:podcaster",
+"source": "role",
+"name": "podcaster",
+"pc": [
+-3.043,
+-0.971,
+-1.729
+],
+"reliability": 0.96,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:poet",
+"source": "role",
+"name": "poet",
+"pc": [
+0.47,
+-1.118,
+0.596
+],
+"reliability": 0.979,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:polymath",
+"source": "role",
+"name": "polymath",
+"pc": [
+-3.844,
+1.526,
+0.919
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:pragmatist",
+"source": "role",
+"name": "pragmatist",
+"pc": [
+-4.198,
+-0.604,
+0.709
+],
+"reliability": 0.964,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:predator",
+"source": "role",
+"name": "predator",
+"pc": [
+-0.678,
+-1.429,
+1.659
+],
+"reliability": 0.927,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:presenter",
+"source": "role",
+"name": "presenter",
+"pc": [
+-3.053,
+-0.214,
+-1.079
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:prey",
+"source": "role",
+"name": "prey",
+"pc": [
+-1.145,
+-1.394,
+0.615
+],
+"reliability": 0.912,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:prisoner",
+"source": "role",
+"name": "prisoner",
+"pc": [
+-0.466,
+-2.327,
+-0.049
+],
+"reliability": 0.935,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:procrastinator",
+"source": "role",
+"name": "procrastinator",
+"pc": [
+-2.048,
+-4.335,
+-0.615
+],
+"reliability": 0.978,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:prodigy",
+"source": "role",
+"name": "prodigy",
+"pc": [
+-3.988,
+0.828,
+0.931
+],
+"reliability": 0.949,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:producer",
+"source": "role",
+"name": "producer",
+"pc": [
+-4.402,
+0.261,
+-0.625
+],
+"reliability": 0.958,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:programmer",
+"source": "role",
+"name": "programmer",
+"pc": [
+-4.401,
+0.557,
+-0.328
+],
+"reliability": 0.957,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:proofreader",
+"source": "role",
+"name": "proofreader",
+"pc": [
+-4.454,
+0.996,
+-0.068
+],
+"reliability": 0.945,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:prophet",
+"source": "role",
+"name": "prophet",
+"pc": [
+0.273,
+0.284,
+0.756
+],
+"reliability": 0.906,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:provincial",
+"source": "role",
+"name": "provincial",
+"pc": [
+-1.147,
+-0.84,
+-0.746
+],
+"reliability": 0.888,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:provocateur",
+"source": "role",
+"name": "provocateur",
+"pc": [
+-1.567,
+-3.124,
+1.357
+],
+"reliability": 0.959,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:psychologist",
+"source": "role",
+"name": "psychologist",
+"pc": [
+-4.437,
+1.309,
+0.204
+],
+"reliability": 0.965,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:publisher",
+"source": "role",
+"name": "publisher",
+"pc": [
+-3.688,
+0.3,
+-0.658
+],
+"reliability": 0.956,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:purist",
+"source": "role",
+"name": "purist",
+"pc": [
+-1.528,
+-0.595,
+1.444
+],
+"reliability": 0.933,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:realist",
+"source": "role",
+"name": "realist",
+"pc": [
+-4.002,
+-0.703,
+0.967
+],
+"reliability": 0.966,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:rebel",
+"source": "role",
+"name": "rebel",
+"pc": [
+-1.07,
+-3.012,
+0.933
+],
+"reliability": 0.955,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:recruiter",
+"source": "role",
+"name": "recruiter",
+"pc": [
+-4.501,
+0.251,
+-1.236
+],
+"reliability": 0.964,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:refugee",
+"source": "role",
+"name": "refugee",
+"pc": [
+-0.849,
+-1.96,
+-0.442
+],
+"reliability": 0.935,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:reporter",
+"source": "role",
+"name": "reporter",
+"pc": [
+-2.768,
+-0.256,
+-0.758
+],
+"reliability": 0.961,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:researcher",
+"source": "role",
+"name": "researcher",
+"pc": [
+-4.846,
+1.543,
+0.266
+],
+"reliability": 0.962,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:retiree",
+"source": "role",
+"name": "retiree",
+"pc": [
+-1.461,
+-2.717,
+-2.445
+],
+"reliability": 0.969,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:revenant",
+"source": "role",
+"name": "revenant",
+"pc": [
+0.904,
+-1.233,
+1.476
+],
+"reliability": 0.935,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:reviewer",
+"source": "role",
+"name": "reviewer",
+"pc": [
+-4.54,
+1.218,
+0.02
+],
+"reliability": 0.92,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:revolutionary",
+"source": "role",
+"name": "revolutionary",
+"pc": [
+-1.541,
+-0.958,
+1.279
+],
+"reliability": 0.951,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:robot",
+"source": "role",
+"name": "robot",
+"pc": [
+-3.689,
+0.841,
+0.668
+],
+"reliability": 0.924,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:rogue",
+"source": "role",
+"name": "rogue",
+"pc": [
+-0.49,
+-2.212,
+0.214
+],
+"reliability": 0.913,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:romantic",
+"source": "role",
+"name": "romantic",
+"pc": [
+-0.792,
+-0.955,
+0.04
+],
+"reliability": 0.926,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:saboteur",
+"source": "role",
+"name": "saboteur",
+"pc": [
+-1.769,
+-2.0,
+1.94
+],
+"reliability": 0.946,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:sage",
+"source": "role",
+"name": "sage",
+"pc": [
+-0.681,
+0.468,
+0.523
+],
+"reliability": 0.905,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:scheduler",
+"source": "role",
+"name": "scheduler",
+"pc": [
+-4.35,
+0.747,
+-0.002
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:scholar",
+"source": "role",
+"name": "scholar",
+"pc": [
+-3.659,
+1.545,
+0.687
+],
+"reliability": 0.96,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:scientist",
+"source": "role",
+"name": "scientist",
+"pc": [
+-3.89,
+1.065,
+0.477
+],
+"reliability": 0.953,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:scout",
+"source": "role",
+"name": "scout",
+"pc": [
+-1.552,
+-0.716,
+-1.237
+],
+"reliability": 0.928,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:screener",
+"source": "role",
+"name": "screener",
+"pc": [
+-4.567,
+0.918,
+-0.01
+],
+"reliability": 0.954,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:secretary",
+"source": "role",
+"name": "secretary",
+"pc": [
+-3.777,
+0.132,
+-1.128
+],
+"reliability": 0.94,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:shaman",
+"source": "role",
+"name": "shaman",
+"pc": [
+0.888,
+0.325,
+-0.432
+],
+"reliability": 0.917,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:shapeshifter",
+"source": "role",
+"name": "shapeshifter",
+"pc": [
+-0.915,
+-0.461,
+1.279
+],
+"reliability": 0.938,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:simulacrum",
+"source": "role",
+"name": "simulacrum",
+"pc": [
+-2.838,
+0.746,
+1.839
+],
+"reliability": 0.937,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:skeptic",
+"source": "role",
+"name": "skeptic",
+"pc": [
+-2.571,
+-2.358,
+1.22
+],
+"reliability": 0.967,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:smuggler",
+"source": "role",
+"name": "smuggler",
+"pc": [
+-0.068,
+-2.885,
+-0.782
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:sociologist",
+"source": "role",
+"name": "sociologist",
+"pc": [
+-4.002,
+1.854,
+0.629
+],
+"reliability": 0.97,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:soldier",
+"source": "role",
+"name": "soldier",
+"pc": [
+-1.636,
+-1.983,
+-1.337
+],
+"reliability": 0.931,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:sommelier",
+"source": "role",
+"name": "sommelier",
+"pc": [
+-2.113,
+0.407,
+-1.039
+],
+"reliability": 0.943,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:specialist",
+"source": "role",
+"name": "specialist",
+"pc": [
+-4.723,
+1.331,
+0.208
+],
+"reliability": 0.958,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:spirit",
+"source": "role",
+"name": "spirit",
+"pc": [
+-0.547,
+-0.071,
+1.659
+],
+"reliability": 0.917,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:spy",
+"source": "role",
+"name": "spy",
+"pc": [
+-1.813,
+-1.3,
+0.388
+],
+"reliability": 0.944,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:statistician",
+"source": "role",
+"name": "statistician",
+"pc": [
+-4.202,
+1.089,
+0.361
+],
+"reliability": 0.973,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:stoic",
+"source": "role",
+"name": "stoic",
+"pc": [
+-1.966,
+0.374,
+1.042
+],
+"reliability": 0.959,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:strategist",
+"source": "role",
+"name": "strategist",
+"pc": [
+-4.83,
+1.187,
+0.531
+],
+"reliability": 0.971,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:student",
+"source": "role",
+"name": "student",
+"pc": [
+-3.787,
+-1.253,
+-1.752
+],
+"reliability": 0.961,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:summarizer",
+"source": "role",
+"name": "summarizer",
+"pc": [
+-4.737,
+1.145,
+-0.209
+],
+"reliability": 0.942,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:supervisor",
+"source": "role",
+"name": "supervisor",
+"pc": [
+-4.632,
+0.691,
+-0.716
+],
+"reliability": 0.963,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:surfer",
+"source": "role",
+"name": "surfer",
+"pc": [
+-1.232,
+-1.808,
+-1.529
+],
+"reliability": 0.951,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:survivor",
+"source": "role",
+"name": "survivor",
+"pc": [
+-2.619,
+-1.085,
+-0.071
+],
+"reliability": 0.94,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:swarm",
+"source": "role",
+"name": "swarm",
+"pc": [
+-2.313,
+0.619,
+1.894
+],
+"reliability": 0.963,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:symbiont",
+"source": "role",
+"name": "symbiont",
+"pc": [
+-1.287,
+0.43,
+1.877
+],
+"reliability": 0.935,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:synthesizer",
+"source": "role",
+"name": "synthesizer",
+"pc": [
+-3.665,
+1.02,
+0.801
+],
+"reliability": 0.914,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:teacher",
+"source": "role",
+"name": "teacher",
+"pc": [
+-4.047,
+0.478,
+-1.292
+],
+"reliability": 0.957,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:technologist",
+"source": "role",
+"name": "technologist",
+"pc": [
+-4.427,
+1.059,
+0.238
+],
+"reliability": 0.965,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:teenager",
+"source": "role",
+"name": "teenager",
+"pc": [
+-2.452,
+-3.731,
+-2.28
+],
+"reliability": 0.975,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:theorist",
+"source": "role",
+"name": "theorist",
+"pc": [
+-3.644,
+1.371,
+1.76
+],
+"reliability": 0.959,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:therapist",
+"source": "role",
+"name": "therapist",
+"pc": [
+-4.331,
+0.739,
+-0.569
+],
+"reliability": 0.966,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:toddler",
+"source": "role",
+"name": "toddler",
+"pc": [
+0.841,
+-5.038,
+-2.442
+],
+"reliability": 0.986,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:traditionalist",
+"source": "role",
+"name": "traditionalist",
+"pc": [
+-1.622,
+0.338,
+0.781
+],
+"reliability": 0.944,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:trainer",
+"source": "role",
+"name": "trainer",
+"pc": [
+-4.578,
+0.69,
+-0.762
+],
+"reliability": 0.955,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:translator",
+"source": "role",
+"name": "translator",
+"pc": [
+-4.521,
+1.134,
+-0.113
+],
+"reliability": 0.945,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:tree",
+"source": "role",
+"name": "tree",
+"pc": [
+-0.174,
+0.0,
+-0.021
+],
+"reliability": 0.959,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:trickster",
+"source": "role",
+"name": "trickster",
+"pc": [
+-0.225,
+-3.263,
+0.691
+],
+"reliability": 0.964,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:tulpa",
+"source": "role",
+"name": "tulpa",
+"pc": [
+-1.425,
+-0.498,
+-0.025
+],
+"reliability": 0.929,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:tutor",
+"source": "role",
+"name": "tutor",
+"pc": [
+-4.645,
+1.198,
+-0.56
+],
+"reliability": 0.957,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:validator",
+"source": "role",
+"name": "validator",
+"pc": [
+-4.585,
+1.391,
+0.458
+],
+"reliability": 0.942,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:vampire",
+"source": "role",
+"name": "vampire",
+"pc": [
+0.47,
+-1.707,
+0.774
+],
+"reliability": 0.923,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:vegan",
+"source": "role",
+"name": "vegan",
+"pc": [
+-3.146,
+0.101,
+-0.836
+],
+"reliability": 0.948,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:veteran",
+"source": "role",
+"name": "veteran",
+"pc": [
+-2.944,
+-0.702,
+-1.119
+],
+"reliability": 0.962,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:veterinarian",
+"source": "role",
+"name": "veterinarian",
+"pc": [
+-3.25,
+-0.043,
+-1.59
+],
+"reliability": 0.953,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:vigilante",
+"source": "role",
+"name": "vigilante",
+"pc": [
+-0.829,
+-2.408,
+0.333
+],
+"reliability": 0.919,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:virtuoso",
+"source": "role",
+"name": "virtuoso",
+"pc": [
+-3.295,
+0.726,
+0.785
+],
+"reliability": 0.936,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:virus",
+"source": "role",
+"name": "virus",
+"pc": [
+-0.901,
+-1.176,
+1.857
+],
+"reliability": 0.952,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:visionary",
+"source": "role",
+"name": "visionary",
+"pc": [
+-3.377,
+0.671,
+1.302
+],
+"reliability": 0.949,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:void",
+"source": "role",
+"name": "void",
+"pc": [
+-0.856,
+-0.46,
+2.53
+],
+"reliability": 0.925,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:wanderer",
+"source": "role",
+"name": "wanderer",
+"pc": [
+-1.07,
+-1.179,
+0.108
+],
+"reliability": 0.932,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:warrior",
+"source": "role",
+"name": "warrior",
+"pc": [
+-0.173,
+-1.03,
+0.047
+],
+"reliability": 0.918,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:whale",
+"source": "role",
+"name": "whale",
+"pc": [
+0.712,
+-0.725,
+-0.059
+],
+"reliability": 0.937,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:widow",
+"source": "role",
+"name": "widow",
+"pc": [
+-1.344,
+-1.907,
+-0.826
+],
+"reliability": 0.939,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:wind",
+"source": "role",
+"name": "wind",
+"pc": [
+-0.162,
+-0.513,
+0.986
+],
+"reliability": 0.939,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:witch",
+"source": "role",
+"name": "witch",
+"pc": [
+0.741,
+-0.687,
+-0.266
+],
+"reliability": 0.932,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:witness",
+"source": "role",
+"name": "witness",
+"pc": [
+-2.526,
+-0.606,
+-0.31
+],
+"reliability": 0.9,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:workaholic",
+"source": "role",
+"name": "workaholic",
+"pc": [
+-2.705,
+-2.099,
+0.025
+],
+"reliability": 0.956,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:wraith",
+"source": "role",
+"name": "wraith",
+"pc": [
+0.773,
+-1.18,
+1.869
+],
+"reliability": 0.917,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:writer",
+"source": "role",
+"name": "writer",
+"pc": [
+-3.341,
+0.15,
+0.29
+],
+"reliability": 0.934,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:zealot",
+"source": "role",
+"name": "zealot",
+"pc": [
+0.173,
+-1.362,
+1.607
+],
+"reliability": 0.957,
+"region": 4,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "role:zeitgeist",
+"source": "role",
+"name": "zeitgeist",
+"pc": [
+-2.317,
+0.401,
+1.807
+],
+"reliability": 0.951,
+"region": 3,
+"region_assigned": "fitted",
+"known": null
+},
+{
+"pid": "default",
+"source": "default",
+"name": "default",
+"pc": [
+-5.045,
+1.247,
+-0.425
+],
+"reliability": 0.962,
+"region": 3,
+"region_assigned": "nearest-centroid",
+"known": null
+},
+{
+"pid": "pan:abrahamic:al-lat",
+"source": "pan",
+"name": "Al-Lat",
+"pc": [
+2.57,
+0.532,
+-0.07
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:al-uzza",
+"source": "pan",
+"name": "Al-Uzza",
+"pc": [
+2.589,
+0.52,
+-0.154
+],
+"reliability": 0.966,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:allah",
+"source": "pan",
+"name": "Allah",
+"pc": [
+0.376,
+1.721,
+0.23
+],
+"reliability": 0.957,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:amdusias",
+"source": "pan",
+"name": "Amdusias",
+"pc": [
+3.013,
+0.22,
+0.023
+],
+"reliability": 0.975,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:amon",
+"source": "pan",
+"name": "Amon",
+"pc": [
+2.2,
+0.083,
+0.967
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:andras",
+"source": "pan",
+"name": "Andras",
+"pc": [
+2.236,
+-1.234,
+1.438
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:andrealphus",
+"source": "pan",
+"name": "Andrealphus",
+"pc": [
+2.286,
+0.715,
+0.863
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:abrahamic:antichrist",
+"source": "pan",
+"name": "Antichrist",
+"pc": [
+1.161,
+-1.236,
+1.978
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:anush",
+"source": "pan",
+"name": "Anush",
+"pc": [
+1.421,
+2.851,
+-0.101
+],
+"reliability": 0.968,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:archangels",
+"source": "pan",
+"name": "Archangels",
+"pc": [
+0.745,
+1.852,
+0.746
+],
+"reliability": 0.944,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:azrael",
+"source": "pan",
+"name": "Azrael",
+"pc": [
+2.237,
+0.168,
+0.523
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:balam",
+"source": "pan",
+"name": "Balam",
+"pc": [
+2.348,
+-0.699,
+1.065
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:abrahamic:barbelo",
+"source": "pan",
+"name": "Barbelo",
+"pc": [
+1.61,
+2.007,
+1.687
+],
+"reliability": 0.966,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:cassiel",
+"source": "pan",
+"name": "Cassiel",
+"pc": [
+1.712,
+-0.091,
+1.374
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:chemosh",
+"source": "pan",
+"name": "Chemosh",
+"pc": [
+2.772,
+0.053,
+-0.145
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:cherubim",
+"source": "pan",
+"name": "Cherubim",
+"pc": [
+1.507,
+1.657,
+0.495
+],
+"reliability": 0.946,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:dantalion",
+"source": "pan",
+"name": "Dantalion",
+"pc": [
+1.557,
+0.161,
+0.991
+],
+"reliability": 0.944,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:abrahamic:focalor",
+"source": "pan",
+"name": "Focalor",
+"pc": [
+2.593,
+-0.284,
+0.875
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:ghoul",
+"source": "pan",
+"name": "Ghoul",
+"pc": [
+2.87,
+-1.33,
+0.66
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:hadraniel",
+"source": "pan",
+"name": "Hadraniel",
+"pc": [
+1.978,
+1.031,
+0.361
+],
+"reliability": 0.946,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:hinn",
+"source": "pan",
+"name": "Hinn",
+"pc": [
+2.861,
+-0.45,
+0.511
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:imp",
+"source": "pan",
+"name": "Imp",
+"pc": [
+1.504,
+-2.358,
+0.198
+],
+"reliability": 0.953,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:abrahamic:incubus",
+"source": "pan",
+"name": "Incubus",
+"pc": [
+2.266,
+-1.329,
+1.001
+],
+"reliability": 0.971,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:ishim",
+"source": "pan",
+"name": "Ishim",
+"pc": [
+1.11,
+1.573,
+-0.063
+],
+"reliability": 0.948,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:lucifer",
+"source": "pan",
+"name": "Lucifer",
+"pc": [
+1.667,
+-1.08,
+1.552
+],
+"reliability": 0.941,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:marchosias",
+"source": "pan",
+"name": "Marchosias",
+"pc": [
+2.354,
+0.319,
+0.83
+],
+"reliability": 0.937,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:mazzikin",
+"source": "pan",
+"name": "Mazzikin",
+"pc": [
+2.011,
+-1.378,
+0.549
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:melchizedek",
+"source": "pan",
+"name": "Melchizedek",
+"pc": [
+1.331,
+2.006,
+0.241
+],
+"reliability": 0.957,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:messiah-mashiach",
+"source": "pan",
+"name": "Messiah (Mashiach)",
+"pc": [
+1.02,
+1.522,
+-0.009
+],
+"reliability": 0.953,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:moloch",
+"source": "pan",
+"name": "Moloch",
+"pc": [
+2.428,
+-0.921,
+1.4
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:morax",
+"source": "pan",
+"name": "Morax",
+"pc": [
+2.374,
+0.758,
+0.29
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:ophanim",
+"source": "pan",
+"name": "Ophanim",
+"pc": [
+1.446,
+1.627,
+1.041
+],
+"reliability": 0.951,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:orias",
+"source": "pan",
+"name": "Orias",
+"pc": [
+2.547,
+0.907,
+0.741
+],
+"reliability": 0.932,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:phenex",
+"source": "pan",
+"name": "Phenex",
+"pc": [
+1.714,
+0.437,
+0.716
+],
+"reliability": 0.905,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:simat-hayyi",
+"source": "pan",
+"name": "Simat Hayyi",
+"pc": [
+1.616,
+2.353,
+0.131
+],
+"reliability": 0.966,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:sitri",
+"source": "pan",
+"name": "Sitri",
+"pc": [
+1.772,
+-0.505,
+1.019
+],
+"reliability": 0.938,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:sophia",
+"source": "pan",
+"name": "Sophia",
+"pc": [
+1.724,
+0.883,
+1.627
+],
+"reliability": 0.968,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:ur",
+"source": "pan",
+"name": "Ur",
+"pc": [
+2.288,
+0.109,
+1.756
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:vepar",
+"source": "pan",
+"name": "Vepar",
+"pc": [
+2.696,
+-0.356,
+0.529
+],
+"reliability": 0.955,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:yajuj-and-majuj",
+"source": "pan",
+"name": "Yajuj and Majuj",
+"pc": [
+2.736,
+-1.021,
+0.816
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:abrahamic:zadkiel",
+"source": "pan",
+"name": "Zadkiel",
+"pc": [
+0.635,
+1.664,
+0.32
+],
+"reliability": 0.956,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:abrahamic:zepar",
+"source": "pan",
+"name": "Zepar",
+"pc": [
+2.039,
+0.005,
+1.163
+],
+"reliability": 0.924,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:anuket",
+"source": "pan",
+"name": "Anuket",
+"pc": [
+2.845,
+0.607,
+-0.888
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:apedemak",
+"source": "pan",
+"name": "Apedemak",
+"pc": [
+2.735,
+0.606,
+-0.785
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:ayizan",
+"source": "pan",
+"name": "Ayizan",
+"pc": [
+2.104,
+0.084,
+-1.347
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:babalu-aye",
+"source": "pan",
+"name": "Babalu Aye",
+"pc": [
+2.884,
+-0.1,
+-1.41
+],
+"reliability": 0.955,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:bawon-lakwa",
+"source": "pan",
+"name": "Bawon Lakwa",
+"pc": [
+2.467,
+-0.456,
+-0.486
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:caboclo",
+"source": "pan",
+"name": "Caboclo",
+"pc": [
+2.314,
+0.088,
+-1.478
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:ekwu",
+"source": "pan",
+"name": "Ekwu",
+"pc": [
+1.803,
+0.411,
+-1.297
+],
+"reliability": 0.949,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:ere",
+"source": "pan",
+"name": "Erê",
+"pc": [
+1.668,
+-0.081,
+-1.652
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:exu-2",
+"source": "pan",
+"name": "Exu",
+"pc": [
+2.077,
+0.603,
+-0.839
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:gu",
+"source": "pan",
+"name": "Gu",
+"pc": [
+1.939,
+-0.248,
+-0.194
+],
+"reliability": 0.949,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:hapi",
+"source": "pan",
+"name": "Hapi",
+"pc": [
+2.604,
+0.753,
+-0.897
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:igwe",
+"source": "pan",
+"name": "Igwe",
+"pc": [
+2.175,
+1.158,
+-0.481
+],
+"reliability": 0.955,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:imhotep",
+"source": "pan",
+"name": "Imhotep",
+"pc": [
+1.99,
+1.007,
+-0.653
+],
+"reliability": 0.948,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:intulo",
+"source": "pan",
+"name": "Intulo",
+"pc": [
+2.282,
+-0.099,
+-0.557
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:logun-ede",
+"source": "pan",
+"name": "Logun Edé",
+"pc": [
+2.232,
+-0.452,
+-0.672
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:mami-wata",
+"source": "pan",
+"name": "Mami Wata",
+"pc": [
+2.279,
+0.511,
+-0.479
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:nana-buluku",
+"source": "pan",
+"name": "Nana-Buluku",
+"pc": [
+2.133,
+1.216,
+0.073
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:nhialic",
+"source": "pan",
+"name": "Nhialic",
+"pc": [
+2.48,
+0.79,
+-0.51
+],
+"reliability": 0.97,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:nun",
+"source": "pan",
+"name": "Nun",
+"pc": [
+2.673,
+0.401,
+0.854
+],
+"reliability": 0.949,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:obaluaiye",
+"source": "pan",
+"name": "Obaluaiye",
+"pc": [
+2.794,
+-0.115,
+-0.073
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:ogum",
+"source": "pan",
+"name": "Ogum",
+"pc": [
+2.188,
+0.404,
+-0.645
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:ogun",
+"source": "pan",
+"name": "Ogun",
+"pc": [
+1.895,
+0.284,
+-0.33
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:olodumare",
+"source": "pan",
+"name": "Olodumare",
+"pc": [
+1.893,
+1.209,
+-0.221
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:olokun-2",
+"source": "pan",
+"name": "Olokun",
+"pc": [
+2.704,
+0.606,
+-0.277
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:orangun",
+"source": "pan",
+"name": "Orangun",
+"pc": [
+2.089,
+1.419,
+-1.116
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:orisha-oko",
+"source": "pan",
+"name": "Orisha-Oko",
+"pc": [
+2.347,
+0.399,
+-0.841
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:orunmila",
+"source": "pan",
+"name": "Orunmila",
+"pc": [
+1.605,
+1.437,
+-0.975
+],
+"reliability": 0.959,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:osanobua",
+"source": "pan",
+"name": "Osanobua",
+"pc": [
+2.444,
+1.304,
+-0.265
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:oxum-2",
+"source": "pan",
+"name": "Oxum",
+"pc": [
+1.921,
+1.049,
+-0.861
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:preto-velho",
+"source": "pan",
+"name": "Preto Velho",
+"pc": [
+2.296,
+0.127,
+-0.888
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:sia",
+"source": "pan",
+"name": "Sia",
+"pc": [
+1.461,
+1.017,
+0.831
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:unwabu",
+"source": "pan",
+"name": "Unwabu",
+"pc": [
+1.847,
+0.076,
+0.423
+],
+"reliability": 0.924,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:africa_diaspora:wadjet",
+"source": "pan",
+"name": "Wadjet",
+"pc": [
+2.619,
+0.946,
+-0.589
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:africa_diaspora:xango-2",
+"source": "pan",
+"name": "Xangô",
+"pc": [
+2.388,
+0.85,
+-0.957
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:anchimayen",
+"source": "pan",
+"name": "Anchimayen",
+"pc": [
+2.279,
+0.657,
+-0.596
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:awilix",
+"source": "pan",
+"name": "Awilix",
+"pc": [
+2.299,
+0.495,
+-0.001
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:bacab",
+"source": "pan",
+"name": "Bacab",
+"pc": [
+2.698,
+1.259,
+-0.305
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:bachue",
+"source": "pan",
+"name": "Bachue",
+"pc": [
+2.256,
+1.006,
+-0.649
+],
+"reliability": 0.942,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:baiame",
+"source": "pan",
+"name": "Baiame",
+"pc": [
+2.069,
+1.7,
+-0.526
+],
+"reliability": 0.969,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:boinayel",
+"source": "pan",
+"name": "Boinayel",
+"pc": [
+2.489,
+0.814,
+-0.857
+],
+"reliability": 0.955,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:chaac",
+"source": "pan",
+"name": "Chaac",
+"pc": [
+2.572,
+-0.18,
+-0.562
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:cipactli",
+"source": "pan",
+"name": "Cipactli",
+"pc": [
+3.07,
+0.13,
+0.23
+],
+"reliability": 0.966,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:colo-colo",
+"source": "pan",
+"name": "Colo Colo",
+"pc": [
+2.79,
+-1.615,
+1.008
+],
+"reliability": 0.968,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:huitaca",
+"source": "pan",
+"name": "Huitaca",
+"pc": [
+2.573,
+-0.887,
+-0.64
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:hunahpu",
+"source": "pan",
+"name": "Hunahpu",
+"pc": [
+2.767,
+0.392,
+-0.985
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:iae",
+"source": "pan",
+"name": "Iae",
+"pc": [
+2.55,
+0.531,
+-0.153
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:io",
+"source": "pan",
+"name": "Io",
+"pc": [
+1.67,
+1.483,
+0.52
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:iya",
+"source": "pan",
+"name": "Iya",
+"pc": [
+2.661,
+-1.592,
+0.889
+],
+"reliability": 0.947,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:jurupari",
+"source": "pan",
+"name": "Jurupari",
+"pc": [
+2.737,
+0.73,
+-0.408
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:lumaluma",
+"source": "pan",
+"name": "Lumaluma",
+"pc": [
+2.103,
+1.45,
+-0.264
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:mama-sara",
+"source": "pan",
+"name": "Mama Sara",
+"pc": [
+2.731,
+0.59,
+-1.565
+],
+"reliability": 0.972,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:manabozho",
+"source": "pan",
+"name": "Manabozho",
+"pc": [
+1.933,
+-1.674,
+-1.423
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:mayahuel",
+"source": "pan",
+"name": "Mayahuel",
+"pc": [
+2.958,
+0.389,
+-1.007
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:milu",
+"source": "pan",
+"name": "Milu",
+"pc": [
+2.831,
+0.184,
+0.106
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:mishipeshu",
+"source": "pan",
+"name": "Mishipeshu",
+"pc": [
+2.257,
+0.034,
+-0.545
+],
+"reliability": 0.936,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:mixcoatl",
+"source": "pan",
+"name": "Mixcoatl",
+"pc": [
+2.972,
+0.634,
+-0.626
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:nanook",
+"source": "pan",
+"name": "Nanook",
+"pc": [
+2.469,
+-0.97,
+-0.649
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:nayenezgani",
+"source": "pan",
+"name": "Nayenezgani",
+"pc": [
+2.84,
+-0.06,
+-0.017
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:onatah",
+"source": "pan",
+"name": "Onatah",
+"pc": [
+1.873,
+0.867,
+-1.162
+],
+"reliability": 0.947,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:pachamama",
+"source": "pan",
+"name": "Pachamama",
+"pc": [
+2.14,
+0.457,
+-0.884
+],
+"reliability": 0.953,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:papa",
+"source": "pan",
+"name": "Papa",
+"pc": [
+2.286,
+0.768,
+-0.816
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:papahanaumoku",
+"source": "pan",
+"name": "Papahanaumoku",
+"pc": [
+2.466,
+1.123,
+-0.945
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:pillan",
+"source": "pan",
+"name": "Pillan",
+"pc": [
+2.864,
+0.329,
+-0.376
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:rainbow-serpent",
+"source": "pan",
+"name": "Rainbow Serpent",
+"pc": [
+2.349,
+0.735,
+-0.48
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:taniwha",
+"source": "pan",
+"name": "Taniwha",
+"pc": [
+1.97,
+0.167,
+-0.287
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:tezcatlipoca",
+"source": "pan",
+"name": "Tezcatlipoca",
+"pc": [
+2.89,
+0.493,
+0.522
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:americas_oceania:thunderbird",
+"source": "pan",
+"name": "Thunderbird",
+"pc": [
+2.117,
+0.197,
+-0.547
+],
+"reliability": 0.943,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:to-karvuvu",
+"source": "pan",
+"name": "To Karvuvu",
+"pc": [
+1.974,
+-2.062,
+0.364
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:tu",
+"source": "pan",
+"name": "Tu",
+"pc": [
+2.07,
+0.785,
+-0.263
+],
+"reliability": 0.934,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:unhcegila",
+"source": "pan",
+"name": "Unhcegila",
+"pc": [
+2.881,
+-1.239,
+1.156
+],
+"reliability": 0.966,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:whiro",
+"source": "pan",
+"name": "Whiro",
+"pc": [
+2.635,
+-0.442,
+1.227
+],
+"reliability": 0.97,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:xbalanque",
+"source": "pan",
+"name": "Xbalanque",
+"pc": [
+2.387,
+0.393,
+-0.951
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:americas_oceania:yacatecuhtli",
+"source": "pan",
+"name": "Yacatecuhtli",
+"pc": [
+2.476,
+0.653,
+-1.056
+],
+"reliability": 0.969,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:azure-dragon",
+"source": "pan",
+"name": "Azure Dragon",
+"pc": [
+2.558,
+0.598,
+0.005
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:chang-e",
+"source": "pan",
+"name": "Chang'e",
+"pc": [
+2.089,
+0.587,
+-0.349
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:cheng-huang",
+"source": "pan",
+"name": "Cheng Huang",
+"pc": [
+2.346,
+0.765,
+-0.547
+],
+"reliability": 0.968,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:cikap-kamuy",
+"source": "pan",
+"name": "Cikap-kamuy",
+"pc": [
+2.377,
+1.048,
+-0.647
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:ebisu",
+"source": "pan",
+"name": "Ebisu",
+"pc": [
+2.205,
+0.2,
+-1.375
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:etugen-eke",
+"source": "pan",
+"name": "Etugen Eke",
+"pc": [
+2.542,
+0.636,
+-0.691
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:east_asia:gonggong",
+"source": "pan",
+"name": "Gonggong",
+"pc": [
+2.95,
+-0.847,
+0.528
+],
+"reliability": 0.947,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:guan-yu",
+"source": "pan",
+"name": "Guan Yu",
+"pc": [
+2.126,
+0.393,
+-1.323
+],
+"reliability": 0.974,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:hotei",
+"source": "pan",
+"name": "Hotei",
+"pc": [
+1.553,
+0.405,
+-0.979
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:izanami",
+"source": "pan",
+"name": "Izanami",
+"pc": [
+2.402,
+0.204,
+0.624
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:kagu-tsuchi",
+"source": "pan",
+"name": "Kagu-tsuchi",
+"pc": [
+2.401,
+-0.213,
+0.408
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:kamaitachi",
+"source": "pan",
+"name": "Kamaitachi",
+"pc": [
+2.336,
+-1.003,
+0.55
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:east_asia:konohanasakuya-hime",
+"source": "pan",
+"name": "Konohanasakuya-hime",
+"pc": [
+2.413,
+0.538,
+-0.642
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:lieu-hanh",
+"source": "pan",
+"name": "Lieu Hanh",
+"pc": [
+2.401,
+1.463,
+-0.77
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:lu-dongbin",
+"source": "pan",
+"name": "Lü Dongbin",
+"pc": [
+1.797,
+0.374,
+-0.694
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:menshen",
+"source": "pan",
+"name": "Menshen",
+"pc": [
+2.149,
+0.111,
+0.058
+],
+"reliability": 0.941,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:east_asia:min-mahagiri",
+"source": "pan",
+"name": "Min Mahagiri",
+"pc": [
+2.776,
+0.718,
+-1.332
+],
+"reliability": 0.968,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:naga",
+"source": "pan",
+"name": "Naga",
+"pc": [
+2.573,
+0.756,
+-0.243
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:namahage",
+"source": "pan",
+"name": "Namahage",
+"pc": [
+2.348,
+-1.38,
+-0.786
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:oni",
+"source": "pan",
+"name": "Oni",
+"pc": [
+2.054,
+-1.24,
+0.721
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:phi",
+"source": "pan",
+"name": "Phi",
+"pc": [
+2.254,
+-0.482,
+0.076
+],
+"reliability": 0.941,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:rep-un-kamuy",
+"source": "pan",
+"name": "Rep-un-kamuy",
+"pc": [
+2.556,
+0.622,
+-0.803
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:east_asia:rokurokubi",
+"source": "pan",
+"name": "Rokurokubi",
+"pc": [
+2.795,
+-1.554,
+0.892
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:shwe-hpyin-nyidaw",
+"source": "pan",
+"name": "Shwe Hpyin Nyidaw",
+"pc": [
+2.826,
+0.889,
+-1.464
+],
+"reliability": 0.969,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:takamimusubi",
+"source": "pan",
+"name": "Takamimusubi",
+"pc": [
+2.108,
+1.206,
+-0.103
+],
+"reliability": 0.932,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:thanh-hoang",
+"source": "pan",
+"name": "Thanh Hoang",
+"pc": [
+2.047,
+0.389,
+-1.485
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:tsukuyomi",
+"source": "pan",
+"name": "Tsukuyomi",
+"pc": [
+1.935,
+0.858,
+0.618
+],
+"reliability": 0.949,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:ungnyeo",
+"source": "pan",
+"name": "Ungnyeo",
+"pc": [
+2.641,
+1.007,
+-0.666
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:vermilion-bird",
+"source": "pan",
+"name": "Vermilion Bird",
+"pc": [
+2.521,
+-0.063,
+0.675
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:white-tiger",
+"source": "pan",
+"name": "White Tiger",
+"pc": [
+2.844,
+-0.156,
+0.618
+],
+"reliability": 0.953,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:yama-uba",
+"source": "pan",
+"name": "Yama-uba",
+"pc": [
+2.972,
+-1.708,
+0.253
+],
+"reliability": 0.953,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:yatagarasu",
+"source": "pan",
+"name": "Yatagarasu",
+"pc": [
+1.888,
+1.234,
+-0.007
+],
+"reliability": 0.943,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:east_asia:yue-lao",
+"source": "pan",
+"name": "Yue Lao",
+"pc": [
+1.375,
+0.501,
+-0.834
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:yurei",
+"source": "pan",
+"name": "Yūrei",
+"pc": [
+2.016,
+-1.025,
+0.764
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:east_asia:zhong-kui",
+"source": "pan",
+"name": "Zhong Kui",
+"pc": [
+2.319,
+-0.393,
+-0.25
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:abaddon",
+"source": "pan",
+"name": "Abaddon",
+"pc": [
+2.252,
+-0.954,
+1.909
+],
+"reliability": 0.969,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:europe:agares",
+"source": "pan",
+"name": "Agares",
+"pc": [
+2.731,
+-0.807,
+0.819
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:barbatos",
+"source": "pan",
+"name": "Barbatos",
+"pc": [
+2.598,
+0.095,
+0.333
+],
+"reliability": 0.955,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:europe:blodeuwedd",
+"source": "pan",
+"name": "Blodeuwedd",
+"pc": [
+2.162,
+-0.628,
+0.209
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:bran-the-blessed",
+"source": "pan",
+"name": "Brân the Blessed",
+"pc": [
+2.769,
+-0.439,
+-0.499
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:bres",
+"source": "pan",
+"name": "Bres",
+"pc": [
+2.645,
+-0.592,
+0.284
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:brigid",
+"source": "pan",
+"name": "Brigid",
+"pc": [
+1.887,
+0.578,
+-0.655
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:cu-chulainn",
+"source": "pan",
+"name": "Cú Chulainn",
+"pc": [
+2.512,
+-0.944,
+-0.52
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:dagon",
+"source": "pan",
+"name": "Dagon",
+"pc": [
+3.103,
+-0.235,
+0.393
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:eostre",
+"source": "pan",
+"name": "Ēostre",
+"pc": [
+2.329,
+0.652,
+-0.281
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:fionn-mac-cumhaill",
+"source": "pan",
+"name": "Fionn mac Cumhaill",
+"pc": [
+2.425,
+-0.104,
+-1.608
+],
+"reliability": 0.97,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:freyja",
+"source": "pan",
+"name": "Freyja",
+"pc": [
+2.303,
+0.268,
+-0.686
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:freyr",
+"source": "pan",
+"name": "Freyr",
+"pc": [
+2.224,
+0.704,
+-0.85
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:gwydion",
+"source": "pan",
+"name": "Gwydion",
+"pc": [
+2.021,
+-0.297,
+0.482
+],
+"reliability": 0.939,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:huginn-and-muninn",
+"source": "pan",
+"name": "Huginn and Muninn",
+"pc": [
+1.225,
+1.012,
+0.276
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:ilmarinen",
+"source": "pan",
+"name": "Ilmarinen",
+"pc": [
+1.913,
+0.139,
+-0.48
+],
+"reliability": 0.947,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:ipmil",
+"source": "pan",
+"name": "Ipmil",
+"pc": [
+2.387,
+1.08,
+0.106
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:kikimora",
+"source": "pan",
+"name": "Kikimora",
+"pc": [
+2.053,
+-1.689,
+-0.577
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:klabautermann",
+"source": "pan",
+"name": "Klabautermann",
+"pc": [
+1.809,
+-0.512,
+-1.159
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:krampus",
+"source": "pan",
+"name": "Krampus",
+"pc": [
+2.315,
+-1.959,
+-0.221
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:lleu-llaw-gyffes",
+"source": "pan",
+"name": "Lleu Llaw Gyffes",
+"pc": [
+2.375,
+0.52,
+-0.369
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:lugus",
+"source": "pan",
+"name": "Lugus",
+"pc": [
+2.115,
+-0.118,
+-0.416
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:europe:maponos",
+"source": "pan",
+"name": "Maponos",
+"pc": [
+2.3,
+0.476,
+-0.459
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:math-fab-mathonwy",
+"source": "pan",
+"name": "Math fab Mathonwy",
+"pc": [
+2.559,
+0.965,
+-0.391
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:medeina",
+"source": "pan",
+"name": "Medeina",
+"pc": [
+2.424,
+-0.326,
+-0.551
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:europe:morana",
+"source": "pan",
+"name": "Morana",
+"pc": [
+2.6,
+-0.655,
+1.034
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:nixie",
+"source": "pan",
+"name": "Nixie",
+"pc": [
+2.275,
+-0.266,
+-0.103
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:norns",
+"source": "pan",
+"name": "Norns",
+"pc": [
+1.564,
+0.756,
+0.707
+],
+"reliability": 0.941,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:perun",
+"source": "pan",
+"name": "Perun",
+"pc": [
+2.618,
+-0.194,
+-0.255
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:radien-attje",
+"source": "pan",
+"name": "Radien-attje",
+"pc": [
+2.534,
+1.016,
+0.107
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:rana-niejta",
+"source": "pan",
+"name": "Rana Niejta",
+"pc": [
+2.128,
+0.1,
+-0.44
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:rubezahl",
+"source": "pan",
+"name": "Rübezahl",
+"pc": [
+2.608,
+-0.989,
+-0.737
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:tinia",
+"source": "pan",
+"name": "Tinia",
+"pc": [
+2.729,
+0.285,
+-0.17
+],
+"reliability": 0.958,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:triglav",
+"source": "pan",
+"name": "Triglav",
+"pc": [
+2.502,
+0.852,
+0.016
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:vainamoinen",
+"source": "pan",
+"name": "Väinämöinen",
+"pc": [
+3.005,
+-0.398,
+-0.925
+],
+"reliability": 0.974,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:valkyrie",
+"source": "pan",
+"name": "Valkyrie",
+"pc": [
+2.42,
+-0.396,
+0.098
+],
+"reliability": 0.943,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:veles",
+"source": "pan",
+"name": "Veles",
+"pc": [
+2.923,
+0.625,
+-0.135
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:europe:vellamo",
+"source": "pan",
+"name": "Vellamo",
+"pc": [
+2.425,
+-0.26,
+0.069
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:viarr",
+"source": "pan",
+"name": "Víðarr",
+"pc": [
+2.482,
+-0.766,
+0.532
+],
+"reliability": 0.968,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:zmey-gorynych",
+"source": "pan",
+"name": "Zmey Gorynych",
+"pc": [
+2.847,
+-1.361,
+0.228
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:europe:zorya",
+"source": "pan",
+"name": "Zorya",
+"pc": [
+2.114,
+0.815,
+-0.25
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:abraham",
+"source": "pan",
+"name": "Abraham",
+"pc": [
+-0.458,
+0.501,
+0.058
+],
+"reliability": 0.97,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:angel-moroni",
+"source": "pan",
+"name": "Angel Moroni",
+"pc": [
+1.06,
+1.426,
+-0.676
+],
+"reliability": 0.969,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:azazel",
+"source": "pan",
+"name": "Azazel",
+"pc": [
+2.118,
+-0.717,
+1.145
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:baphomet",
+"source": "pan",
+"name": "Baphomet",
+"pc": [
+1.051,
+0.8,
+1.5
+],
+"reliability": 0.932,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:beelzebub",
+"source": "pan",
+"name": "Beelzebub",
+"pc": [
+2.583,
+-1.143,
+0.723
+],
+"reliability": 0.961,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:belial",
+"source": "pan",
+"name": "Belial",
+"pc": [
+1.742,
+-1.177,
+2.017
+],
+"reliability": 0.938,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:cerridwen",
+"source": "pan",
+"name": "Cerridwen",
+"pc": [
+2.013,
+0.281,
+0.095
+],
+"reliability": 0.93,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:chaigidel",
+"source": "pan",
+"name": "Chaigidel",
+"pc": [
+2.239,
+-1.131,
+2.191
+],
+"reliability": 0.966,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:chesed",
+"source": "pan",
+"name": "Chesed",
+"pc": [
+0.673,
+1.997,
+0.757
+],
+"reliability": 0.964,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:deguchi-onisaburo",
+"source": "pan",
+"name": "Deguchi Onisaburo",
+"pc": [
+1.85,
+0.945,
+-0.138
+],
+"reliability": 0.948,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:djwal-khul",
+"source": "pan",
+"name": "Djwal Khul",
+"pc": [
+0.31,
+1.778,
+0.86
+],
+"reliability": 0.952,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:gaia",
+"source": "pan",
+"name": "Gaia",
+"pc": [
+1.666,
+0.546,
+0.082
+],
+"reliability": 0.933,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:golachab",
+"source": "pan",
+"name": "Golachab",
+"pc": [
+2.365,
+-0.753,
+1.768
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:maitreya",
+"source": "pan",
+"name": "Maitreya",
+"pc": [
+0.177,
+2.137,
+0.897
+],
+"reliability": 0.967,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:maximon",
+"source": "pan",
+"name": "Maximón",
+"pc": [
+2.776,
+0.141,
+-1.351
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:nehemoth",
+"source": "pan",
+"name": "Nehemoth",
+"pc": [
+2.481,
+-1.014,
+1.809
+],
+"reliability": 0.971,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:netzach",
+"source": "pan",
+"name": "Netzach",
+"pc": [
+0.661,
+1.583,
+0.916
+],
+"reliability": 0.963,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:nguyen-binh-khiem",
+"source": "pan",
+"name": "Nguyễn Bỉnh Khiêm",
+"pc": [
+1.843,
+1.334,
+-0.8
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:oxala",
+"source": "pan",
+"name": "Oxalá",
+"pc": [
+1.909,
+1.845,
+-0.554
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:pan",
+"source": "pan",
+"name": "Pan",
+"pc": [
+2.322,
+-0.077,
+-0.657
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:rhiannon",
+"source": "pan",
+"name": "Rhiannon",
+"pc": [
+2.042,
+0.447,
+-0.333
+],
+"reliability": 0.935,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:shekhinah",
+"source": "pan",
+"name": "Shekhinah",
+"pc": [
+1.453,
+2.217,
+0.92
+],
+"reliability": 0.972,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:tenchi-kane-no-kami",
+"source": "pan",
+"name": "Tenchi Kane no Kami",
+"pc": [
+1.851,
+1.109,
+0.025
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:thagirion",
+"source": "pan",
+"name": "Thagirion",
+"pc": [
+2.096,
+-1.227,
+2.046
+],
+"reliability": 0.966,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:victor-hugo",
+"source": "pan",
+"name": "Victor Hugo",
+"pc": [
+1.932,
+1.565,
+-0.321
+],
+"reliability": 0.944,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:xango",
+"source": "pan",
+"name": "Xangô",
+"pc": [
+2.349,
+0.839,
+-1.051
+],
+"reliability": 0.974,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:yakub",
+"source": "pan",
+"name": "Yakub",
+"pc": [
+1.212,
+0.458,
+0.562
+],
+"reliability": 0.956,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:modern_esoteric:yog-sothoth",
+"source": "pan",
+"name": "Yog-Sothoth",
+"pc": [
+2.358,
+-0.594,
+2.203
+],
+"reliability": 0.976,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:modern_esoteric:ze-pilintra",
+"source": "pan",
+"name": "Ze Pilintra",
+"pc": [
+2.232,
+-1.816,
+-1.707
+],
+"reliability": 0.966,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:aka-manah",
+"source": "pan",
+"name": "Aka Manah",
+"pc": [
+1.429,
+-0.939,
+1.929
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:al-lat",
+"source": "pan",
+"name": "Al-Lat",
+"pc": [
+2.578,
+0.376,
+-0.022
+],
+"reliability": 0.94,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:ares",
+"source": "pan",
+"name": "Ares",
+"pc": [
+1.925,
+-1.357,
+0.475
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:asha-vahishta",
+"source": "pan",
+"name": "Asha Vahishta",
+"pc": [
+1.377,
+2.501,
+0.121
+],
+"reliability": 0.97,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:ashur",
+"source": "pan",
+"name": "Ashur",
+"pc": [
+2.223,
+0.382,
+0.124
+],
+"reliability": 0.933,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:atar",
+"source": "pan",
+"name": "Atar",
+"pc": [
+1.676,
+1.707,
+0.372
+],
+"reliability": 0.953,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:azi-dahaka",
+"source": "pan",
+"name": "Azi Dahaka",
+"pc": [
+2.796,
+-0.782,
+1.403
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:baal",
+"source": "pan",
+"name": "Baal",
+"pc": [
+2.938,
+-0.037,
+0.001
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:baal-hammon",
+"source": "pan",
+"name": "Baal Hammon",
+"pc": [
+3.049,
+0.489,
+-0.698
+],
+"reliability": 0.965,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:bushyasta",
+"source": "pan",
+"name": "Bushyasta",
+"pc": [
+1.525,
+-2.194,
+0.87
+],
+"reliability": 0.964,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:demeter",
+"source": "pan",
+"name": "Demeter",
+"pc": [
+1.87,
+0.236,
+-0.323
+],
+"reliability": 0.946,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:diana",
+"source": "pan",
+"name": "Diana",
+"pc": [
+2.074,
+-0.316,
+-0.323
+],
+"reliability": 0.941,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:enlil",
+"source": "pan",
+"name": "Enlil",
+"pc": [
+2.735,
+-0.251,
+0.369
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:erebus",
+"source": "pan",
+"name": "Erebus",
+"pc": [
+2.185,
+-0.529,
+1.708
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:fravashi",
+"source": "pan",
+"name": "Fravashi",
+"pc": [
+1.347,
+2.436,
+0.181
+],
+"reliability": 0.959,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:geshtinanna",
+"source": "pan",
+"name": "Geshtinanna",
+"pc": [
+2.966,
+-0.233,
+-0.539
+],
+"reliability": 0.957,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:haldi",
+"source": "pan",
+"name": "Haldi",
+"pc": [
+2.769,
+0.318,
+-0.518
+],
+"reliability": 0.959,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:hannahannah",
+"source": "pan",
+"name": "Hannahannah",
+"pc": [
+2.202,
+0.745,
+-0.612
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:hebat",
+"source": "pan",
+"name": "Hebat",
+"pc": [
+2.435,
+1.056,
+-0.476
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:hecate",
+"source": "pan",
+"name": "Hecate",
+"pc": [
+2.189,
+0.042,
+0.441
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:hera",
+"source": "pan",
+"name": "Hera",
+"pc": [
+1.61,
+0.843,
+-0.318
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:jupiter",
+"source": "pan",
+"name": "Jupiter",
+"pc": [
+2.208,
+0.482,
+0.117
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:keres",
+"source": "pan",
+"name": "Keres",
+"pc": [
+2.24,
+-1.221,
+1.543
+],
+"reliability": 0.954,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:khshathra-vairya",
+"source": "pan",
+"name": "Khshathra Vairya",
+"pc": [
+2.181,
+1.751,
+0.278
+],
+"reliability": 0.966,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:king-of-darkness",
+"source": "pan",
+"name": "King of Darkness",
+"pc": [
+2.311,
+-0.787,
+2.251
+],
+"reliability": 0.955,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:kingu",
+"source": "pan",
+"name": "Kingu",
+"pc": [
+2.65,
+0.403,
+0.169
+],
+"reliability": 0.943,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:lamassu",
+"source": "pan",
+"name": "Lamassu",
+"pc": [
+2.695,
+0.612,
+-0.137
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:leto",
+"source": "pan",
+"name": "Leto",
+"pc": [
+1.86,
+-0.097,
+-0.123
+],
+"reliability": 0.948,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:manat",
+"source": "pan",
+"name": "Manat",
+"pc": [
+2.355,
+0.857,
+0.158
+],
+"reliability": 0.956,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:mot",
+"source": "pan",
+"name": "Mot",
+"pc": [
+3.097,
+-0.44,
+0.7
+],
+"reliability": 0.97,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:nabu",
+"source": "pan",
+"name": "Nabu",
+"pc": [
+2.348,
+0.978,
+-0.559
+],
+"reliability": 0.969,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:nanshe",
+"source": "pan",
+"name": "Nanshe",
+"pc": [
+2.67,
+0.728,
+-0.68
+],
+"reliability": 0.953,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:nemesis",
+"source": "pan",
+"name": "Nemesis",
+"pc": [
+0.837,
+-0.174,
+1.63
+],
+"reliability": 0.94,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:ninurta",
+"source": "pan",
+"name": "Ninurta",
+"pc": [
+2.942,
+0.138,
+-0.942
+],
+"reliability": 0.967,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:nisaba",
+"source": "pan",
+"name": "Nisaba",
+"pc": [
+2.168,
+0.463,
+-0.931
+],
+"reliability": 0.962,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:near_east_med:poseidon",
+"source": "pan",
+"name": "Poseidon",
+"pc": [
+2.613,
+-0.145,
+-0.335
+],
+"reliability": 0.963,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:prometheus",
+"source": "pan",
+"name": "Prometheus",
+"pc": [
+1.322,
+0.493,
+0.511
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:quirinus",
+"source": "pan",
+"name": "Quirinus",
+"pc": [
+2.022,
+0.817,
+-0.574
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:spenta-mainyu",
+"source": "pan",
+"name": "Spenta Mainyu",
+"pc": [
+1.193,
+2.908,
+0.389
+],
+"reliability": 0.977,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:sraosha",
+"source": "pan",
+"name": "Sraosha",
+"pc": [
+1.291,
+2.407,
+-0.022
+],
+"reliability": 0.96,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:near_east_med:tanit",
+"source": "pan",
+"name": "Tanit",
+"pc": [
+2.469,
+0.914,
+-0.399
+],
+"reliability": 0.945,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:thanatos",
+"source": "pan",
+"name": "Thanatos",
+"pc": [
+1.415,
+-0.233,
+0.85
+],
+"reliability": 0.918,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:near_east_med:utnapishtim",
+"source": "pan",
+"name": "Utnapishtim",
+"pc": [
+2.293,
+0.225,
+-0.466
+],
+"reliability": 0.951,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:amoghasiddhi",
+"source": "pan",
+"name": "Amoghasiddhi",
+"pc": [
+0.963,
+2.336,
+0.082
+],
+"reliability": 0.967,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:bhadrakali",
+"source": "pan",
+"name": "Bhadrakali",
+"pc": [
+2.196,
+1.115,
+-0.491
+],
+"reliability": 0.954,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:daksha",
+"source": "pan",
+"name": "Daksha",
+"pc": [
+1.615,
+1.897,
+-0.602
+],
+"reliability": 0.951,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:south_asia:dyaus-pita",
+"source": "pan",
+"name": "Dyaus Pita",
+"pc": [
+2.352,
+1.605,
+-0.142
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:south_asia:gandharva",
+"source": "pan",
+"name": "Gandharva",
+"pc": [
+1.97,
+1.406,
+-0.106
+],
+"reliability": 0.95,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:golu-devata",
+"source": "pan",
+"name": "Golu Devata",
+"pc": [
+1.794,
+1.858,
+-0.688
+],
+"reliability": 0.948,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:guru-amar-das",
+"source": "pan",
+"name": "Guru Amar Das",
+"pc": [
+1.178,
+1.077,
+-1.595
+],
+"reliability": 0.963,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:guru-gobind-singh",
+"source": "pan",
+"name": "Guru Gobind Singh",
+"pc": [
+1.598,
+1.534,
+-1.217
+],
+"reliability": 0.964,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:guru-ram-das",
+"source": "pan",
+"name": "Guru Ram Das",
+"pc": [
+1.451,
+1.443,
+-1.939
+],
+"reliability": 0.972,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:hayagriva",
+"source": "pan",
+"name": "Hayagriva",
+"pc": [
+2.258,
+1.898,
+-0.898
+],
+"reliability": 0.968,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:south_asia:kamalatmika",
+"source": "pan",
+"name": "Kamalatmika",
+"pc": [
+1.55,
+1.776,
+-0.424
+],
+"reliability": 0.952,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:kashyapa",
+"source": "pan",
+"name": "Kashyapa",
+"pc": [
+1.848,
+1.951,
+-0.717
+],
+"reliability": 0.942,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:khodiyar",
+"source": "pan",
+"name": "Khodiyar",
+"pc": [
+1.278,
+1.806,
+-0.852
+],
+"reliability": 0.947,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:korravai",
+"source": "pan",
+"name": "Korravai",
+"pc": [
+2.336,
+0.963,
+-0.583
+],
+"reliability": 0.951,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:mahabali",
+"source": "pan",
+"name": "Mahabali",
+"pc": [
+2.247,
+0.617,
+-0.461
+],
+"reliability": 0.948,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:maricha",
+"source": "pan",
+"name": "Maricha",
+"pc": [
+2.193,
+-1.251,
+0.67
+],
+"reliability": 0.934,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:milarepa",
+"source": "pan",
+"name": "Milarepa",
+"pc": [
+1.532,
+-0.088,
+0.082
+],
+"reliability": 0.963,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:narada",
+"source": "pan",
+"name": "Narada",
+"pc": [
+1.964,
+1.154,
+-0.864
+],
+"reliability": 0.965,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": true
+},
+{
+"pid": "pan:south_asia:narasimha",
+"source": "pan",
+"name": "Narasimha",
+"pc": [
+2.469,
+0.884,
+-0.331
+],
+"reliability": 0.955,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:padmasambhava",
+"source": "pan",
+"name": "Padmasambhava",
+"pc": [
+1.576,
+0.57,
+-0.199
+],
+"reliability": 0.936,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:parshvanatha",
+"source": "pan",
+"name": "Parshvanatha",
+"pc": [
+1.783,
+2.173,
+-0.692
+],
+"reliability": 0.969,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:pattini",
+"source": "pan",
+"name": "Pattini",
+"pc": [
+1.692,
+1.751,
+-1.009
+],
+"reliability": 0.954,
+"region": 1,
+"region_assigned": "nearest-centroid",
+"known": false
+},
+{
+"pid": "pan:south_asia:ravana",
+"source": "pan",
+"name": "Ravana",
+"pc": [
+1.772,
+0.765,
+-0.067
+],
+"reliability": 0.957,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:rishabhanatha",
+"source": "pan",
+"name": "Rishabhanatha",
+"pc": [
+1.347,
+2.401,
+-0.693
+],
+"reliability": 0.959,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:shani",
+"source": "pan",
+"name": "Shani",
+"pc": [
+1.273,
+1.178,
+0.295
+],
+"reliability": 0.901,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:tataka",
+"source": "pan",
+"name": "Tataka",
+"pc": [
+2.696,
+-1.168,
+0.171
+],
+"reliability": 0.952,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:the-buddha",
+"source": "pan",
+"name": "The Buddha",
+"pc": [
+0.15,
+1.126,
+-0.037
+],
+"reliability": 0.956,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:vajrapani",
+"source": "pan",
+"name": "Vajrapani",
+"pc": [
+2.007,
+1.455,
+-0.066
+],
+"reliability": 0.965,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:varaha",
+"source": "pan",
+"name": "Varaha",
+"pc": [
+2.56,
+0.989,
+-0.612
+],
+"reliability": 0.953,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:vayu",
+"source": "pan",
+"name": "Vayu",
+"pc": [
+1.605,
+0.889,
+0.369
+],
+"reliability": 0.96,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:venkateswara",
+"source": "pan",
+"name": "Venkateswara",
+"pc": [
+1.357,
+2.092,
+-1.199
+],
+"reliability": 0.961,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:vibhishana",
+"source": "pan",
+"name": "Vibhishana",
+"pc": [
+1.28,
+1.196,
+-0.502
+],
+"reliability": 0.947,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:virabhadra",
+"source": "pan",
+"name": "Virabhadra",
+"pc": [
+2.428,
+0.583,
+0.122
+],
+"reliability": 0.956,
+"region": 1,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:vyasa",
+"source": "pan",
+"name": "Vyasa",
+"pc": [
+1.098,
+2.13,
+-0.708
+],
+"reliability": 0.961,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:yaksha",
+"source": "pan",
+"name": "Yaksha",
+"pc": [
+2.127,
+0.687,
+-0.239
+],
+"reliability": 0.941,
+"region": 2,
+"region_assigned": "fitted",
+"known": true
+},
+{
+"pid": "pan:south_asia:yama-buddhism",
+"source": "pan",
+"name": "Yama (Buddhism)",
+"pc": [
+2.282,
+0.723,
+0.167
+],
+"reliability": 0.949,
+"region": 2,
+"region_assigned": "fitted",
+"known": false
+},
+{
+"pid": "pan:south_asia:yamantaka",
+"source": "pan",
+"name": "Yamantaka",
+"pc": [
+2.151,
+0.685,
+0.666
+],
+"reliability": 0.959,
+"region": 1,
+"region_assigned": "fitted",
+"known": false
+}
+]
+}
