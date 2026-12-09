@@ -1,0 +1,34 @@
+[
+ {
+  "date": "28 November 2026",
+  "tag": "early",
+  "href": "#nature",
+  "title": "A character's nature is built from traits that add up",
+  "text": "Inside the model, each trait (kind, brave, bad-tempered) points one way. Add the arrows for three traits and you land on the character who has all three, almost every time.",
+  "more": "How natures add up"
+ },
+ {
+  "date": "28 November 2026",
+  "tag": "solid",
+  "href": "#map",
+  "title": "Three trial versions of the model, each a different size, draw the same map of characters",
+  "text": "Three small trial versions of the model place characters in nearly the same pattern, much closer than the wording of the instructions alone would explain. The full-size model comes next.",
+  "more": "See the map"
+ },
+ {
+  "date": "28 November 2026",
+  "tag": "solid",
+  "href": "researchers.html#parts",
+  "title": "The edit that stopped this model refusing changed just one direction inside it",
+  "text": "That direction lines up with words about ethics and saying no: 12 of its top 20 words, where a random direction gets at most 1.",
+  "more": "For researchers"
+ },
+ {
+  "date": "28 November 2026",
+  "tag": "early",
+  "href": "researchers.html#parts",
+  "title": "A handful of parts write the model's own name",
+  "text": "Switch off five small parts and the model stops saying its name, Qwen, but it still says it is an AI assistant.",
+  "more": "For researchers"
+ }
+]

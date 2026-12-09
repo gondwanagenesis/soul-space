@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>P-space explorer</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="explore">
+<div class="ex-bar">
+  <a class="brand" href="index.html">← P-space</a>
+  <div class="searchbox"><input id="x-search" type="search" placeholder="Find a character" autocomplete="off" aria-label="Search characters"><div class="results" id="x-results" hidden></div></div>
+  <label class="wide">Axes
+    <select id="x-ax0" aria-label="Horizontal axis"></select><select id="x-ax1" aria-label="Vertical axis"></select><select id="x-ax2" aria-label="Depth axis"></select>
+  </label>
+  <label>Map <select id="x-model" aria-label="Which map">
+    <option value="9b">Prompt side · 9B pilot</option><option value="reply">Reply side · 576 · 9B pilot</option><option value="4b">Prompt side · 4B pilot</option><option value="2b">Prompt side · 2B pilot</option></select></label>
+  <label><input type="checkbox" id="x-fade" checked> fade unstable</label>
+  <button class="btn ghost" id="x-reset">Reset view</button>
+  <a class="newbar wide" id="x-new" href="index.html#latest" hidden></a>
+</div>
+<div class="ex-main">
+  <div class="cloudwrap">
+    <canvas id="x-canvas" aria-label="3D cloud of characters"></canvas>
+    <div class="labels" id="x-labels"></div>
+    <div class="tip" id="x-tip" hidden></div>
+    <div class="card" id="x-card" hidden></div>
+    <div class="hint">Drag to turn · pinch or scroll to zoom · tap a dot · double-tap to reset</div>
+  </div>
+</div>
+<div class="ex-legend"><div class="legend" id="x-legend"></div>
+  <div class="cap" style="padding:0 .9rem .6rem;color:var(--faint);font-size:.8rem">Pilot maps from Qwen 3.5 models (the project's model, the 27B, has not run yet). Prompt side: each dot is a character as the model holds it right after reading its prompt. Reply side: 576 characters (roles, gods, the default) as the average of the 9B's state over 16 replies each; the other characters are hidden there. The 4B and 2B maps are rotated to line up with the 9B. Real people appear as the model's portrayal. Tap a source to hide or show it. <a href="index.html#ledger">What this map is and isn't yet</a>.</div>
+</div>
+<script type="module" src="js/explore.js"></script>
+</body>
+</html>

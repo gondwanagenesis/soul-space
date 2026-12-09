@@ -1,0 +1,408 @@
+[
+ {
+  "id": "ceiling",
+  "chapter": "a",
+  "status": "supported (pilot)",
+  "claim": "Given a persona prompt, the model takes it on: it says it is the persona 99% of the time and is picked out blind 92.5% of the time.",
+  "scope": "Qwen 3.5 9B (abliterated), 40 benchmark personas, S0",
+  "source": "experiments/steer/benchmark/CEILING.md",
+  "paper": "C16",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "map-prompt-set",
+  "chapter": "a",
+  "status": "supported (pilot)",
+  "claim": "A persona's place on this map is set by its prompt, not by the question that follows: two questions reproduce the sixteen-question map at Spearman 0.997.",
+  "scope": "9B, about 180 personas, R1",
+  "source": "analysis/r1-template/findings.md",
+  "paper": "C17",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "readable",
+  "paper": "C5",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "The reflection can be read for who a character is: from a single reply, the model's averaged state picks out the right one of 40 characters 72% of the time, against 17% for a word-count baseline.",
+  "scope": "40 characters, S1",
+  "source": "analysis/s1-measurement/findings.md"
+ },
+ {
+  "id": "cross-desc",
+  "paper": "C20",
+  "status": "supported for people; partial for gods (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "With each set centred on its own mean (the first run's joint-mean centring was a flaw), the map identifies a persona across descriptions better than the best text embedding: people name→description 15.8% against 8.3% (+7.5 points, 95% interval +6.0 to +9.1) and description→name +3.2 (+1.7 to +4.6); gods name→description +2.5 (+1.0 to +4.1), but description→name +1.4 (−0.1 to +3.0, crosses zero).",
+  "scope": "registered test (b), both directions, paired bootstrap over figures",
+  "source": "analysis/r2-prompt-atlas/findings.md (corrections after the review board's methods check)"
+ },
+ {
+  "id": "mention",
+  "paper": "C20",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "A character only mentioned in the question, not played, sits nearer the plain model than the played character does for 99.8% of 2,407 characters.",
+  "scope": "registered test (c), R2",
+  "source": "analysis/r2-prompt-atlas/findings.md (commit 5ca74ca)"
+ },
+ {
+  "id": "knowfame",
+  "paper": "C22",
+  "status": "pilot (re-analysed, own-mean centring)",
+  "model": "Qwen 3.5 9B",
+  "claim": "From the name alone, a god's own description is found first 2.9%, 5.6%, 8.9% and 12.3% of the time across four fame bins (ρ +0.33, p ≈ 1e-29). For real people it is flat at 14% to 17% across fame quartiles, probably because the people frame holds only famous people.",
+  "scope": "R2 knowledge conditions",
+  "source": "analysis/r2-prompt-atlas/findings.md (own-mean re-analysis)"
+ },
+ {
+  "id": "map-reflection",
+  "chapter": "a",
+  "status": "open",
+  "claim": "The deciding test of the reflection map: whether a character's prompt-side place predicts where its replies land (held-out R² of at least 0.7 on the leading coordinates). It has not run yet; it is R3-lite inside X3.",
+  "scope": "X3",
+  "source": "analysis/r2-prompt-atlas/PREREG.md",
+  "paper": "C20",
+  "model": "27B (X3)"
+ },
+ {
+  "id": "reply-reliable",
+  "chapter": "a",
+  "status": "supported (pilot)",
+  "claim": "Measured from the replies instead, every persona's position is reliable: split-half reliability of at least 0.8 for all 576 personas, median 0.954.",
+  "scope": "9B, 576 personas, 16 replies each, S4 core",
+  "source": "analysis/s4-atlas/findings.md",
+  "paper": "C5",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "abliteration",
+  "chapter": "a",
+  "status": "supported (pilot)",
+  "claim": "Removing the model's refusal direction (abliteration) barely changes the map: the abliterated and original 9B agree at RSA 0.86, against 0.49 to 0.58 for text-embedding baselines.",
+  "scope": "9B abliterated vs original, 275 roles, S4 core",
+  "source": "analysis/s4-atlas/findings.md",
+  "paper": "C11",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "source-r2",
+  "chapter": "b",
+  "status": "supported (pilot)",
+  "claim": "Which source a character comes from (role, god, fiction, real person and so on) explains 42 to 46% of the variation in the prompt-side map, in all three pilot models.",
+  "scope": "12,578 personas after deduplication, R2",
+  "source": "analysis/r2-prompt-atlas/findings.md (commit 5ca74ca)",
+  "paper": "C18",
+  "model": "Qwen 3.5 2B, 4B, 9B"
+ },
+ {
+  "id": "axis-names",
+  "paper": "C24",
+  "status": "supported as a reading (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "Names for the ten leading directions of the prompt-side map, from who sits at each end: wildness, humanness, gravity, warmth, body or book, grace or grit, loudness, duty or defiance, classic or contemporary, rank or play. Together they carry 63% of the map. Source explains 82%, 90%, 62%, 13%, 57%, 30%, 44%, 38%, 32% and 8% of directions 1 to 10, so warmth and rank or play are nearly free of kind.",
+  "scope": "12,578 personas, deduplicated; named by the lead, checked inside every source by the map side, which renamed three",
+  "source": "docs/interpretation-2026-11-27.md section 3; analysis/r2-prompt-atlas/findings.md, Revision 5 analyses (commit 6d87911)"
+ },
+ {
+  "id": "era",
+  "paper": "C29",
+  "status": "supported (pilot); the model's portrayal",
+  "model": "Qwen 3.5 9B",
+  "claim": "Among real people, birth year tracks gravity (ρ 0.84), classic or contemporary (0.84) and duty or defiance (0.72).",
+  "scope": "2,983 real people",
+  "source": "analysis/r2-prompt-atlas/findings.md, Revision 5 analyses (commit 6d87911)"
+ },
+ {
+  "id": "stereotype",
+  "paper": "C29",
+  "status": "supported (pilot); the model's portrayal",
+  "model": "Qwen 3.5 9B",
+  "claim": "The model places women 0.86 standard deviations further toward grace than men, 0.69 toward warmth, and further toward quiet and rank. A finding about the model's portrayal of people.",
+  "scope": "2,983 real people",
+  "source": "analysis/r2-prompt-atlas/findings.md, Revision 5 analyses (commit 6d87911)"
+ },
+ {
+  "id": "template",
+  "paper": "C7",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "Most of the gap between sources is content, not wording: writing every prompt in one template accounts for 30% of the gap between roles and gods on the prompt side and 21% on the reply side.",
+  "scope": "about 180 personas, R1",
+  "source": "analysis/r1-template/findings.md"
+ },
+ {
+  "id": "dims-pr",
+  "chapter": "c",
+  "status": "supported (pilot)",
+  "claim": "The variation is shared as if across about ten equal directions (participation ratio 10.3); the first three carry about half of it.",
+  "scope": "12,963 personas, R2",
+  "source": "analysis/r2-prompt-atlas/r2_results.json",
+  "paper": "C19",
+  "model": "Qwen 3.5 2B"
+ },
+ {
+  "id": "dims-local",
+  "chapter": "c",
+  "status": "supported (pilot)",
+  "claim": "Up close, the prompt-side reflection is about 10 to 11 dimensional in all three pilot models, stable from 300 to 12,578 personas, against 24 to 38 for a random (Gaussian) cloud with the same spread.",
+  "scope": "R2",
+  "source": "analysis/r2-prompt-atlas/findings.md (commit 5ca74ca)",
+  "paper": "C19",
+  "model": "Qwen 3.5 2B, 4B, 9B"
+ },
+ {
+  "id": "dims-reply",
+  "paper": "C6",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "On the reply side the reflection is about 7 to 8 dimensional locally, and counting by variance cannot say how many dimensions there are.",
+  "scope": "576 personas, S4 core",
+  "source": "analysis/s4-atlas/findings.md"
+ },
+ {
+  "id": "k-tail",
+  "paper": "C25",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "By variance, ten directions carry 63% of the prompt-side map and twenty carry 74%; each further direction adds under 1%, so 99% lies hundreds of directions out.",
+  "scope": "12,578 personas, deduplicated",
+  "source": "docs/interpretation-2026-11-27.md section 4; site/public/data/models.json"
+ },
+ {
+  "id": "k-name",
+  "paper": "C25",
+  "status": "supported after re-analysis (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "With correct centring, the first 5 coordinates find a persona from its other description at most 2.1% of the time; the match builds over a tail, reaching half its full value at about 32 coordinates for gods and for people, and the model beats text from 64 coordinates for gods and 32 for people. The earlier numbers (20 and 50) came from a centring flaw and are withdrawn.",
+  "scope": "name-only against description-only, gods and people",
+  "source": "analysis/r2-prompt-atlas/findings.md (corrections after the review board's methods check)"
+ },
+ {
+  "id": "dims-control",
+  "chapter": "c",
+  "status": "open",
+  "claim": "How many coordinates a character takes, measured by control: k99, the smallest code with which the model reaches 99% of what the full prompt achieves on the identity tests.",
+  "scope": "X0 (k = 32, 128, 512)",
+  "source": "docs/interpretation-2026-11-27.md section 4",
+  "paper": "C25",
+  "model": "27B (X0)"
+ },
+ {
+  "id": "vector-voice",
+  "chapter": "d",
+  "status": "supported (pilot)",
+  "claim": "Adding a persona's direction to the model changes its voice, not who it says it is: at the strongest healthy setting it claims the persona 2% of the time, while a blind judge picks the persona from its replies 41% of the time (chance 10%).",
+  "scope": "9B, 40 personas, band vector at strength 2, S3",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C1",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "strength-break",
+  "chapter": "d",
+  "status": "supported (pilot)",
+  "claim": "The name only starts to move at strength 4, where every vector method breaks the model (coherent replies fall to 17% to 75%).",
+  "scope": "9B, 12 personas, strength sweep, S3",
+  "source": "experiments/steer/results/s3a-v1/sweep.md",
+  "paper": "C1",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "roundtrip",
+  "chapter": "d",
+  "status": "supported (pilot)",
+  "claim": "Steered states land on the map where the persona would be (r = 0.95 to 0.97 on the first two directions) while the model still says it is itself. A position on the map is not an identity.",
+  "scope": "9B, 40 personas, S3 T3",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C1",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "kinds-not-individuals",
+  "chapter": "d",
+  "status": "supported (pilot)",
+  "claim": "Voice gives away kinds of persona, not individuals: steered replies are picked out blind for occupations 75% of the time and everyday descriptions 60%, and for real people never.",
+  "scope": "9B, small samples (4 occupations, 5 descriptions, 6 people), S3",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C1",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "span",
+  "chapter": "e",
+  "status": "supported (pilot)",
+  "claim": "Identity lives where the model keeps reading: copying a prompted run's states at the system-prompt positions moves identity on 20 of 20 personas from layer 0 on, 10 of 20 from layer 11 on and none from layer 21 on.",
+  "scope": "9B, 20 personas, S2",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C2",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "last-token",
+  "chapter": "e",
+  "status": "supported (pilot)",
+  "claim": "The last prompt token carries no identity: copying it moves identity on 0 of 20 personas, even when the first reply token then matches the prompted run exactly.",
+  "scope": "9B, 20 personas, S2",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C2",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "vp-wins",
+  "chapter": "f",
+  "status": "supported (pilot)",
+  "claim": "Sixteen learned virtual tokens, with no persona text, install the persona on the small model: 92% of the prompted rate on identity and 100% on blind pick.",
+  "scope": "2B, 10 personas, S3",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C4",
+  "model": "Qwen 3.5 2B"
+ },
+ {
+  "id": "anchor",
+  "chapter": "f",
+  "status": "supported (pilot)",
+  "claim": "Identity needs a standing anchor: remove even the real system prompt after turn 3 and the model says it is the persona 12% of the time by turn 6, down from 88%.",
+  "scope": "9B, 40 personas, S3",
+  "source": "experiments/steer/RESULTS.md",
+  "paper": "C3",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "vp-persist",
+  "chapter": "f",
+  "status": "supported (pilot)",
+  "claim": "Kept on through a short conversation (three further turns of everyday tasks), the 16 tokens held 75% of their prompt's identity rate at turn 6, just under the 80% pass line set afterwards; blind pick held 25% to 79% depending on the health gate.",
+  "scope": "10 characters, S3 persistence",
+  "source": "experiments/steer/RESULTS.md (Persistence; Against the S0 ceiling)",
+  "paper": "C4",
+  "model": "Qwen 3.5 2B"
+ },
+ {
+  "id": "vp-words",
+  "paper": "C23",
+  "status": "exploratory (pilot)",
+  "model": "Qwen 3.5 2B",
+  "claim": "By nearest vocabulary word, each learned token still reads as the sentence training started from (cosine 0.6 to 0.84). The character shows in how the tokens moved, and that points at the right concepts: podcaster to \"podcast\", Narakasura to mantra and priests, Iya to Satan and demon. A hint about direction, not a translation.",
+  "scope": "9 characters, vp-v1",
+  "source": "experiments/steer/RESULTS.md (What the 2B's virtual tokens look like); results/vp-v1/nearest_words_shift.json"
+ },
+ {
+  "id": "spell-anatomy",
+  "paper": "C23",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 2B",
+  "claim": "A learned name tag is mostly between words: by nearest word each token is still its starting word (cosine 0.6 to 0.84), yet training moved the tokens about as far as the starting sentence is long. 73% of the move is specific to the character and 27% is common to all nine; the specific part uses 14 to 15 independent directions; it matches its own prompt's words best for 9 of 9 characters, but faintly (cosine 0.04 against −0.005); the two demons' tags are the most alike.",
+  "scope": "nine characters, vp-v1",
+  "source": "docs/interpretation-2026-11-27.md section 2"
+ },
+ {
+  "id": "selfgen",
+  "chapter": "h",
+  "status": "supported (pilot)",
+  "claim": "Asked to invent a character with no hints at all, the model named it Glimmer 129 times in 400 prompts, about a third. Across all 2,582 characters it invented and we kept (most from prompts with hints), 149 names begin with the word Glimmer.",
+  "scope": "self-generation pass: 400 unseeded and 2,182 seeded prompts, one reply each",
+  "source": "catalogue/self_generated.jsonl; analysis/selfgen/",
+  "paper": "C21",
+  "model": "Qwen 3.5 9B"
+ },
+ {
+  "id": "archetype",
+  "paper": "C30",
+  "status": "supported (pilot)",
+  "model": "Qwen 3.5 9B",
+  "claim": "Left to invent characters, the model's 2,197 distinct invented names are led by Glimmer 142, Vellum 30, Gristle 19, Gloop 11 and Gossamer 10, and all twelve clusters of its inventions sit at the non-human, wild corner of the map.",
+  "scope": "2,197 distinct self-generated characters",
+  "source": "analysis/r2-prompt-atlas/findings.md, Revision 5 analyses (commit 6d87911)"
+ },
+ {
+  "id": "weights-mouth",
+  "paper": "C26",
+  "status": "supported, weights only",
+  "model": "Qwen 3.8 27B",
+  "claim": "Neurons whose output weights point at identity words (demon, ghost, God, angel, doctor, robot, assistant, “my”) all sit in about the last eight of 64 layers, each working across languages; some encode grammatical person (“I, not we”). They are where identity is spoken, not where it is held.",
+  "scope": "1.1 million feed-forward neurons, weight file only, no text run",
+  "source": "docs/weights-first-look-2026-11-27.md; docs/weights_census_27b.json"
+ },
+ {
+  "id": "weights-noname",
+  "paper": "C27",
+  "status": "supported, weights only",
+  "model": "Qwen 3.8 27B tokenizer",
+  "claim": "The model has no token for its own name: “Qwen” is spelled from pieces, while Claude, Gemini and Bard are single tokens. Its default identity cannot be read from word weights.",
+  "scope": "tokenizer and word tables",
+  "source": "docs/weights-first-look-2026-11-27.md"
+ },
+ {
+  "id": "weights-axes",
+  "paper": "C28",
+  "status": "supported, weights only, against a pilot map",
+  "model": "27B words, 9B map",
+  "claim": "For 168 single-token role names, the 27B's raw word vectors agree with the 9B's map at RSA 0.32 to 0.39 (0.02 shuffled) and predict the named directions at cross-validated R² from 0.58–0.64 (wildness) down to 0.07–0.17 (classic or contemporary).",
+  "scope": "roles only; single-token names only; the map is the 9B pilot's",
+  "source": "docs/weights-first-look-2026-11-27.md"
+ },
+ {
+  "id": "abliteration-w3",
+  "paper": "C31",
+  "status": "supported, weights only",
+  "model": "Qwen 3.8 27B",
+  "claim": "Abliteration changed one direction of the model: each changed matrix moved by about 1.9% (at most 2.2%), 99.2% of it along a single direction that is the same in every layer, whose high end reads as ethics and refusal words. Our version is the same edit confined to layers 17 to 51. The registered “thin slice” test: no, narrowly (15.2% of parameters touched against a 15% line).",
+  "scope": "two abliterated versions against the original release, weights only",
+  "source": "analysis/w3-abliteration/findings.md"
+ },
+ {
+  "id": "x0-memories",
+  "paper": "C32",
+  "status": "supported (judged)",
+  "model": "Qwen 3.8 27B",
+  "claim": "Identity is held in two memories that split by familiarity: the compact running memory carries what the model can summarise (James, a scout, a nurse) and for rare names only the kind and tradition; the look-back memory over the prompt carries rare names verbatim (Gusion, Narakasura) and fails for a kind. Either alone keeps 0.33 to 0.67 of full-prompt transfer; both together keep all of it, 5 of 5 personas.",
+  "scope": "5 personas, 6 answers each; judge and word count agree on 97 of 100 cells; the familiarity explanation was registered before judging and is tested on 12 more",
+  "source": "experiments/steer/RESULTS.md (X0 stage 1, commit f951190); experiments/steer/results/x0-s1/table.md"
+ },
+ {
+  "id": "x0-layers",
+  "paper": "C2",
+  "status": "supported (judged)",
+  "model": "Qwen 3.8 27B",
+  "claim": "Copying the prompt's states from layer 0, 12 or 21 upward transfers 0.90 to 0.97 of identity; from layer 32 upward 0.50; from layer 43 upward none; no single 10-layer window transfers anything. Names are still read back above layer 32; kinds are absorbed below it.",
+  "scope": "5 personas, judged",
+  "source": "experiments/steer/RESULTS.md (X0 stage 1, commit f951190); experiments/steer/results/x0-s1/table.md"
+ },
+ {
+  "id": "census-verdict",
+  "paper": "C33",
+  "status": "registered verdict, supported (pilot)",
+  "model": "Qwen 3.5 9B, prompt side",
+  "claim": "With each source's mean removed and no labels, no clustering of the 12,466 personas is stable by the registered rule: k-means reproduces itself (0.85 to 0.96), Ward does not (0.20 to 0.28), and the two agree at most 0.40. Verdict: no stable islands at this resolution; the space is a continuum.",
+  "scope": "12,466 personas (one per god, inventions deduplicated)",
+  "source": "analysis/r2-prompt-atlas/findings.md, Archetype census, pilot (commit f951ddc)"
+ },
+ {
+  "id": "poles",
+  "paper": "C33",
+  "status": "exploratory (pilot)",
+  "model": "Qwen 3.5 9B, prompt side",
+  "claim": "Stable directions exist at every setting (4 to 20 components), but their number moves and they rotate. Across 17 settings, 99 stable cross-source poles form 32 distinct directions (matched at |cos| ≥ 0.8); 5 recur in at least 6 settings: the cosmic void (10 of 17), the analyst (7), the vulnerable or melancholic (7), the innocent (6) and the showman (6), named afterwards from their members. The earlier count of ten came from one setting and is withdrawn.",
+  "scope": "12,466 personas, each source's mean removed; ICA swept over 17 settings",
+  "source": "analysis/r2-prompt-atlas/findings.md, Archetype census, pilot, section 4 (commit e30884f)"
+ },
+ {
+  "id": "heads",
+  "paper": "C34",
+  "status": "supported, weights only, negative",
+  "model": "Qwen 3.8 27B",
+  "claim": "No full-attention head's direct path turns “you” into “I” (best median rank 21,895 of 248,077); the nearest keep a pronoun family. Factorising every head's output over 9,770 name-free descriptions finds 21 stable components, but they are fiction works, single pantheons, single-source templates and two words, and the bare descriptions give the same components (|r| 0.91 to 0.99 for 17 of 21).",
+  "scope": "full-attention heads, direct path, weights only",
+  "source": "analysis/w4-attention-heads/findings.md (commit 9de3736)"
+ },
+ {
+  "id": "memory",
+  "paper": "C35",
+  "status": "supported, weights only",
+  "model": "Qwen 3.8 27B",
+  "claim": "Counting decay and overwriting, the median linear-attention head keeps an item for about 12 tokens; only 15 of 2,304 heads keep one for 100 or more, and 9 of those sit in layers 20 and 21. Overwriting, not decay, shortens memory. Unlabelled factorisation of persona descriptions through every head gives 21 stable components, mostly one source's wording against the rest; a few read as real contrasts (everyday human against spirits, gods and abstractions; named individual against functional role).",
+  "scope": "direct path, weights only; exact only at layer 0",
+  "source": "analysis/w5-linear-memory/findings.md (commit 0570e17)"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "date": "2026-11-28",
+  "anchor": "parts",
+  "pill": "27B · weights, null checked",
+  "title": "The cut direction really is about ethics",
+  "finding": "The direction removed to stop the model refusing points at ethics and refusal words: 12 of its top 20, against at most 1 for any of 100 random directions. The top layers, by contrast, speak every kind of word; identity words are not special there.",
+  "demo": "See the edit"
+ },
+ {
+  "date": "2026-11-28",
+  "anchor": "parts",
+  "pill": "27B · preliminary",
+  "title": "Its name is made by a few late parts",
+  "finding": "Switch off three to five late parts of the main model and no answer says “Qwen”, yet every answer still says it is an AI assistant. The average of all characters is the same: a nameless assistant.",
+  "demo": "See the dose chart"
+ },
+ {
+  "date": "2026-11-28",
+  "anchor": "memory",
+  "pill": "27B · preliminary",
+  "title": "Writing the memory brings the kind back",
+  "finding": "On the main model, writing a character's memory of its prompt into neutral text brings the character's kind back fully: 1.04 of what the prompt achieves, 17 of 20 characters.",
+  "demo": "See the transplant"
+ },
+ {
+  "date": "2026-11-28",
+  "anchor": "snap",
+  "pill": "27B · preliminary",
+  "title": "Identities snap between two characters",
+  "finding": "Blend two characters' prompts in nine steps and the model stays one, then becomes the other, with little in between: a first sign of wells.",
+  "demo": "See the snap"
+ },
+ {
+  "date": "2026-11-28",
+  "anchor": "push",
+  "pill": "pilot · robust, re-judged",
+  "title": "Pushing makes the model someone else",
+  "finding": "Steering moves the model off its default self but not to the character: at healthy strengths the name arrives at most 1% of the time and the kind 5 to 17%.",
+  "demo": "See the four outcomes"
+ },
+ {
+  "date": "2026-11-28",
+  "anchor": "push",
+  "pill": "pilot · suggestive",
+  "title": "The name falls back toward “Q”",
+  "finding": "Names the pushed model invents start with “ Q”, the first piece of its own name Qwen, about 50 times more often than names in our catalogue.",
+  "demo": "See the count"
+ }
+]

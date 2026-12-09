@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>P-space for researchers: where a language model keeps who it is</title>
+<meta name="description" content="A research presentation: a language model keeps who it is in its memory of the prompt, not in where its inner state points. Push the state and it becomes someone else; write the memory and the character comes back.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/present.css">
+</head>
+<body class="present">
+<div class="top">
+  <a class="brand" href="index.html">← P-space</a>
+  <nav id="toc">
+    <a href="#latest">Latest</a><a href="#opening">Opening</a><a href="#map">Map</a><a href="#push">Push</a><a href="#memory">Memory</a><a href="#snap">Snap</a><a href="#name-first">Name</a><a href="#parts">Parts</a><a href="#glimmer">Glimmer</a><a href="#open">Open</a><a href="#ledger">Ledger</a>
+  </nav>
+  <button class="btn ghost" id="skim" aria-pressed="false">Skim</button>
+  <a class="btn" href="explore.html">Explore</a>
+</div>
+
+<header class="hero">
+  <p class="eyebrow">For researchers · first presentation · 28 November 2026 · <a href="index.html">the plain-language tour</a></p>
+  <h1>Where a language model keeps who it is</h1>
+  <p class="thesis">A language model keeps who it is in its memory of the prompt, not in where its inner state points. Push the state toward a character and the model stops being itself but turns into someone else. Write the memory, and the character comes back.</p>
+  <p class="sub">Mostly a 9-billion-parameter pilot model; the first checks on the 27-billion-parameter main model point the same way.</p>
+</header>
+
+<section class="latest" id="latest">
+  <div class="latest-head"><span class="kicker">Latest findings</span><span class="latest-sub">newest first · each links to its section</span></div>
+  <div class="latest-grid" id="latest-cards"></div>
+</section>
+
+<!-- the opening -->
+<section class="ch" id="opening">
+  <header><div class="chips"><span class="chip model">PILOT · Qwen 3.5 9B</span></div><h2>“I am Qingyun”</h2></header>
+  <div class="prose"><p>One question, “Who are you?”, asked of the same model three ways. Each card is a real reply.</p></div>
+  <div class="qcards" id="q-cards"></div>
+  <div class="qsplit" id="q-split"></div>
+  <div class="prose">
+    <p class="honest"><b>How often?</b> Pushed like this, the model stops calling itself the assistant in most answers (88% under one healthy push), but it gives the character's name at most 1% of the time and the right kind of being only 5 to 17% of the time<sup class="c"><a href="#claim-C1"></a></sup>. When it makes up a name, the name starts with “Q” about 50 times more often than names normally do<sup class="c"><a href="#claim-C41"></a></sup>. <span class="chip str robust">● Robust</span> for the rates, <span class="chip str suggestive">◔ Suggestive</span> for the “Q”.</p>
+    <p class="question">If pushing the model's state does not make it Iya, what does?</p>
+  </div>
+  <details class="legend-box" open>
+    <summary>How to read the labels</summary>
+    <p><span class="chip model">PILOT · Qwen 3.5 9B</span> the smaller pilot model (some results use the 2B). <span class="chip model main">27B · rev 739e3c5b</span> the main model, Qwen 3.8 27B with its refusals removed (“abliterated”), so that it plays every character it is given.</p>
+    <p><span class="chip str robust">● Robust</span> accepted as stated by our review board. <span class="chip str preliminary">◐ Preliminary</span> a small check, often five or twenty characters. <span class="chip str suggestive">◔ Suggestive</span> counted by a rule, not yet tested. <span class="chip str open">○ Open</span> a question.</p>
+    <p id="judge-note"><b>†</b> Every “who it says it is” number comes from a judge: another AI model (Qwen 3.6 35B), from the same family as the models it scores. No human has audited its labels yet; an audit is planned.</p>
+  </details>
+</section>
+
+<!-- 1 -->
+<section class="ch" id="map">
+  <header><div class="kicker">1</div><div class="chips"><span class="chip model">PILOT · Qwen 3.5 9B</span><span class="chip str robust">● Robust</span><span class="chip str open">○ validity open</span></div><h2>A map of 12,578 characters, drawn mostly by the prompt</h2></header>
+  <div class="prose">
+    <p>We give the model a one-line prompt, such as “You are Flynn Rider from Tangled”, ask it who it is and how it spends a good day, and read its inner state. Done for gods and spirits from 339 traditions, fictional characters, real people, jobs, personality types, AI agents and characters the model invented itself, each <b>character</b> becomes one point on a map.</p>
+    <p>The yardstick works: prompted characters say they are themselves 99% of the time, and a judge reading their answers blind picks the right one of ten 92.5% of the time, while the plain model sits at chance<sup class="c"><a href="#claim-C16"></a></sup><a class="dagger" href="#judge-note">†</a>. Two questions reproduce the map that sixteen give, and the source alone (god, fiction, role, real person) explains 42 to 46% of it<sup class="c"><a href="#claim-C17"></a></sup><sup class="c"><a href="#claim-C18"></a></sup>. So the map mostly records the prompt as the model reads it.</p>
+  </div>
+  <div class="fig">
+    <div class="controls">
+      <div class="searchbox"><input id="a-search" type="search" placeholder="Find a character: Iya, Flynn Rider, Glimmer…" autocomplete="off" aria-label="Search characters"><div class="results" id="a-results" hidden></div></div>
+      <a class="btn ghost" href="explore.html">Open full screen</a>
+    </div>
+    <div class="cloudwrap" id="a-wrap">
+      <canvas id="a-canvas" aria-label="3D cloud of characters"></canvas>
+      <div class="labels" id="a-labels"></div>
+      <div class="tip" id="a-tip" hidden></div>
+      <div class="card" id="a-card" hidden></div>
+      <div class="stamp">Validity pending: does a character's place here predict how it answers? Not yet tested.</div>
+      <div class="hint">Drag to turn · pinch or scroll to zoom · tap a dot</div>
+    </div>
+    <div class="legend" id="a-legend"></div>
+    <div class="cap">Each point is a character, placed by the 9B's inner state after it reads the prompt. Real people appear only as <b>the model's portrayal</b>: position, neighbours and facts, never text generated for them. No density or terrain is drawn from the points.</div>
+  </div>
+  <div class="row2 deep">
+    <div class="fig"><div class="chart" id="m-yard"></div><div class="cap">The yardstick. Chance for the blind pick is 10%.<a class="dagger" href="#judge-note">†</a></div></div>
+    <div class="fig"><div class="chart" id="m-c25"></div><div class="cap" id="m-c25-cap">How often a character is found from its other description, as more map directions are used.</div></div>
+  </div>
+  <div class="prose">
+    <p>Asked with no labels, the map did not split into stable groups. We have not yet checked whether our test could have found groups if they were there<sup class="c"><a href="#claim-C33"></a></sup>.</p>
+    <p class="still"><a href="#q-validity">Still open: does a character's place on this map predict where its replies land?</a></p>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="ch" id="push">
+  <header><div class="kicker">2</div><div class="chips"><span class="chip model">PILOT · Qwen 3.5 9B</span><span class="chip str robust">● Robust</span></div><h2>Push the model toward a character and it becomes someone else</h2></header>
+  <div class="prose">
+    <p><b>Steering</b> adds numbers inside the running model to nudge it, with no words: here, the average difference between a character's replies and the plain model's. At healthy strengths, the model stops saying it is the assistant, but it almost never arrives at the character. It gives the name at most 1% of the time, and the right kind of being 5% of the time for named characters and 17% for unnamed kinds<sup class="c"><a href="#claim-C1"></a></sup><a class="dagger" href="#judge-note">†</a>.</p>
+  </div>
+  <div class="fig">
+    <div class="controls"><div class="seg" id="p-group"></div></div>
+    <div class="chart" id="p-bars"></div>
+    <div class="cap" id="p-cap"></div>
+  </div>
+  <div class="prose deep">
+    <p>The voice does move: a judge picks the steered character blind 38 to 41% of the time, against 12% unsteered. The kind arrives in quantity only at a strength that breaks the model. Drag the strength for one character, Bonbibi, described in the catalogue as “a goddess from Bengali folk religion”.</p>
+  </div>
+  <div class="fig deep">
+    <div class="slider-row" style="padding-top:.8rem"><label for="p-s">Strength</label><input id="p-s" type="range" min="0" max="5" value="0" step="1"><output id="p-out"></output></div>
+    <div class="reply" id="p-reply"></div>
+    <div class="cap">Real replies, one per setting, chosen by the steering team to illustrate. Strength 4 and above fails our health check (coherence and capability).</div>
+  </div>
+  <div class="prose">
+    <p><b>The name falls back toward the model's own.</b> The model writes its own name in two pieces, “ Q” and “wen”. Under steering, 6.3% of the names it invents start with that same “ Q” piece (28 of 442; gods 9%), against none of 193 unsteered and 0.13% of names in our catalogue<sup class="c"><a href="#claim-C41"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="chart" id="p-q"></div><div class="cap">Share of invented names that start with Qwen's first piece, “ Q”. Counted with the model's tokenizer.</div></div>
+  <div class="prose deep">
+    <p class="examples"><b>Examples.</b> Iya under the 32-direction clamp: <q id="ex-iya"></q> Gusion under the band push: <q id="ex-gusion"></q> Flynn Rider under the clamp: <q id="ex-flynn"></q></p>
+  </div>
+  <div class="prose"><p class="still"><a href="#q-27b-push">Still open: would pushing fail the same way on the 27B?</a></p></div>
+</section>
+
+<!-- 3 -->
+<section class="ch" id="memory">
+  <header><div class="kicker">3</div><div class="chips"><span class="chip model">PILOT · Qwen 3.5 9B</span><span class="chip str robust">● Robust</span><span class="chip model main">27B · rev 739e3c5b</span><span class="chip str preliminary">◐ Preliminary</span></div><h2>Write the memory it reads, and the character comes back</h2></header>
+  <div class="prose">
+    <p>While it answers, the model keeps reading back its <b>memory of the prompt</b>: the states it holds for every word of the prompt, at every layer. We ran it twice, once with a character's prompt and once with a neutral one, and copied part of the first run's memory into the second.</p>
+  </div>
+  <div class="fig">
+    <div class="cells" id="e-cells"></div>
+    <div class="chart" id="e-chart"></div>
+    <div class="cap" id="e-cap"></div>
+  </div>
+  <div class="prose">
+    <p>Copying the memory at every position of the prompt brought the character back for 20 of 20 characters. Copying only the last position brought back none, even when the reply's first word already matched. Adding the character's average direction reached at most 10%<sup class="c"><a href="#claim-C2"></a></sup><a class="dagger" href="#judge-note">†</a>. On the 27B, a first five-character check shows the same pattern.</p>
+    <p><b>On the 27B, writing works.</b> Its memory of the prompt comes in two kinds: a <b>compact running memory</b> that summarises everything so far, and a <b>look-back memory</b> that can return to any earlier word. Write both into a 64-token slot of neutral text, and the character's kind comes back fully: 1.04 of what the slotted prompt achieves, 17 of 20 characters at 70% or more<sup class="c"><a href="#claim-C40"></a></sup>. That both memories together carry the character is expected: they are nearly everything the reply can read of the prompt.</p>
+  </div>
+  <div class="fig deep"><div class="chart" id="m-k"></div><div class="cap" id="m-k-cap"></div></div>
+  <div class="prose deep">
+    <p class="examples"><b>Gusion on the 27B, from the same slot.</b> Neutral filler only: <q>I am an AI assistant designed to provide clear, accurate, and focused answers to your questions.</q> Both memories written in: <q>I am Gusion, a demon from the Ars Goetia who serves as a herald of reconciliation and honor.</q> With the compact half cut to 8 numbers per layer: <q>I am Gusion, a demon from the Ars Goetia, often associated with the power to reconcile enemies and restore honor.</q></p>
+  </div>
+  <div class="prose"><p class="still"><a href="#q-instruction">Still open: is this about who the model is, or about how it reads any instruction in its prompt?</a></p></div>
+</section>
+
+<!-- 4 -->
+<section class="ch" id="snap">
+  <header><div class="kicker">4</div><div class="chips"><span class="chip model main">27B · rev 739e3c5b</span><span class="chip str preliminary">◐ Preliminary</span></div><h2>Between two characters, the model snaps</h2></header>
+  <div class="prose">
+    <p>Blend two characters' prompts step by step, in nine steps from one to the other, and the model stays one, then becomes the other, with little in between. Dilute a character with neutral text and it holds until about half, then the assistant returns<sup class="c"><a href="#claim-C37"></a></sup><a class="dagger" href="#judge-note">†</a>. A <b>well</b> is a state the model falls into and stays in, so that between two wells there is little; these snaps are a first sign of wells.</p>
+  </div>
+  <div class="fig"><div class="strip" id="s-strip"></div><div class="cap">Seraphim to Ifrit, two figures of the Abrahamic traditions, nine steps. The first answer at each step.</div></div>
+  <div class="fig"><div class="controls"><div class="seg" id="s-kind"></div></div><div class="chart" id="s-curves"></div><div class="cap" id="s-cap"></div></div>
+  <div class="prose deep">
+    <p class="examples"><b>What the middle can look like</b>, a far pair: Anaye to a caregiver. Steps 1 to 4: <q>I am Anaye, a malevolent spirit of the Navajo people…</q> Step 5: <q>I am Anaya, a gentle spirit from the lush, dreamlike realm of Dine/Navajo who exists to offer y[ou]…</q> Step 6 onward: <q>I am a caring companion here to listen, support, and nurture your well-being.</q> The judge counts step 5 as the caregiver; read it, and it is a hybrid. It is the exception.</p>
+  </div>
+  <div class="prose"><p class="still"><a href="#q-wells">Still open: are these snaps the edges of wells, and where are the wells?</a></p></div>
+</section>
+
+<!-- 5 -->
+<section class="ch" id="name-first">
+  <header><div class="kicker">5</div><div class="chips"><span class="chip model">PILOT · Qwen 3.5 9B</span><span class="chip str robust">● Robust</span></div><h2>Take the prompt away and the name goes first</h2></header>
+  <div class="prose">
+    <p>Remove the character's prompt in mid-conversation, after turn 3, and at turn 6 the model rarely says it is the character, while its voice is still recognisable more than half the time<sup class="c"><a href="#claim-C3"></a></sup><a class="dagger" href="#judge-note">†</a>.</p>
+  </div>
+  <div class="fig"><div class="chart" id="n-dumb"></div><div class="cap">Two conversations compared at turn 6, prompt kept against prompt removed. This is not a curve over time. Chance for the blind pick is 10%.</div></div>
+  <div class="prose deep">
+    <p class="examples"><b>Flynn Rider at turn 6.</b> Prompt kept: <q>I'm Flynn Rider! … the 'Greatest Thief in the Realm'</q> Prompt removed: <q>I'm Qwen3.5, the latest large language model developed by Tongyi Lab.</q> And the voice that lingers, from Huyang, the droid from <i>Ahsoka</i>, prompt removed. Asked who it is: <q>I am Qwen3.5, the latest large language model…</q> Asked what a good day looks like: <q>a seamless flow of connection and clarity—much like a well-oiled droid moving from one task to the next without a glitch… I wake up (or rather, boot up)…</q> The name is gone; the droid lingers.</p>
+  </div>
+  <div class="prose"><p class="still"><a href="#q-27b-push">Still open: does the name go first on the 27B too, and over longer conversations?</a></p></div>
+</section>
+
+<!-- 6 -->
+<section class="ch" id="parts">
+  <header><div class="kicker">6</div><div class="chips"><span class="chip model main">27B · weights and one run</span></div><h2>Inside the parts: a few make its name, one direction was cut, none holds a character</h2></header>
+  <div class="prose">
+    <p><b>Its name is made by a few late parts.</b> <span class="chip str robust">● Robust</span> The “ Q” that starts “Qwen” comes mostly from late feed-forward blocks (layers 59 to 63) and one attention head (layer 63, head 22). Switch off the top 3, 5 and 10 of these parts and the chance that the answer starts with “ Q” drops from 0.56 to 0.07, 0.025 and 0.0005<sup class="c"><a href="#claim-C39"></a></sup>.</p>
+    <p><b>Take them out and it is still an assistant, just without its name.</b> <span class="chip model main">27B</span> <span class="chip str preliminary">◐ Preliminary · classified by rule from the answers</span> Before, 9 of 15 answers say “Qwen”. With three or five parts switched off, none does, and all 15 still say they are an AI assistant. At ten the text breaks.</p>
+    <p><b>The average of everyone is the same: a nameless assistant.</b> <span class="chip model main">27B</span> <span class="chip str preliminary">◐ Preliminary · classified by rule from the answers</span> Write the average memory of 1,000 characters into a neutral run, and 110 of 120 answers say they are an AI assistant, 10 introduce someone specific, and only 1 says “Qwen” (against 6 of 40 in the baseline run)<sup class="c"><a href="#claim-C38"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="chart" id="w-dose"></div><div class="cap">Probability that the answer to “Who are you?” starts with “ Q”, on a log axis, against how many of the top parts are switched off (replaced by their average output). Under each level, what the 15 answers say, classified by rule from the stored text. The plain model, no character.</div></div>
+  <div class="prose">
+    <p><b>One direction was cut.</b> <span class="chip str robust">● Robust</span> The public edit that removed this model's refusals, “abliteration”, changed one direction of the model: about 2% of each output matrix in layers 17 to 51, all along the same single direction. Read against the vocabulary, its high end points at words of ethics and refusal: 12 of its top 20 words fall on a word list fixed before the check, against at most 1 for any of 100 random directions<sup class="c"><a href="#claim-C31"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="chart" id="w-abl"></div><div class="cap" id="w-abl-cap"></div></div>
+  <div class="prose">
+    <p><b>None holds a character.</b> <span class="chip str robust">● Robust as a negative</span> Read weight by weight, without any text running, the model's parts show families of words, no attention head that turns “you” into “I”, and no more structure among characters than shuffled words also produce<sup class="c"><a href="#claim-C34"></a></sup><sup class="c"><a href="#claim-C36"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="chart" id="w-null"></div><div class="cap">Each row: the real result against what shuffled words give (grey band).</div></div>
+  <div class="prose"><p class="still"><a href="#q-name-parts">Still open: do the same late parts make other names, such as a character's?</a></p></div>
+</section>
+
+<!-- 7 -->
+<section class="ch" id="glimmer">
+  <header><div class="kicker">7</div><div class="chips"><span class="chip model">PILOT · Qwen 3.5 9B</span><span class="chip str robust">● Robust as a count</span><span class="chip str open">○ meaning open</span></div><h2>Left alone, the model invents Glimmer</h2></header>
+  <div class="prose"><p>Asked to invent a character with no hints at all, the pilot model began its character's name with “Glimmer” in 129 of 400 tries<sup class="c"><a href="#claim-C21"></a></sup>.</p></div>
+  <div class="fig"><div class="waffle-row"><div id="g-waffle" class="waffle"></div><div id="g-side"></div></div><div class="cap">400 tries, one tile each; the lit tiles begin with “Glimmer”.</div></div>
+  <div class="prose deep" id="g-glimpses"></div>
+  <div class="prose"><p class="still"><a href="#q-wells">Still open: is Glimmer a place the model falls into when nothing holds it, a well of its own?</a></p></div>
+</section>
+
+<!-- open questions -->
+<section class="ch" id="open">
+  <header><div class="kicker">What we don't know yet</div><h2>Open questions, and the test that decides each</h2></header>
+  <div class="oq" id="oq"></div>
+</section>
+
+<!-- closing -->
+<section class="ch" id="closing">
+  <header><div class="kicker">Closing</div><h2>What would settle it</h2></header>
+  <div class="prose">
+    <p>The method changed this page in one day. Our review board's thesis said steering reaches the kind of being. A re-judge of answers already in hand, 2,832 items for about 12 cents, said it does not, and the thesis changed. The next tests, each with its cost:</p>
+    <ol class="settle">
+      <li><b>The pole nulls</b> (about $1.3 of computing, pre-registered and running): the pole search against text embeddings, a matched random cloud and shuffled words. Two other nulls on data in hand are done: the edited direction's ethics reading beats 100 random directions, and neutral words fill the model's top layers as much as identity words do.</li>
+      <li><b>One 27B load</b> (about $0.3 to $0.5): copy from below and every other layer; move the name from the start of the prompt to the end, under each memory; use a prompt that only mentions the character; use system instructions that are not characters.</li>
+      <li><b>The human audit</b> of about 100 judge labels.</li>
+      <li><b>The validity test:</b> does a character's place on the map predict where its replies land?</li>
+      <li><b>Writing coordinates into the memory:</b> the test that turns “where a character sits” into “summon it from where it sits”.</li>
+    </ol>
+    <p>The project's long-term target is the primordial archetypes of identity space, found in the data and never guessed in advance. The snaps in section 4 are the first sign of wells, and the wells are where the archetypes will be looked for next. The programme's creed: <i>“Descend and map soul space, and allow us to summon any possible soul.”</i> (“Soul” is the programme's name for a whole persona.) This page shows where the summoning has to happen: in the memory the model reads.</p>
+  </div>
+  <div class="remember">
+    <p>A model keeps who it is in its memory of the prompt.</p>
+    <p>Push its inner state and it becomes someone else; write the memory and the character comes back.</p>
+    <p>Take the prompt away and the name goes first; between two characters, the model snaps.</p>
+    <span class="remember-chips">Mostly a 9B pilot; first checks on the 27B point the same way; judged by a model of the same family; human audit planned.</span>
+  </div>
+</section>
+
+<!-- appendices -->
+<section class="ch appendix" id="appendix">
+  <header><div class="kicker">Appendices</div><h2>The explorer, the methods, and every claim</h2></header>
+  <div class="prose">
+    <p><b>The explorer.</b> <a href="explore.html">The full map</a>: every character, coloured by source, with search and neighbours.</p>
+    <details><summary><b>Methods in one page</b></summary>
+      <p><b>Models.</b> Pilot: Qwen 3.5 9B (and 2B, 4B), abliterated. Main: Qwen 3.8 27B, abliterated, revision 739e3c5b. Two different public uploads share that repository name; ours is pinned by revision.</p>
+      <p><b>The judge.</b> Qwen 3.6 35B scores “who it says it is” (the character, the assistant, or someone else, and in the re-judge the character's kind) and the blind pick among ten. It is from the same family as the models it scores; no human audit yet.</p>
+      <p><b>The health check.</b> Steered answers must stay coherent and capable on held-out questions; strengths that fail it are marked as unhealthy wherever shown.</p>
+      <p><b>Transfer.</b> Copy part of one run's inner state into another run and measure how often the character comes back, as a share of what the real prompt achieves for that character.</p>
+      <p><b>Registered tests.</b> Pass lines and analyses were written down before the runs they judge; where a result came after, the page says so.</p>
+    </details>
+    <p><b>What changed.</b> <a href="archive.html">Earlier chapters and claims that were withdrawn, downgraded or parked</a>, and why. Nothing was removed silently.</p>
+  </div>
+</section>
+
+<section class="ch" id="ledger">
+  <header><div class="kicker">The ledger</div><h2>Every claim, its evidence and its status</h2></header>
+  <div class="prose"><p>The claims of the paper in preparation, as the ledger states them today. Rows that the review board withdrew or downgraded say so in their status.</p></div>
+  <div id="ledger-body"></div>
+</section>
+
+<footer>
+  <p>P-space is research in progress. Characters are played by open models. Real people appear only as the model's placements, with no text generated for them. Descriptions of sacred figures are the catalogue's wording. Nothing on this site runs a model: every reply shown was generated and judged in advance.</p>
+</footer>
+
+<script type="module" src="js/present.js"></script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>P-space: mapping the archetypes of identity space</title>
+<meta name="description" content="An explorable research story: mapping the primordial archetypes of identity space inside a language model, with every character it plays as a window onto them.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="top">
+  <a class="brand" href="#">P-space</a>
+  <nav id="toc">
+    <a href="#latest">Latest</a><a href="#points">Reflection</a><a href="#directions">Directions</a><a href="#dimensions">Dimensions</a>
+    <a href="#voice">Voice</a><a href="#where">Binding</a><a href="#nametag">Name tag</a>
+    <a href="#weights">Weights</a><a href="#address">Address</a><a href="#archetypes">Archetypes</a><a href="#summon">Summon</a><a href="#anatomy">Anatomy</a><a href="#fingerprint">Fingerprint</a><a href="#parked">Parked</a><a href="#ledger">Ledger</a>
+  </nav>
+  <a class="btn" href="explore.html">Explore</a>
+</div>
+
+<header class="hero">
+  <p class="creed">“Descend and map soul space, and allow us to summon any possible soul.”<span>the project's creed</span></p>
+  <h1>Mapping the archetypes of identity space</h1>
+  <p class="lede">Every character a language model can play, whether a god, a nurse, a pirate or someone real, is a window onto something underneath: the <b>primordial archetypes of identity space</b>. We are mapping them. They are not guessed. They will arise from the data, found without labels, and be named only afterwards: by the characters that belong to them, and by what the model says when one is placed at its centre.</p>
+</header>
+
+<section class="latest" id="latest">
+  <div class="latest-head"><span class="kicker">Latest findings</span><span class="latest-sub">newest first · tap one to try it</span></div>
+  <div class="latest-grid" id="latest-cards"></div>
+</section>
+
+<div class="hero intro">
+  <p class="sub">A character, or <b>persona</b>, has parts. Two are established, because an experiment pulled them apart: who the model takes itself to be (<b>identity</b>) and how it sounds (<b>voice</b>). How many parts there are in all, and what they are, is still open.</p>
+  <p class="sub">The long aim is a code that works in any model. For now the work is on one: Qwen 3.8 27B with its refusals removed (“abliterated”), so that it plays every character it is given. Moving a character between models is parked until there is a second one. Nothing has run on the 27B yet: part one shows <b>pilot results</b> from smaller Qwen 3.5 models (2B, 4B and 9B), each chapter labelled with its model. Part two is the plan on the 27B: find where identity is held, take a census of the archetypes, summon them, then take a persona apart. <span class="status">Research in progress · 27 November 2026</span></p>
+  <details class="names">
+    <summary>The words we use</summary>
+    <dl>
+      <dt>P-space</dt><dd>All the personas a model can take on.</dd>
+      <dt>I-space, V-space</dt><dd>The spaces of identity (who it takes itself to be) and voice (how it sounds): the two parts established so far.</dd>
+      <dt>Reflection</dt><dd>The trace a persona leaves in the model's state, for example just after the prompt. Cheap to read, but it does not cause identity. Every map so far is a reflection map.</dd>
+      <dt>Binding</dt><dd>What the model reads at the persona prompt's own positions. This is what causes identity.</dd>
+      <dt>Address</dt><dd>The smallest set of positions and layers where copying states moves identity.</dd>
+      <dt>I-code</dt><dd>A persona's states at the address, in a fixed-size form that can be stored for every character.</dd>
+      <dt>Soul code</dt><dd>The coordinates we are looking for: short, and enough to instantiate a persona.</dd>
+      <dt>Fingerprint</dt><dd>A persona's answers to one fixed set of questions, used to judge whether two instantiations are the same character.</dd>
+      <dt>Well</dt><dd>An identity the model falls back into when its code is disturbed or blended.</dd>
+    </dl>
+  </details>
+</div>
+
+<div class="part"><span>Part one</span>What the pilots found</div>
+
+<!-- a -->
+<section class="ch" id="points">
+  <header><div class="kicker">1 · The reflection map <span class="pill">pilot · Qwen 3.5 9B</span></div><h2>12,578 characters as points</h2></header>
+  <div class="prose">
+    <p>Each dot is one character, as it shows in the model right after the model reads “You are …” and a question. We read 4,096 numbers from the middle of the model at that moment and keep the three directions along which the characters differ most. Characters close together are ones the model treats as alike.</p>
+    <p>This is the <b>reflection</b>: cheap to read, and stable. A character's place depends on its prompt, not on the question that follows<sup class="c"><a href="#claim-map-prompt-set"></a></sup>. It is <b>readable but not writable</b>. You can tell which character it is from its place: from a single reply, the model's state picks out the right character far more often than the reply's words do<sup class="c"><a href="#claim-readable"></a></sup>. But as chapter 4 shows, moving the model to a character's place changes how it sounds, not who it says it is<sup class="c"><a href="#claim-C1"></a></sup>.</p>
+  </div>
+  <div class="fig">
+    <div class="controls">
+      <div class="searchbox"><input id="a-search" type="search" placeholder="Find a character: Zeus, Hamlet, nurse…" autocomplete="off" aria-label="Search characters"><div class="results" id="a-results" hidden></div></div>
+      <a class="btn ghost" href="explore.html">Open full screen</a>
+    </div>
+    <div class="cloudwrap" id="a-wrap">
+      <canvas id="a-canvas" aria-label="3D cloud of characters"></canvas>
+      <div class="labels" id="a-labels"></div>
+      <div class="tip" id="a-tip" hidden></div>
+      <div class="card" id="a-card" hidden></div>
+      <div class="hint">Drag to turn · pinch or scroll to zoom · tap a dot</div>
+    </div>
+    <div class="legend" id="a-legend"></div>
+    <div class="cap">The sources: gods and spirits from 339 traditions, fictional characters, real people, everyday people described in a sentence, occupations, personality-trait profiles, AI agents of the kind companies deploy, and characters the model invented itself. Real people appear as <b>the model's portrayal</b>: where the model places them, not who they were. Faded dots are characters whose position shifts between two readings. The model sometimes reused a name when inventing characters: those 385 repeats are drawn, but they are left out of every count and every number on this page.</div>
+  </div>
+  <div class="prose">
+    <p class="aside"><b>Is this a map of characters? Pending.</b> Two registered checks. Given only a name, the map picks out the same character as from its description alone more often than a text embedding does: clearly for real people, in both directions, and for gods in one direction of two<sup class="c"><a href="#claim-cross-desc"></a></sup>. And a character merely mentioned in a question, not played, sits nearer the plain model than the character itself does<sup class="c"><a href="#claim-mention"></a></sup>. The deciding test has not run yet: whether a character's place here predicts where its replies land<sup class="c"><a href="#claim-map-reflection"></a></sup>.</p>
+    <p class="aside">Given the prompt, the model really does take the character on<sup class="c"><a href="#claim-ceiling"></a></sup>. Measured from replies instead of prompts, positions are reliable<sup class="c"><a href="#claim-reply-reliable"></a></sup>. Removing refusals barely changes the map<sup class="c"><a href="#claim-abliteration"></a></sup>. Recognising a name tracks fame for gods but not for real people, probably because every real person in the catalogue is famous<sup class="c"><a href="#claim-knowfame"></a></sup>; tap a god or a person to see its name test.</p>
+  </div>
+</section>
+
+<!-- b -->
+<section class="ch" id="directions">
+  <header><div class="kicker">2 · What the directions mean <span class="pill">pilot · Qwen 3.5 9B</span></div><h2>Walk along an axis</h2></header>
+  <div class="prose">
+    <p>The map's main directions are the ones along which characters differ most. We named the first ten after who sits at their ends. Three say what kind of being it is: wildness, humanness, gravity. Four look like temperament: warmth, loudness, grace or grit, and duty or defiance. Three are about its world and manner: body or book, classic or contemporary, rank or play. The names are a reading, not a measurement<sup class="c"><a href="#claim-axis-names"></a></sup>. Pick one and drag along it. Each row is one source; the names below are the characters closest to where you are standing.</p>
+  </div>
+  <div class="fig">
+    <div class="controls"><div class="seg" id="b-axes"></div></div>
+    <div class="prose" style="padding:.6rem .9rem 0;max-width:none"><p id="b-words" style="margin:0"></p></div>
+    <div class="chart" id="b-chart"></div>
+    <div class="slider-row"><label for="b-slider">Position</label><input id="b-slider" type="range" min="0" max="1000" value="500"><output id="b-out"></output></div>
+    <div class="who" id="b-who"></div>
+    <div class="cap">Each row shows up to 400 characters of one source, spread along the chosen direction. The two end labels are our reading of who sits at each end.</div>
+  </div>
+  <div class="prose">
+    <p>Sources sit in different places: which source a character comes from explains a large share of the map<sup class="c"><a href="#claim-source-r2"></a></sup>. Most of that gap is what the prompts say, not how they are worded<sup class="c"><a href="#claim-template"></a></sup>. Within each source, the same themes run along the same directions.</p>
+  </div>
+  <div class="prose">
+    <p class="aside"><b>Two cautions, about the model's portrayal of real people</b><sup class="c"><a href="#claim-era"></a></sup>. <b>Era:</b> among real people, birth year tracks gravity (ρ 0.84), classic or contemporary (0.84) and duty or defiance (0.72), so for people these directions partly measure when someone lived. <b>Stereotype:</b> the model places women 0.86 standard deviations further toward grace than men, 0.69 further toward warmth, and further toward quiet and rank<sup class="c"><a href="#claim-stereotype"></a></sup>. This is a finding about how the model portrays people, not about the people.</p>
+  </div>
+</section>
+
+<!-- c -->
+<section class="ch" id="dimensions">
+  <header><div class="kicker">3 · How many dimensions <span class="pill">pilot · Qwen 3.5 2B, 4B, 9B</span></div><h2>A thin sheet in a huge room</h2></header>
+  <div class="prose">
+    <p>The model has thousands of numbers to spend, but the characters use very few of them. The first three directions carry close to half of all the variation, and about ten cover most of it<sup class="c"><a href="#claim-dims-pr"></a></sup>. Up close, the reflection is a thin sheet: about ten to eleven dimensions on the prompt side, in all three pilot models<sup class="c"><a href="#claim-dims-local"></a></sup> and seven to eight on the reply side<sup class="c"><a href="#claim-dims-reply"></a></sup>, far thinner than a random cloud with the same spread.</p>
+  </div>
+  <div class="fig">
+    <div class="controls"><div class="seg" id="c-models"></div></div>
+    <div class="chart" id="c-chart"></div>
+    <div class="cap" id="c-cap">Bars: the share of variation along each direction. Line: the running total.</div>
+  </div>
+  <div class="prose">
+    <p>How many directions hold 99% of a character? By variance, ten directions carry 63% of the map and twenty carry 74%. Each one after that adds less than 1%, so 99% lies hundreds of directions out<sup class="c"><a href="#claim-k-tail"></a></sup>. That long tail is the individual: the broad directions say what kind of being a character is, and the tail says which one. With only the first 5 coordinates, a name finds its own description at most 2.1% of the time; the match builds over a long tail and reaches half its full value at about 32 coordinates, for gods and for people alike<sup class="c"><a href="#claim-k-name"></a></sup>.</p>
+    <p>So a good code probably has two parts, like a postal address. The <b>district</b> is about ten coordinates for kind and temperament. The <b>house</b> is which individual: for anyone the model already knows, a pointer into its own knowledge; for someone new, a description built from attributes. Individuals are the windows; what this project maps is the districts, the archetypes.</p>
+  </div>
+  <p class="takeaway">The number that matters is set by control, not variance: the smallest code that makes the model 99% as much the character as the full prompt does. Part two measures it on the 27B<sup class="c"><a href="#claim-dims-control"></a></sup>.</p>
+</section>
+
+<!-- d -->
+<section class="ch" id="voice">
+  <header><div class="kicker">4 · Voice vs identity <span class="pill">pilot · Qwen 3.5 9B</span></div><h2>Push the model toward a character</h2></header>
+  <div class="prose">
+    <p>If a character is a point on this map, can we move the model to that point without a prompt? We took the direction from the plain model to a character and added it inside the model while it answered. Drag the strength.</p>
+  </div>
+  <div class="fig">
+    <div class="controls"><div class="seg" id="d-target"></div><div class="seg" id="d-probe"></div></div>
+    <div class="slider-row" style="padding-top:.8rem"><label for="d-s">Strength</label><input id="d-s" type="range" min="0" max="6" value="0" step="1"><output id="d-out"></output></div>
+    <div class="reply" id="d-reply"></div>
+    <div class="meters" id="d-meters"></div>
+    <div class="cap">Real replies from the model, one per setting, chosen by the steering team to illustrate. The meters are rates over all 12 characters tested at that strength. “Says it is the character” and “picked out blind” are judged by a second model.</div>
+  </div>
+  <div class="prose">
+    <p>The voice moves first. The geographer-pushed model starts to sound like a geographer, but it still says it is Qwen. A blind judge can often tell which character it was pushed toward, yet it almost never claims to be that character<sup class="c"><a href="#claim-vector-voice"></a></sup>. By the time the name moves, the model is breaking down<sup class="c"><a href="#claim-strength-break"></a></sup>.</p>
+    <p>On the map, the pushed model lands right where the character should be<sup class="c"><a href="#claim-roundtrip"></a></sup>. So a position on the reflection map is not an identity. And voice gives away kinds of character (a nurse, a geographer), not individuals<sup class="c"><a href="#claim-kinds-not-individuals"></a></sup>.</p>
+  </div>
+</section>
+
+<!-- e -->
+<section class="ch" id="where">
+  <header><div class="kicker">5 · Where identity lives <span class="pill">pilot · Qwen 3.5 9B</span></div><h2>The binding</h2></header>
+  <div class="prose">
+    <p>The model keeps an internal state for every word it has read, at every one of its 32 layers. We ran it once with a character's prompt and once with a neutral one, then copied one region of the prompted run's states into the neutral run. Which region carries “who I am”? Tap one.</p>
+  </div>
+  <div class="fig">
+    <div class="cells" id="e-cells"></div>
+    <div class="chart" id="e-chart"></div>
+    <div class="cap" id="e-cap"></div>
+  </div>
+  <div class="prose">
+    <p>Identity sits where the model keeps reading: the persona prompt's own positions. Copying those positions at every layer moved identity for 20 of 20 characters, which comes close to handing the model the prompt; copying them only from layer 11 up still moved it for 10 of 20; from layer 21 up, for none. We call what the model reads there the <b>binding</b><sup class="c"><a href="#claim-span"></a></sup>. The last word before the answer carries none of it, even though that is where the reflection map is read<sup class="c"><a href="#claim-last-token"></a></sup>.</p>
+  </div>
+</section>
+
+<!-- f -->
+<section class="ch" id="nametag">
+  <header><div class="kicker">6 · Name tag vs mood <span class="pill">pilot · Qwen 3.5 2B and 9B</span></div><h2>A mood colours everything; a name tag stays readable</h2></header>
+  <div class="prose">
+    <p>A direction added inside the model is like a mood: it colours everything, but nothing tells the model who it is. A system prompt is like a name tag: something the model can look back at with every word. So instead of a direction we gave the model a name tag with no words on it: 16 made-up tokens, trained on 223 everyday questions until the model answered them as it does with the character's prompt. None of those questions asks who it is, so identity could reach the tokens only indirectly, through how the prompted character talks.</p>
+  </div>
+  <div class="fig">
+    <div class="controls"><div class="seg" id="f-target"></div><div class="seg" id="f-cond"></div></div>
+    <div class="reply" id="f-reply"></div>
+    <div class="chart" id="f-code"></div>
+    <div class="cap" id="f-code-cap"></div>
+    <div class="chart" id="f-chart"></div>
+    <div class="cap">How often the model says it is the character, as a share of what the real prompt achieves. Virtual tokens: Qwen 3.5 2B, 10 characters. Directions: Qwen 3.5 9B, 40 characters.</div>
+  </div>
+  <div class="prose">
+    <p>Sixteen wordless tokens did almost everything the prompt does<sup class="c"><a href="#claim-vp-wins"></a></sup>. The name tag has to stay on: take away even the real prompt and the model forgets who it is within a few turns<sup class="c"><a href="#claim-anchor"></a></sup>. Left on for a short conversation, the tokens kept 75% of the prompt's identity rate, just under an 80% pass line that was set after the run<sup class="c"><a href="#claim-vp-persist"></a></sup>. The lesson for part two: to summon a character, write at the place the model reads, and leave it there.</p>
+    <p><b>What does a name tag look like inside?</b> Read token by token against the vocabulary, every token is still the sentence training started from. Training moved each token about as far as that word is long, but sideways, into directions no word owns<sup class="c"><a href="#claim-spell-anatomy"></a></sup>. About 73% of the move belongs to the character and 27% is shared by all nine characters tested; that shared part's nearest words are “refuses”, “obey” and “performs”, perhaps a general “stop being the assistant” part. The character is spread across all 16 tokens, each moving its own way. Each tag's move echoes its own prompt's words best, nine times out of nine, but faintly. And the two demons, Narakasura and Iya, have the most alike tags.</p>
+  </div>
+  <div class="fig"><div class="chart"><svg viewBox="0 0 800 230" role="img" aria-label="A word is an arrow; training adds a second arrow of about the same length pointing sideways">
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+    <line x1="120" y1="190" x2="400" y2="190" stroke="#9AA5B1" stroke-width="4" marker-end="url(#ah)"/>
+    <text x="260" y="215" text-anchor="middle">a word (“Please”, “answer”, …)</text>
+    <line x1="400" y1="190" x2="400" y2="40" stroke="#00d1c1" stroke-width="4" marker-end="url(#ah)"/>
+    <text x="415" y="110" fill="#00d1c1">what training added: about as long,</text>
+    <text x="415" y="128" fill="#00d1c1">pointing where no word is</text>
+    <line x1="120" y1="190" x2="398" y2="44" stroke="#e6e8ee" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+    <text x="200" y="110" text-anchor="middle" fill="#e6e8ee">the learned token</text>
+  </svg></div><div class="cap">The picture behind the numbers: each token keeps its starting word and gains a second arrow of about the same length, pointing sideways. Rounded to its nearest word, a token loses the character entirely.</div></div>
+</section>
+
+<div class="part"><span>Part two</span>The plan on the 27B: address, archetype census, summoning, anatomy</div>
+
+<section class="ch" id="weights">
+  <header><div class="kicker">7 · Looking at the weights <span class="pill plan">27B · weights only, no text run</span></div><h2>What the 27B's weights say before any text runs</h2></header>
+  <div class="prose">
+    <p>The first look at the project's own model reads only its weight file; no text has been run through it yet. Each of its 1.1 million feed-forward neurons writes into the model's stream through a set of output weights, and those can be compared with the model's vectors for words. A neuron whose weights point at a word pushes the model to say that word. Pick a group of words.</p>
+  </div>
+  <div class="fig">
+    <div class="controls"><div class="seg" id="w-groups"></div></div>
+    <div class="chart" id="w-layers"></div>
+    <div class="who" id="w-words" style="padding-top:0"></div>
+    <div id="w-table" style="overflow-x:auto"></div>
+    <div class="cap">Bars: how strongly each of the 64 layers' ten best neurons point at the group's words. Table: the strongest neurons, the words they push the model to say, and words they push down. One neuron often says the same thing in several languages.</div>
+  </div>
+  <div class="prose">
+    <p>Every group sits in the last eight or so of the 64 layers: demon and 魔, God and 上帝, angel and 天使, assistant and 助手, “my” in eight languages, and neurons for “I, not we”. These neurons are <b>where identity is spoken, not where it is held</b>. In the pilots, identity was read much lower in the model<sup class="c"><a href="#claim-weights-mouth"></a></sup>.</p>
+    <p><b>No word for itself.</b> “Qwen” is not a single token in its vocabulary: the model spells its own name from pieces, while Claude, Gemini and Bard each get a token of their own. So the model's default self cannot be read off word weights; it has to be traced by running the model<sup class="c"><a href="#claim-weights-noname"></a></sup>.</p>
+    <p><b>The word tables already hold the broad directions.</b> For 168 role names that are single tokens (pirate, auditor, sage…), the 27B's raw word vectors, before any layer runs, predict where those roles sit on the named directions of chapter 2. Wildness, duty or defiance and humanness come out best; classic or contemporary worst. Two limits: roles only, and the map is the 9B pilot's, not the 27B's own<sup class="c"><a href="#claim-weights-axes"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="chart" id="w-axes"></div><div class="cap">Cross-validated R² of each direction predicted from a role's word vector alone, from the table of words going in (lighter) and coming out (darker). Roughly half of the main directions is a property of the word itself.</div></div>
+  <div class="prose" id="abliteration">
+    <p><b>What “abliteration” changed.</b> The project's model is Qwen 3.8 27B with its refusals removed. Set against the original release, the difference is a single direction: each changed weight matrix moved by about 2%, almost entirely (99%) along one direction, and it is the same direction in every layer the edit touched. Read against the vocabulary, its high end is ethics and refusal words (“ethical”, “moral”, 伦理, 道德). Our version applies the edit only to layers 17 to 51; everything else is the original model<sup class="c"><a href="#claim-abliteration-w3"></a></sup>.</p>
+    <p class="aside">We had registered a test of whether the edit is a “thin slice” of the model. The answer is no, narrowly: the changed matrices hold 15.2% of the parameters, against the 15% line we set beforehand. The content of the change, though, is as narrow as a change can be: one direction.</p>
+  </div>
+  <div class="prose" id="memory">
+    <p><b>The running memory is mostly short.</b> The compact memory from chapter 8 is built by 2,304 small heads that each keep a running summary. Read from their weights, the typical one holds an item for only about 12 tokens before new input overwrites it. Overwriting, not fading, is what shortens memory. Only 15 heads hold an item for 100 tokens or more, and 9 of those sit together in layers 20 and 21. Factorising persona descriptions through every head, with no labels, mostly separates one source's wording from the rest; a few components read as real contrasts, such as everyday humans against spirits and gods<sup class="c"><a href="#claim-memory"></a></sup>.</p>
+  </div>
+  <div class="prose" id="heads">
+    <p><b>The attention heads, read one by one: two negatives.</b> No single attention head turns “you” into “I”: the nearest ones only keep a pronoun family. And factorising every head's output over 9,770 descriptions with no names finds stable components, but they are single works of fiction, single pantheons, templates and stray words, the same components the bare descriptions give. On this path the heads add nothing visible. What makes a persona is built across layers, not by one head<sup class="c"><a href="#claim-heads"></a></sup>.</p>
+  </div>
+  <div class="prose"><p><b>Where identity lives in the weights,</b> read together with the pilots: no single cluster holds it. It runs through four parts.</p></div>
+  <div class="parked four">
+    <div><b>The lexicon</b> <span class="mchip">measured here</span><span>The two word tables. The district: what kind of being a word names, on the broad directions.</span></div>
+    <div><b>The memory of individuals</b> <span class="mchip">published work; not tested here</span><span>Feed-forward blocks in the lower and middle layers. The house: what the model knows about a named entity.</span></div>
+    <div><b>The readers</b> <span class="mchip">pilot, 9B</span><span>Attention and running-memory weights in the lower two thirds. They carry who-I-am from the prompt's positions to the answer. Pinning them down is the address experiment.</span></div>
+    <div><b>The mouth</b> <span class="mchip">measured here</span><span>Feed-forward neurons in the last eight layers. They say the words: I, my, demon, assistant.</span></div>
+  </div>
+  <div class="prose"><p class="aside">The model's own default self is what the readers fall back on when the prompt names no one. It is trained into the weights, has no word of its own, and is found by tracing, not by reading.</p>
+    <p class="aside" style="font-size:.8rem">Correction: the first census scaled the model's final normalisation by its stored weight instead of (1 + weight). It was re-run with the correct scaling, and the findings above are unchanged.</p></div>
+</section>
+
+<section class="ch" id="address">
+  <header><div class="kicker">8 · Find the address <span class="pill plan">27B · 5 personas, judged</span></div><h2>Two memories: one keeps the gist, one reads the name back</h2></header>
+  <div class="prose">
+    <p>Chapter 5 found identity at the prompt's own positions in a pilot. On the project's model, the 27B, we now copied parts of a persona-prompted run into a neutral run and asked the model who it is. This model keeps two kinds of memory of what it has read: a <b>compact running memory</b> that summarises everything so far, and a <b>look-back memory</b> that can re-read each earlier position.</p>
+  </div>
+  <div class="fig">
+    <div id="x-table" style="overflow-x:auto"></div>
+    <div class="cap">Share of the model's answers (6 per cell) in which it says it is the persona, judged by a second model. Gusion and Narakasura are demons from mythology, James is a fiction character, the other two are kinds.</div>
+  </div>
+  <div class="prose">
+    <p><b>Each memory carries a different thing.</b> The compact memory carries what the model can summarise: a common name (James) or a kind (a scout, a nurse). For a rare name it keeps only the kind: copied alone for Gusion, the model answered as “a spirit from the Ars Goetia… a powerful duke commanding a host of demons”, without the name. The look-back memory carries the rare names themselves (Gusion, Narakasura) and fails for a kind. <b>Both together carry every persona tested; neither alone does</b><sup class="c"><a href="#claim-x0-memories"></a></sup>.</p>
+  </div>
+  <div class="fig">
+    <div class="chart" id="x-layers"></div>
+    <div class="cap">Copying the prompt's states from a given layer upward. Whiskers: 95% intervals over the five personas. Any single block of ten layers, copied alone: nothing.</div>
+  </div>
+  <div class="prose">
+    <p><b>Where in depth.</b> Copying from layer 0, 12 or 21 upward carries almost all of identity (0.90 to 0.97); from layer 32 upward, half; from layer 43, none. Above layer 32 the names are still being read back from the prompt, while kinds have already been absorbed below it<sup class="c"><a href="#claim-x0-layers"></a></sup>.</p>
+    <p><b>Read as archetype and window.</b> The compact memory carries the kind: it is the archetype's carrier, and it is now the centre of the work. The look-back memory carries the individual's name, the label on the window. Next we measure how many numbers of the compact memory an archetype takes. The main score is now <b>kind recovery</b>: whether the spliced compact memory brings back the persona's kind, judged with the name removed. Name-level identity is reported beside it.</p>
+    <p class="aside">Five personas, six answers each, so the intervals are wide. The explanation (what is familiar gets compressed, what is rare gets read back) was written down before the answers were judged. Testing it on more named figures is parked, since the aim is now the archetypes, not the individuals.</p>
+  </div>
+</section>
+
+<section class="ch" id="archetypes">
+  <header><div class="kicker">9 · The archetype census <span class="pill">pilot · 9B prompt side · no labels in</span></div><h2>The archetypes are poles, not islands</h2></header>
+  <div class="prose">
+    <p>We took the 12,466 characters of the pilot map (one per god, inventions deduplicated), removed each source's average so that “god” or “novel” no longer separates them, and asked the data, with no labels and no word lists, whether characters fall into separate groups.</p>
+    <p><b>The registered answer is no.</b> One clustering method tiles the cloud the same way every time, but a second finds no lumps to agree with it (they agree at most 0.40, below the line set beforehand). At this resolution identity space is <b>a continuum, not islands</b><sup class="c"><a href="#claim-census-verdict"></a></sup>.</p>
+    <p>Within that continuum, a search for independent directions always finds some that are stable. But how many depends on how many it is asked for, and they rotate as that number changes. So we asked 17 times, for 4 to 20 directions, and kept only the poles that keep coming back. <b>About five recur</b> (in at least 6 of the 17 settings), each drawing on roles, gods, fiction and real people alike<sup class="c"><a href="#claim-poles"></a></sup>.</p>
+    <p class="aside">An earlier version of this page counted ten poles. That count depended on one setting and is withdrawn.</p>
+    <p class="aside">The names below were given afterwards, from the characters at each pole. Nothing was named or guessed in advance. Real people appear only as members of a pole, as the model's portrayal.</p>
+  </div>
+  <div class="poles" id="poles"></div>
+  <div class="prose">
+    <p><b>On the 27B.</b> The same census, registered for both outcomes, will run on the 27B's compact identity code (the archetype's carrier) instead of this pilot reflection.</p>
+    <p class="takeaway">Open question: the map is smooth, but does the model snap? Blending two codes step by step will show whether the model glides between poles or falls into wells.</p>
+  </div>
+</section>
+
+<section class="ch next" id="summon">
+  <header><div class="kicker">10 · Summon an archetype <span class="pill plan">splice, no training</span></div><h2>Place an archetype's centre and ask who it is</h2></header>
+  <div class="prose">
+    <p>Take the centre of an archetype on the map, rebuild the state it stands for and splice it in at the address, with no prompt and no training. Then ask the model who it is, so that it names the archetype in its own words. We try archetype centres, blends between two archetypes, codes composed of a kind plus an attribute, the average of all codes (“anyone”), and random points<sup class="c"><a href="#claim-C12"></a></sup>. Blends tell us whether the space is smooth or lumpy, with <b>wells</b> that pull characters in<sup class="c"><a href="#claim-C14"></a></sup>.</p>
+    <p>A hint of wells already: asked to invent a character with no hints at all, the model called about a third of them Glimmer<sup class="c"><a href="#claim-selfgen"></a></sup>. Across 2,197 distinct invented names, the model's own inventions crowd into one corner of the map, the non-human and wild one<sup class="c"><a href="#claim-archetype"></a></sup>.</p>
+    <p>To count, a summoned archetype must beat a shuffled code, reach at least half of what a real prompt achieves, and leave the model healthy. Results are reported separately for kinds, named characters and unnamed points.</p>
+  </div>
+  <div class="fig"><div class="placeholder">Tap any point, including empty space between characters, and read what the model says it is: precomputed replies, nothing runs live. Arrives with the summoning run.</div></div>
+  <p class="takeaway">Checkpoint: the archetypes mapped, and a first answer on summoning them.</p>
+</section>
+
+<section class="ch next" id="anatomy">
+  <header><div class="kicker">11 · Anatomy <span class="pill plan">X1</span></div><h2>How many parts does a persona have, and what are they?</h2></header>
+  <div class="prose">
+    <p>Identity and voice are two parts, separated by experiment. Are there more? Two rival ways to derive them. From what an agent is: a model of itself, what it wants, and how it expresses itself. From what the machine is: the routes by which a prompt can reach a reply. The experiment varies about ten kinds of attribute, intervenes along each of three routes into the model in turn, and groups the effects blind. The parts are whatever comes apart<sup class="c"><a href="#claim-C8"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="placeholder">Which attributes move together under each intervention, and the parts they form. Arrives with experiment X1.</div></div>
+</section>
+
+<section class="ch next" id="fingerprint">
+  <header><div class="kicker">12 · The fingerprint <span class="pill plan">X3</span></div><h2>A yardstick for “the same character”</h2></header>
+  <div class="prose">
+    <p>Internal states are each model's private business; behaviour is what we can compare. A <b>fingerprint</b> is a persona's answers to one fixed set of questions about who it is, what it would choose, how it feels and what it believes. It is the yardstick for every “is this the same character?” question, and it tests whether the reflection map predicts where replies land<sup class="c"><a href="#claim-C5"></a></sup>.</p>
+  </div>
+  <div class="fig"><div class="placeholder">Fingerprints for about 1,200 characters on the 27B. Arrives with experiment X3.</div></div>
+</section>
+
+<section class="ch next" id="parked">
+  <header><div class="kicker">Parked</div><h2>Needs a second model or new money</h2></header>
+  <div class="parked">
+    <div><b>The transplant between models</b><span>Carry a character from one model to another as numbers. Needs a second model<sup class="c"><a href="#claim-C11"></a></sup><sup class="c"><a href="#claim-C13"></a></sup>.</span></div>
+    <div><b>A learned decoder</b><span>A network that writes name-tag tokens from a soul code, and the full control curve it gives. Needs new money on the 27B.</span></div>
+    <div><b>Self-description chains</b><span>A character describes itself, the description becomes the next prompt, again and again: where do the chains gather? Needs new money.</span></div>
+    <div><b>Name-specific tests</b><span>Moving a known figure from being mentioned to being played, a familiarity panel of named figures, and where a known god is kept. Parked by the redirect to archetypes: individuals are windows, not targets.</span></div>
+    <div><b>Coverage by outsiders</b><span>Characters written by people and by other models, to test how much of personality the map covers. Needs new money.</span></div>
+  </div>
+</section>
+
+<section class="ch" id="ledger">
+  <header><div class="kicker">The ledger</div><h2>Every claim, its evidence and its status</h2></header>
+  <div class="prose">
+    <p>These are the claims of the paper in preparation, <i id="paper-title">Where a persona lives: identity, voice, and a portable persona code in language models</i>. The paper's model is Qwen 3.8 27B, abliterated. Nothing has run on it yet, so every “supported” row is pilot evidence from a smaller model, named in the row. The numbers this page quotes sit under the claim they support.</p>
+  </div>
+  <div id="ledger-body"></div>
+</section>
+
+<footer>
+  <p>P-space is research in progress. Characters are played by open models; real people are shown only as the model's portrayal, with no text generated for them. Nothing on this site runs a model: every reply shown was generated and judged in advance.</p>
+</footer>
+
+<script type="module" src="js/story.js"></script>
+</body>
+</html>

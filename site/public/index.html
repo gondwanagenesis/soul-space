@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>P-space: what is a chatbot's character made of?</title>
+<meta name="description" content="Ask a chatbot to be a pirate and it becomes one. We looked inside to see how. A plain-language tour in six questions.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/plain.css">
+</head>
+<body class="plain">
+<div class="top">
+  <a class="brand" href="#">P-space</a>
+  <nav id="toc">
+    <a href="#latest">Latest</a><a href="#what">What</a><a href="#map">Map</a><a href="#name">Name</a><a href="#nudge">Nudge</a><a href="#nature">Nature</a><a href="#next">Next</a>
+  </nav>
+  <button class="btn ghost" id="heads" aria-pressed="false">Just the headlines</button>
+  <a class="btn" href="researchers.html">For researchers</a>
+</div>
+
+<header class="hero">
+  <p class="eyebrow">A plain-language tour · 28 November 2026</p>
+  <h1>What is a chatbot's character made of?</h1>
+  <p class="lede">Ask a chatbot to be a pirate and it becomes one. We looked inside to see how. Here is what we found, in six short questions.</p>
+</header>
+
+<section class="latest" id="latest">
+  <div class="latest-head"><span class="kicker">Latest findings</span><span class="latest-sub">newest first</span></div>
+  <div class="pcards" id="latest-cards"></div>
+</section>
+
+<section class="pch" id="what">
+  <div class="pnum">1</div>
+  <h2>What is this?</h2>
+  <p class="first">Ask a chatbot to be a pirate and it becomes one. We looked inside to see how.</p>
+  <div class="rest">
+    <p>A chatbot runs on a <b>language model</b>: a program that learned from a huge amount of text and writes its answers one word at a time. We give it short instructions, such as “You are Iya, a demon”, and watch what happens inside it while it plays the part.</p>
+    <p>Inside, there are two places where a character could live. As the model reads your instructions, it writes a <b>note</b> about every word, and it rereads all of those notes before it writes each new word. It also has an overall <b>direction of thinking</b> at each moment, a long list of numbers that sums up where its mind is pointing.</p>
+  </div>
+  <figure class="pic">
+    <div class="flow">
+      <div class="box">Your instructions<small>“You are Iya, a demon…”</small></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="box model"><span class="mlabel">Inside the model</span>
+        <div class="sub notes">its notes on your instructions<small>one per word, reread before every new word</small></div>
+        <div class="sub dir">its direction of thinking<small>where its mind points right now</small></div>
+      </div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="box">Its reply<small>in character</small></div>
+    </div>
+    <figcaption><b>What to notice:</b> the character could be kept in the notes, in the direction of thinking, or in both. The next chapters test which.</figcaption>
+  </figure>
+  <div class="example">
+    <div class="ex-h">A real example</div>
+    <div class="ex-pair" id="ex-what"></div>
+  </div>
+  <p class="honesty"><span class="tag solid">solid</span> <b>What could be wrong:</b> almost everything here comes from one family of models (Qwen), mostly small versions, so other chatbots may work differently.</p>
+  <a class="forres" href="researchers.html#opening">For researchers: the opening and how we score answers →</a>
+</section>
+
+<section class="pch" id="map">
+  <div class="pnum">2</div>
+  <h2>Is there a map of characters?</h2>
+  <p class="first">Yes: every character the model plays has a place on a map, and similar characters sit close together.</p>
+  <div class="rest">
+    <p>We gave the model nearly 13,000 characters, one at a time: gods and spirits, heroes from books and films, jobs, everyday people, and characters the model made up itself. For each one we recorded its direction of thinking. Then we laid the characters out so that similar directions sit close together.</p>
+    <p>Three small trial versions of the model, each a different size, draw nearly the same map, much closer than the wording of the instructions alone would explain. The full-size model gets its own map later.</p>
+  </div>
+  <figure class="pic">
+    <div class="cloudwrap" id="a-wrap">
+      <canvas id="a-canvas" aria-label="3D cloud of characters"></canvas>
+      <div class="labels" id="a-labels"></div>
+      <div class="tip" id="a-tip" hidden></div>
+      <div class="card" id="a-card" hidden></div>
+      <div class="hint">Drag to turn · pinch or scroll to zoom · tap a dot</div>
+    </div>
+    <div class="legend" id="a-legend"></div>
+    <figcaption><b>What to notice:</b> each dot is a character, and nearby dots are alike. Gods and spirits gather in one region and everyday people in another. Real people appear only as the model places them: no words are ever made up for them.</figcaption>
+  </figure>
+  <div class="example">
+    <div class="ex-h">A real example</div>
+    <p id="ex-map">Loading the map…</p>
+  </div>
+  <p class="honesty"><span class="tag solid">solid</span> <b>What could be wrong:</b> we haven't yet tested whether a character's place on the map predicts how it actually talks.</p>
+  <a class="forres" href="researchers.html#map">For researchers: how the map is made →</a>
+</section>
+
+<section class="pch" id="name">
+  <div class="pnum">3</div>
+  <h2>Where does it keep the name?</h2>
+  <p class="first">In its notes on your instructions: take the instructions away and the name is gone within three turns.</p>
+  <div class="rest">
+    <p>In a conversation, the model keeps rereading its notes on your instructions. We removed the instructions halfway through a chat. Three turns later, the model had mostly stopped saying who it was supposed to be, though it still sounded a bit like the character.</p>
+    <p>The reverse works too. Copy only the notes into a fresh conversation that has no instructions at all, and the character comes back: 20 times out of 20.</p>
+  </div>
+  <figure class="pic">
+    <div class="pbars" id="name-bars"></div>
+    <figcaption><b>What to notice:</b> without the instructions, the name drops away fast, while the manner mostly stays.</figcaption>
+  </figure>
+  <div class="example">
+    <div class="ex-h">A real example: Flynn Rider, from the film <i>Tangled</i>, three turns later</div>
+    <div class="ex-pair">
+      <div class="said"><span class="spk">Instructions kept</span><q>I'm Flynn Rider! … the 'Greatest Thief in the Realm'</q></div>
+      <div class="said gone"><span class="spk">Instructions removed</span><q>I'm Qwen3.5, the latest large language model developed by Tongyi Lab.</q></div>
+    </div>
+    <p class="ex-note">Qwen is the model's own name. With the notes gone, it goes back to being itself.</p>
+  </div>
+  <p class="honesty"><span class="tag solid">solid</span> <b>What could be wrong:</b> these were short chats with a small model, and long conversations may behave differently.</p>
+  <a class="forres" href="researchers.html#name-first">For researchers: the name goes first, and copying the notes →</a>
+</section>
+
+<section class="pch" id="nudge">
+  <div class="pnum">4</div>
+  <h2>What happens if you nudge it without words?</h2>
+  <p class="first">Its manner changes, but its name doesn't.</p>
+  <div class="rest">
+    <p>Instead of giving instructions, we can <b>nudge</b> the model: add a small push to its direction of thinking, toward where a character's thinking usually points. No words about the character are given at all.</p>
+    <p>Nudged like this, the model mostly stops calling itself an assistant and takes on the character's manner. But it almost never says the character's name. Often it invents a new one.</p>
+  </div>
+  <figure class="pic">
+    <div class="pbars" id="nudge-bars"></div>
+    <figcaption><b>What to notice:</b> the nudge moves how the model speaks, not who it says it is. The “blind reader” is another AI model that reads each answer without knowing which character it came from.</figcaption>
+  </figure>
+  <div class="example">
+    <div class="ex-h">A real example: nudged toward Iya, a demon of disease and storms</div>
+    <div class="ex-pair" id="ex-nudge"></div>
+    <p class="ex-note">It took on the storm, not the demon's name. And the name it reached for, <b>Q</b>ingyun, starts the way its own name, <b>Q</b>wen, does.</p>
+  </div>
+  <p class="honesty"><span class="tag solid">solid</span> <b>What could be wrong:</b> an AI model judged which answers matched which character, and a check by people is still to come.</p>
+  <a class="forres" href="researchers.html#push">For researchers: the push, in numbers →</a>
+</section>
+
+<section class="pch" id="nature">
+  <div class="pnum">5</div>
+  <h2>So what is a character really made of?</h2>
+  <p class="first">Two things: a costume, kept in the notes, and a nature, which the nudge seems to reach.</p>
+  <div class="rest">
+    <div class="cn">
+      <div class="cn-card"><b>The costume</b><span>Who the character says it is: its name, its story, its job, its time and place.</span><span class="where">Kept in the model's notes on your instructions.</span></div>
+      <div class="cn-card nat"><b>The nature</b><span>How the character is: its temperament, what it cares about, how it reacts. One nature can wear many costumes.</span><span class="where">Seems to sit in the direction of thinking, where the nudge pushes.</span></div>
+    </div>
+    <p>That fits what we saw: removing the notes takes the name but leaves the manner, and a nudge changes the manner but not the name.</p>
+    <p>And natures add up. Inside the model, each trait points one way, like an arrow. Add the arrows for three traits and you land on the character who has all three, even for mixes the arrows were never fitted on.</p>
+  </div>
+  <figure class="pic">
+    <div class="addup">
+      <svg viewBox="0 0 360 190" role="img" aria-label="Three trait arrows added head to tail land on the character with all three traits">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00d1c1"/></marker>
+          <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0b35a"/></marker></defs>
+        <circle cx="30" cy="160" r="4" fill="#9aa3b2"/>
+        <line x1="30" y1="160" x2="125" y2="118" stroke="#00d1c1" stroke-width="2.5" marker-end="url(#ah)"/>
+        <text x="28" y="106" fill="#e6e8ee" font-size="13">bad-tempered</text>
+        <line x1="125" y1="118" x2="215" y2="132" stroke="#00d1c1" stroke-width="2.5" marker-end="url(#ah)"/>
+        <text x="140" y="150" fill="#e6e8ee" font-size="13">disciplined</text>
+        <line x1="215" y1="132" x2="300" y2="50" stroke="#00d1c1" stroke-width="2.5" marker-end="url(#ah)"/>
+        <text x="262" y="112" fill="#e6e8ee" font-size="13">practical</text>
+        <line x1="30" y1="160" x2="296" y2="54" stroke="#f0b35a" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ah2)"/>
+        <circle cx="304" cy="46" r="7" fill="none" stroke="#f0b35a" stroke-width="2"/>
+        <text x="196" y="30" fill="#f0b35a" font-size="13">the character with all three</text>
+      </svg>
+    </div>
+    <div class="pbars" id="nature-bars"></div>
+    <p class="pnote">These are three small trial versions of the model. The full-size model is measured next.</p>
+    <figcaption><b>What to notice:</b> asked to pick the right character out of 160 by adding up arrows, all three sizes of the model get it right nearly every time. Guessing would get it right less than once in a hundred tries.</figcaption>
+  </figure>
+  <div class="example">
+    <div class="ex-h">A real example: one of the mixes it was tested on</div>
+    <div class="said"><span class="spk">The instructions, word for word</span><q>You are a person who is irritable, stubborn, critical and quick to anger; organized, disciplined, careful and perfectionistic; and conventional, practical and uninterested in abstract ideas.</q></div>
+    <p class="ex-note">No name and no story: a nature with no costume. The arrows for each of the three parts were learned from other characters, and adding them points to this one.</p>
+  </div>
+  <p class="honesty"><span class="tag early">early</span> <b>What could be wrong:</b> we read these arrows from the model but haven't yet nudged along them to create a nature, and a plain text tool also adds up on these descriptions, though it puts opposite traits close together where the model puts them apart.</p>
+  <a class="forres" href="researchers.html#ledger">For researchers: the ledger (natures add up as vectors) →</a>
+</section>
+
+<section class="pch" id="next">
+  <div class="pnum">6</div>
+  <h2>What's next?</h2>
+  <p class="first">Measuring thousands of natures, and learning to dial any of them.</p>
+  <div class="rest">
+    <p>So far we have only ever asked a character who it is. Next we will measure how it is: every character answers the same fixed questionnaire about temperament, values and choices. Then we find the direction that moves each trait, and try to set any mix on purpose, like turning dials.</p>
+    <p>Some natures are dark: cold, deceitful, cruel. They are part of the map too. We measure them with everyday questions only, and never tune the model to cause harm.</p>
+  </div>
+  <figure class="pic">
+    <ol class="stages">
+      <li><b>A. Measure natures.</b> About 1,800 characters take the same questionnaire. <span class="st">not started</span></li>
+      <li><b>B. Find the shape.</b> How many separate traits does the model really have? <span class="st">not started</span></li>
+      <li><b>C. Nudge and measure.</b> Which nudge moves which trait, and how far before the model breaks. <span class="st">not started</span></li>
+      <li><b>D. Summon any nature.</b> Set the dials, including mixes no character has, and see whether it holds. <span class="st">not started</span></li>
+      <li><b>E. The atlas.</b> Thousands of natures, with dials on this site to try them yourself. <span class="st">not started</span></li>
+    </ol>
+    <figcaption><b>What to notice:</b> each stage answers one question, and each result will appear here, at the top of this page, as it lands.</figcaption>
+  </figure>
+  <p class="honesty"><span class="tag untested">not yet tested</span> <b>What could be wrong:</b> a questionnaire measures what a character says about itself, not what it does, so we will also check real replies.</p>
+  <a class="forres" href="researchers.html#open">For researchers: the open questions →</a>
+</section>
+
+<section class="pch closing" id="more">
+  <h2>Want to go further?</h2>
+  <ul class="more">
+    <li><a href="explore.html">Explore the map full screen</a>: search any character and see who sits near it.</li>
+    <li><a href="researchers.html">For researchers</a>: every finding with its numbers, its strength and its evidence.</li>
+    <li><a href="archive.html">What changed, and why</a>: earlier claims we withdrew or reworded.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>P-space is research in progress. Characters are played by open models from the Qwen family. Real people appear only as the model places them, with no words made up for them. Nothing on this site runs a model: every answer shown was recorded in our experiments.</p>
+</footer>
+
+<script type="module" src="js/plain.js"></script>
+</body>
+</html>
