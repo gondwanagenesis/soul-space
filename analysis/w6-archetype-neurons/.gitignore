@@ -1,0 +1,3 @@
+# raw score arrays from w6_modal.py (tens of MB); rebuild with the Modal job
+w6_raw.npz
+__pycache__/
