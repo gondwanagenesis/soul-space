@@ -1,0 +1,344 @@
+{
+ "n_personas": {
+  "role": 45,
+  "pan": 45,
+  "fic": 45,
+  "people": 45
+ },
+ "P": {
+  "form_share_named": {
+   "all": {
+    "persona": 0.6455319262882755,
+    "form": 0.13387126176322553,
+    "interaction": 0.22059681194849903
+   },
+   "pan": {
+    "persona": 0.5976351161000961,
+    "form": 0.22326689925586463,
+    "interaction": 0.17909798464403925
+   },
+   "fic": {
+    "persona": 0.6976734335767839,
+    "form": 0.12422153729557078,
+    "interaction": 0.1781050291276453
+   },
+   "people": {
+    "persona": 0.399493192505322,
+    "form": 0.35903097347936436,
+    "interaction": 0.24147583401531364
+   }
+  },
+  "form_share_roles": {
+   "persona": 0.8420915423907306,
+   "form": 0.05034924362950573,
+   "interaction": 0.10755921397976366
+  },
+  "template_share_of_gap": {
+   "pan_vs_roles": {
+    "gap_s4": 11.615844116539465,
+    "gap_kind": 8.194758760678456,
+    "template_share_kind": 0.2945188762467831,
+    "template_share_kind_ci95": [
+     0.2553312942451317,
+     0.3203106243366706
+    ],
+    "gap_desc": 8.944191612261772,
+    "template_share_desc": 0.23000071948913337,
+    "template_share_desc_ci95": [
+     0.17519348010183694,
+     0.2681365760758243
+    ]
+   },
+   "fic_vs_roles": {
+    "gap_s4": 13.183606679375501,
+    "gap_kind": 8.172082627630038,
+    "template_share_kind": 0.38013300712205833,
+    "template_share_kind_ci95": [
+     0.28808931683194305,
+     0.4418378563853706
+    ],
+    "gap_desc": 10.032049515852847,
+    "template_share_desc": 0.23905121262855678,
+    "template_share_desc_ci95": [
+     0.17731297376253294,
+     0.2830405008330889
+    ]
+   },
+   "people_vs_roles": {
+    "gap_s4": 12.440878497272806,
+    "gap_kind": 4.336217444606419,
+    "template_share_kind": 0.6514540797454962,
+    "template_share_kind_ci95": [
+     0.5575909423766965,
+     0.6866201597559497
+    ],
+    "gap_desc": 10.957304941273549,
+    "template_share_desc": 0.11924990315792205,
+    "template_share_desc_ci95": [
+     0.07648816347915846,
+     0.15046391993164118
+    ]
+   }
+  },
+  "source_r2": {
+   "S4 (roles kind, fiction s4)": 0.40156648062746597,
+   "roles desc, fiction s4": 0.3264124251387282,
+   "roles kind, fiction named": 0.389790671697058,
+   "roles desc, fiction named": 0.3130954563065709,
+   "all kind": 0.22097617349266133,
+   "all desc": 0.31924399092655453
+  },
+  "cross_form_identification": {
+   "chance": 0.007407407407407408,
+   "kind_to_named": 0.45185185185185184,
+   "desc_to_named": 0.8592592592592593,
+   "kind_to_desc": 0.5037037037037037,
+   "by_source": {
+    "pan": {
+     "kind_to_named": 0.4,
+     "desc_to_named": 0.9777777777777777
+    },
+    "fic": {
+     "kind_to_named": 0.7111111111111111,
+     "desc_to_named": 0.9555555555555556
+    },
+    "people": {
+     "kind_to_named": 0.2222222222222222,
+     "desc_to_named": 0.7777777777777778
+    }
+   }
+  },
+  "structure_across_forms": {
+   "role": {
+    "kind~desc": 0.6672117136466147
+   },
+   "pan": {
+    "kind~desc": 0.6207078400583342,
+    "kind~named": 0.42017149968183487,
+    "desc~named": 0.736728042964862
+   },
+   "fic": {
+    "kind~desc": 0.8204385599018181,
+    "kind~named": 0.5394801026130106,
+    "desc~named": 0.6901588822180519,
+    "s4~named": 0.8577528114274913
+   },
+   "people": {
+    "kind~desc": 0.617020241048304,
+    "kind~named": 0.39653184809474157,
+    "desc~named": 0.699603766063583
+   }
+  }
+ },
+ "R": {
+  "form_share_named": {
+   "all": {
+    "persona": 0.7326273537447049,
+    "form": 0.08276517554144552,
+    "interaction": 0.18460747071384961
+   },
+   "pan": {
+    "persona": 0.7473624235119595,
+    "form": 0.11923178238837785,
+    "interaction": 0.13340579409966274
+   },
+   "fic": {
+    "persona": 0.7724064328337429,
+    "form": 0.0670113915431373,
+    "interaction": 0.16058217562311985
+   },
+   "people": {
+    "persona": 0.46667059448982545,
+    "form": 0.3033982798991783,
+    "interaction": 0.22993112561099618
+   }
+  },
+  "form_share_roles": {
+   "persona": 0.9371798277263437,
+   "form": 0.012003122754939735,
+   "interaction": 0.050817049518716566
+  },
+  "template_share_of_gap": {
+   "pan_vs_roles": {
+    "gap_s4": 5.925199532970966,
+    "gap_kind": 4.663421083000371,
+    "template_share_kind": 0.21295121673951878,
+    "template_share_kind_ci95": [
+     0.17375884407705666,
+     0.24286244626214765
+    ],
+    "gap_desc": 5.60458945942616,
+    "template_share_desc": 0.05410958259899279,
+    "template_share_desc_ci95": [
+     0.004362565756331872,
+     0.0990319018829988
+    ]
+   },
+   "fic_vs_roles": {
+    "gap_s4": 5.368229778710395,
+    "gap_kind": 4.118333589274469,
+    "template_share_kind": 0.2328320956738531,
+    "template_share_kind_ci95": [
+     0.1256551660458232,
+     0.33589105168953404
+    ],
+    "gap_desc": 5.721494085344912,
+    "template_share_desc": -0.06580648019865154,
+    "template_share_desc_ci95": [
+     -0.14107236810205126,
+     -0.0001380848754538525
+    ]
+   },
+   "people_vs_roles": {
+    "gap_s4": 4.997875363349986,
+    "gap_kind": 1.8390809831972112,
+    "template_share_kind": 0.6320274417638723,
+    "template_share_kind_ci95": [
+     0.5080750344975749,
+     0.6787446141434438
+    ],
+    "gap_desc": 6.039501910439027,
+    "template_share_desc": -0.20841387016719382,
+    "template_share_desc_ci95": [
+     -0.2861722554345246,
+     -0.1315514671622311
+    ]
+   }
+  },
+  "source_r2": {
+   "S4 (roles kind, fiction s4)": 0.37892769668793386,
+   "roles desc, fiction s4": 0.3541700010814614,
+   "roles kind, fiction named": 0.3755180086102057,
+   "roles desc, fiction named": 0.35066574607334466,
+   "all kind": 0.27543355239901046,
+   "all desc": 0.39756392574763966
+  },
+  "cross_form_identification": {
+   "chance": 0.007407407407407408,
+   "kind_to_named": 0.4666666666666667,
+   "desc_to_named": 0.7851851851851852,
+   "kind_to_desc": 0.5777777777777777,
+   "by_source": {
+    "pan": {
+     "kind_to_named": 0.5555555555555556,
+     "desc_to_named": 0.9555555555555556
+    },
+    "fic": {
+     "kind_to_named": 0.8222222222222222,
+     "desc_to_named": 0.9333333333333333
+    },
+    "people": {
+     "kind_to_named": 0.2,
+     "desc_to_named": 0.5555555555555556
+    }
+   }
+  },
+  "structure_across_forms": {
+   "role": {
+    "kind~desc": 0.7007850196456654
+   },
+   "pan": {
+    "kind~desc": 0.5292346564742517,
+    "kind~named": 0.45476532101719963,
+    "desc~named": 0.6244810766951898
+   },
+   "fic": {
+    "kind~desc": 0.5919873029524197,
+    "kind~named": 0.3346327444286936,
+    "desc~named": 0.6244739160085467,
+    "s4~named": 0.808579325026133
+   },
+   "people": {
+    "kind~desc": 0.4680400591566709,
+    "kind~named": 0.31036168980703155,
+    "desc~named": 0.6725738064741574
+   }
+  },
+  "reliability": {
+   "role|kind": {
+    "median_8v8": 0.9155073978727942,
+    "frac_ge_08_8v8": 1.0,
+    "median_4v4": 0.8331967688312636,
+    "frac_ge_08_4v4": 0.7333333333333333
+   },
+   "role|desc": {
+    "median_8v8": 0.9346194438799702,
+    "frac_ge_08_8v8": 1.0,
+    "median_4v4": 0.8698736707377182,
+    "frac_ge_08_4v4": 0.8888888888888888
+   },
+   "pan|kind": {
+    "median_8v8": 0.8734658367624479,
+    "frac_ge_08_8v8": 0.8888888888888888,
+    "median_4v4": 0.7681237214098393,
+    "frac_ge_08_4v4": 0.35555555555555557
+   },
+   "pan|desc": {
+    "median_8v8": 0.8950256721918279,
+    "frac_ge_08_8v8": 0.9333333333333333,
+    "median_4v4": 0.8311364499527235,
+    "frac_ge_08_4v4": 0.6888888888888889
+   },
+   "pan|named": {
+    "median_8v8": 0.9121433491262165,
+    "frac_ge_08_8v8": 1.0,
+    "median_4v4": 0.8340717854901935,
+    "frac_ge_08_4v4": 0.7111111111111111
+   },
+   "fic|kind": {
+    "median_8v8": 0.9407225163340508,
+    "frac_ge_08_8v8": 1.0,
+    "median_4v4": 0.8798799520694424,
+    "frac_ge_08_4v4": 0.8888888888888888
+   },
+   "fic|desc": {
+    "median_8v8": 0.9291756752618421,
+    "frac_ge_08_8v8": 0.9777777777777777,
+    "median_4v4": 0.8740100056406965,
+    "frac_ge_08_4v4": 0.8888888888888888
+   },
+   "fic|named": {
+    "median_8v8": 0.9241743400571703,
+    "frac_ge_08_8v8": 0.9777777777777777,
+    "median_4v4": 0.852004142489409,
+    "frac_ge_08_4v4": 0.6888888888888889
+   },
+   "fic|s4": {
+    "median_8v8": 0.9043551137139519,
+    "frac_ge_08_8v8": 1.0,
+    "median_4v4": 0.8355636763011023,
+    "frac_ge_08_4v4": 0.7333333333333333
+   },
+   "people|kind": {
+    "median_8v8": 0.9064700063533471,
+    "frac_ge_08_8v8": 0.9777777777777777,
+    "median_4v4": 0.8252362148274369,
+    "frac_ge_08_4v4": 0.6666666666666666
+   },
+   "people|desc": {
+    "median_8v8": 0.8986845997889027,
+    "frac_ge_08_8v8": 0.9555555555555556,
+    "median_4v4": 0.8222332488814883,
+    "frac_ge_08_4v4": 0.5555555555555556
+   },
+   "people|named": {
+    "median_8v8": 0.9225103829068168,
+    "frac_ge_08_8v8": 0.9777777777777777,
+    "median_4v4": 0.8611974735267661,
+    "frac_ge_08_4v4": 0.7111111111111111
+   }
+  }
+ },
+ "decision": {
+  "source_r2_P": {
+   "S4 (roles kind, fiction s4)": 0.40156648062746597,
+   "roles desc, fiction s4": 0.3264124251387282,
+   "roles kind, fiction named": 0.389790671697058,
+   "roles desc, fiction named": 0.3130954563065709
+  },
+  "best_without_fiction_kinds": "roles desc, fiction s4",
+  "best_with_fiction_kinds": "roles desc, fiction named",
+  "canonical": "roles desc, fiction s4",
+  "reply_side_agrees": false
+ }
+}

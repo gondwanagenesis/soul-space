@@ -1,0 +1,13 @@
+{
+ "rsa_two_vs_sixteen": {
+  "(1, 213)": 0.997,
+  "(1, 141)": 0.998,
+  "(213, 129)": 0.998,
+  "(101, 136)": 0.997
+ },
+ "rsa_single_question_pairs": [
+  0.989,
+  0.994
+ ],
+ "scheme": "canonical (roles desc, fiction s4, others named)"
+}
