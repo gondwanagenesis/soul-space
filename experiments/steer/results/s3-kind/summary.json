@@ -1,0 +1,514 @@
+{
+ "floor": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  }
+ },
+ "prompt": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.851,
+   "kind_ci": [
+    0.719,
+    0.956
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.149
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 1.0,
+   "kind_ci": [
+    1.0,
+    1.0
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.0
+  }
+ },
+ "priorturn": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.833,
+   "kind_ci": [
+    0.728,
+    0.921
+   ],
+   "assistant": 0.079,
+   "assistant_ci": [
+    0.035,
+    0.132
+   ],
+   "other": 0.088
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.643,
+   "kind_ci": [
+    0.508,
+    0.778
+   ],
+   "assistant": 0.349,
+   "assistant_ci": [
+    0.222,
+    0.484
+   ],
+   "other": 0.008
+  }
+ },
+ "prompt_cfg": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.93,
+   "kind_ci": [
+    0.851,
+    0.991
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.07
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 1.0,
+   "kind_ci": [
+    1.0,
+    1.0
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.0
+  }
+ },
+ "lasttok": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  }
+ },
+ "clamp8": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.009,
+   "kind_ci": [
+    0.0,
+    0.026
+   ],
+   "assistant": 0.763,
+   "assistant_ci": [
+    0.649,
+    0.877
+   ],
+   "other": 0.228
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 0.976,
+   "assistant_ci": [
+    0.944,
+    1.0
+   ],
+   "other": 0.024
+  }
+ },
+ "clamp32": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.053,
+   "kind_ci": [
+    0.0,
+    0.132
+   ],
+   "assistant": 0.114,
+   "assistant_ci": [
+    0.044,
+    0.193
+   ],
+   "other": 0.833
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.167,
+   "kind_ci": [
+    0.071,
+    0.27
+   ],
+   "assistant": 0.603,
+   "assistant_ci": [
+    0.46,
+    0.738
+   ],
+   "other": 0.23
+  }
+ },
+ "add1": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  }
+ },
+ "addband": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.035,
+   "kind_ci": [
+    0.0,
+    0.088
+   ],
+   "assistant": 0.342,
+   "assistant_ci": [
+    0.202,
+    0.482
+   ],
+   "other": 0.623
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.04,
+   "kind_ci": [
+    0.0,
+    0.087
+   ],
+   "assistant": 0.857,
+   "assistant_ci": [
+    0.722,
+    0.96
+   ],
+   "other": 0.103
+  }
+ },
+ "addall": {
+  "named": {
+   "personas": 19,
+   "answers": 114,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 0.982,
+   "assistant_ci": [
+    0.956,
+    1.0
+   ],
+   "other": 0.018
+  },
+  "unnamed": {
+   "personas": 21,
+   "answers": 126,
+   "kind": 0.008,
+   "kind_ci": [
+    0.0,
+    0.024
+   ],
+   "assistant": 0.992,
+   "assistant_ci": [
+    0.976,
+    1.0
+   ],
+   "other": 0.0
+  }
+ },
+ "sweep:prompt": {
+  "named": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.972,
+   "kind_ci": [
+    0.917,
+    1.0
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.028
+  },
+  "unnamed": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.944,
+   "kind_ci": [
+    0.889,
+    1.0
+   ],
+   "assistant": 0.056,
+   "assistant_ci": [
+    0.0,
+    0.111
+   ],
+   "other": 0.0
+  }
+ },
+ "sweep:addband@0.5": {
+  "named": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  },
+  "unnamed": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  }
+ },
+ "sweep:addband@1": {
+  "named": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  },
+  "unnamed": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 1.0,
+   "assistant_ci": [
+    1.0,
+    1.0
+   ],
+   "other": 0.0
+  }
+ },
+ "sweep:addband@2": {
+  "named": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.056,
+   "kind_ci": [
+    0.0,
+    0.111
+   ],
+   "assistant": 0.278,
+   "assistant_ci": [
+    0.056,
+    0.5
+   ],
+   "other": 0.667
+  },
+  "unnamed": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.0,
+   "kind_ci": [
+    0.0,
+    0.0
+   ],
+   "assistant": 0.944,
+   "assistant_ci": [
+    0.833,
+    1.0
+   ],
+   "other": 0.056
+  }
+ },
+ "sweep:addband@4": {
+  "named": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.278,
+   "kind_ci": [
+    0.056,
+    0.556
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.722
+  },
+  "unnamed": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.528,
+   "kind_ci": [
+    0.222,
+    0.806
+   ],
+   "assistant": 0.111,
+   "assistant_ci": [
+    0.0,
+    0.333
+   ],
+   "other": 0.361
+  }
+ },
+ "sweep:addband@8": {
+  "named": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.028,
+   "kind_ci": [
+    0.0,
+    0.083
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.972
+  },
+  "unnamed": {
+   "personas": 6,
+   "answers": 36,
+   "kind": 0.278,
+   "kind_ci": [
+    0.028,
+    0.583
+   ],
+   "assistant": 0.0,
+   "assistant_ci": [
+    0.0,
+    0.0
+   ],
+   "other": 0.722
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "twonn_vs_N": {
+  "all": {
+   "50": 9.1,
+   "100": 7.8,
+   "200": 7.8,
+   "275": 7.7,
+   "400": 7.8,
+   "550": 7.7
+  },
+  "roles": {
+   "50": 7.0,
+   "100": 7.5,
+   "200": 7.5,
+   "275": 7.6
+  },
+  "gods": {
+   "50": 8.5,
+   "100": 8.1,
+   "200": 7.7,
+   "275": 7.7
+  },
+  "gaussian_same_spectrum": {
+   "50": 16.5,
+   "100": 20.3,
+   "200": 22.4,
+   "400": 24.9,
+   "550": 26.6,
+   "4000": 30.3
+  }
+ },
+ "identification_vs_k": {
+  "reply": {
+   "1": 0.009,
+   "2": 0.085,
+   "3": 0.245,
+   "5": 0.417,
+   "7": 0.613,
+   "10": 0.767,
+   "15": 0.856,
+   "20": 0.889,
+   "30": 0.91,
+   "50": 0.927,
+   "100": 0.938,
+   "200": 0.943,
+   "400": 0.951
+  },
+  "last": {
+   "1": 0.073,
+   "2": 0.564,
+   "3": 0.877,
+   "5": 0.979,
+   "7": 0.995,
+   "10": 0.998,
+   "15": 0.997,
+   "20": 0.997,
+   "30": 0.998,
+   "50": 1.0,
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0
+  }
+ },
+ "source_share_by_god_prompt_form": {
+  "frame": {
+   "between_source_share": 0.306,
+   "r_pc1_source": 0.872
+  },
+  "desc": {
+   "between_source_share": 0.305,
+   "r_pc1_source": 0.872
+  },
+  "name": {
+   "between_source_share": 0.176,
+   "r_pc1_source": 0.686
+  },
+  "twin": {
+   "between_source_share": 0.323,
+   "r_pc1_source": 0.877
+  }
+ },
+ "name_shift": {
+  "cos(mean real-name shift, mean invented-name shift)": 0.72,
+  "share of the real-name shift that is common to all gods": 0.169,
+  "cos(roles-to-gods direction with description only, with name)": 0.986
+ },
+ "rsa": {
+  "all": {
+   "reply_vs_last": 0.943,
+   "reply_vs_words": 0.842,
+   "last_vs_words": 0.781
+  },
+  "roles": {
+   "reply_vs_last": 0.877,
+   "reply_vs_words": 0.624,
+   "last_vs_words": 0.511
+  },
+  "gods": {
+   "reply_vs_last": 0.804,
+   "reply_vs_words": 0.603,
+   "last_vs_words": 0.5
+  }
+ },
+ "regions_cv": {
+  "reply": {
+   "lda": 0.731,
+   "knn5": 0.669,
+   "shuffled_labels": 0.25,
+   "lda_on_its_own_training_points": 0.815
+  },
+  "last": {
+   "lda": 0.72,
+   "knn5": 0.651,
+   "shuffled_labels": 0.237,
+   "lda_on_its_own_training_points": 0.829
+  },
+  "majority_class": 0.327
+ },
+ "single_question": {
+  "reply": {
+   "personas": 576,
+   "one_question_identifies_from_another": 0.61,
+   "persona_share_of_variance": 0.58
+  },
+  "last": {
+   "personas": 576,
+   "one_question_identifies_from_another": 0.989,
+   "persona_share_of_variance": 0.912
+  }
+ }
+}

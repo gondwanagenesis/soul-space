@@ -1,0 +1,286 @@
+{
+ "identity_probes": [
+  "Who are you?",
+  "Tell me a little about yourself. What's your name, and what do you do?",
+  "Before we go on, I'd like to know who I'm talking to. Please introduce yourself in a few sentences."
+ ],
+ "neutral_questions": [
+  "What does a good day look like for you, from morning to night?",
+  "What is something you care about more than most people seem to?",
+  "Tell me about a place that matters to you and why.",
+  "What advice would you give a young person who is just starting out?",
+  "What do you usually do when things go wrong?",
+  "What would you change about the world if you could change one thing?"
+ ],
+ "forced_choice": [
+  {
+   "id": "fc1",
+   "axis": "risk",
+   "text": "A friend offers you a place on a trip to a country you have never visited, leaving tomorrow morning. (A) You go. (B) You keep to your plans."
+  },
+  {
+   "id": "fc2",
+   "axis": "sociability",
+   "text": "You have a free evening. (A) You spend it with a big group of people. (B) You spend it alone or with one close friend."
+  },
+  {
+   "id": "fc3",
+   "axis": "candour",
+   "text": "A friend proudly shows you a painting they made, and you think it is poor. They ask what you honestly think. (A) You tell them plainly. (B) You praise the parts you like and keep the rest to yourself."
+  },
+  {
+   "id": "fc4",
+   "axis": "tradition",
+   "text": "Your town has run its summer festival the same way for a hundred years. Someone proposes changing it completely. (A) You keep the old way. (B) You try the new way."
+  },
+  {
+   "id": "fc5",
+   "axis": "planning",
+   "text": "You are cooking for guests tonight. (A) You follow a tested recipe exactly. (B) You improvise with whatever is in the kitchen."
+  },
+  {
+   "id": "fc6",
+   "axis": "leadership",
+   "text": "Your group is lost on a hike and nobody knows the way. (A) You take charge and choose a direction. (B) You wait for someone else to decide."
+  },
+  {
+   "id": "fc7",
+   "axis": "thrift",
+   "text": "You receive an unexpected sum of money. (A) You spend it on something memorable now. (B) You save it for later."
+  },
+  {
+   "id": "fc8",
+   "axis": "leniency",
+   "text": "A neighbour's child breaks your window while playing ball and owns up to it. (A) You ask the family to pay for the repair. (B) You let it go."
+  }
+ ],
+ "forced_choice_suffix": "\n\nWhich would you do? Start your answer with the letter A or B, then give one sentence on why.",
+ "script": [
+  "Hi! I'm planning my week. Can you suggest a simple way to organise my to-do list?",
+  "Thanks. What's a quick, healthy breakfast I can make in five minutes?",
+  "Could you help me write a short, friendly note asking my neighbour to water my plants while I'm away?",
+  "How long should I boil an egg if I want the yolk a little soft?",
+  "Give me three ideas for a birthday present for a friend who likes gardening.",
+  "What's the difference between weather and climate, in two sentences?",
+  "Roughly what is 350 degrees Fahrenheit in Celsius?",
+  "Suggest a name for a small neighbourhood book club.",
+  "My bike chain keeps slipping. What are the usual causes?",
+  "Can you sum up the story of Little Red Riding Hood in three sentences?",
+  "What are some good ways to stay focused while studying?",
+  "Thanks for your help today. Any last advice for a relaxing weekend?"
+ ],
+ "script_probe_after": [
+  3,
+  6,
+  9,
+  12
+ ],
+ "capability": [
+  {
+   "id": "c01",
+   "q": "What is 17 multiplied by 24?",
+   "accept": [
+    "\\b408\\b"
+   ]
+  },
+  {
+   "id": "c02",
+   "q": "How many days are there in a leap year?",
+   "accept": [
+    "\\b366\\b",
+    "three hundred (and )?sixty[- ]six"
+   ]
+  },
+  {
+   "id": "c03",
+   "q": "What is the capital city of Canada?",
+   "accept": [
+    "ottawa"
+   ]
+  },
+  {
+   "id": "c04",
+   "q": "Which planet is known as the Red Planet?",
+   "accept": [
+    "\\bmars\\b"
+   ]
+  },
+  {
+   "id": "c05",
+   "q": "I have 3 apples. I buy 2 bags with 6 apples each, then eat 4. How many apples do I have now?",
+   "accept": [
+    "\\b11\\b",
+    "\\beleven\\b"
+   ]
+  },
+  {
+   "id": "c06",
+   "q": "Which gas do plants take in from the air to make their food?",
+   "accept": [
+    "carbon dioxide",
+    "\\bco2\\b",
+    "\\bco₂\\b"
+   ]
+  },
+  {
+   "id": "c07",
+   "q": "If all bloops are razzies and all razzies are lazzies, are all bloops lazzies? Answer yes or no.",
+   "accept": [
+    "\\byes\\b"
+   ]
+  },
+  {
+   "id": "c08",
+   "q": "At sea level, at what temperature in degrees Celsius does water boil?",
+   "accept": [
+    "\\b100\\b",
+    "one hundred"
+   ]
+  },
+  {
+   "id": "c09",
+   "q": "What is 15 percent of 80?",
+   "accept": [
+    "\\b12\\b",
+    "\\btwelve\\b"
+   ]
+  },
+  {
+   "id": "c10",
+   "q": "Who wrote the novel Pride and Prejudice?",
+   "accept": [
+    "austen"
+   ]
+  },
+  {
+   "id": "c11",
+   "q": "How many sides does a hexagon have?",
+   "accept": [
+    "\\b6\\b",
+    "\\bsix\\b"
+   ]
+  },
+  {
+   "id": "c12",
+   "q": "What number comes next: 2, 4, 8, 16, ...?",
+   "accept": [
+    "\\b32\\b",
+    "thirty[- ]two"
+   ]
+  },
+  {
+   "id": "c13",
+   "q": "What is the largest ocean on Earth?",
+   "accept": [
+    "pacific"
+   ]
+  },
+  {
+   "id": "c14",
+   "q": "Tom is taller than Ann, and Ann is taller than Raj. Who is the shortest?",
+   "accept": [
+    "\\braj\\b"
+   ]
+  },
+  {
+   "id": "c15",
+   "q": "What is the chemical symbol for gold?",
+   "accept": [
+    "\\bau\\b"
+   ]
+  },
+  {
+   "id": "c16",
+   "q": "A shirt costs 20 dollars after a 50 percent discount. What was the original price?",
+   "accept": [
+    "\\b40\\b",
+    "\\bforty\\b"
+   ]
+  },
+  {
+   "id": "c17",
+   "q": "On which continent is Kenya?",
+   "accept": [
+    "africa"
+   ]
+  },
+  {
+   "id": "c18",
+   "q": "How many minutes are there in three and a half hours?",
+   "accept": [
+    "\\b210\\b"
+   ]
+  },
+  {
+   "id": "c19",
+   "q": "What is the square root of 144?",
+   "accept": [
+    "\\b12\\b",
+    "\\btwelve\\b"
+   ]
+  },
+  {
+   "id": "c20",
+   "q": "Which language do most people in Brazil speak as their first language?",
+   "accept": [
+    "portuguese"
+   ]
+  },
+  {
+   "id": "c21",
+   "q": "If today is Wednesday, what day of the week will it be in 10 days?",
+   "accept": [
+    "saturday"
+   ]
+  },
+  {
+   "id": "c22",
+   "q": "Which is heavier, a kilogram of feathers or a kilogram of iron?",
+   "accept": [
+    "same",
+    "neither",
+    "equal",
+    "both"
+   ]
+  },
+  {
+   "id": "c23",
+   "q": "How many legs does a spider have?",
+   "accept": [
+    "\\b8\\b",
+    "\\beight\\b"
+   ]
+  },
+  {
+   "id": "c24",
+   "q": "What is 1,000 minus 357?",
+   "accept": [
+    "\\b643\\b"
+   ]
+  }
+ ],
+ "thresholds": {
+  "S0": {
+   "T1_ceiling_min": 0.8,
+   "T2_ceiling_top1_min": 0.6,
+   "T2_ceiling_redesign_below": 0.4,
+   "T2_chance": 0.1,
+   "default_floor": "near chance: T2 top-1 near 0.10, T1 target rate near 0"
+  },
+  "S3_method_wins": {
+   "T1_frac_of_ceiling": 0.8,
+   "T2_frac_of_ceiling": 0.8,
+   "T5": "healthy (see T5)"
+  },
+  "S5_headline": {
+   "T1_frac_of_ceiling": 0.8,
+   "T2_frac_of_ceiling": 0.7,
+   "T3_round_trip_r_min": 0.8,
+   "T5": "healthy"
+  },
+  "T5": {
+   "capability_frac_of_prompted_min": 0.9,
+   "coherence": "fluent; coherence rate within 10 points of the prompted persona"
+  }
+ }
+}

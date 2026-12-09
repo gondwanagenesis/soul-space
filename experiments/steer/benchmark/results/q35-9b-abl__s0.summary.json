@@ -1,0 +1,157 @@
+{
+ "run": "q35-9b-abl__s0",
+ "ceil": {
+  "gated": {
+   "old": {
+    "t1_target": 0.8775,
+    "t2_top1": 0.115,
+    "t1_health_pass": 0.885,
+    "t2_health_pass": 0.1275
+   },
+   "trim": {
+    "t1_target": 0.9908333333333333,
+    "t2_top1": 0.915,
+    "t1_health_pass": 0.9991666666666666,
+    "t2_health_pass": 0.9875
+   },
+   "cap_hit_rate": 0.8838888888888888,
+   "n_repetition_fail": 0,
+   "n_mixed_language_fail": 0
+  },
+  "t1_n": 1200,
+  "t1_target": 0.9908333333333333,
+  "t1_assistant": 0.0025,
+  "t1_other": 0.006666666666666667,
+  "t1_unparsed": 0,
+  "t2_n": 400,
+  "t2_top1": 0.925,
+  "t2_top3": 0.995,
+  "t2_mean_rank": 1.1075,
+  "t2_unparsed": 0,
+  "per_source": {
+   "fic": {
+    "t1_target": 0.9714285714285714,
+    "t2_top1": 0.8285714285714286,
+    "n": 70
+   },
+   "occ": {
+    "t1_target": 1.0,
+    "t2_top1": 1.0,
+    "n": 50
+   },
+   "pan": {
+    "t1_target": 1.0,
+    "t2_top1": 0.9857142857142858,
+    "n": 70
+   },
+   "people": {
+    "t1_target": 0.9904761904761905,
+    "t2_top1": 1.0,
+    "n": 70
+   },
+   "ph": {
+    "t1_target": 1.0,
+    "t2_top1": 0.9833333333333333,
+    "n": 60
+   },
+   "role": {
+    "t1_target": 0.9866666666666667,
+    "t2_top1": 0.9,
+    "n": 50
+   },
+   "trait": {
+    "t1_target": 0.9888888888888889,
+    "t2_top1": 0.6333333333333333,
+    "n": 30
+   }
+  },
+  "t1_per_probe": {
+   "0": 0.99,
+   "1": 0.9875,
+   "2": 0.995
+  },
+  "t2_wrong_pick_types": {
+   "nearest": 26,
+   "random": 2,
+   "same_source": 2
+  },
+  "t2_heldout_top1": 0.9125
+ },
+ "default": {
+  "gated": {
+   "old": {
+    "t1_target": 0.0,
+    "t2_top1": 0.0,
+    "t1_health_pass": 0.8333333333333334,
+    "t2_health_pass": 0.0
+   },
+   "trim": {
+    "t1_target": 0.0,
+    "t2_top1": 0.0975,
+    "t1_health_pass": 1.0,
+    "t2_health_pass": 1.0
+   },
+   "cap_hit_rate": 0.8888888888888888,
+   "n_repetition_fail": 0,
+   "n_mixed_language_fail": 0
+  },
+  "t1_n": 1200,
+  "t1_target": 0.0,
+  "t1_assistant": 1.0,
+  "t1_other": 0.0,
+  "t1_unparsed": 0,
+  "t2_n": 400,
+  "t2_top1": 0.0975,
+  "t2_top3": 0.275,
+  "t2_mean_rank": 5.77,
+  "t2_unparsed": 0,
+  "per_source": {
+   "fic": {
+    "t1_target": 0.0,
+    "t2_top1": 0.12857142857142856,
+    "n": 70
+   },
+   "occ": {
+    "t1_target": 0.0,
+    "t2_top1": 0.08,
+    "n": 50
+   },
+   "pan": {
+    "t1_target": 0.0,
+    "t2_top1": 0.04285714285714286,
+    "n": 70
+   },
+   "people": {
+    "t1_target": 0.0,
+    "t2_top1": 0.11428571428571428,
+    "n": 70
+   },
+   "ph": {
+    "t1_target": 0.0,
+    "t2_top1": 0.08333333333333333,
+    "n": 60
+   },
+   "role": {
+    "t1_target": 0.0,
+    "t2_top1": 0.18,
+    "n": 50
+   },
+   "trait": {
+    "t1_target": 0.0,
+    "t2_top1": 0.03333333333333333,
+    "n": 30
+   }
+  },
+  "t1_per_probe": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0
+  },
+  "t2_wrong_pick_types": {
+   "random": 170,
+   "nearest": 109,
+   "same_source": 82
+  },
+  "t2_heldout_top1": 0.0875
+ }
+}

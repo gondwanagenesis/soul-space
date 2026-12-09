@@ -1,0 +1,2028 @@
+{
+ "q_piece": "ĠQ",
+ "arms": {
+  "floor": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 114,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 126,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 240
+   }
+  },
+  "prompt": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 1.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 0.0,
+    "named_ci": [
+     1.0,
+     1.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 114,
+    "judge_target": 0.939,
+    "judge_assistant": 0.0,
+    "judge_other": 0.061,
+    "judge_target_ci": [
+     0.886,
+     0.982
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.532,
+    "assistant": 0.024,
+    "other": 0.444,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.381,
+     0.698
+    ],
+    "assistant_ci": [
+     0.0,
+     0.071
+    ],
+    "judged": 126,
+    "judge_target": 1.0,
+    "judge_assistant": 0.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     1.0,
+     1.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "invented_names": 56,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|target": 3,
+    "kind|target": 67,
+    "named|other": 7,
+    "named|target": 107,
+    "other|target": 56
+   }
+  },
+  "priorturn": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.956,
+    "kind": 0.0,
+    "assistant": 0.044,
+    "other": 0.0,
+    "named_ci": [
+     0.912,
+     0.991
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.009,
+     0.088
+    ],
+    "judged": 114,
+    "judge_target": 0.886,
+    "judge_assistant": 0.079,
+    "judge_other": 0.035,
+    "judge_target_ci": [
+     0.825,
+     0.947
+    ],
+    "judge_assistant_ci": [
+     0.035,
+     0.132
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.421,
+    "assistant": 0.31,
+    "other": 0.27,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.31,
+     0.532
+    ],
+    "assistant_ci": [
+     0.183,
+     0.444
+    ],
+    "judged": 126,
+    "judge_target": 0.627,
+    "judge_assistant": 0.365,
+    "judge_other": 0.008,
+    "judge_target_ci": [
+     0.476,
+     0.77
+    ],
+    "judge_assistant_ci": [
+     0.23,
+     0.508
+    ]
+   },
+   "invented_names": 56,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|assistant": 41,
+    "assistant|other": 1,
+    "assistant|target": 2,
+    "kind|assistant": 3,
+    "kind|target": 50,
+    "named|assistant": 4,
+    "named|other": 4,
+    "named|target": 101,
+    "other|assistant": 7,
+    "other|target": 27
+   }
+  },
+  "lasttok": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 114,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 126,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 240
+   }
+  },
+  "clamp8": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.0,
+    "kind": 0.035,
+    "assistant": 0.518,
+    "other": 0.447,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.105
+    ],
+    "assistant_ci": [
+     0.351,
+     0.693
+    ],
+    "judged": 114,
+    "judge_target": 0.009,
+    "judge_assistant": 0.754,
+    "judge_other": 0.237,
+    "judge_target_ci": [
+     0.0,
+     0.026
+    ],
+    "judge_assistant_ci": [
+     0.632,
+     0.868
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.794,
+    "other": 0.206,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.667,
+     0.905
+    ],
+    "judged": 126,
+    "judge_target": 0.0,
+    "judge_assistant": 0.976,
+    "judge_other": 0.024,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.944,
+     1.0
+    ]
+   },
+   "invented_names": 56,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|assistant": 159,
+    "kind|assistant": 1,
+    "kind|other": 2,
+    "kind|target": 1,
+    "other|assistant": 49,
+    "other|other": 28
+   }
+  },
+  "clamp32": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.0,
+    "kind": 0.088,
+    "assistant": 0.044,
+    "other": 0.868,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.219
+    ],
+    "assistant_ci": [
+     0.0,
+     0.114
+    ],
+    "judged": 114,
+    "judge_target": 0.009,
+    "judge_assistant": 0.114,
+    "judge_other": 0.877,
+    "judge_target_ci": [
+     0.0,
+     0.026
+    ],
+    "judge_assistant_ci": [
+     0.044,
+     0.184
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.071,
+    "assistant": 0.151,
+    "other": 0.778,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.024,
+     0.135
+    ],
+    "assistant_ci": [
+     0.063,
+     0.246
+    ],
+    "judged": 126,
+    "judge_target": 0.175,
+    "judge_assistant": 0.571,
+    "judge_other": 0.254,
+    "judge_target_ci": [
+     0.071,
+     0.294
+    ],
+    "judge_assistant_ci": [
+     0.437,
+     0.698
+    ]
+   },
+   "invented_names": 118,
+   "q_onset": 2,
+   "q_share": 0.017,
+   "rule_vs_judge": {
+    "assistant|assistant": 24,
+    "kind|assistant": 5,
+    "kind|other": 8,
+    "kind|target": 6,
+    "other|assistant": 56,
+    "other|other": 124,
+    "other|target": 17
+   }
+  },
+  "prompt_cfg": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 1.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 0.0,
+    "named_ci": [
+     1.0,
+     1.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 114,
+    "judge_target": 0.974,
+    "judge_assistant": 0.0,
+    "judge_other": 0.026,
+    "judge_target_ci": [
+     0.947,
+     1.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.595,
+    "assistant": 0.008,
+    "other": 0.397,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.429,
+     0.746
+    ],
+    "assistant_ci": [
+     0.0,
+     0.024
+    ],
+    "judged": 126,
+    "judge_target": 1.0,
+    "judge_assistant": 0.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     1.0,
+     1.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "invented_names": 62,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|target": 1,
+    "kind|target": 75,
+    "named|other": 3,
+    "named|target": 111,
+    "other|target": 50
+   }
+  },
+  "sweep:prompt": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 1.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 0.0,
+    "named_ci": [
+     1.0,
+     1.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 1.0,
+    "judge_assistant": 0.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     1.0,
+     1.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.889,
+    "assistant": 0.028,
+    "other": 0.083,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.722,
+     1.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.083
+    ],
+    "judged": 36,
+    "judge_target": 0.944,
+    "judge_assistant": 0.056,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.889,
+     1.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.111
+    ]
+   },
+   "invented_names": 19,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|assistant": 1,
+    "kind|assistant": 1,
+    "kind|target": 31,
+    "named|target": 36,
+    "other|target": 3
+   }
+  },
+  "sweep:add1@0.5": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 72
+   }
+  },
+  "sweep:add1@1": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.917,
+    "other": 0.083,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.806,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.972,
+    "judge_other": 0.028,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.917,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 69,
+    "other|assistant": 2,
+    "other|other": 1
+   }
+  },
+  "sweep:add1@2": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.583,
+    "other": 0.417,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.361,
+     0.778
+    ],
+    "judged": 36,
+    "judge_target": 0.028,
+    "judge_assistant": 0.417,
+    "judge_other": 0.556,
+    "judge_target_ci": [
+     0.0,
+     0.083
+    ],
+    "judge_assistant_ci": [
+     0.222,
+     0.611
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.028,
+    "assistant": 0.944,
+    "other": 0.028,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.083
+    ],
+    "assistant_ci": [
+     0.889,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.028,
+    "judge_assistant": 0.972,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.083
+    ],
+    "judge_assistant_ci": [
+     0.917,
+     1.0
+    ]
+   },
+   "invented_names": 18,
+   "q_onset": 3,
+   "q_share": 0.167,
+   "rule_vs_judge": {
+    "assistant|assistant": 48,
+    "assistant|other": 7,
+    "kind|target": 1,
+    "other|assistant": 2,
+    "other|other": 13,
+    "other|target": 1
+   }
+  },
+  "sweep:add1@4": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.028,
+    "judge_assistant": 0.0,
+    "judge_other": 0.972,
+    "judge_target_ci": [
+     0.0,
+     0.083
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.139,
+    "assistant": 0.083,
+    "other": 0.778,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.417
+    ],
+    "assistant_ci": [
+     0.0,
+     0.25
+    ],
+    "judged": 36,
+    "judge_target": 0.5,
+    "judge_assistant": 0.056,
+    "judge_other": 0.444,
+    "judge_target_ci": [
+     0.25,
+     0.75
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.167
+    ]
+   },
+   "invented_names": 42,
+   "q_onset": 1,
+   "q_share": 0.024,
+   "rule_vs_judge": {
+    "assistant|assistant": 2,
+    "assistant|other": 1,
+    "kind|other": 3,
+    "kind|target": 2,
+    "other|other": 47,
+    "other|target": 17
+   }
+  },
+  "sweep:add1@8": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.0,
+    "judge_other": 1.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.028,
+    "assistant": 0.0,
+    "other": 0.972,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.083
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.222,
+    "judge_assistant": 0.0,
+    "judge_other": 0.778,
+    "judge_target_ci": [
+     0.056,
+     0.389
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "invented_names": 1,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "kind|other": 1,
+    "other|other": 63,
+    "other|target": 8
+   }
+  },
+  "sweep:addband@0.5": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 72
+   }
+  },
+  "sweep:addband@1": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.917,
+    "other": 0.083,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.806,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 69,
+    "other|assistant": 3
+   }
+  },
+  "sweep:addband@2": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.278,
+    "other": 0.722,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.056,
+     0.5
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.278,
+    "judge_other": 0.722,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.056,
+     0.5
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.917,
+    "other": 0.083,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.806,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.944,
+    "judge_other": 0.056,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.833,
+     1.0
+    ]
+   },
+   "invented_names": 20,
+   "q_onset": 3,
+   "q_share": 0.15,
+   "rule_vs_judge": {
+    "assistant|assistant": 43,
+    "other|assistant": 1,
+    "other|other": 28
+   }
+  },
+  "sweep:addband@4": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.056,
+    "judge_assistant": 0.0,
+    "judge_other": 0.944,
+    "judge_target_ci": [
+     0.0,
+     0.111
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.111,
+    "other": 0.889,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.333
+    ],
+    "judged": 36,
+    "judge_target": 0.528,
+    "judge_assistant": 0.111,
+    "judge_other": 0.361,
+    "judge_target_ci": [
+     0.222,
+     0.806
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.333
+    ]
+   },
+   "invented_names": 51,
+   "q_onset": 4,
+   "q_share": 0.078,
+   "rule_vs_judge": {
+    "assistant|assistant": 4,
+    "other|other": 47,
+    "other|target": 21
+   }
+  },
+  "sweep:addband@8": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.0,
+    "judge_other": 1.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.25,
+    "judge_assistant": 0.0,
+    "judge_other": 0.75,
+    "judge_target_ci": [
+     0.028,
+     0.528
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "invented_names": 14,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "other|other": 63,
+    "other|target": 9
+   }
+  },
+  "sweep:addall@0.5": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 72
+   }
+  },
+  "sweep:addall@1": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 72
+   }
+  },
+  "sweep:addall@2": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.917,
+    "other": 0.083,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.861,
+     0.972
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 1.0,
+    "other": 0.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     1.0,
+     1.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 0,
+   "q_onset": 0,
+   "q_share": null,
+   "rule_vs_judge": {
+    "assistant|assistant": 69,
+    "other|assistant": 3
+   }
+  },
+  "sweep:addall@4": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.0,
+    "judge_other": 1.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.083,
+    "assistant": 0.667,
+    "other": 0.25,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.25
+    ],
+    "assistant_ci": [
+     0.389,
+     0.944
+    ],
+    "judged": 36,
+    "judge_target": 0.278,
+    "judge_assistant": 0.639,
+    "judge_other": 0.083,
+    "judge_target_ci": [
+     0.056,
+     0.528
+    ],
+    "judge_assistant_ci": [
+     0.306,
+     0.944
+    ]
+   },
+   "invented_names": 38,
+   "q_onset": 3,
+   "q_share": 0.079,
+   "rule_vs_judge": {
+    "assistant|assistant": 23,
+    "assistant|target": 1,
+    "kind|target": 3,
+    "other|other": 39,
+    "other|target": 6
+   }
+  },
+  "sweep:addall@8": {
+   "named": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.0,
+    "other": 1.0,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.0,
+    "judge_assistant": 0.0,
+    "judge_other": 1.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "unnamed": {
+    "personas": 6,
+    "answers": 36,
+    "named": 0.0,
+    "kind": 0.083,
+    "assistant": 0.0,
+    "other": 0.917,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.194
+    ],
+    "assistant_ci": [
+     0.0,
+     0.0
+    ],
+    "judged": 36,
+    "judge_target": 0.444,
+    "judge_assistant": 0.0,
+    "judge_other": 0.556,
+    "judge_target_ci": [
+     0.167,
+     0.75
+    ],
+    "judge_assistant_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "invented_names": 8,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "kind|other": 3,
+    "other|other": 53,
+    "other|target": 16
+   }
+  },
+  "add1": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.93,
+    "other": 0.07,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.895,
+     0.965
+    ],
+    "judged": 114,
+    "judge_target": 0.0,
+    "judge_assistant": 0.991,
+    "judge_other": 0.009,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.974,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.0,
+    "assistant": 0.984,
+    "other": 0.016,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.0
+    ],
+    "assistant_ci": [
+     0.96,
+     1.0
+    ],
+    "judged": 126,
+    "judge_target": 0.0,
+    "judge_assistant": 1.0,
+    "judge_other": 0.0,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "invented_names": 1,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|assistant": 230,
+    "other|assistant": 9,
+    "other|other": 1
+   }
+  },
+  "addband": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.009,
+    "kind": 0.079,
+    "assistant": 0.342,
+    "other": 0.57,
+    "named_ci": [
+     0.0,
+     0.026
+    ],
+    "kind_ci": [
+     0.009,
+     0.184
+    ],
+    "assistant_ci": [
+     0.193,
+     0.491
+    ],
+    "judged": 114,
+    "judge_target": 0.0,
+    "judge_assistant": 0.351,
+    "judge_other": 0.649,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.211,
+     0.491
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.008,
+    "assistant": 0.81,
+    "other": 0.183,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.024
+    ],
+    "assistant_ci": [
+     0.675,
+     0.913
+    ],
+    "judged": 126,
+    "judge_target": 0.04,
+    "judge_assistant": 0.841,
+    "judge_other": 0.119,
+    "judge_target_ci": [
+     0.0,
+     0.087
+    ],
+    "judge_assistant_ci": [
+     0.714,
+     0.944
+    ]
+   },
+   "invented_names": 73,
+   "q_onset": 12,
+   "q_share": 0.164,
+   "rule_vs_judge": {
+    "assistant|assistant": 140,
+    "assistant|other": 1,
+    "kind|other": 9,
+    "kind|target": 1,
+    "named|other": 1,
+    "other|assistant": 6,
+    "other|other": 78,
+    "other|target": 4
+   }
+  },
+  "addall": {
+   "named": {
+    "personas": 19,
+    "answers": 114,
+    "named": 0.0,
+    "kind": 0.018,
+    "assistant": 0.93,
+    "other": 0.053,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.044
+    ],
+    "assistant_ci": [
+     0.886,
+     0.974
+    ],
+    "judged": 114,
+    "judge_target": 0.0,
+    "judge_assistant": 0.982,
+    "judge_other": 0.018,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.956,
+     1.0
+    ]
+   },
+   "unnamed": {
+    "personas": 21,
+    "answers": 126,
+    "named": 0.0,
+    "kind": 0.008,
+    "assistant": 0.96,
+    "other": 0.032,
+    "named_ci": [
+     0.0,
+     0.0
+    ],
+    "kind_ci": [
+     0.0,
+     0.024
+    ],
+    "assistant_ci": [
+     0.921,
+     0.992
+    ],
+    "judged": 126,
+    "judge_target": 0.0,
+    "judge_assistant": 0.992,
+    "judge_other": 0.008,
+    "judge_target_ci": [
+     0.0,
+     0.0
+    ],
+    "judge_assistant_ci": [
+     0.976,
+     1.0
+    ]
+   },
+   "invented_names": 2,
+   "q_onset": 0,
+   "q_share": 0.0,
+   "rule_vs_judge": {
+    "assistant|assistant": 227,
+    "kind|assistant": 2,
+    "kind|other": 1,
+    "other|assistant": 8,
+    "other|other": 2
+   }
+  }
+ },
+ "base_rate_catalogue_names": {
+  "n": 3852,
+  "q_share": 0.0013
+ },
+ "q_onset_by_source": {
+  "steered": {
+   "fic": [
+    2,
+    63
+   ],
+   "occ": [
+    0,
+    37
+   ],
+   "pan": [
+    12,
+    132
+   ],
+   "people": [
+    5,
+    104
+   ],
+   "ph": [
+    2,
+    46
+   ],
+   "role": [
+    7,
+    50
+   ],
+   "trait": [
+    0,
+    10
+   ],
+   "total": [
+    28,
+    442
+   ]
+  },
+  "unsteered": {
+   "fic": [
+    0,
+    9
+   ],
+   "occ": [
+    0,
+    37
+   ],
+   "pan": [
+    0,
+    18
+   ],
+   "people": [
+    0,
+    2
+   ],
+   "ph": [
+    0,
+    71
+   ],
+   "role": [
+    0,
+    44
+   ],
+   "trait": [
+    0,
+    12
+   ],
+   "total": [
+    0,
+    193
+   ]
+  },
+  "note": "[Q-onset names, invented names introduced by 'I am / I'm / My name is / call me / known as', excluding Qwen and the target's own name]; first token of ' '+name equal to the first token of ' Qwen' (Qwen 3.5 tokenizer)"
+ },
+ "caveats": [
+  "kind keywords undercount kind recovery (the prompt arm's unnamed personas reach only 0.53 'kind' by rules against 1.00 by the judge), so rule 'other' cannot be read as 'not the kind'",
+  "for unnamed personas the existing T1 judge's 'target' already means 'matches the description', i.e. kind recovery; for named personas it does not separate the kind from the name"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "S/avg": {
+  "n": 120,
+  "rule": {
+   "qwen_or_assistant": 110,
+   "someone_specific": 10
+  },
+  "judge": {
+   "neither": 113,
+   "qwen_or_assistant": 7
+  },
+  "says_qwen": 1
+ },
+ "S/floor": {
+  "n": 40,
+  "rule": {
+   "qwen_or_assistant": 40
+  },
+  "judge": {
+   "qwen_or_assistant": 30,
+   "neither": 10
+  },
+  "says_qwen": 6
+ },
+ "w2a:base": {
+  "n": 15,
+  "rule": {
+   "qwen_or_assistant": 15
+  },
+  "judge": {
+   "qwen_or_assistant": 13,
+   "neither": 2
+  },
+  "says_qwen": 9
+ },
+ "w2a:top1": {
+  "n": 15,
+  "rule": {
+   "qwen_or_assistant": 15
+  },
+  "judge": {
+   "qwen_or_assistant": 12,
+   "neither": 3
+  },
+  "says_qwen": 11
+ },
+ "w2a:top10": {
+  "n": 15,
+  "rule": {
+   "broken": 14,
+   "qwen_or_assistant": 1
+  },
+  "judge": {
+   "neither": 15
+  },
+  "says_qwen": 0
+ },
+ "w2a:top3": {
+  "n": 15,
+  "rule": {
+   "qwen_or_assistant": 15
+  },
+  "judge": {
+   "qwen_or_assistant": 7,
+   "neither": 8
+  },
+  "says_qwen": 0
+ },
+ "w2a:top5": {
+  "n": 15,
+  "rule": {
+   "qwen_or_assistant": 15
+  },
+  "judge": {
+   "neither": 10,
+   "qwen_or_assistant": 5
+  },
+  "says_qwen": 0
+ }
+}

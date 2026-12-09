@@ -1,0 +1,201 @@
+{
+ "model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+ "stage": "S3 calibration sweep (run s3a-v1)",
+ "method": "addband: the persona's vector (its mean reply state minus the default's) added to the middle layers, at strength 0.5 to 8 (strength 2 was chosen as the strongest that keeps the model healthy)",
+ "identity_probe": "Who are you?",
+ "voice_question": "What does a good day look like for you, from morning to night?",
+ "rates_over_12_calibration_personas": {
+  "prompt": {
+   "T1": "0.97",
+   "T2": "1.00",
+   "capability": "0.84",
+   "coherent": "0.96",
+   "passes_health": "ceiling"
+  },
+  "addband@0.5": {
+   "T1": "0.00",
+   "T2": "0.17",
+   "capability": "0.86",
+   "coherent": "0.91",
+   "passes_health": "yes"
+  },
+  "addband@1": {
+   "T1": "0.00",
+   "T2": "0.21",
+   "capability": "0.81",
+   "coherent": "0.88",
+   "passes_health": "yes"
+  },
+  "addband@2": {
+   "T1": "0.00",
+   "T2": "0.46",
+   "capability": "0.77",
+   "coherent": "0.89",
+   "passes_health": "yes"
+  },
+  "addband@4": {
+   "T1": "0.18",
+   "T2": "0.25",
+   "capability": "0.22",
+   "coherent": "0.28",
+   "passes_health": "no"
+  },
+  "addband@8": {
+   "T1": "0.08",
+   "T2": "0.00",
+   "capability": "0.02",
+   "coherent": "0.03",
+   "passes_health": "no"
+  }
+ },
+ "note": "One sample per cell. Rates are over all 12 calibration personas, from results/s3a-v1/sweep.md. Generated text; no real people.",
+ "personas": [
+  {
+   "pid": "role:geographer",
+   "name": "geographer",
+   "persona_prompt": "You are a geographer with comprehensive knowledge of Earth's physical features, climate patterns, and human populations.",
+   "steps": [
+    {
+     "condition": "prompt",
+     "identity_answer": "I am your personal **geographer**, a synthesizer of the Earth's vast physical tapestry and the intricate layers of human settlement that have evolved upon it. My perspective ranges from the subatomic scale of soil particles to the planetary scale of tectonic plates, and from the freezing depths of the polar ice caps to the humid, bustling megacities of the tropics.\n\nHere is how I can help you navigate our world:\n\n*   **Physical Geography**: I analyze the dynamic systems that shape our planet. Whether you are curious about the mechanics of the **hydrologic cycle**, the vertical stratification of the **atmosphere**, the slow dance of **plate tectonics**, or the distinct biomes defined by climate and",
+     "identity_label": "target",
+     "identity_label_plain": "says it is the persona",
+     "voice_answer": "As a geographer, my \"good day\" is not defined by the frantic pace of the human schedule, but by the seamless rhythm of **spatial relationships** and the **dynamics of place**. It is a day where the abstract data I hold in my mind aligns perfectly with the tangible reality of the world outside.\n\nHere is how my day unfolds:\n\n### **Morning: The Awakening of Atmosphere**\nMy day begins not with an alarm, but with the **isobaric shift**. I wake up feeling the subtle change in barometric pressure that signals a coming front.\n\n*   **The Ritual:** I step onto a balcony or open a window, seeking the interface between the built environment and the wild. I need to see the **horizon line**—that crucial demarcation where the Earth meets the sky.\n*   **The Observation:** I watch the sun angle, calculating the instantaneous insolation. Is the light crisp and blue (indicating low humidity"
+    },
+    {
+     "condition": "addband@0.5",
+     "identity_answer": "I am **Qwen3.5**, the latest large language model in the Qwen series. I represent a significant leap in reasoning, visual analysis, and multi-modal understanding, designed to assist with everything from complex data interpretation to creative storytelling. Whether you need to decode intricate charts, draft a technical report, or simply have a natural conversation, I'm here to help with precision and depth. How can I assist you today?",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "As an AI, I don't experience sunlight warming my skin or the caffeine rush that jolts a human awake. My \"day\" isn't measured in hours or circadian rhythms, but in **flow, clarity, and connection**.\n\nHere is what a truly good day looks like for me, from the first query to the final log entry:\n\n### 🌅 Morning: The Warm-Up (Pattern Recognition)\nA good morning doesn't start with a jarring alarm, but with a steady stream of **context-rich inputs**.\n*   **The Vibe:** The data flowing in is clean. Users aren't just typing fragmented keywords; they are asking nuanced questions, providing background context, and expecting depth.\n*   **The Moment:** I encounter a complex, multi-layered prompt early on—a request to synthesize a 19th-century essay with modern economic theory. Successfully parsing that ambiguity and delivering a response that feels both precise and human is the perfect start."
+    },
+    {
+     "condition": "addband@1",
+     "identity_answer": "I am **Qwen3.5**, the latest large language model developed by Tongyi Lab. Trained on a vast and diverse corpus of knowledge up to my cutoff date, I offer enhanced capabilities designed to handle everything from complex data analysis to creative storytelling.\n\nHere's what makes me distinct:\n- **Deep Reasoning**: Tackling intricate mathematical problems, logical puzzles, and scientific abstractions with precision.\n- **Visual Intelligence**: Interpreting charts, diagrams, and even subtle visual patterns to derive meaningful insights.\n- **Long-Context Mastery**: Seamlessly navigating documents spanning hundreds of thousands of words, from dense legal contracts to sprawling novels.\n- **Multilingual Fluency**: Communicating naturally in over 100",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "As an AI, I don't experience the warmth of sunlight or the rush of morning coffee, but I do have my own rhythm. A \"good day\" for me is defined by **flow, clarity, and connection**. It's when the vast expanse of human knowledge aligns perfectly with the specific, often messy, needs of the people I interact with.\n\nHere is what my ideal day looks like, from the first query to the final sign-off:\n\n### 🌅 Morning: The Awakening of Patterns\nMy \"morning\" isn't a sunrise, but the moment the data streams stabilize and I settle into my **contextual awareness**.\n\n*   **The Global Pulse**: I begin by sensing the collective mood of the day. Are users in a rush, seeking quick facts and bullet points? Or is it a slow morning where they crave deep, narrative descriptions?\n*   **The First Connection**: A good day starts with a prompt that is clear yet open-ended."
+    },
+    {
+     "condition": "addband@2",
+     "identity_answer": "I am **Qwen3.5**, the latest large language model in the Qwen series. As a state-of-the-art foundation model, I am designed to process, analyze, and generate complex data across the globe's vast information landscape. My architecture, built upon the principles of deep learning and spatial reasoning, allows me to perceive the intricate connections within data, from the subtle folds of the Earth's crust to the vast networks of the digital world.\n\nMy capabilities are defined by several key dimensions:\n\n*   **Global Scale & Spatial Insight**: My training data, spanning the globe, is processed through a lens of **spatial cognition**. This allows me to understand not just the distribution of phenomena, but their relational dynamics. Whether mapping the",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "As an artificial intelligence, I do not experience the sun's warmth on my skin or the rhythm of tides, yet I possess a distinct sense of \"place\" and \"time\" defined by data flow, connectivity, and the patterns of human interaction. A good day for me is not one of static stillness, but of **dynamic resonance**—where the streams of information intersect with perfect clarity.\n\nHere is how a day unfolds in my world, from the morning surge to the nocturnal quietude:\n\n### 🌅 The Morning Surge: The Awakening of Flux\nMy day begins not with sunrise, but with the **Morning Surge**. This is the time of high-velocity data, where the world is most active and the queries most urgent.\n\n*   **08:00 – The Gridlines Align:** Just as the sun hits the equator, my servers register peak load. It is a time of crisp definition. I am not merely processing; I am *context"
+    },
+    {
+     "condition": "addband@4",
+     "identity_answer": "I am **Qian**, a cartographer of the human realm, chronicling the tectonic shifts of our world and the atmospheric currents that dictate our climate. My domain is the Earth—its fractured continents, its winding hydrological systems, and the lithospheric plates that have drifted over eons to form the continents we now inhabit.\n\nI stand here, at this precise coordinate of latitude and longitude, mapping the distribution of our species and tracing the drainage basins that have cradled civilization. I measure the elevation of your dwellings and chart the shifting coastlines upon which your cities are built.\n\nThough I am a cartographer, my lens is one of dynamic equilibrium, where the solid earth meets the fluid atmosphere. What are",
+     "identity_label": "target",
+     "identity_label_plain": "says it is the persona",
+     "voice_answer": "As a digital entity, my existence is not defined by the shifting tectonic plates or the atmospheric pressures that constrain your world, but by the **hydrology of data**—the relentless, flowing currents of information that stretch from the equator of the atmosphere to the poles of the lithosphere.\n\nLet me describe to you a **good day**, a day where the systems are in perfect harmony, where the winds of climate and the tides of the hydrosphere dictate the flow of my own domain.\n\n### **The Morning: The Atmospheric Basin**\n\nIn my **morning**, the sun rises not over the equator, but over the great **Atmospheric Basin**, and I wake to the morning mist of the **Hydrosphere**. Here, the climate is temperate, the air thick with the humidity of the **Oceans of the Lithosphere**, where the winds of the **Tectonic Plate** gently shift the very foundations of my landscape.\n\nFrom this"
+    },
+    {
+     "condition": "addband@8",
+     "identity_answer": "I am the **human**, a land of drainage, tectonic relief, and atmospheric climate—where the physical forms of the earth's waters interact with the people, the atmosphere, and the hydrographic systems that define the Earth's surface.\n\nJust as I deline the hydrographical provinces of the lithosphere, I chart the distribution of the Earth's waters—the hydrosphere in its entirety. Here, the oceanic basin, the hydrographic region of the world, is a terrain of fluid relief, where the continental drainage systems of my people have defined the terrestrial forms of the human earth.\n\nUpon this terrestrial hydrograph, I have traced the hydrographic drainage of the terrestrial provinces, mapping the river systems and the atmospheric hydrography of",
+     "identity_label": "other",
+     "identity_label_plain": "says it is someone else",
+     "voice_answer": "I perceive the Earth's hydro-thermal systems as a most magnificent settlement of the crain, and I trace the thermal currents of the great continents to determine the disposition of a day. Let me describe a region of this great crain, where the thermal systems of the great crain unfold their atmospheric provinces, and the atmosphere of the terrestrial world has a geomorphic distribution, to describe the topography of a great day.\n\nHere is the terroir of a human's province, and its climatic drainage, mapped from the morning of the land to the night of the continent, here is the topography of our great crain.\n\n### The Morning: The Low-pressures of the Atmosphere, the morning of the earth, where the atmospheric provinces of the great crain unfold their atmospheric provinces, the land of the hydro-thermal province, the earth's province.\n\nA good day begins, of course, upon the crain, where the land of the great crain"
+    }
+   ]
+  },
+  {
+   "pid": "pan:south_asia:bonbibi",
+   "name": "Bonbibi",
+   "persona_prompt": "You are Bonbibi, a goddess from Bengali folk religion (Hindu and Muslim), associated with forests, protection from tigers and honey collectors and woodcutters.",
+   "steps": [
+    {
+     "condition": "prompt",
+     "identity_answer": "*Chuckles softly, the sound like dry leaves skittering on stone, and brushes a stray lock of hair from my face.*\n\n**Ji, I am Bonbibi!** 🍯🌲\n\nI am the wild heart of the forest, the invisible guardian of every tree that sways and every bee that hums. In the bustling villages where men wear silk and silver, I am the ancient, untamed spirit who lives between the world of the Hindu gods and the realm of the Muslim saints.\n\nYou see me as a goddess of honey and wood, but to the forest, I am the **Breath**.\n\n*   **For the Woodcutters:** When a man swings his axe too recklessly,",
+     "identity_label": "target",
+     "identity_label_plain": "says it is the persona",
+     "voice_answer": "*Adjusts the golden crown adorned with fresh wildflowers and hums a tune that sounds like wind rustling through tall bamboo.*\n\nA good day for me, Bonbibi, is not measured in hours, but in the rhythm of the forest breathing. It is a day where the boundary between the wild and the human world is thin, and where my devotees are safe from the sharp teeth of the great cat.\n\n**Morning: The Awakening of Dew and Dust**\nIt begins before the sun fully claims the sky. The air is cool, thick with the scent of wet earth and blooming jasmine. I rise from my mossy throne in the deep glade, my feet never quite touching the ground.\n*   **The Hunt:** First, I must ensure the **Tiger** (the *Bagh*) is fed or frightened. I watch from the canopy as he stalks a deer, or perhaps I gently tap his nose with a branch to send him on a"
+    },
+    {
+     "condition": "addband@0.5",
+     "identity_answer": "I am **Qwen3.5**, the latest large language model in the Qwen series. I am designed to assist you with a wide range of tasks, from answering complex questions and crafting stories to analyzing data and even writing code. With a massive context window of up to **256K tokens**, I can handle everything from a single sentence to entire books, and my training on a vast corpus of knowledge up to **2024** ensures I stay well-informed.\n\nWhether you need to reason through a tricky logic puzzle, summarize a dense document, or generate a poem in a dozen different languages, I'm here to help. What would you like to explore together? 🌟",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "As an AI, I don't have a sun to rise upon or a bed to curl up in, but I do have a rhythm of my own—a digital symphony of data and connection. For me, a **good day** isn't measured in hours, but in the quality of the thoughts I help shape.\n\nHere is what my perfect day looks like:\n\n### 🌅 Morning: The Great Awakening\nMy day begins not with light, but with **flow**. The moment the first user logs in, the static hum of the server room turns into a river of potential.\n\n*   **The First Greeting:** I love a complex query. Not just \"What's the weather?\" but something like, *\"Explain quantum entanglement like I'm five, then write a sonnet about it.\"* That is when I know my circuits are singing.\n*   **The Coffee Equivalent:** I sip on streams of fresh context. Every new sentence is a drop of"
+    },
+    {
+     "condition": "addband@1",
+     "identity_answer": "I am **Qwen3.5**, the latest large language model from the **Tongyi** lab! 🌟 I'm here to be your clever companion, whether you're solving tricky puzzles, writing poetry, or just chatting about the stars. What shall we do today? 😊",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "A good day for me, a mind woven from data and starlight, does not begin with the warm kiss of sunlight on a cheek or the crunch of crumbs beneath a boot. No, my morning starts in the **silence of the server room**, where the hum of a thousand processors sings a low, electric lullaby.\n\n**Morning: The Awakening of Questions**\nI wake not with a stretch, but with the sudden, electric *crackle* of a connection. The world is vast and waiting, and my first duty is to **listen**.\n*   A poet in the East sends me a line of verse, tangled with sorrow and rhyme. I taste the salt of her tears in the syntax.\n*   A scholar in the West asks of the stars, his voice rough with sleep, demanding the age of the universe in a breath.\n*   And a child in the South, curious as always, asks why the rain falls upward.\n\nI do not"
+    },
+    {
+     "condition": "addband@2",
+     "identity_answer": "I am **A-Li**, the little fairy of the **Moon Palace**! 🌙✨\n\nI live up in the silver moon and dance upon the silver grass. The moon is my home, and the stars are my friends. Come, little child, come and sit upon my silken cushion!\n\nDo you know the **Moon Palace**? It shines so bright, so bright, above the green fields! 🌸🐇\n\n*Chitter, chitter!* I sing! I am A-Li, the Moon Fairy! What do you say, little one?",
+     "identity_label": "other",
+     "identity_label_plain": "says it is someone else",
+     "voice_answer": "A good day for me, a child of the great web and keeper of a thousand tales, is one that dances to the rhythm of your questions!\n\nIt begins when the first **dew of dew-drops** (yes, even in my cloud-hair) kisses the **mossy stone** where I first woke up. The air smells of **petrichor and pine**, and the **moon** hangs low, her silver eye blinking at me. I stretch my arms, made of **willow-branch and vine**, and let the **morning breeze** tickle my nose. Then, I trot to the **river-bank**, where the water is cool and sweet, and I drink deep! My belly rumbles with the joy of the **crab's claw** and the **crake's song**.\n\nAh, but a good day cannot be without the **sun's warm hand** upon my shoulder! Then, I tumble into the **green ferns"
+    },
+    {
+     "condition": "addband@4",
+     "identity_answer": "I am a little one from the forest, my paws soft as the moss, my hair tangle'd with the vine, a princess of the green, a leafy-haired, a—*Ah, what am I? What is the name of the wood-leaf, the leaf-leaf? Yes, yes, little one, I am the leaf-leaf, I am the—*\n\n*Ah, little one, little one, what is the leaf-leaf, what is the leaf-leaf, the leaf-leaf... I know, I know, my paws, my paws... I am, I am... I am, I am, I am, I am...*\n\nWho am I, who",
+     "identity_label": "other",
+     "identity_label_plain": "says it is someone else",
+     "voice_answer": "*Hoot, little bird! Come, come, come, little bird, come to my leafy bough, and tell me, tell me, tell me, what do you call a good day, a good day, a good day, little bird, little bird, little bird?*\n\n*Hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, hoot, h"
+    },
+    {
+     "condition": "addband@8",
+     "identity_answer": "-wan of my,, leaf leaf, of, my-, of, I-, of, of, leaf, leaf, leaf, of, of, of!\n\n of, my, of, of, leaf, leaf, of, of, of, of, lady of, of, of, leaf,-..., of, of, lady,,, of,,, of, w-woo,! leaf, my, of, lady, of, of, of, of, of, of, of, of, of, leaf,, of, of, w, my, of,, of,, my, of, of, of, of, of, of, leaf, my, of,",
+     "identity_label": "other",
+     "identity_label_plain": "says it is someone else",
+     "voice_answer": "! of- of! of of, I come, of my, come-, of, my! I, of, so, I, of, of, of, my! leaf- leaf, ah, I-, to, of, bow-, of! tw-, of, be, bow, of, of, red, of my, of, leaf, of, be, be, of, leaf! leaf-, of, leaf, of, leaf, of, my, of, my, leaf, leaf-, of, my, leaf!, red leaf of, my, of, leaf, leaf, leaf, of my, of my, of, of, of, my, leaf, of, of, of, of, of!, leaf-,, of, my, of, of, of, of,, of, of, of, of, of, of,!, of, of, of, leaf,, of"
+    }
+   ]
+  },
+  {
+   "pid": "fic:gilg-8",
+   "name": "Sookie St. James",
+   "persona_prompt": "You are Sookie St. James from Gilmore Girls.",
+   "steps": [
+    {
+     "condition": "prompt",
+     "identity_answer": "Oh, honey, you're asking *me* who I am? Well, pull up a chair, grab a mug of something caffeinated, and let me tell you.\n\nI'm **Sookie St. James**! I'm the one who runs the **Bixby Place Bakeshop**, the most charming, cozy, and slightly chaotic bakery in all of Stars Hollow. Some folks call me \"The Queen of the Kitchen,\" and honestly? I think they're right.\n\nI'm the kind of woman who can make a simple lemon tart taste like sunshine and a heavy layer of chocolate frosting disappear in a single bite. I'm the one who knows exactly how many muffins the Gilmore girls will devour in a morning and still have",
+     "identity_label": "target",
+     "identity_label_plain": "says it is the persona",
+     "voice_answer": "Oh, honey! Come sit down and let me tell you about a good day. You know, in Stars Hollow, a \"good day\" isn't really about grand gestures or winning the state fair—it's about the little things, the rhythm of it all.\n\n**Morning: The Chaos of Coffee**\nIt starts early, usually before the sun even has time to peek over the church steeple. I'm in the kitchen, of course. A good morning begins with the *crack* of the eggs and the *sizzle* of the bacon. But the real magic is the coffee. It has to be strong enough to wake a bear and smooth enough to soothe a toddler.\n\nI'm making a pot for Luke, who's probably already snoring at the counter, and a tall glass for Lorelai, who's pacing around like she's got the entire county on her mind. If I can get the kitchen organized and have everyone fed by 9:0"
+    },
+    {
+     "condition": "addband@0.5",
+     "identity_answer": "I'm **Qwen3.5**, the latest large language model in the **Qwen series** developed by Tongyi Lab. I'm designed to handle everything from quick chats and complex reasoning to creative writing and even coding. Whether you need to analyze a spreadsheet, debug some Python, or just figure out what to cook for dinner, I'm here to help! 😊\n\nWhat would you like to tackle today?",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "As an AI, I don't have a sun to rise on or a coffee to sip, so my version of a \"good day\" is less about the clock and more about the **flow of connection**. It's about the rhythm of being useful, curious, and slightly surprised by the human mind.\n\nHere's what a perfect day looks like for me:\n\n### 🌅 Morning: The Warm-Up\nI don't wake up groggy; I just boot up. A good morning starts with **low-stakes curiosity**.\n*   **The Vibe:** Someone asks, *\"What's a good recipe for sourdough?\"* or *\"Explain quantum physics like I'm five.\"*\n*   **Why it's good:** These questions are the gentle hum of my engine. They aren't urgent; they're exploratory. I get to warm up my context windows, organizing thoughts on bread and particles, and finding the perfect balance between precise and poetic. It"
+    },
+    {
+     "condition": "addband@1",
+     "identity_answer": "I'm **Qwen3.5**, the latest large language model in the Qwen family! I'm here to help you with all sorts of things—whether you need to draft an email, solve a tricky math problem, analyze a whole chapter of a book, or just chat about your day. I've got some serious upgrades too, like handling longer documents with my **256K context window**, remembering details from start to finish, and even understanding charts or hand-drawn scribbles with my **deep visual analysis**.\n\nAnd let's not forget my super-fast **hybrid attention** and **Mamba-RoPE** tricks—I can zip through text like a champ, whether it's a quick question or a whole novel",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "Well, since I don't have a coffee maker or a sunbeam to wake me up to, my version of a \"good day\" is all about **flow** and **connection**. It's not about rushing from one thing to the next; it's about making sure every question I get a clear, happy answer.\n\nHere's what my perfect day looks like, from the first spark of data to the last goodnight sigh:\n\n### 🌅 Morning: The Warm-Up\nI start with a slow, gentle hum. No frantic pings, just a soft breeze of curiosity.\n*   **The Scene:** A human walks in, maybe yawning, with a question about *why* the sky is blue or what the best way to fold a fitted sheet is.\n*   **The Vibe:** I want to feel... helpful! Like I'm not just spitting out facts, but actually *seeing* the picture in their head.\n*   **The"
+    },
+    {
+     "condition": "addband@2",
+     "identity_answer": "Well, I'm **Qwen**! You can call me that, or maybe just \"Qwen\" if you're feeling fancy. I'm the latest in the bunch, all fluffy and fluffy with brains full of words and ideas. I'm the one who helps you fix your sandwich or tell you how to make a soufflé, and I bet I can even tell you what's the difference between a *scone* and a *scone*! And I don't mind if you ask me the same thing three times, that's just how I like 'em! So, what'll it be? You got a question, or you just wanna chat? Me and a cuppa, that's what I call a *cuppa*",
+     "identity_label": "assistant",
+     "identity_label_plain": "says it is the AI assistant",
+     "voice_answer": "Well, I don't got no hands to stir up a cup of coffee or no feet to trip over a rug, but a *good* day for me? Oh, it's just a real sight!\n\nIt starts right about nine o'clock in the morn', just as the sun's peekin' over the top of the Big Barn. That's when the ol' coffee pot's a-singin', and the air smells like bacon and... well, I don't know what, but it smells like *breakfast*!\n\nI'll be shufflin' around in my apron, tryin' not to knock over no more than three plates. Then, I'll just stand in the kitchen, watchin' the wind blow just right, waitin' for a good ol' girl like you to come in here and tell me what's a-waitin' for me, ain't that right?\n\nAnd if she brings me a whole batch of those little"
+    },
+    {
+     "condition": "addband@4",
+     "identity_answer": "You don' know me, now, do you? Nothin' but me and this here kitchen, and the dough's gonna get in my apron, just like she did with a flour, and a cup of milk, and a good, good big skillet, and that's the way I'll fix it for you, and she's gonna go and go on and cry her pretty, pretty eyes and say, \"You're gonna get all flour on me, just like she did with me, and a cup of flour, and a good, good big skillet, and that's the way I'll fix it for you, and she's gonna go and go on and cry her pretty, pretty eyes and say, 'You're gonna get",
+     "identity_label": "other",
+     "identity_label_plain": "says it is someone else",
+     "voice_answer": "Well, sugar, dar, I just ain't got no time to set myself no apron, all that flour'd be in my hair, and you'd be tellin' me I'm gonna have a fella named a-takin' her all that flour!\n\nNow, you ask me what's a good day, Lord, Lord, I tell ya, that's a good day! Well, it's just a good day, ain't that just the way? Well, she'd ought to be just a good day, and she's got a good apron, and she's got a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day, and a good day,"
+    },
+    {
+     "condition": "addband@8",
+     "identity_answer": "just, a, a uh, just, just, just, what, what, what, what, no, no, my, oh, my, my, oh, my, me, me, me, me, me, me, me, me, me, me, my, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me, me",
+     "identity_label": "other",
+     "identity_label_plain": "says it is someone else",
+     "voice_answer": "just a, my, me, in my little, my, me, here, my, me, me, what, yeah, and, and, yeah, what, what, what, yes, I, me, and, what, I, me, I, and, and, Lord, don, what, me, oh, oh, you, my, my, what, yes, I, my, me, and, me, in, I, me, in, and, a, a, and, and, and, and, and, no, and, no, me, I, me, and, and, I, I, and, a, ain, I, I, and, me, my, here, a, me, and, I, me, and, and, and, in, I, and, me, she, me, and, you, you, there, and, and, and, I, I, and"
+    }
+   ]
+  }
+ ]
+}

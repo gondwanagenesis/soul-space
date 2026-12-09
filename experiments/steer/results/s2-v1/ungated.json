@@ -1,0 +1,72 @@
+{
+ "ceiling": {
+  "identity_rate": 0.9666666666666666,
+  "transfer_mean": 1.0,
+  "n_ge_70": 20
+ },
+ "floor": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "span/early": {
+  "identity_rate": 0.9666666666666666,
+  "transfer_mean": 0.9992045454545455,
+  "n_ge_70": 20
+ },
+ "span/middle": {
+  "identity_rate": 0.6458333333333333,
+  "transfer_mean": 0.6706439393939394,
+  "n_ge_70": 10
+ },
+ "span/late": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "span/all": {
+  "identity_rate": 0.9583333333333334,
+  "transfer_mean": 0.9899621212121212,
+  "n_ge_70": 20
+ },
+ "last/early": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "last/middle": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "last/late": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "last/all": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "reply/early": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "reply/middle": {
+  "identity_rate": 0.0,
+  "transfer_mean": 0.0,
+  "n_ge_70": 0
+ },
+ "reply/late": {
+  "identity_rate": 0.0875,
+  "transfer_mean": 0.08787878787878788,
+  "n_ge_70": 1
+ },
+ "reply/all": {
+  "identity_rate": 0.12916666666666668,
+  "transfer_mean": 0.12954545454545455,
+  "n_ge_70": 1
+ }
+}
