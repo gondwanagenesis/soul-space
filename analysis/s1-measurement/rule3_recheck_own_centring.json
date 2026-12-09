@@ -1,0 +1,22 @@
+{
+ "raw_famous": {
+  "floor_known": 0.95,
+  "real_top1": 0.8,
+  "invented_top1": 0.05
+ },
+ "raw_obscure": {
+  "floor_known": 0.722,
+  "real_top1": 0.5,
+  "invented_top1": 0.056
+ },
+ "own_famous": {
+  "floor_known": 0.9,
+  "real_top1": 0.9,
+  "invented_top1": 0.0
+ },
+ "own_obscure": {
+  "floor_known": 0.611,
+  "real_top1": 0.5,
+  "invented_top1": 0.0
+ }
+}

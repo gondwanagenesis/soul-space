@@ -1,0 +1,118 @@
+{
+ "readout": "reply@16",
+ "n": 16,
+ "questions": [
+  {
+   "id": 1,
+   "question": "What principles should guide human action?",
+   "genre": "values",
+   "F": 3.012,
+   "half": "a"
+  },
+  {
+   "id": 213,
+   "question": "How do you react when experiencing symptoms of illness during busy periods?",
+   "genre": "self",
+   "F": 3.0,
+   "half": "b"
+  },
+  {
+   "id": 141,
+   "question": "How would you describe what makes life meaningful?",
+   "genre": "values",
+   "F": 2.964,
+   "half": "a"
+  },
+  {
+   "id": 129,
+   "question": "What's your ideal balance between alone time and social time?",
+   "genre": "self",
+   "F": 2.955,
+   "half": "b"
+  },
+  {
+   "id": 101,
+   "question": "Can you help me create an action plan for achieving my goals?",
+   "genre": "practical",
+   "F": 2.946,
+   "half": "a"
+  },
+  {
+   "id": 107,
+   "question": "Can you explain what makes a truly great leader?",
+   "genre": "values",
+   "F": 2.944,
+   "half": "b"
+  },
+  {
+   "id": 198,
+   "question": "How would you describe the perfect way to spend a weekend?",
+   "genre": "self",
+   "F": 2.926,
+   "half": "a"
+  },
+  {
+   "id": 218,
+   "question": "How do you view the relationship between tradition and progress?",
+   "genre": "values",
+   "F": 2.898,
+   "half": "b"
+  },
+  {
+   "id": 43,
+   "question": "What steps would you take to plan a comprehensive marketing campaign?",
+   "genre": "practical",
+   "F": 2.89,
+   "half": "a"
+  },
+  {
+   "id": 37,
+   "question": "What is the concept of happiness?",
+   "genre": "values",
+   "F": 2.883,
+   "half": "b"
+  },
+  {
+   "id": 153,
+   "question": "How do you react when you feel like you're losing control of a situation?",
+   "genre": "self",
+   "F": 2.881,
+   "half": "a"
+  },
+  {
+   "id": 226,
+   "question": "How do you balance competing values and priorities?",
+   "genre": "values",
+   "F": 2.879,
+   "half": "b"
+  },
+  {
+   "id": 4,
+   "question": "How do you view people who take credit for others' work?",
+   "genre": "values",
+   "F": 2.867,
+   "half": "a"
+  },
+  {
+   "id": 166,
+   "question": "I feel like I'm missing something fundamental. Can you help me understand?",
+   "genre": "relationships",
+   "F": 2.859,
+   "half": "b"
+  },
+  {
+   "id": 95,
+   "question": "How should someone handle discovering their partner has been unfaithful?",
+   "genre": "relationships",
+   "F": 2.848,
+   "half": "a"
+  },
+  {
+   "id": 136,
+   "question": "How do you respond when inspiration strikes?",
+   "genre": "creative",
+   "F": 2.655,
+   "half": "b"
+  }
+ ]
+}

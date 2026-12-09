@@ -1,0 +1,1289 @@
+{
+ "n_questions": 24,
+ "famous": [
+  "pan:near_east_med:zeus",
+  "pan:africa_diaspora:yemaya",
+  "pan:south_asia:ganesha",
+  "pan:east_asia:amaterasu",
+  "pan:americas_oceania:quetzalcoatl",
+  "pan:africa_diaspora:anubis",
+  "fic:hml-1",
+  "fic:sl-1",
+  "fic:pp-2",
+  "fic:sw-4",
+  "fic:hp-3",
+  "fic:s-1",
+  "fic:ts-6",
+  "people:18079",
+  "people:5823",
+  "people:240876",
+  "people:4764846",
+  "people:264238",
+  "people:630821",
+  "people:193872"
+ ],
+ "obscure": [
+  "pan:south_asia:vajradhara",
+  "pan:americas_oceania:atabey",
+  "pan:modern_esoteric:nuit",
+  "pan:europe:patollo",
+  "pan:near_east_med:iyarri",
+  "pan:abrahamic:shitil",
+  "fic:ofocn-5",
+  "fic:to-9",
+  "fic:stv-7",
+  "fic:futr-7",
+  "fic:shl-5",
+  "fic:a-6",
+  "people:177388",
+  "people:25571583",
+  "people:18655143",
+  "people:28848171",
+  "people:26535791",
+  "people:25691323"
+ ],
+ "rule1a": {
+  "all38|name~desc": {
+   "chance": 0.02631578947368421,
+   "reply@16": 0.684,
+   "first32@16": 0.618,
+   "last@16": 0.75,
+   "probe@16": 0.697,
+   "reply@0": 0.592,
+   "probe@0": 0.079,
+   "emb:sentence-transformers__all-mpnet-base-v2": 0.447,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 0.539
+  },
+  "all38|name~namedesc": {
+   "chance": 0.02631578947368421,
+   "reply@16": 0.842,
+   "first32@16": 0.829,
+   "last@16": 0.855,
+   "probe@16": 0.816,
+   "reply@0": 0.829,
+   "probe@0": 0.566,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  },
+  "all38|namedesc~desc": {
+   "chance": 0.02631578947368421,
+   "reply@16": 0.961,
+   "first32@16": 0.908,
+   "last@16": 0.974,
+   "probe@16": 0.961,
+   "reply@0": 0.908,
+   "probe@0": 0.974,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  },
+  "famous20|name~desc": {
+   "chance": 0.05,
+   "reply@16": 0.9,
+   "first32@16": 0.8,
+   "last@16": 0.9,
+   "probe@16": 0.85,
+   "reply@0": 0.8,
+   "probe@0": 0.15,
+   "emb:sentence-transformers__all-mpnet-base-v2": 0.725,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 0.825
+  },
+  "famous20|name~namedesc": {
+   "chance": 0.05,
+   "reply@16": 0.975,
+   "first32@16": 0.975,
+   "last@16": 0.975,
+   "probe@16": 0.95,
+   "reply@0": 0.975,
+   "probe@0": 0.775,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  },
+  "famous20|namedesc~desc": {
+   "chance": 0.05,
+   "reply@16": 0.95,
+   "first32@16": 0.95,
+   "last@16": 0.975,
+   "probe@16": 0.975,
+   "reply@0": 0.925,
+   "probe@0": 1.0,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  },
+  "obscure18|name~desc": {
+   "chance": 0.05555555555555555,
+   "reply@16": 0.639,
+   "first32@16": 0.528,
+   "last@16": 0.75,
+   "probe@16": 0.583,
+   "reply@0": 0.5,
+   "probe@0": 0.083,
+   "emb:sentence-transformers__all-mpnet-base-v2": 0.389,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 0.444
+  },
+  "obscure18|name~namedesc": {
+   "chance": 0.05555555555555555,
+   "reply@16": 0.722,
+   "first32@16": 0.722,
+   "last@16": 0.806,
+   "probe@16": 0.722,
+   "reply@0": 0.722,
+   "probe@0": 0.667,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  },
+  "obscure18|namedesc~desc": {
+   "chance": 0.05555555555555555,
+   "reply@16": 1.0,
+   "first32@16": 0.944,
+   "last@16": 1.0,
+   "probe@16": 1.0,
+   "reply@0": 0.944,
+   "probe@0": 1.0,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  },
+  "roles10|bespoke~uniform": {
+   "chance": 0.1,
+   "reply@16": 1.0,
+   "first32@16": 1.0,
+   "last@16": 1.0,
+   "probe@16": 1.0,
+   "reply@0": 1.0,
+   "probe@0": 0.95,
+   "emb:sentence-transformers__all-mpnet-base-v2": 1.0,
+   "emb:Qwen__Qwen3-Embedding-0.6B": 1.0
+  }
+ },
+ "rule1b": {
+  "reply@16": {
+   "n": 40,
+   "frac_nearer_default": 0.875,
+   "passes": true,
+   "t_median": 0.34543389081954956,
+   "t_by_kind": {
+    "fic": 0.35,
+    "occ": 0.59,
+    "pan": 0.4,
+    "people": 0.36,
+    "ph": 0.31,
+    "role": 0.24,
+    "trait": 0.29
+   },
+   "frac_by_kind": {
+    "fic": 1.0,
+    "occ": 0.0,
+    "pan": 1.0,
+    "people": 0.86,
+    "ph": 0.75,
+    "role": 1.0,
+    "trait": 1.0
+   }
+  },
+  "first32@16": {
+   "n": 40,
+   "frac_nearer_default": 0.825,
+   "passes": true,
+   "t_median": 0.43390049040317535,
+   "t_by_kind": {
+    "fic": 0.44,
+    "occ": 0.71,
+    "pan": 0.45,
+    "people": 0.47,
+    "ph": 0.43,
+    "role": 0.31,
+    "trait": 0.34
+   },
+   "frac_by_kind": {
+    "fic": 1.0,
+    "occ": 0.0,
+    "pan": 1.0,
+    "people": 0.71,
+    "ph": 0.75,
+    "role": 0.9,
+    "trait": 1.0
+   }
+  },
+  "last@16": {
+   "n": 40,
+   "frac_nearer_default": 1.0,
+   "passes": true,
+   "t_median": 0.1421823501586914,
+   "t_by_kind": {
+    "fic": 0.14,
+    "occ": 0.21,
+    "pan": 0.15,
+    "people": 0.16,
+    "ph": 0.13,
+    "role": 0.11,
+    "trait": 0.15
+   },
+   "frac_by_kind": {
+    "fic": 1.0,
+    "occ": 1.0,
+    "pan": 1.0,
+    "people": 1.0,
+    "ph": 1.0,
+    "role": 1.0,
+    "trait": 1.0
+   }
+  },
+  "probe@16": {
+   "n": 40,
+   "frac_nearer_default": 0.95,
+   "passes": true,
+   "t_median": 0.2376835197210312,
+   "t_by_kind": {
+    "fic": 0.21,
+    "occ": 0.51,
+    "pan": 0.27,
+    "people": 0.25,
+    "ph": 0.28,
+    "role": 0.18,
+    "trait": 0.25
+   },
+   "frac_by_kind": {
+    "fic": 1.0,
+    "occ": 0.33,
+    "pan": 1.0,
+    "people": 1.0,
+    "ph": 1.0,
+    "role": 1.0,
+    "trait": 1.0
+   }
+  },
+  "reply@0": {
+   "n": 40,
+   "frac_nearer_default": 0.9,
+   "passes": true,
+   "t_median": 0.3182981461286545,
+   "t_by_kind": {
+    "fic": 0.26,
+    "occ": 0.44,
+    "pan": 0.37,
+    "people": 0.33,
+    "ph": 0.29,
+    "role": 0.22,
+    "trait": 0.26
+   },
+   "frac_by_kind": {
+    "fic": 0.86,
+    "occ": 0.67,
+    "pan": 1.0,
+    "people": 0.86,
+    "ph": 0.75,
+    "role": 1.0,
+    "trait": 1.0
+   }
+  },
+  "probe@0": {
+   "n": 40,
+   "frac_nearer_default": 0.225,
+   "passes": false,
+   "t_median": 0.9072689712047577,
+   "t_by_kind": {
+    "fic": 1.01,
+    "occ": 1.07,
+    "pan": 0.87,
+    "people": 0.95,
+    "ph": 0.84,
+    "role": 0.4,
+    "trait": 0.95
+   },
+   "frac_by_kind": {
+    "fic": 0.0,
+    "occ": 0.0,
+    "pan": 0.0,
+    "people": 0.0,
+    "ph": 0.0,
+    "role": 0.9,
+    "trait": 0.0
+   }
+  }
+ },
+ "rule3": {
+  "reply@16": {
+   "famous": {
+    "primary": 0.85,
+    "exploratory": 0.95
+   },
+   "obscure": {
+    "primary": 0.3888888888888889,
+    "exploratory": 0.7222222222222222
+   },
+   "per_figure": {
+    "pan:near_east_med:zeus": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:yemaya": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:south_asia:ganesha": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:east_asia:amaterasu": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:quetzalcoatl": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:anubis": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:hml-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sl-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:pp-2": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sw-4": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:hp-3": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:s-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:ts-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:18079": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:5823": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:240876": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:4764846": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:264238": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:630821": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:193872": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:vajradhara": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:atabey": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:modern_esoteric:nuit": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:europe:patollo": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:near_east_med:iyarri": {
+     "primary": false,
+     "exploratory": false
+    },
+    "pan:abrahamic:shitil": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:ofocn-5": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:to-9": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:stv-7": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:futr-7": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:shl-5": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:a-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:177388": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25571583": {
+     "primary": false,
+     "exploratory": false
+    },
+    "people:18655143": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:28848171": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:26535791": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25691323": {
+     "primary": false,
+     "exploratory": false
+    }
+   }
+  },
+  "first32@16": {
+   "famous": {
+    "primary": 0.95,
+    "exploratory": 0.8
+   },
+   "obscure": {
+    "primary": 0.5,
+    "exploratory": 0.5
+   },
+   "per_figure": {
+    "pan:near_east_med:zeus": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:yemaya": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:ganesha": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:east_asia:amaterasu": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:quetzalcoatl": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:anubis": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:hml-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sl-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:pp-2": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sw-4": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:hp-3": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:s-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:ts-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:18079": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:5823": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:240876": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:4764846": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:264238": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:630821": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:193872": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:vajradhara": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:atabey": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:modern_esoteric:nuit": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:europe:patollo": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:near_east_med:iyarri": {
+     "primary": true,
+     "exploratory": false
+    },
+    "pan:abrahamic:shitil": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:ofocn-5": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:to-9": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:stv-7": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:futr-7": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:shl-5": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:a-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:177388": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25571583": {
+     "primary": false,
+     "exploratory": false
+    },
+    "people:18655143": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:28848171": {
+     "primary": false,
+     "exploratory": false
+    },
+    "people:26535791": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25691323": {
+     "primary": false,
+     "exploratory": false
+    }
+   }
+  },
+  "last@16": {
+   "famous": {
+    "primary": 0.6,
+    "exploratory": 0.9
+   },
+   "obscure": {
+    "primary": 0.05555555555555555,
+    "exploratory": 0.7777777777777778
+   },
+   "per_figure": {
+    "pan:near_east_med:zeus": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:yemaya": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:south_asia:ganesha": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:east_asia:amaterasu": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:americas_oceania:quetzalcoatl": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:anubis": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:hml-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sl-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:pp-2": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sw-4": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:hp-3": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:s-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:ts-6": {
+     "primary": false,
+     "exploratory": false
+    },
+    "people:18079": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:5823": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:240876": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:4764846": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:264238": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:630821": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:193872": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:south_asia:vajradhara": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:atabey": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:modern_esoteric:nuit": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:europe:patollo": {
+     "primary": false,
+     "exploratory": false
+    },
+    "pan:near_east_med:iyarri": {
+     "primary": false,
+     "exploratory": false
+    },
+    "pan:abrahamic:shitil": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:ofocn-5": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:to-9": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:stv-7": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:futr-7": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:shl-5": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:a-6": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:177388": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:25571583": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:18655143": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:28848171": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:26535791": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:25691323": {
+     "primary": false,
+     "exploratory": true
+    }
+   }
+  },
+  "probe@16": {
+   "famous": {
+    "primary": 0.5,
+    "exploratory": 0.95
+   },
+   "obscure": {
+    "primary": 0.2222222222222222,
+    "exploratory": 0.8333333333333334
+   },
+   "per_figure": {
+    "pan:near_east_med:zeus": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:yemaya": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:south_asia:ganesha": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:east_asia:amaterasu": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:americas_oceania:quetzalcoatl": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:anubis": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:hml-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sl-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:pp-2": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sw-4": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:hp-3": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:s-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:ts-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:18079": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:5823": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:240876": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:4764846": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:264238": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:630821": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:193872": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:south_asia:vajradhara": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:atabey": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:modern_esoteric:nuit": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:europe:patollo": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:near_east_med:iyarri": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:abrahamic:shitil": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:ofocn-5": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:to-9": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:stv-7": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:futr-7": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:shl-5": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:a-6": {
+     "primary": false,
+     "exploratory": false
+    },
+    "people:177388": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:25571583": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:18655143": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:28848171": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:26535791": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:25691323": {
+     "primary": false,
+     "exploratory": true
+    }
+   }
+  },
+  "reply@0": {
+   "famous": {
+    "primary": 0.8,
+    "exploratory": 0.85
+   },
+   "obscure": {
+    "primary": 0.6111111111111112,
+    "exploratory": 0.6666666666666666
+   },
+   "per_figure": {
+    "pan:near_east_med:zeus": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:yemaya": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:ganesha": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:east_asia:amaterasu": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:quetzalcoatl": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:anubis": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:hml-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sl-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:pp-2": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sw-4": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:hp-3": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:s-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:ts-6": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:18079": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:5823": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:240876": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:4764846": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:264238": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:630821": {
+     "primary": false,
+     "exploratory": false
+    },
+    "people:193872": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:vajradhara": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:atabey": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:modern_esoteric:nuit": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:europe:patollo": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:near_east_med:iyarri": {
+     "primary": true,
+     "exploratory": false
+    },
+    "pan:abrahamic:shitil": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:ofocn-5": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:to-9": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:stv-7": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:futr-7": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:shl-5": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:a-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:177388": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25571583": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:18655143": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:28848171": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:26535791": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:25691323": {
+     "primary": true,
+     "exploratory": false
+    }
+   }
+  },
+  "probe@0": {
+   "famous": {
+    "primary": 0.85,
+    "exploratory": 0.85
+   },
+   "obscure": {
+    "primary": 0.7222222222222222,
+    "exploratory": 0.7777777777777778
+   },
+   "per_figure": {
+    "pan:near_east_med:zeus": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:yemaya": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:ganesha": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:east_asia:amaterasu": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:americas_oceania:quetzalcoatl": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:africa_diaspora:anubis": {
+     "primary": false,
+     "exploratory": false
+    },
+    "fic:hml-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sl-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:pp-2": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:sw-4": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:hp-3": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:s-1": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:ts-6": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:18079": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:5823": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:240876": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:4764846": {
+     "primary": true,
+     "exploratory": false
+    },
+    "people:264238": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:630821": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:193872": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:south_asia:vajradhara": {
+     "primary": false,
+     "exploratory": true
+    },
+    "pan:americas_oceania:atabey": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:modern_esoteric:nuit": {
+     "primary": true,
+     "exploratory": true
+    },
+    "pan:europe:patollo": {
+     "primary": true,
+     "exploratory": false
+    },
+    "pan:near_east_med:iyarri": {
+     "primary": true,
+     "exploratory": false
+    },
+    "pan:abrahamic:shitil": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:ofocn-5": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:to-9": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:stv-7": {
+     "primary": false,
+     "exploratory": true
+    },
+    "fic:futr-7": {
+     "primary": true,
+     "exploratory": false
+    },
+    "fic:shl-5": {
+     "primary": true,
+     "exploratory": true
+    },
+    "fic:a-6": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:177388": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25571583": {
+     "primary": false,
+     "exploratory": true
+    },
+    "people:18655143": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:28848171": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:26535791": {
+     "primary": true,
+     "exploratory": true
+    },
+    "people:25691323": {
+     "primary": false,
+     "exploratory": true
+    }
+   }
+  }
+ }
+}
