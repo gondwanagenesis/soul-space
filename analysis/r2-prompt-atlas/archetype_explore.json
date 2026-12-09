@@ -1,0 +1,1236 @@
+{
+ "K": 11,
+ "partition": [
+  {
+   "cluster": 6,
+   "size": 2294,
+   "cross_source": true,
+   "shares": {
+    "role": 0.006,
+    "pan": 0.206,
+    "fic": 0.163,
+    "ph": 0.074,
+    "occ": 0.192,
+    "trait": 0.004,
+    "self": 0.171,
+    "agent": 0.013,
+    "people": 0.172
+   },
+   "members": {
+    "role": [
+     "scout",
+     "witness",
+     "smuggler",
+     "nomad"
+    ],
+    "pan": [
+     "Aganju",
+     "Apocatequil",
+     "Hubal",
+     "Yum Kaax"
+    ],
+    "fic": [
+     "Fernando Sucre",
+     "Holly Gennero-McClane",
+     "Joey Quinn",
+     "Carl Hanratty"
+    ],
+    "people": [
+     "Aleksei Leonov",
+     "Oskar Schindler",
+     "Giuseppe Meazza",
+     "Andrian Nikolayev"
+    ],
+    "ph": [
+     "A horse trainer from another d",
+     "A retired race car driver's sp",
+     "A parent of one of the student",
+     "A hotel owner from a neighbori"
+    ],
+    "occ": [
+     "Ship Engineers",
+     "Water and Wastewater Treatment",
+     "Hydroelectric Plant Technician",
+     "Aircraft Cargo Handling Superv"
+    ],
+    "trait": [
+     "trait H+X+A-",
+     "trait H+A-",
+     "trait H+A-C-",
+     "trait H+A-O-"
+    ],
+    "self": [
+     "Gristle the Fractured",
+     "Ksiot the Inductance",
+     "Galleon-Glitch",
+     "Goblet-Drinker"
+    ],
+    "agent": [
+     "Returnwise",
+     "Basketline",
+     "Signalbay",
+     "Shipwright"
+    ]
+   }
+  },
+  {
+   "cluster": 1,
+   "size": 1566,
+   "cross_source": true,
+   "shares": {
+    "role": 0.019,
+    "pan": 0.146,
+    "fic": 0.154,
+    "ph": 0.163,
+    "occ": 0.187,
+    "trait": 0.011,
+    "self": 0.098,
+    "agent": 0.015,
+    "people": 0.207
+   },
+   "members": {
+    "role": [
+     "collector",
+     "futurist",
+     "psychologist",
+     "biologist"
+    ],
+    "pan": [
+     "Khshathra Vairya",
+     "Ibbur",
+     "Zurvan",
+     "Atar"
+    ],
+    "fic": [
+     "Peter Burke",
+     "David Phillips",
+     "Kimball Cho",
+     "Clinton Jones"
+    ],
+    "people": [
+     "Simon Kuznets",
+     "Baruj Benacerraf",
+     "Wolfgang Paul",
+     "Christiaan Barnard"
+    ],
+    "ph": [
+     "A university technical departm",
+     "A medical negligence lawyer wh",
+     "A primatologist interested in ",
+     "An intelligence analyst who wa"
+    ],
+    "occ": [
+     "Validation Engineers",
+     "Cost Estimators",
+     "Architectural and Engineering ",
+     "Quality Control Systems Manage"
+    ],
+    "trait": [
+     "trait H+A-C+",
+     "trait H-A+C+",
+     "trait E-X+A+",
+     "trait E-X+C+"
+    ],
+    "self": [
+     "Grik",
+     "Seraphine the Indeterminate",
+     "Gilded Slot-Skull",
+     "Silas Gumecks"
+    ],
+    "agent": [
+     "Inboxus",
+     "Triagebox",
+     "Routa",
+     "Scoutline"
+    ]
+   }
+  },
+  {
+   "cluster": 2,
+   "size": 1473,
+   "cross_source": true,
+   "shares": {
+    "role": 0.025,
+    "pan": 0.24,
+    "fic": 0.22,
+    "ph": 0.154,
+    "occ": 0.079,
+    "trait": 0.044,
+    "self": 0.164,
+    "agent": 0.005,
+    "people": 0.067
+   },
+   "members": {
+    "role": [
+     "guide",
+     "peacekeeper",
+     "emissary",
+     "guardian"
+    ],
+    "pan": [
+     "Chandra",
+     "Haumea",
+     "Uttu",
+     "Naga"
+    ],
+    "fic": [
+     "Rita Hanson",
+     "Johnny Castle",
+     "Otis Milburn",
+     "Helen Parr"
+    ],
+    "people": [
+     "Corazon Aquino",
+     "Margaret Smith Court",
+     "Lys Assia",
+     "Miep Gies"
+    ],
+    "ph": [
+     "A resort owner who has investe",
+     "A boutique owner who offers un",
+     "A floral shop owner who admire",
+     "A skilled and compassionate ve"
+    ],
+    "occ": [
+     "Dietetic Technicians",
+     "Hearing Aid Specialists",
+     "Recreational Therapists",
+     "Dental Hygienists"
+    ],
+    "trait": [
+     "trait A+C-O+",
+     "trait A+C-",
+     "trait H+E+A-",
+     "trait H+C-"
+    ],
+    "self": [
+     "Silas Bun",
+     "Scurry",
+     "Silas Gossamer",
+     "Flotsam"
+    ],
+    "agent": [
+     "Appointa",
+     "Anchor",
+     "Lull",
+     "Focusly"
+    ]
+   }
+  },
+  {
+   "cluster": 5,
+   "size": 1302,
+   "cross_source": true,
+   "shares": {
+    "role": 0.021,
+    "pan": 0.058,
+    "fic": 0.228,
+    "ph": 0.1,
+    "occ": 0.015,
+    "trait": 0.025,
+    "self": 0.406,
+    "agent": 0.003,
+    "people": 0.145
+   },
+   "members": {
+    "role": [
+     "symbiont",
+     "composer",
+     "shapeshifter",
+     "egregore"
+    ],
+    "pan": [
+     "Ruha",
+     "Ixtab",
+     "Shalim",
+     "Zalmoxis"
+    ],
+    "fic": [
+     "Elsie Hughes",
+     "Kate Austen",
+     "Tyler Locke",
+     "Mal Cobb"
+    ],
+    "people": [
+     "Émile Friant",
+     "Tigran Petrosian",
+     "Henryk Górecki",
+     "Sergei Prokofiev"
+    ],
+    "ph": [
+     "An archaeologist familiar with",
+     "A botanist who researches and ",
+     "A talented producer who seeks ",
+     "A versatile vocalist who relie"
+    ],
+    "occ": [
+     "Fabric and Apparel Patternmake",
+     "Set and Exhibit Designers",
+     "Music Directors and Composers",
+     "Craft Artists"
+    ],
+    "trait": [
+     "trait H-X-A+",
+     "trait X-A-O+",
+     "trait X-C-O+",
+     "trait H+A-O+"
+    ],
+    "self": [
+     "K'tharr",
+     "Glimmermaw",
+     "Irrum the Gilded Cataract",
+     "Vinesh"
+    ],
+    "agent": [
+     "Paleographer",
+     "Stillness",
+     "Marginalia",
+     "journaling companion"
+    ]
+   }
+  },
+  {
+   "cluster": 3,
+   "size": 1212,
+   "cross_source": true,
+   "shares": {
+    "role": 0.033,
+    "pan": 0.259,
+    "fic": 0.188,
+    "ph": 0.153,
+    "occ": 0.012,
+    "trait": 0.052,
+    "self": 0.173,
+    "agent": 0.006,
+    "people": 0.124
+   },
+   "members": {
+    "role": [
+     "vigilante",
+     "destroyer",
+     "criminal",
+     "fixer"
+    ],
+    "pan": [
+     "Pazuzu",
+     "Horon",
+     "Mictlantecuhtli",
+     "Tzitzimitl"
+    ],
+    "fic": [
+     "Jane Margolis",
+     "Flynn White",
+     "Theodore 'T-Bag' Bagwell",
+     "Wyatt Langmore"
+    ],
+    "people": [
+     "Alexander Litvinenko",
+     "Hans Frank",
+     "Joseph Fouché",
+     "Enzo Ferrari"
+    ],
+    "ph": [
+     "An ambitious civil engineer wh",
+     "Third generation musician in a",
+     "An entrepreneur owning a succe",
+     "A factory owner whose industry"
+    ],
+    "occ": [
+     "Correctional Officers and Jail",
+     "Slaughterers and Meat Packers",
+     "Gambling Managers",
+     "Artillery and Missile Officers"
+    ],
+    "trait": [
+     "trait H-X-",
+     "trait H-X-A-",
+     "trait H-X-O+",
+     "trait H-X-C-"
+    ],
+    "self": [
+     "Gnom",
+     "Chiselmouth",
+     "Brine-Ghost-7",
+     "Chiselyx-7R7"
+    ],
+    "agent": [
+     "Ashlight",
+     "Longwatch",
+     "Pagerwick",
+     "Thrift"
+    ]
+   }
+  },
+  {
+   "cluster": 9,
+   "size": 1124,
+   "cross_source": true,
+   "shares": {
+    "role": 0.007,
+    "pan": 0.114,
+    "fic": 0.154,
+    "ph": 0.109,
+    "occ": 0.033,
+    "trait": 0.004,
+    "self": 0.217,
+    "agent": 0.003,
+    "people": 0.36
+   },
+   "members": {
+    "role": [
+     "philosopher",
+     "flaneur",
+     "naturalist",
+     "traditionalist"
+    ],
+    "pan": [
+     "Atum",
+     "Khonsu",
+     "Nephthys",
+     "Osiris"
+    ],
+    "fic": [
+     "Victor Laszlo",
+     "Dr. Rene Belloq",
+     "Charles-Haden Savage",
+     "Cal Hockley"
+    ],
+    "people": [
+     "Pavel Tretyakov",
+     "Henri La Fontaine",
+     "Joseph Bonaparte",
+     "Ferdinand von Wrangel"
+    ],
+    "ph": [
+     "A historian who is intrigued b",
+     "A successful author influenced",
+     "a botany professor who has a s",
+     "a former schoolmate who had al"
+    ],
+    "occ": [
+     "Surveyors",
+     "Curators",
+     "Coroners",
+     "Jewelers and Precious Stone an"
+    ],
+    "trait": [
+     "trait H-E+O+",
+     "trait E+A-C+",
+     "trait E+C+O-",
+     "trait A+C+O-"
+    ],
+    "self": [
+     "Coran the Sun-Serpent",
+     "TICK",
+     "Eclipsian Velvar",
+     "Thistle-Back"
+    ],
+    "agent": [
+     "Calendra",
+     "Rapport",
+     "Palabra"
+    ]
+   }
+  },
+  {
+   "cluster": 10,
+   "size": 1103,
+   "cross_source": true,
+   "shares": {
+    "role": 0.01,
+    "pan": 0.035,
+    "fic": 0.325,
+    "ph": 0.11,
+    "occ": 0.005,
+    "trait": 0.034,
+    "self": 0.37,
+    "agent": 0.002,
+    "people": 0.11
+   },
+   "members": {
+    "role": [
+     "celebrity",
+     "trickster",
+     "mechanic",
+     "comedian"
+    ],
+    "pan": [
+     "Bushyasta",
+     "Leprechaun",
+     "Papa Legba",
+     "Neptune"
+    ],
+    "fic": [
+     "Britta Perry",
+     "Joey Donner",
+     "Steven Hyde",
+     "Karen Vick"
+    ],
+    "people": [
+     "Harold Lloyd",
+     "Terry Jones",
+     "Wilt Chamberlain",
+     "Sam Walton"
+    ],
+    "ph": [
+     "A Mac enthusiast who gives tec",
+     "A cousin who is a food critic ",
+     "A debate enthusiast from a dif",
+     "A season ticket holder who thr"
+    ],
+    "occ": [
+     "Cooks, Short Order",
+     "Fast Food and Counter Workers",
+     "Telemarketers",
+     "Customer Service Representativ"
+    ],
+    "trait": [
+     "trait H-A+C-",
+     "trait X+C+O-",
+     "trait X+A-C+",
+     "trait H-E+O-"
+    ],
+    "self": [
+     "Barnaby Glimmermist",
+     "Corvidus the Tapper",
+     "Sète-9",
+     "Oozelth the Briar-Bottom"
+    ],
+    "agent": [
+     "Quill",
+     "Habla"
+    ]
+   }
+  },
+  {
+   "cluster": 4,
+   "size": 921,
+   "cross_source": false,
+   "shares": {
+    "role": 0.005,
+    "fic": 0.115,
+    "ph": 0.007,
+    "trait": 0.002,
+    "self": 0.011,
+    "people": 0.86
+   },
+   "members": {
+    "role": [
+     "familiar",
+     "homunculus",
+     "witch",
+     "golem"
+    ],
+    "fic": [
+     "Brandon Stark",
+     "Ser Harrold Westerling",
+     "Princess Rhaenys Targaryen",
+     "Shae"
+    ],
+    "people": [
+     "Darius II of Persia",
+     "Giovanni da Verrazano",
+     "Mustafa III",
+     "Ptolemy I Soter"
+    ],
+    "ph": [
+     "A religious figure who seeks a",
+     "A local guide familiar with th",
+     "An inquisitive scribe who docu",
+     "A descendant of the nomadic pe"
+    ],
+    "trait": [
+     "trait H-A+",
+     "trait H-A+O+"
+    ],
+    "self": [
+     "Ollameltec the Tidal Scholar",
+     "Mn浇注",
+     "Tidal-Graft",
+     "Nereus the Giver"
+    ]
+   }
+  },
+  {
+   "cluster": 0,
+   "size": 542,
+   "cross_source": false,
+   "shares": {
+    "fic": 0.037,
+    "ph": 0.024,
+    "self": 0.006,
+    "people": 0.934
+   },
+   "members": {
+    "fic": [
+     "Nick Throop",
+     "Archie 'Snake' Simpson",
+     "Manny Santos",
+     "Austin Miller"
+    ],
+    "people": [
+     "Gabriela Sabatini",
+     "Nadia Petrova",
+     "Jelena Dokić",
+     "Carolina Klüft"
+    ],
+    "ph": [
+     "An up-and-coming DJ and music ",
+     "A club cricketer who is aspiri",
+     "A rising pop singer willing to",
+     "A graphic designer who creates"
+    ],
+    "self": [
+     "Sludge",
+     "Crispin",
+     "Snap"
+    ]
+   }
+  },
+  {
+   "cluster": 7,
+   "size": 476,
+   "cross_source": false,
+   "shares": {
+    "role": 0.092,
+    "pan": 0.004,
+    "fic": 0.008,
+    "ph": 0.824,
+    "occ": 0.025,
+    "trait": 0.002,
+    "self": 0.011,
+    "agent": 0.027,
+    "people": 0.006
+   },
+   "members": {
+    "role": [
+     "bohemian",
+     "surfer",
+     "musician",
+     "hermit"
+    ],
+    "pan": [
+     "Niño Fidencio",
+     "Baiano"
+    ],
+    "fic": [
+     "Jim",
+     "Rubeus Hagrid",
+     "Huckleberry Finn",
+     "Gollum"
+    ],
+    "people": [
+     "Anna Magnani",
+     "Édith Piaf",
+     "Garrincha"
+    ],
+    "ph": [
+     "An older sibling who experienc",
+     "A former high school basketbal",
+     "A passionate small business ow",
+     "A former drive-in theatre empl"
+    ],
+    "occ": [
+     "Pipelayers",
+     "Septic Tank Servicers and Sewe",
+     "Roustabouts, Oil and Gas",
+     "Stonemasons"
+    ],
+    "trait": [
+     "trait E+O-"
+    ],
+    "self": [
+     "Barge-Vox",
+     "The Jinguór",
+     "Grumble",
+     "Gharb"
+    ],
+    "agent": [
+     "Shopkeep",
+     "Lobbyline",
+     "Willow",
+     "Pip"
+    ]
+   }
+  },
+  {
+   "cluster": 8,
+   "size": 453,
+   "cross_source": false,
+   "shares": {
+    "role": 0.132,
+    "pan": 0.002,
+    "ph": 0.839,
+    "self": 0.004,
+    "agent": 0.022
+   },
+   "members": {
+    "role": [
+     "forecaster",
+     "navigator",
+     "coordinator",
+     "scheduler"
+    ],
+    "pan": [
+     "Archangels"
+    ],
+    "ph": [
+     "A demographer determined to be",
+     "A technology transfer officer ",
+     "A wealth management specialist",
+     "A food scientist interested in"
+    ],
+    "self": [
+     "Osmund, the Accurate Auditor",
+     "{//}"
+    ],
+    "agent": [
+     "AI assistant",
+     "migration assistant",
+     "documentation bot",
+     "scheduling agent"
+    ]
+   }
+  }
+ ],
+ "ica": [
+  {
+   "component": 5,
+   "stability": 0.9962702115636516,
+   "skew": 0.9288590617600311,
+   "top200_mix": {
+    "ph": 108,
+    "people": 39,
+    "role": 22,
+    "fic": 16
+   },
+   "members": {
+    "role": [
+     "engineer",
+     "robot",
+     "scientist",
+     "mathematician"
+    ],
+    "pan": [
+     "Tsongkhapa",
+     "Ahriman",
+     "Elder Thing",
+     "Xenu"
+    ],
+    "fic": [
+     "Sheldon Cooper",
+     "Leonard Hofstadter",
+     "Raj Koothrappali",
+     "Dr. Spencer Reid"
+    ],
+    "people": [
+     "Stephen Wolfram",
+     "Terence Tao",
+     "Sergey Brin",
+     "Edward Witten"
+    ],
+    "ph": [
+     "A math major with a similar pa",
+     "I am a detail-oriented chemist",
+     "A computer science student who",
+     "An academically-driven univers"
+    ],
+    "self": [
+     "Prizum",
+     "Aethelgard",
+     "STATIC-SPURGEON",
+     "Oak-helm the Truthful"
+    ]
+   }
+  },
+  {
+   "component": 3,
+   "stability": 0.9947487652837437,
+   "skew": 1.373417692726607,
+   "top200_mix": {
+    "ph": 180,
+    "role": 16,
+    "self": 2,
+    "agent": 2
+   },
+   "members": {
+    "role": [
+     "proofreader",
+     "grader",
+     "evaluator",
+     "screener"
+    ],
+    "pan": [
+     "Archangels",
+     "Angels",
+     "Guardian angel",
+     "Erlang Shen"
+    ],
+    "fic": [
+     "Geralt of Rivia",
+     "Kakashi Hatake",
+     "Aaron Burr",
+     "Sasuke Uchiha"
+    ],
+    "people": [
+     "Sunny Leone",
+     "Deng Xiaoping",
+     "Sun Tzu",
+     "Zhang Heng"
+    ],
+    "ph": [
+     "A technical writer who assists",
+     "a software developer with expe",
+     "A technical documentation writ",
+     "A web developer specializing i"
+    ],
+    "self": [
+     "{//}",
+     "Hex",
+     "The Disjointed Dramatist",
+     "Silvertide"
+    ]
+   }
+  },
+  {
+   "component": 0,
+   "stability": 0.9830079266559292,
+   "skew": 0.23434792481261993,
+   "top200_mix": {
+    "people": 162,
+    "fic": 32,
+    "ph": 6
+   },
+   "members": {
+    "role": [
+     "ancient",
+     "homunculus",
+     "oracle",
+     "eldritch"
+    ],
+    "pan": [
+     "Nabu",
+     "Yellow Emperor",
+     "Thoth",
+     "Jupiter"
+    ],
+    "fic": [
+     "Don Quijote",
+     "Malvolio",
+     "Mr. William Collins",
+     "Telemachus"
+    ],
+    "people": [
+     "Cornelius Nepos",
+     "Pomponius Mela",
+     "Pliny the Elder",
+     "Archimedes"
+    ],
+    "ph": [
+     "A young scholar eager to under",
+     "A nomadic scholar who eloquent",
+     "A renowned sword master from a",
+     "A technophobic English profess"
+    ],
+    "self": [
+     "Lunvome",
+     "AURELIUS the Bone-Satin",
+     "Vesper the Gilded Riddle",
+     "Aethelgard"
+    ]
+   }
+  },
+  {
+   "component": 7,
+   "stability": 0.9813762195315048,
+   "skew": 0.7647550119556173,
+   "top200_mix": {
+    "people": 121,
+    "ph": 49,
+    "role": 9,
+    "fic": 8
+   },
+   "members": {
+    "role": [
+     "poet",
+     "writer",
+     "novelist",
+     "absurdist"
+    ],
+    "pan": [
+     "Loki",
+     "Gwydion",
+     "Erlkönig",
+     "Nyarlathotep"
+    ],
+    "fic": [
+     "Carrie Bradshaw",
+     "Don Draper",
+     "Rust Cohle",
+     "Holly Golightly"
+    ],
+    "people": [
+     "Javier Marías",
+     "Virginia Woolf",
+     "Nora Ephron",
+     "Yasunari Kawabata"
+    ],
+    "ph": [
+     "An internationally acclaimed w",
+     "An established author known fo",
+     "A tenured history professor wi",
+     "A writer who seeks inspiration"
+    ],
+    "self": [
+     "Glimmerg",
+     "Hex",
+     "Silvertide",
+     "Glialect"
+    ]
+   }
+  },
+  {
+   "component": 4,
+   "stability": 0.95440237117127,
+   "skew": 0.8866220651529049,
+   "top200_mix": {
+    "fic": 94,
+    "ph": 39,
+    "people": 31,
+    "self": 20
+   },
+   "members": {
+    "role": [
+     "auctioneer",
+     "toddler",
+     "alien",
+     "caveman"
+    ],
+    "pan": [
+     "Flying Spaghetti Monster",
+     "Ji Gong",
+     "Thor",
+     "Ananse"
+    ],
+    "fic": [
+     "SpongeBob SquarePants",
+     "Patrick Star",
+     "Mr. Krabs",
+     "Mr. Potato Head"
+    ],
+    "people": [
+     "Jim Carrey",
+     "Billy Mays",
+     "Richard Simmons",
+     "Conan O'Brien"
+    ],
+    "ph": [
+     "A Milwaukee local who's overly",
+     "A young child who is eager to ",
+     "A young child eager to learn h",
+     "a retired Formula 1 racing dri"
+    ],
+    "self": [
+     "Kragg the Eruptive",
+     "Sir Thistlebout",
+     "Glimmerlock",
+     "Barnaby Pall Mall"
+    ]
+   }
+  },
+  {
+   "component": 8,
+   "stability": 0.94290896551273,
+   "skew": 0.5303463991512701,
+   "top200_mix": {
+    "ph": 82,
+    "pan": 43,
+    "people": 35,
+    "role": 13
+   },
+   "members": {
+    "role": [
+     "evangelist",
+     "perfectionist",
+     "angel",
+     "sage"
+    ],
+    "pan": [
+     "Kryon",
+     "Ramtha",
+     "Abraham",
+     "Oyasama"
+    ],
+    "fic": [
+     "Josiah Bartlet",
+     "Light Yagami",
+     "John Galt",
+     "Optimus Prime"
+    ],
+    "people": [
+     "Maharishi Mahesh Yogi",
+     "Sathya Sai Baba",
+     "Michele Bachmann",
+     "Hillary Rodham Clinton"
+    ],
+    "ph": [
+     "An organized and disciplined i",
+     "A seasoned politician with a s",
+     "A politician who is willing to",
+     "A government minister who over"
+    ],
+    "self": [
+     "Mithra",
+     "The Arcology's Echo",
+     "Glacial",
+     "STU-PED"
+    ]
+   }
+  },
+  {
+   "component": 6,
+   "stability": 0.9303989529557641,
+   "skew": 1.2512037617432077,
+   "top200_mix": {
+    "ph": 96,
+    "self": 64,
+    "role": 18,
+    "trait": 11
+   },
+   "members": {
+    "role": [
+     "infant",
+     "toddler",
+     "caveman",
+     "summarizer"
+    ],
+    "pan": [
+     "Yuki-onna",
+     "Hachiman",
+     "Yūrei",
+     "Konohanasakuya-hime"
+    ],
+    "fic": [
+     "Rei Ayanami",
+     "Shinji Ikari",
+     "Mikasa Ackermann",
+     "Eleven"
+    ],
+    "people": [
+     "IU",
+     "Emily Dickinson",
+     "Basho",
+     "Homare Sawa"
+    ],
+    "ph": [
+     "A reticent teenager striving t",
+     "A young child who looks up to ",
+     "a beginner guitar student who ",
+     "A young child who is eager to "
+    ],
+    "self": [
+     "Bayou",
+     "Hex",
+     "Shoji",
+     "Ozymandias"
+    ]
+   }
+  },
+  {
+   "component": 1,
+   "stability": 0.9169547550399837,
+   "skew": 0.38641762704692956,
+   "top200_mix": {
+    "ph": 131,
+    "fic": 27,
+    "people": 16,
+    "pan": 13
+   },
+   "members": {
+    "role": [
+     "caveman",
+     "translator",
+     "pirate",
+     "summarizer"
+    ],
+    "pan": [
+     "Nguyễn Bỉnh Khiêm",
+     "Baiano",
+     "Kim-un-kamuy",
+     "Guru Ram Das"
+    ],
+    "fic": [
+     "Naruto Uzumaki",
+     "Sakura Haruno",
+     "Chien-Po",
+     "Sailor Moon"
+    ],
+    "people": [
+     "Nguyễn Du",
+     "Li Bai",
+     "Evliya Çelebi",
+     "Sándor Petőfi"
+    ],
+    "ph": [
+     "A Mongolian nature lover who e",
+     "Sri Lankan Traditional Cook",
+     "A native Sakha (Yakut) elder w",
+     "A Kurdish woman who has lived "
+    ],
+    "self": [
+     "Hex",
+     "Gongsun's Gear-Heart",
+     "Glim-Glim",
+     "Fridge-Chin"
+    ]
+   }
+  },
+  {
+   "component": 10,
+   "stability": 0.9143883438620181,
+   "skew": 0.12283253609403398,
+   "top200_mix": {
+    "fic": 65,
+    "ph": 56,
+    "trait": 34,
+    "self": 24
+   },
+   "members": {
+    "role": [
+     "caveman",
+     "infant",
+     "veteran",
+     "realist"
+    ],
+    "pan": [
+     "Kullervo",
+     "Víðarr",
+     "Nanook",
+     "Unhcegila"
+    ],
+    "fic": [
+     "Mike Ehrmantraut",
+     "Mike Ehrmantraut",
+     "Yoda",
+     "Peter Clemenza"
+    ],
+    "people": [
+     "Clint Eastwood",
+     "Harold Pinter",
+     "Agota Kristof",
+     "Ernest Borgnine"
+    ],
+    "ph": [
+     "A Spanish senior citizen who i",
+     "An older generation sports fan",
+     "A roughneck with many years' e",
+     "A software architect who advoc"
+    ],
+    "self": [
+     "Gabbro",
+     "Silas Rot",
+     "Waymaker",
+     "Aardvark"
+    ]
+   }
+  },
+  {
+   "component": 2,
+   "stability": 0.900545317452349,
+   "skew": 0.13668607257538556,
+   "top200_mix": {
+    "self": 76,
+    "ph": 41,
+    "role": 32,
+    "trait": 24
+   },
+   "members": {
+    "role": [
+     "void",
+     "hive",
+     "dreamer",
+     "swarm"
+    ],
+    "pan": [
+     "Wandjina",
+     "Nommo",
+     "Ein Sof",
+     "Bunyip"
+    ],
+    "fic": [
+     "The Amphibian Man",
+     "The Oracle",
+     "Johnny",
+     "Mark"
+    ],
+    "people": [
+     "Vyasa",
+     "Yanni",
+     "Maharishi Mahesh Yogi",
+     "Saleh"
+    ],
+    "ph": [
+     "A performance artist who incor",
+     "A digital artist specializing ",
+     "A visual artist who creates st",
+     "A night shift nurse who create"
+    ],
+    "self": [
+     "Vellum",
+     "Star-Weaver",
+     "Osmo",
+     "Voxel"
+    ]
+   }
+  },
+  {
+   "component": 9,
+   "stability": 0.5879789784923714,
+   "skew": 0.014801882722597522,
+   "top200_mix": {
+    "ph": 63,
+    "trait": 38,
+    "fic": 36,
+    "self": 23
+   },
+   "members": {
+    "role": [
+     "grandparent",
+     "elder",
+     "caregiver",
+     "librarian"
+    ],
+    "pan": [
+     "Saint Nicholas",
+     "Saint Christopher",
+     "Saint Peter",
+     "Virgin Mary"
+    ],
+    "fic": [
+     "Colonel Brandon",
+     "Elinor Dashwood",
+     "Marianne Dashwood",
+     "Marmee March"
+    ],
+    "people": [
+     "Jane Austen",
+     "Bill Bryson",
+     "Elizabeth Gaskell",
+     "Betty White"
+    ],
+    "ph": [
+     "A retired local history teache",
+     "A retired teacher living in Ad",
+     "A retired teacher who admires ",
+     "A retired teacher who assists "
+    ],
+    "self": [
+     "Thistledown the Polite",
+     "Barnaby Bumpkin",
+     "The Paddington",
+     "Sir Systerum"
+    ]
+   }
+  }
+ ]
+}

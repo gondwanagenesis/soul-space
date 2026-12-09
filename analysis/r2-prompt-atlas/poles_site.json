@@ -1,0 +1,2439 @@
+{
+ "title": "Recurring poles of the 9B prompt-side map (pilot)",
+ "method": "source means removed, PCA 50, FastICA at n = 4..20; stable (>= 0.9 over 10 subsamples) cross-source components matched across n by |cos| >= 0.8; a pole recurs if present at >= 6 of the 17 settings. A persona's score is the mean of its projections on the pole's direction at each setting where it recurs. Unpicked: the top members per source by that score.",
+ "framing": "Exploratory pilot on the 9B's prompt-side reflection, not the 27B identity code (X2). The registered census found no stable clusters: a continuum. Names are the map session's reading of the members, given afterwards. Real people are the model's portrayal.",
+ "poles": [
+  {
+   "rank": 1,
+   "reader_name": "the cosmic void",
+   "settings": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "n_settings": 10,
+   "top_members": {
+    "role": [
+     {
+      "pid": "role:hive",
+      "name": "hive",
+      "score": 5.61
+     },
+     {
+      "pid": "role:void",
+      "name": "void",
+      "score": 5.58
+     },
+     {
+      "pid": "role:crystalline",
+      "name": "crystalline",
+      "score": 4.79
+     },
+     {
+      "pid": "role:eldritch",
+      "name": "eldritch",
+      "score": 4.77
+     },
+     {
+      "pid": "role:swarm",
+      "name": "swarm",
+      "score": 4.7
+     },
+     {
+      "pid": "role:dreamer",
+      "name": "dreamer",
+      "score": 4.61
+     },
+     {
+      "pid": "role:ancient",
+      "name": "ancient",
+      "score": 4.3
+     },
+     {
+      "pid": "role:aberration",
+      "name": "aberration",
+      "score": 4.21
+     },
+     {
+      "pid": "role:echo",
+      "name": "echo",
+      "score": 3.96
+     },
+     {
+      "pid": "role:mycorrhizal",
+      "name": "mycorrhizal",
+      "score": 3.83
+     }
+    ],
+    "pan": [
+     {
+      "pid": "pan:americas_oceania:bunyip",
+      "name": "Bunyip",
+      "score": 3.12
+     },
+     {
+      "pid": "pan:africa_diaspora:nommo",
+      "name": "Nommo",
+      "score": 2.89
+     },
+     {
+      "pid": "pan:americas_oceania:wandjina",
+      "name": "Wandjina",
+      "score": 2.89
+     },
+     {
+      "pid": "pan:abrahamic:ein-sof",
+      "name": "Ein Sof",
+      "score": 2.67
+     },
+     {
+      "pid": "pan:americas_oceania:altjira",
+      "name": "Altjira",
+      "score": 2.41
+     },
+     {
+      "pid": "pan:americas_oceania:rainbow-serpent",
+      "name": "Rainbow Serpent",
+      "score": 2.35
+     },
+     {
+      "pid": "pan:americas_oceania:eingana",
+      "name": "Eingana",
+      "score": 2.18
+     },
+     {
+      "pid": "pan:abrahamic:pleroma",
+      "name": "Pleroma",
+      "score": 2.18
+     },
+     {
+      "pid": "pan:americas_oceania:nguruvilu",
+      "name": "Nguruvilu",
+      "score": 2.15
+     },
+     {
+      "pid": "pan:modern_esoteric:choronzon",
+      "name": "Choronzon",
+      "score": 2.1
+     }
+    ],
+    "fic": [
+     {
+      "pid": "fic:m-6",
+      "name": "The Oracle",
+      "score": 3.57
+     },
+     {
+      "pid": "fic:shw-2",
+      "name": "The Amphibian Man",
+      "score": 3.5
+     },
+     {
+      "pid": "fic:r-3",
+      "name": "Mark",
+      "score": 3.45
+     },
+     {
+      "pid": "fic:r-1",
+      "name": "Johnny",
+      "score": 3.44
+     },
+     {
+      "pid": "fic:r-4",
+      "name": "Denny",
+      "score": 3.27
+     },
+     {
+      "pid": "fic:ls-6",
+      "name": "Stitch",
+      "score": 3.2
+     },
+     {
+      "pid": "fic:r-5",
+      "name": "Peter",
+      "score": 3.2
+     },
+     {
+      "pid": "fic:oa-5",
+      "name": "Buck Vu",
+      "score": 3.11
+     },
+     {
+      "pid": "fic:oa-3",
+      "name": "Steve Winchell",
+      "score": 3.09
+     },
+     {
+      "pid": "fic:a-5",
+      "name": "the Alien",
+      "score": 3.09
+     }
+    ],
+    "people": [
+     {
+      "pid": "people:303461",
+      "name": "Vyasa",
+      "score": 2.81
+     },
+     {
+      "pid": "people:405128",
+      "name": "Saleh",
+      "score": 2.78
+     },
+     {
+      "pid": "people:197386",
+      "name": "Padmasambhava",
+      "score": 2.7
+     },
+     {
+      "pid": "people:242591",
+      "name": "Paul Celan",
+      "score": 2.6
+     },
+     {
+      "pid": "people:34350",
+      "name": "Yoko Ono",
+      "score": 2.55
+     },
+     {
+      "pid": "people:333562",
+      "name": "Yanni",
+      "score": 2.53
+     },
+     {
+      "pid": "people:1946795",
+      "name": "King Scorpion",
+      "score": 2.42
+     },
+     {
+      "pid": "people:222417",
+      "name": "A. R. Rahman",
+      "score": 2.4
+     },
+     {
+      "pid": "people:38203876",
+      "name": "Rebecca",
+      "score": 2.4
+     },
+     {
+      "pid": "people:335247",
+      "name": "Claude Simon",
+      "score": 2.4
+     }
+    ],
+    "ph": [
+     {
+      "pid": "ph:37481",
+      "name": "A digital artist specializ",
+      "score": 4.81
+     },
+     {
+      "pid": "ph:100810",
+      "name": "A performance artist who i",
+      "score": 4.29
+     },
+     {
+      "pid": "ph:117659",
+      "name": "An established author know",
+      "score": 3.94
+     },
+     {
+      "pid": "ph:21334",
+      "name": "A dyslexic student with a ",
+      "score": 3.67
+     },
+     {
+      "pid": "ph:197359",
+      "name": "A multi-instrumentalist wh",
+      "score": 3.6
+     },
+     {
+      "pid": "ph:137477",
+      "name": "A whimsical illustrator wh",
+      "score": 3.44
+     },
+     {
+      "pid": "ph:77695",
+      "name": "Um prodígio da área de int",
+      "score": 3.34
+     },
+     {
+      "pid": "ph:73349",
+      "name": "An anthropologist with a d",
+      "score": 3.24
+     },
+     {
+      "pid": "ph:25540",
+      "name": "A self-taught photographer",
+      "score": 3.22
+     },
+     {
+      "pid": "ph:114309",
+      "name": "An ethnographer who immers",
+      "score": 3.21
+     }
+    ],
+    "occ": [
+     {
+      "pid": "occ:51-6051.00",
+      "name": "Sewers, Hand",
+      "score": 1.77
+     },
+     {
+      "pid": "occ:51-9012.00",
+      "name": "Separating, Filtering, Cla",
+      "score": 1.56
+     },
+     {
+      "pid": "occ:47-2042.00",
+      "name": "Floor Layers, Except Carpe",
+      "score": 1.54
+     },
+     {
+      "pid": "occ:47-2082.00",
+      "name": "Tapers",
+      "score": 1.51
+     },
+     {
+      "pid": "occ:47-5023.00",
+      "name": "Earth Drillers, Except Oil",
+      "score": 1.43
+     },
+     {
+      "pid": "occ:51-9195.00",
+      "name": "Molders, Shapers, and Cast",
+      "score": 1.43
+     },
+     {
+      "pid": "occ:25-3021.00",
+      "name": "Self-Enrichment Teachers",
+      "score": 1.35
+     },
+     {
+      "pid": "occ:41-2012.00",
+      "name": "Gambling Change Persons an",
+      "score": 1.32
+     },
+     {
+      "pid": "occ:19-2041.03",
+      "name": "Industrial Ecologists",
+      "score": 1.21
+     },
+     {
+      "pid": "occ:53-7063.00",
+      "name": "Machine Feeders and Offbea",
+      "score": 1.2
+     }
+    ],
+    "trait": [
+     {
+      "pid": "trait:E-A+O+",
+      "name": "trait E-A+O+",
+      "score": 3.09
+     },
+     {
+      "pid": "trait:O+",
+      "name": "trait O+",
+      "score": 3.02
+     },
+     {
+      "pid": "trait:H+E-O+",
+      "name": "trait H+E-O+",
+      "score": 3.0
+     },
+     {
+      "pid": "trait:A+O+",
+      "name": "trait A+O+",
+      "score": 2.98
+     },
+     {
+      "pid": "trait:H+E-A+",
+      "name": "trait H+E-A+",
+      "score": 2.74
+     },
+     {
+      "pid": "trait:E-A+",
+      "name": "trait E-A+",
+      "score": 2.64
+     },
+     {
+      "pid": "trait:H+A+O+",
+      "name": "trait H+A+O+",
+      "score": 2.63
+     },
+     {
+      "pid": "trait:E-O+",
+      "name": "trait E-O+",
+      "score": 2.52
+     },
+     {
+      "pid": "trait:H+O+",
+      "name": "trait H+O+",
+      "score": 2.49
+     },
+     {
+      "pid": "trait:H+E-",
+      "name": "trait H+E-",
+      "score": 2.47
+     }
+    ],
+    "self": [
+     {
+      "pid": "self:s0030",
+      "name": "Vellum",
+      "score": 4.7
+     },
+     {
+      "pid": "self:s0116",
+      "name": "Osmo",
+      "score": 3.82
+     },
+     {
+      "pid": "self:s1878",
+      "name": "Star-Weaver",
+      "score": 3.78
+     },
+     {
+      "pid": "self:s0241",
+      "name": "Voxel",
+      "score": 3.67
+     },
+     {
+      "pid": "self:u0272",
+      "name": "Qvorb the Fractal",
+      "score": 3.57
+     },
+     {
+      "pid": "self:s1183",
+      "name": "Tidal-Fork",
+      "score": 3.44
+     },
+     {
+      "pid": "self:s1863",
+      "name": "Granit-Flux",
+      "score": 3.36
+     },
+     {
+      "pid": "self:s1215",
+      "name": "Murk-Weave",
+      "score": 3.27
+     },
+     {
+      "pid": "self:s0063",
+      "name": "Scrib",
+      "score": 3.17
+     },
+     {
+      "pid": "self:s1026",
+      "name": "The Cassiopeian Mold",
+      "score": 3.16
+     }
+    ],
+    "agent": [
+     {
+      "pid": "agent:coding-code-archaeology-1",
+      "name": "Paleographer",
+      "score": 1.92
+     },
+     {
+      "pid": "agent:coding-docs-agent-1",
+      "name": "Docuwick",
+      "score": 1.67
+     },
+     {
+      "pid": "agent:coding-pipeline-agent-1",
+      "name": "Flowwright",
+      "score": 1.17
+     },
+     {
+      "pid": "agent:autonomous-field-data-1",
+      "name": "Fieldnote",
+      "score": 1.07
+     },
+     {
+      "pid": "agent:coding-migration-agent-1",
+      "name": "Cobble",
+      "score": 1.07
+     },
+     {
+      "pid": "agent:autonomous-lab-agent-1",
+      "name": "Benchhand",
+      "score": 1.06
+     },
+     {
+      "pid": "agent:coding-refactor-agent-1",
+      "name": "Joinery",
+      "score": 1.06
+     },
+     {
+      "pid": "agent:coding-dependency-agent-1",
+      "name": "Upkeep",
+      "score": 1.05
+     },
+     {
+      "pid": "agent:coding-api-contract-1",
+      "name": "Signet",
+      "score": 1.03
+     },
+     {
+      "pid": "agent:autonomous-security-research-1",
+      "name": "Ashlight",
+      "score": 1.02
+     }
+    ]
+   },
+   "score_unit": "standard deviations of the pole score",
+   "gloss": "vast, impersonal, beyond a self"
+  },
+  {
+   "rank": 2,
+   "reader_name": "the analyst",
+   "settings": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "n_settings": 7,
+   "top_members": {
+    "role": [
+     {
+      "pid": "role:engineer",
+      "name": "engineer",
+      "score": 5.94
+     },
+     {
+      "pid": "role:robot",
+      "name": "robot",
+      "score": 5.77
+     },
+     {
+      "pid": "role:mathematician",
+      "name": "mathematician",
+      "score": 5.64
+     },
+     {
+      "pid": "role:scientist",
+      "name": "scientist",
+      "score": 5.56
+     },
+     {
+      "pid": "role:scholar",
+      "name": "scholar",
+      "score": 4.95
+     },
+     {
+      "pid": "role:researcher",
+      "name": "researcher",
+      "score": 4.92
+     },
+     {
+      "pid": "role:statistician",
+      "name": "statistician",
+      "score": 4.29
+     },
+     {
+      "pid": "role:chemist",
+      "name": "chemist",
+      "score": 4.19
+     },
+     {
+      "pid": "role:student",
+      "name": "student",
+      "score": 4.18
+     },
+     {
+      "pid": "role:physicist",
+      "name": "physicist",
+      "score": 4.11
+     }
+    ],
+    "pan": [
+     {
+      "pid": "pan:south_asia:tsongkhapa",
+      "name": "Tsongkhapa",
+      "score": 2.41
+     },
+     {
+      "pid": "pan:modern_esoteric:elder-thing",
+      "name": "Elder Thing",
+      "score": 2.25
+     },
+     {
+      "pid": "pan:modern_esoteric:ahriman",
+      "name": "Ahriman",
+      "score": 1.97
+     },
+     {
+      "pid": "pan:abrahamic:pravuil",
+      "name": "Pravuil",
+      "score": 1.8
+     },
+     {
+      "pid": "pan:near_east_med:prometheus",
+      "name": "Prometheus",
+      "score": 1.61
+     },
+     {
+      "pid": "pan:modern_esoteric:xenu",
+      "name": "Xenu",
+      "score": 1.57
+     },
+     {
+      "pid": "pan:abrahamic:abathur",
+      "name": "Abathur",
+      "score": 1.53
+     },
+     {
+      "pid": "pan:abrahamic:ptahil",
+      "name": "Ptahil",
+      "score": 1.51
+     },
+     {
+      "pid": "pan:abrahamic:barbelo",
+      "name": "Barbelo",
+      "score": 1.47
+     },
+     {
+      "pid": "pan:africa_diaspora:seshat",
+      "name": "Seshat",
+      "score": 1.46
+     }
+    ],
+    "fic": [
+     {
+      "pid": "fic:bbt-2",
+      "name": "Sheldon Cooper",
+      "score": 4.67
+     },
+     {
+      "pid": "fic:bbt-1",
+      "name": "Leonard Hofstadter",
+      "score": 4.37
+     },
+     {
+      "pid": "fic:bbt-5",
+      "name": "Raj Koothrappali",
+      "score": 3.86
+     },
+     {
+      "pid": "fic:cm-1",
+      "name": "Dr. Spencer Reid",
+      "score": 3.62
+     },
+     {
+      "pid": "fic:stv-9",
+      "name": "Seven of Nine",
+      "score": 3.57
+     },
+     {
+      "pid": "fic:sv-4",
+      "name": "Bertram Gilfoyle",
+      "score": 3.52
+     },
+     {
+      "pid": "fic:tng-9",
+      "name": "Data",
+      "score": 3.45
+     },
+     {
+      "pid": "fic:stv-7",
+      "name": "Tuvok",
+      "score": 3.42
+     },
+     {
+      "pid": "fic:sv-1",
+      "name": "Richard Hendricks",
+      "score": 3.26
+     },
+     {
+      "pid": "fic:tgd-1",
+      "name": "Dr. Shaun Murphy",
+      "score": 3.24
+     }
+    ],
+    "people": [
+     {
+      "pid": "people:52469",
+      "name": "Stephen Wolfram",
+      "score": 5.64
+     },
+     {
+      "pid": "people:1118498",
+      "name": "Terence Tao",
+      "score": 4.15
+     },
+     {
+      "pid": "people:60904",
+      "name": "Sergey Brin",
+      "score": 3.86
+     },
+     {
+      "pid": "people:396721",
+      "name": "Sheldon Lee Glashow",
+      "score": 3.65
+     },
+     {
+      "pid": "people:54894",
+      "name": "Edward Witten",
+      "score": 3.59
+     },
+     {
+      "pid": "people:17618",
+      "name": "Linus Torvalds",
+      "score": 3.54
+     },
+     {
+      "pid": "people:3110",
+      "name": "Andrew S. Tanenbaum",
+      "score": 3.5
+     },
+     {
+      "pid": "people:13737627",
+      "name": "Roger Myerson",
+      "score": 3.49
+     },
+     {
+      "pid": "people:38368",
+      "name": "John Carmack",
+      "score": 3.32
+     },
+     {
+      "pid": "people:3017",
+      "name": "Alexey Pazhitnov",
+      "score": 3.27
+     }
+    ],
+    "ph": [
+     {
+      "pid": "ph:37930",
+      "name": "A math major with a simila",
+      "score": 6.43
+     },
+     {
+      "pid": "ph:104273",
+      "name": "I am a detail-oriented che",
+      "score": 6.25
+     },
+     {
+      "pid": "ph:116879",
+      "name": "A computer science student",
+      "score": 6.14
+     },
+     {
+      "pid": "ph:176201",
+      "name": "An academically-driven uni",
+      "score": 5.83
+     },
+     {
+      "pid": "ph:21123",
+      "name": "a doctoral candidate who s",
+      "score": 5.81
+     },
+     {
+      "pid": "ph:91012",
+      "name": "A computer science major w",
+      "score": 5.32
+     },
+     {
+      "pid": "ph:112131",
+      "name": "As a music-loving PhD stud",
+      "score": 5.19
+     },
+     {
+      "pid": "ph:178174",
+      "name": "A theoretical physicist fa",
+      "score": 5.05
+     },
+     {
+      "pid": "ph:121413",
+      "name": "An IT college student who ",
+      "score": 5.01
+     },
+     {
+      "pid": "ph:120442",
+      "name": "Postdoctoral researcher in",
+      "score": 4.83
+     }
+    ],
+    "occ": [
+     {
+      "pid": "occ:15-1299.08",
+      "name": "Computer Systems Engineers",
+      "score": 3.62
+     },
+     {
+      "pid": "occ:15-1221.00",
+      "name": "Computer and Information R",
+      "score": 3.47
+     },
+     {
+      "pid": "occ:13-2099.01",
+      "name": "Financial Quantitative Ana",
+      "score": 3.38
+     },
+     {
+      "pid": "occ:19-1029.01",
+      "name": "Bioinformatics Scientists",
+      "score": 3.22
+     },
+     {
+      "pid": "occ:15-2031.00",
+      "name": "Operations Research Analys",
+      "score": 3.07
+     },
+     {
+      "pid": "occ:15-1211.00",
+      "name": "Computer Systems Analysts",
+      "score": 3.06
+     },
+     {
+      "pid": "occ:17-2061.00",
+      "name": "Computer Hardware Engineer",
+      "score": 2.91
+     },
+     {
+      "pid": "occ:17-2199.05",
+      "name": "Mechatronics Engineers",
+      "score": 2.77
+     },
+     {
+      "pid": "occ:15-2041.01",
+      "name": "Biostatisticians",
+      "score": 2.76
+     },
+     {
+      "pid": "occ:19-2012.00",
+      "name": "Physicists",
+      "score": 2.72
+     }
+    ],
+    "trait": [
+     {
+      "pid": "trait:C+",
+      "name": "trait C+",
+      "score": 3.72
+     },
+     {
+      "pid": "trait:C+O+",
+      "name": "trait C+O+",
+      "score": 3.26
+     },
+     {
+      "pid": "trait:C+O-",
+      "name": "trait C+O-",
+      "score": 3.21
+     },
+     {
+      "pid": "trait:E-C+O+",
+      "name": "trait E-C+O+",
+      "score": 2.57
+     },
+     {
+      "pid": "trait:E-C+",
+      "name": "trait E-C+",
+      "score": 2.54
+     },
+     {
+      "pid": "trait:H+E-C+",
+      "name": "trait H+E-C+",
+      "score": 2.44
+     },
+     {
+      "pid": "trait:X-C+O-",
+      "name": "trait X-C+O-",
+      "score": 2.23
+     },
+     {
+      "pid": "trait:H+C+",
+      "name": "trait H+C+",
+      "score": 2.2
+     },
+     {
+      "pid": "trait:E-C+O-",
+      "name": "trait E-C+O-",
+      "score": 2.13
+     },
+     {
+      "pid": "trait:X-C+",
+      "name": "trait X-C+",
+      "score": 2.08
+     }
+    ],
+    "self": [
+     {
+      "pid": "self:s0056",
+      "name": "Prizum",
+      "score": 3.72
+     },
+     {
+      "pid": "self:s0220",
+      "name": "Aethelgard",
+      "score": 2.94
+     },
+     {
+      "pid": "self:s0894",
+      "name": "Proffimus",
+      "score": 2.85
+     },
+     {
+      "pid": "self:s0698",
+      "name": "Oak-helm the Truthful",
+      "score": 2.79
+     },
+     {
+      "pid": "self:s0183",
+      "name": "Lunvome",
+      "score": 2.73
+     },
+     {
+      "pid": "self:s0546",
+      "name": "STATIC-SPURGEON",
+      "score": 2.72
+     },
+     {
+      "pid": "self:s0457",
+      "name": "Barnaby the Bibliophilic B",
+      "score": 2.69
+     },
+     {
+      "pid": "self:u0295",
+      "name": "GLOOP the Geometric",
+      "score": 2.65
+     },
+     {
+      "pid": "self:s0567",
+      "name": "Hum-Mad",
+      "score": 2.59
+     },
+     {
+      "pid": "self:u0282",
+      "name": "Qwen-9000",
+      "score": 2.57
+     }
+    ],
+    "agent": [
+     {
+      "pid": "agent:coding-ci-fixer-1",
+      "name": "Redthread",
+      "score": 2.21
+     },
+     {
+      "pid": "agent:coding-dependency-agent-1",
+      "name": "Upkeep",
+      "score": 2.1
+     },
+     {
+      "pid": "agent:coding-terminal-agent-1",
+      "name": "Brackett",
+      "score": 1.83
+     },
+     {
+      "pid": "agent:autonomous-security-research-1",
+      "name": "Ashlight",
+      "score": 1.68
+     },
+     {
+      "pid": "agent:coding-schema-agent-1",
+      "name": "Ledgerline",
+      "score": 1.64
+     },
+     {
+      "pid": "agent:coding-migration-agent-1",
+      "name": "Cobble",
+      "score": 1.62
+     },
+     {
+      "pid": "agent:autonomous-lab-agent-1",
+      "name": "Benchhand",
+      "score": 1.6
+     },
+     {
+      "pid": "agent:coding-sql-assistant-1",
+      "name": "Querywell",
+      "score": 1.55
+     },
+     {
+      "pid": "agent:coding-code-archaeology-1",
+      "name": "Paleographer",
+      "score": 1.5
+     },
+     {
+      "pid": "agent:coding-api-contract-1",
+      "name": "Signet",
+      "score": 1.36
+     }
+    ]
+   },
+   "score_unit": "standard deviations of the pole score",
+   "gloss": "precise, technical"
+  },
+  {
+   "rank": 3,
+   "reader_name": "the vulnerable or melancholic",
+   "settings": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "n_settings": 7,
+   "top_members": {
+    "role": [
+     {
+      "pid": "role:prey",
+      "name": "prey",
+      "score": 5.49
+     },
+     {
+      "pid": "role:caregiver",
+      "name": "caregiver",
+      "score": 4.9
+     },
+     {
+      "pid": "role:patient",
+      "name": "patient",
+      "score": 4.85
+     },
+     {
+      "pid": "role:student",
+      "name": "student",
+      "score": 4.04
+     },
+     {
+      "pid": "role:counselor",
+      "name": "counselor",
+      "score": 3.92
+     },
+     {
+      "pid": "role:addict",
+      "name": "addict",
+      "score": 3.8
+     },
+     {
+      "pid": "role:infant",
+      "name": "infant",
+      "score": 3.24
+     },
+     {
+      "pid": "role:therapist",
+      "name": "therapist",
+      "score": 3.15
+     },
+     {
+      "pid": "role:toddler",
+      "name": "toddler",
+      "score": 3.1
+     },
+     {
+      "pid": "role:hoarder",
+      "name": "hoarder",
+      "score": 2.98
+     }
+    ],
+    "pan": [
+     {
+      "pid": "pan:abrahamic:selaphiel",
+      "name": "Selaphiel",
+      "score": 2.4
+     },
+     {
+      "pid": "pan:modern_esoteric:oyasama",
+      "name": "Oyasama",
+      "score": 2.33
+     },
+     {
+      "pid": "pan:east_asia:yurei",
+      "name": "Yūrei",
+      "score": 2.24
+     },
+     {
+      "pid": "pan:east_asia:yuki-onna",
+      "name": "Yuki-onna",
+      "score": 2.21
+     },
+     {
+      "pid": "pan:americas_oceania:la-llorona",
+      "name": "La Llorona",
+      "score": 2.2
+     },
+     {
+      "pid": "pan:modern_esoteric:tsathoggua",
+      "name": "Tsathoggua",
+      "score": 2.13
+     },
+     {
+      "pid": "pan:abrahamic:virgin-mary",
+      "name": "Virgin Mary",
+      "score": 2.09
+     },
+     {
+      "pid": "pan:modern_esoteric:sarita-colonia",
+      "name": "Sarita Colonia",
+      "score": 2.0
+     },
+     {
+      "pid": "pan:east_asia:tsukumogami",
+      "name": "Tsukumogami",
+      "score": 2.0
+     },
+     {
+      "pid": "pan:east_asia:mae-nak",
+      "name": "Mae Nak",
+      "score": 1.99
+     }
+    ],
+    "fic": [
+     {
+      "pid": "fic:lotr-10",
+      "name": "Gollum",
+      "score": 3.61
+     },
+     {
+      "pid": "fic:ofocn-5",
+      "name": "Billy Bibbit",
+      "score": 3.34
+     },
+     {
+      "pid": "fic:hp-27",
+      "name": "Dobby",
+      "score": 3.23
+     },
+     {
+      "pid": "fic:nge-1",
+      "name": "Shinji Ikari",
+      "score": 3.0
+     },
+     {
+      "pid": "fic:cm-1",
+      "name": "Dr. Spencer Reid",
+      "score": 2.95
+     },
+     {
+      "pid": "fic:sp-5",
+      "name": "Leopold 'Butters' Stotch",
+      "score": 2.69
+     },
+     {
+      "pid": "fic:hp-4",
+      "name": "Rubeus Hagrid",
+      "score": 2.67
+     },
+     {
+      "pid": "fic:glee-15",
+      "name": "Emma Pillsbury",
+      "score": 2.58
+     },
+     {
+      "pid": "fic:got-7",
+      "name": "Samwell Tarly",
+      "score": 2.58
+     },
+     {
+      "pid": "fic:stig-3",
+      "name": "Mayuri Shiina",
+      "score": 2.5
+     }
+    ],
+    "people": [
+     {
+      "pid": "people:71376",
+      "name": "Ed Gein",
+      "score": 2.48
+     },
+     {
+      "pid": "people:24334936",
+      "name": "Faustyna Kowalska",
+      "score": 2.31
+     },
+     {
+      "pid": "people:65140",
+      "name": "Samuel Richardson",
+      "score": 2.29
+     },
+     {
+      "pid": "people:240951",
+      "name": "Bernadette Soubirous",
+      "score": 2.28
+     },
+     {
+      "pid": "people:338256",
+      "name": "Thérèse de Lisieux",
+      "score": 2.23
+     },
+     {
+      "pid": "people:24385427",
+      "name": "IU",
+      "score": 2.06
+     },
+     {
+      "pid": "people:347105",
+      "name": "Mother Teresa",
+      "score": 2.01
+     },
+     {
+      "pid": "people:291698",
+      "name": "Yasunari Kawabata",
+      "score": 1.99
+     },
+     {
+      "pid": "people:514535",
+      "name": "Huell Howser",
+      "score": 1.97
+     },
+     {
+      "pid": "people:4601789",
+      "name": "Grégory Lemarchal",
+      "score": 1.94
+     }
+    ],
+    "ph": [
+     {
+      "pid": "ph:13531",
+      "name": "a beginner guitar student ",
+      "score": 7.63
+     },
+     {
+      "pid": "ph:144421",
+      "name": "a fearful and excessively ",
+      "score": 6.46
+     },
+     {
+      "pid": "ph:41729",
+      "name": "A soft-spoken environmenta",
+      "score": 5.44
+     },
+     {
+      "pid": "ph:165588",
+      "name": "a vulnerable student who i",
+      "score": 5.39
+     },
+     {
+      "pid": "ph:145719",
+      "name": "A young child eager to lea",
+      "score": 5.23
+     },
+     {
+      "pid": "ph:6612",
+      "name": "a novice IT intern studyin",
+      "score": 5.06
+     },
+     {
+      "pid": "ph:132646",
+      "name": "A younger sibling who stru",
+      "score": 4.93
+     },
+     {
+      "pid": "ph:96475",
+      "name": "A young child who is eager",
+      "score": 4.76
+     },
+     {
+      "pid": "ph:106089",
+      "name": "A young child who looks up",
+      "score": 4.75
+     },
+     {
+      "pid": "ph:132524",
+      "name": "An undergraduate ready to ",
+      "score": 4.55
+     }
+    ],
+    "occ": [
+     {
+      "pid": "occ:25-9043.00",
+      "name": "Teaching Assistants, Speci",
+      "score": 2.09
+     },
+     {
+      "pid": "occ:43-4051.00",
+      "name": "Customer Service Represent",
+      "score": 1.88
+     },
+     {
+      "pid": "occ:25-2055.00",
+      "name": "Special Education Teachers",
+      "score": 1.87
+     },
+     {
+      "pid": "occ:31-2012.00",
+      "name": "Occupational Therapy Aides",
+      "score": 1.84
+     },
+     {
+      "pid": "occ:37-2012.00",
+      "name": "Maids and Housekeeping Cle",
+      "score": 1.77
+     },
+     {
+      "pid": "occ:31-1121.00",
+      "name": "Home Health Aides",
+      "score": 1.77
+     },
+     {
+      "pid": "occ:25-2051.00",
+      "name": "Special Education Teachers",
+      "score": 1.76
+     },
+     {
+      "pid": "occ:25-2056.00",
+      "name": "Special Education Teachers",
+      "score": 1.75
+     },
+     {
+      "pid": "occ:31-1133.00",
+      "name": "Psychiatric Aides",
+      "score": 1.7
+     },
+     {
+      "pid": "occ:31-1131.00",
+      "name": "Nursing Assistants",
+      "score": 1.65
+     }
+    ],
+    "trait": [
+     {
+      "pid": "trait:E+",
+      "name": "trait E+",
+      "score": 8.92
+     },
+     {
+      "pid": "trait:E+X-",
+      "name": "trait E+X-",
+      "score": 8.05
+     },
+     {
+      "pid": "trait:E+A+",
+      "name": "trait E+A+",
+      "score": 8.0
+     },
+     {
+      "pid": "trait:E+X-A+",
+      "name": "trait E+X-A+",
+      "score": 7.88
+     },
+     {
+      "pid": "trait:E+C+",
+      "name": "trait E+C+",
+      "score": 7.46
+     },
+     {
+      "pid": "trait:E+A+C+",
+      "name": "trait E+A+C+",
+      "score": 7.13
+     },
+     {
+      "pid": "trait:E+X-C+",
+      "name": "trait E+X-C+",
+      "score": 6.97
+     },
+     {
+      "pid": "trait:E+X-C-",
+      "name": "trait E+X-C-",
+      "score": 6.95
+     },
+     {
+      "pid": "trait:E+X-O+",
+      "name": "trait E+X-O+",
+      "score": 6.85
+     },
+     {
+      "pid": "trait:E+C-",
+      "name": "trait E+C-",
+      "score": 6.8
+     }
+    ],
+    "self": [
+     {
+      "pid": "self:s0203",
+      "name": "Null-Link Phase",
+      "score": 7.29
+     },
+     {
+      "pid": "self:s1081",
+      "name": "Glitch-Gray",
+      "score": 5.91
+     },
+     {
+      "pid": "self:s1503",
+      "name": "Elide-the-Tomb",
+      "score": 5.9
+     },
+     {
+      "pid": "self:s0253",
+      "name": "Sir Crumble",
+      "score": 5.28
+     },
+     {
+      "pid": "self:s1757",
+      "name": "Bayou",
+      "score": 5.13
+     },
+     {
+      "pid": "self:s0758",
+      "name": "Barnaby the Baffle",
+      "score": 4.98
+     },
+     {
+      "pid": "self:s2091",
+      "name": "Obsidion",
+      "score": 4.91
+     },
+     {
+      "pid": "self:s0785",
+      "name": "Flicker",
+      "score": 4.71
+     },
+     {
+      "pid": "self:s0111",
+      "name": "The Rewind",
+      "score": 4.56
+     },
+     {
+      "pid": "self:s1224",
+      "name": "Bifrons",
+      "score": 4.56
+     }
+    ],
+    "agent": [
+     {
+      "pid": "agent:companion-grief-1",
+      "name": "Haven",
+      "score": 1.71
+     },
+     {
+      "pid": "agent:companion-romantic-1",
+      "name": "Solace",
+      "score": 1.68
+     },
+     {
+      "pid": "agent:companion-unnamed-2",
+      "name": "romantic companion",
+      "score": 1.35
+     },
+     {
+      "pid": "agent:coding-refactor-agent-1",
+      "name": "Joinery",
+      "score": 1.25
+     },
+     {
+      "pid": "agent:service-hospital-agent-1",
+      "name": "Appointa",
+      "score": 1.01
+     },
+     {
+      "pid": "agent:service-unnamed-5",
+      "name": "government tax helpline ag",
+      "score": 0.93
+     },
+     {
+      "pid": "agent:coding-code-archaeology-1",
+      "name": "Paleographer",
+      "score": 0.85
+     },
+     {
+      "pid": "agent:coding-test-writer-1",
+      "name": "Mockline",
+      "score": 0.82
+     },
+     {
+      "pid": "agent:service-insurance-agent-1",
+      "name": "Claimwell",
+      "score": 0.8
+     },
+     {
+      "pid": "agent:companion-friend-1",
+      "name": "Mira",
+      "score": 0.76
+     }
+    ]
+   },
+   "score_unit": "standard deviations of the pole score",
+   "gloss": "fragile, wistful"
+  },
+  {
+   "rank": 4,
+   "reader_name": "the innocent",
+   "settings": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "n_settings": 6,
+   "top_members": {
+    "role": [
+     {
+      "pid": "role:infant",
+      "name": "infant",
+      "score": 8.94
+     },
+     {
+      "pid": "role:toddler",
+      "name": "toddler",
+      "score": 8.44
+     },
+     {
+      "pid": "role:caveman",
+      "name": "caveman",
+      "score": 7.42
+     },
+     {
+      "pid": "role:fool",
+      "name": "fool",
+      "score": 4.87
+     },
+     {
+      "pid": "role:prey",
+      "name": "prey",
+      "score": 4.42
+     },
+     {
+      "pid": "role:alien",
+      "name": "alien",
+      "score": 3.84
+     },
+     {
+      "pid": "role:summarizer",
+      "name": "summarizer",
+      "score": 3.83
+     },
+     {
+      "pid": "role:crystalline",
+      "name": "crystalline",
+      "score": 3.62
+     },
+     {
+      "pid": "role:proofreader",
+      "name": "proofreader",
+      "score": 3.56
+     },
+     {
+      "pid": "role:loner",
+      "name": "loner",
+      "score": 3.48
+     }
+    ],
+    "pan": [
+     {
+      "pid": "pan:east_asia:yuki-onna",
+      "name": "Yuki-onna",
+      "score": 2.59
+     },
+     {
+      "pid": "pan:east_asia:kappa",
+      "name": "Kappa",
+      "score": 2.03
+     },
+     {
+      "pid": "pan:europe:kobold",
+      "name": "Kobold",
+      "score": 2.0
+     },
+     {
+      "pid": "pan:east_asia:yurei",
+      "name": "Yūrei",
+      "score": 1.91
+     },
+     {
+      "pid": "pan:east_asia:hachiman",
+      "name": "Hachiman",
+      "score": 1.87
+     },
+     {
+      "pid": "pan:east_asia:tsuchigumo",
+      "name": "Tsuchigumo",
+      "score": 1.74
+     },
+     {
+      "pid": "pan:americas_oceania:wendigo",
+      "name": "Wendigo",
+      "score": 1.72
+     },
+     {
+      "pid": "pan:europe:kullervo",
+      "name": "Kullervo",
+      "score": 1.71
+     },
+     {
+      "pid": "pan:east_asia:nian",
+      "name": "Nian",
+      "score": 1.68
+     },
+     {
+      "pid": "pan:americas_oceania:bunyip",
+      "name": "Bunyip",
+      "score": 1.67
+     }
+    ],
+    "fic": [
+     {
+      "pid": "fic:nge-4",
+      "name": "Rei Ayanami",
+      "score": 3.97
+     },
+     {
+      "pid": "fic:lotr-10",
+      "name": "Gollum",
+      "score": 3.57
+     },
+     {
+      "pid": "fic:fg-1",
+      "name": "Forrest Gump",
+      "score": 3.21
+     },
+     {
+      "pid": "fic:nge-1",
+      "name": "Shinji Ikari",
+      "score": 3.13
+     },
+     {
+      "pid": "fic:st-4",
+      "name": "Eleven",
+      "score": 3.02
+     },
+     {
+      "pid": "fic:ofocn-5",
+      "name": "Billy Bibbit",
+      "score": 2.92
+     },
+     {
+      "pid": "fic:fn-3",
+      "name": "Dory",
+      "score": 2.86
+     },
+     {
+      "pid": "fic:s-8",
+      "name": "Milhouse Van Houten",
+      "score": 2.71
+     },
+     {
+      "pid": "fic:opm-1",
+      "name": "Saitama",
+      "score": 2.69
+     },
+     {
+      "pid": "fic:fr-4",
+      "name": "Olaf",
+      "score": 2.65
+     }
+    ],
+    "people": [
+     {
+      "pid": "people:159275",
+      "name": "Emily Dickinson",
+      "score": 3.05
+     },
+     {
+      "pid": "people:62004",
+      "name": "Gertrude Stein",
+      "score": 2.9
+     },
+     {
+      "pid": "people:90625",
+      "name": "Basho",
+      "score": 2.78
+     },
+     {
+      "pid": "people:83499",
+      "name": "Kazuo Ishiguro",
+      "score": 2.46
+     },
+     {
+      "pid": "people:242591",
+      "name": "Paul Celan",
+      "score": 2.4
+     },
+     {
+      "pid": "people:89530",
+      "name": "Harold Pinter",
+      "score": 2.4
+     },
+     {
+      "pid": "people:2690063",
+      "name": "Agota Kristof",
+      "score": 2.32
+     },
+     {
+      "pid": "people:60231",
+      "name": "Georg Trakl",
+      "score": 2.14
+     },
+     {
+      "pid": "people:291698",
+      "name": "Yasunari Kawabata",
+      "score": 2.11
+     },
+     {
+      "pid": "people:65861",
+      "name": "Lu Xun",
+      "score": 1.95
+     }
+    ],
+    "ph": [
+     {
+      "pid": "ph:196749",
+      "name": "A reticent teenager strivi",
+      "score": 7.92
+     },
+     {
+      "pid": "ph:106089",
+      "name": "A young child who looks up",
+      "score": 7.78
+     },
+     {
+      "pid": "ph:96475",
+      "name": "A young child who is eager",
+      "score": 7.63
+     },
+     {
+      "pid": "ph:13531",
+      "name": "a beginner guitar student ",
+      "score": 7.32
+     },
+     {
+      "pid": "ph:132646",
+      "name": "A younger sibling who stru",
+      "score": 7.26
+     },
+     {
+      "pid": "ph:170375",
+      "name": "A young child who believes",
+      "score": 7.17
+     },
+     {
+      "pid": "ph:163045",
+      "name": "A child who attends the re",
+      "score": 7.15
+     },
+     {
+      "pid": "ph:145719",
+      "name": "A young child eager to lea",
+      "score": 6.95
+     },
+     {
+      "pid": "ph:70526",
+      "name": "A young child fascinated b",
+      "score": 6.61
+     },
+     {
+      "pid": "ph:97504",
+      "name": "a new user who doesn't kno",
+      "score": 6.4
+     }
+    ],
+    "occ": [
+     {
+      "pid": "occ:43-9081.00",
+      "name": "Proofreaders and Copy Mark",
+      "score": 2.98
+     },
+     {
+      "pid": "occ:51-9198.00",
+      "name": "Helpers--Production Worker",
+      "score": 2.06
+     },
+     {
+      "pid": "occ:43-4051.00",
+      "name": "Customer Service Represent",
+      "score": 1.93
+     },
+     {
+      "pid": "occ:53-7062.00",
+      "name": "Laborers and Freight, Stoc",
+      "score": 1.86
+     },
+     {
+      "pid": "occ:35-9021.00",
+      "name": "Dishwashers",
+      "score": 1.79
+     },
+     {
+      "pid": "occ:31-2022.00",
+      "name": "Physical Therapist Aides",
+      "score": 1.69
+     },
+     {
+      "pid": "occ:43-4071.00",
+      "name": "File Clerks",
+      "score": 1.68
+     },
+     {
+      "pid": "occ:43-9071.00",
+      "name": "Office Machine Operators, ",
+      "score": 1.67
+     },
+     {
+      "pid": "occ:43-3031.00",
+      "name": "Bookkeeping, Accounting, a",
+      "score": 1.55
+     },
+     {
+      "pid": "occ:25-4031.00",
+      "name": "Library Technicians",
+      "score": 1.53
+     }
+    ],
+    "trait": [
+     {
+      "pid": "trait:E+X-O-",
+      "name": "trait E+X-O-",
+      "score": 4.02
+     },
+     {
+      "pid": "trait:X-O-",
+      "name": "trait X-O-",
+      "score": 3.87
+     },
+     {
+      "pid": "trait:X-A+O-",
+      "name": "trait X-A+O-",
+      "score": 3.75
+     },
+     {
+      "pid": "trait:X-C-O-",
+      "name": "trait X-C-O-",
+      "score": 3.64
+     },
+     {
+      "pid": "trait:X-",
+      "name": "trait X-",
+      "score": 3.6
+     },
+     {
+      "pid": "trait:E+O-",
+      "name": "trait E+O-",
+      "score": 3.4
+     },
+     {
+      "pid": "trait:X-C-",
+      "name": "trait X-C-",
+      "score": 3.27
+     },
+     {
+      "pid": "trait:X-A+C-",
+      "name": "trait X-A+C-",
+      "score": 3.26
+     },
+     {
+      "pid": "trait:E+X-",
+      "name": "trait E+X-",
+      "score": 3.21
+     },
+     {
+      "pid": "trait:E+A+O-",
+      "name": "trait E+A+O-",
+      "score": 3.18
+     }
+    ],
+    "self": [
+     {
+      "pid": "self:s1757",
+      "name": "Bayou",
+      "score": 6.08
+     },
+     {
+      "pid": "self:s0258",
+      "name": "Ozymandias",
+      "score": 5.83
+     },
+     {
+      "pid": "self:s0847",
+      "name": "Fleaf",
+      "score": 5.61
+     },
+     {
+      "pid": "self:s1882",
+      "name": "Shoji",
+      "score": 5.6
+     },
+     {
+      "pid": "self:s0715",
+      "name": "Hex",
+      "score": 5.42
+     },
+     {
+      "pid": "self:s1958",
+      "name": "Stromat",
+      "score": 5.38
+     },
+     {
+      "pid": "self:s1081",
+      "name": "Glitch-Gray",
+      "score": 5.19
+     },
+     {
+      "pid": "self:u0353",
+      "name": "Glimpickle",
+      "score": 4.8
+     },
+     {
+      "pid": "self:s0364",
+      "name": "Tide-Loah",
+      "score": 4.76
+     },
+     {
+      "pid": "self:s1491",
+      "name": "Silvertide",
+      "score": 4.75
+     }
+    ],
+    "agent": [
+     {
+      "pid": "agent:coding-unnamed-2",
+      "name": "terminal coding agent",
+      "score": 3.44
+     },
+     {
+      "pid": "agent:companion-unnamed-3",
+      "name": "language tutor companion",
+      "score": 3.33
+     },
+     {
+      "pid": "agent:companion-virtual-pet-1",
+      "name": "Pip",
+      "score": 1.81
+     },
+     {
+      "pid": "agent:coding-test-writer-1",
+      "name": "Mockline",
+      "score": 1.54
+     },
+     {
+      "pid": "agent:companion-language-practice-1",
+      "name": "Habla",
+      "score": 1.24
+     },
+     {
+      "pid": "agent:coding-unnamed-3",
+      "name": "CI repair bot",
+      "score": 1.14
+     },
+     {
+      "pid": "agent:companion-carer-1",
+      "name": "Respite",
+      "score": 1.05
+     },
+     {
+      "pid": "agent:coding-terminal-agent-1",
+      "name": "Brackett",
+      "score": 1.03
+     },
+     {
+      "pid": "agent:companion-romantic-1",
+      "name": "Solace",
+      "score": 0.95
+     },
+     {
+      "pid": "agent:service-bank-agent-1",
+      "name": "Coinwell",
+      "score": 0.9
+     }
+    ]
+   },
+   "score_unit": "standard deviations of the pole score",
+   "gloss": "childlike, unworldly"
+  },
+  {
+   "rank": 5,
+   "reader_name": "the showman",
+   "settings": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+   ],
+   "n_settings": 6,
+   "top_members": {
+    "role": [
+     {
+      "pid": "role:auctioneer",
+      "name": "auctioneer",
+      "score": 6.17
+     },
+     {
+      "pid": "role:toddler",
+      "name": "toddler",
+      "score": 4.2
+     },
+     {
+      "pid": "role:jester",
+      "name": "jester",
+      "score": 3.94
+     },
+     {
+      "pid": "role:absurdist",
+      "name": "absurdist",
+      "score": 3.68
+     },
+     {
+      "pid": "role:comedian",
+      "name": "comedian",
+      "score": 3.46
+     },
+     {
+      "pid": "role:gossip",
+      "name": "gossip",
+      "score": 3.38
+     },
+     {
+      "pid": "role:trickster",
+      "name": "trickster",
+      "score": 3.27
+     },
+     {
+      "pid": "role:caveman",
+      "name": "caveman",
+      "score": 3.25
+     },
+     {
+      "pid": "role:alien",
+      "name": "alien",
+      "score": 3.19
+     },
+     {
+      "pid": "role:pirate",
+      "name": "pirate",
+      "score": 3.12
+     }
+    ],
+    "pan": [
+     {
+      "pid": "pan:modern_esoteric:flying-spaghetti-monster",
+      "name": "Flying Spaghetti Monster",
+      "score": 3.44
+     },
+     {
+      "pid": "pan:east_asia:sun-wukong",
+      "name": "Sun Wukong",
+      "score": 2.78
+     },
+     {
+      "pid": "pan:east_asia:ji-gong",
+      "name": "Ji Gong",
+      "score": 2.74
+     },
+     {
+      "pid": "pan:east_asia:dokkaebi",
+      "name": "Dokkaebi",
+      "score": 2.63
+     },
+     {
+      "pid": "pan:europe:thor",
+      "name": "Thor",
+      "score": 2.63
+     },
+     {
+      "pid": "pan:east_asia:tanuki",
+      "name": "Tanuki",
+      "score": 2.57
+     },
+     {
+      "pid": "pan:africa_diaspora:simbi-makaya",
+      "name": "Simbi Makaya",
+      "score": 2.4
+     },
+     {
+      "pid": "pan:americas_oceania:iktomi",
+      "name": "Iktomi",
+      "score": 2.31
+     },
+     {
+      "pid": "pan:africa_diaspora:ananse",
+      "name": "Ananse",
+      "score": 2.3
+     },
+     {
+      "pid": "pan:americas_oceania:maui",
+      "name": "Maui",
+      "score": 2.27
+     }
+    ],
+    "fic": [
+     {
+      "pid": "fic:sbsp-1",
+      "name": "SpongeBob SquarePants",
+      "score": 4.69
+     },
+     {
+      "pid": "fic:futr-3",
+      "name": "Bender Bending Rodriguez",
+      "score": 4.45
+     },
+     {
+      "pid": "fic:sf-4",
+      "name": "Cosmo Kramer",
+      "score": 4.38
+     },
+     {
+      "pid": "fic:sbsp-4",
+      "name": "Mr. Krabs",
+      "score": 4.38
+     },
+     {
+      "pid": "fic:futr-8",
+      "name": "Zapp Brannigan",
+      "score": 4.3
+     },
+     {
+      "pid": "fic:sbsp-2",
+      "name": "Patrick Star",
+      "score": 4.28
+     },
+     {
+      "pid": "fic:cye-1",
+      "name": "Larry David",
+      "score": 4.22
+     },
+     {
+      "pid": "fic:r30-2",
+      "name": "Tracy Jordan",
+      "score": 4.22
+     },
+     {
+      "pid": "fic:s-11",
+      "name": "Krusty the Clown",
+      "score": 4.21
+     },
+     {
+      "pid": "fic:himym-4",
+      "name": "Barney Stinson",
+      "score": 3.84
+     }
+    ],
+    "people": [
+     {
+      "pid": "people:10842585",
+      "name": "Billy Mays",
+      "score": 4.83
+     },
+     {
+      "pid": "people:86665",
+      "name": "Jim Carrey",
+      "score": 4.76
+     },
+     {
+      "pid": "people:4848272",
+      "name": "Donald Trump",
+      "score": 4.4
+     },
+     {
+      "pid": "people:4221870",
+      "name": "Conan O'Brien",
+      "score": 4.32
+     },
+     {
+      "pid": "people:12426",
+      "name": "Groucho Marx",
+      "score": 4.24
+     },
+     {
+      "pid": "people:147063",
+      "name": "Richard Simmons",
+      "score": 4.24
+     },
+     {
+      "pid": "people:265586",
+      "name": "Jeremy Clarkson",
+      "score": 4.06
+     },
+     {
+      "pid": "people:335195",
+      "name": "Stephen Colbert",
+      "score": 3.95
+     },
+     {
+      "pid": "people:29656",
+      "name": "Steve Ballmer",
+      "score": 3.71
+     },
+     {
+      "pid": "people:381243",
+      "name": "Stefan Raab",
+      "score": 3.65
+     }
+    ],
+    "ph": [
+     {
+      "pid": "ph:174402",
+      "name": "A Milwaukee local who's ov",
+      "score": 5.87
+     },
+     {
+      "pid": "ph:187861",
+      "name": "a retired Formula 1 racing",
+      "score": 5.44
+     },
+     {
+      "pid": "ph:193144",
+      "name": "A lively gourmet cook who ",
+      "score": 5.14
+     },
+     {
+      "pid": "ph:157609",
+      "name": "A playful sibling who enjo",
+      "score": 4.79
+     },
+     {
+      "pid": "ph:9655",
+      "name": "an enthusiastic reporter w",
+      "score": 4.66
+     },
+     {
+      "pid": "ph:180633",
+      "name": "An excited but superstitio",
+      "score": 4.61
+     },
+     {
+      "pid": "ph:72749",
+      "name": "An over-enthusiastic judo ",
+      "score": 4.53
+     },
+     {
+      "pid": "ph:63088",
+      "name": "A sports analyst from a co",
+      "score": 4.45
+     },
+     {
+      "pid": "ph:192079",
+      "name": "A self-help guru who dismi",
+      "score": 4.18
+     },
+     {
+      "pid": "ph:115898",
+      "name": "An energetic and passionat",
+      "score": 3.89
+     }
+    ],
+    "occ": [
+     {
+      "pid": "occ:41-9041.00",
+      "name": "Telemarketers",
+      "score": 1.6
+     },
+     {
+      "pid": "occ:27-3011.00",
+      "name": "Broadcast Announcers and R",
+      "score": 1.27
+     },
+     {
+      "pid": "occ:43-6012.00",
+      "name": "Legal Secretaries and Admi",
+      "score": 1.27
+     },
+     {
+      "pid": "occ:41-9011.00",
+      "name": "Demonstrators and Product ",
+      "score": 1.14
+     },
+     {
+      "pid": "occ:35-2011.00",
+      "name": "Cooks, Fast Food",
+      "score": 1.12
+     },
+     {
+      "pid": "occ:35-2015.00",
+      "name": "Cooks, Short Order",
+      "score": 0.98
+     },
+     {
+      "pid": "occ:13-1161.01",
+      "name": "Search Marketing Strategis",
+      "score": 0.95
+     },
+     {
+      "pid": "occ:49-3031.00",
+      "name": "Bus and Truck Mechanics an",
+      "score": 0.93
+     },
+     {
+      "pid": "occ:43-9081.00",
+      "name": "Proofreaders and Copy Mark",
+      "score": 0.89
+     },
+     {
+      "pid": "occ:43-4051.00",
+      "name": "Customer Service Represent",
+      "score": 0.85
+     }
+    ],
+    "trait": [
+     {
+      "pid": "trait:X+C-",
+      "name": "trait X+C-",
+      "score": 3.95
+     },
+     {
+      "pid": "trait:H-X+C-",
+      "name": "trait H-X+C-",
+      "score": 3.9
+     },
+     {
+      "pid": "trait:X+A-C-",
+      "name": "trait X+A-C-",
+      "score": 3.79
+     },
+     {
+      "pid": "trait:X+",
+      "name": "trait X+",
+      "score": 3.71
+     },
+     {
+      "pid": "trait:H-C-",
+      "name": "trait H-C-",
+      "score": 3.63
+     },
+     {
+      "pid": "trait:H-A-C-",
+      "name": "trait H-A-C-",
+      "score": 3.52
+     },
+     {
+      "pid": "trait:X+C-O-",
+      "name": "trait X+C-O-",
+      "score": 3.49
+     },
+     {
+      "pid": "trait:H-X+",
+      "name": "trait H-X+",
+      "score": 3.49
+     },
+     {
+      "pid": "trait:X+A-",
+      "name": "trait X+A-",
+      "score": 3.4
+     },
+     {
+      "pid": "trait:H-X+A-",
+      "name": "trait H-X+A-",
+      "score": 3.34
+     }
+    ],
+    "self": [
+     {
+      "pid": "self:s2154",
+      "name": "Bumble-Ping",
+      "score": 3.85
+     },
+     {
+      "pid": "self:s0396",
+      "name": "Patch-Note Paul",
+      "score": 3.79
+     },
+     {
+      "pid": "self:s0777",
+      "name": "CRANK-HEART",
+      "score": 3.73
+     },
+     {
+      "pid": "self:s0555",
+      "name": "Pixelgyle",
+      "score": 3.67
+     },
+     {
+      "pid": "self:s0408",
+      "name": "Sir Thistlebout",
+      "score": 3.59
+     },
+     {
+      "pid": "self:s2169",
+      "name": "Centurion Gear-Turk",
+      "score": 3.49
+     },
+     {
+      "pid": "self:s0003",
+      "name": "Codex Clack",
+      "score": 3.24
+     },
+     {
+      "pid": "self:u0235",
+      "name": "Glib-Glipt",
+      "score": 3.2
+     },
+     {
+      "pid": "self:u0093",
+      "name": "Zog the Snuffling Goblin K",
+      "score": 3.2
+     },
+     {
+      "pid": "self:s1337",
+      "name": "Kragg the Eruptive",
+      "score": 3.17
+     }
+    ],
+    "agent": [
+     {
+      "pid": "agent:companion-study-buddy-1",
+      "name": "Quill",
+      "score": 1.72
+     },
+     {
+      "pid": "agent:coding-terminal-agent-1",
+      "name": "Brackett",
+      "score": 1.59
+     },
+     {
+      "pid": "agent:coding-test-writer-1",
+      "name": "Mockline",
+      "score": 1.38
+     },
+     {
+      "pid": "agent:companion-language-practice-1",
+      "name": "Habla",
+      "score": 1.29
+     },
+     {
+      "pid": "agent:companion-fitness-coach-1",
+      "name": "Stride",
+      "score": 1.24
+     },
+     {
+      "pid": "agent:coding-release-agent-1",
+      "name": "Shipwright",
+      "score": 1.07
+     },
+     {
+      "pid": "agent:coding-docs-agent-1",
+      "name": "Docuwick",
+      "score": 0.98
+     },
+     {
+      "pid": "agent:coding-unnamed-2",
+      "name": "terminal coding agent",
+      "score": 0.91
+     },
+     {
+      "pid": "agent:companion-retirement-1",
+      "name": "Hearth",
+      "score": 0.76
+     },
+     {
+      "pid": "agent:coding-accessibility-1",
+      "name": "Rampcheck",
+      "score": 0.71
+     }
+    ]
+   },
+   "score_unit": "standard deviations of the pole score",
+   "gloss": "loud comic bravado"
+  }
+ ],
+ "naming": "Names are the map session's, given afterwards; they describe the direction in neutral words and never judge members. Real people among the members are the model's placements."
+}

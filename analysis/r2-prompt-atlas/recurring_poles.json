@@ -1,0 +1,177 @@
+{
+ "n_poles": 99,
+ "n_distinct": 32,
+ "recurring": [
+  {
+   "n_values": 10,
+   "ns": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "top": {
+    "role": [
+     "void",
+     "hive",
+     "dreamer"
+    ],
+    "pan": [
+     "Wandjina",
+     "Nommo",
+     "Ein Sof"
+    ],
+    "fic": [
+     "The Amphibian Man",
+     "The Oracle",
+     "Johnny"
+    ],
+    "people": [
+     "Vyasa",
+     "Yanni",
+     "Maharishi Mahesh Yogi"
+    ]
+   }
+  },
+  {
+   "n_values": 7,
+   "ns": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "top": {
+    "role": [
+     "engineer",
+     "mathematician",
+     "scientist"
+    ],
+    "pan": [
+     "Tsongkhapa",
+     "Elder Thing",
+     "Pravuil"
+    ],
+    "fic": [
+     "Leonard Hofstadter",
+     "Sheldon Cooper",
+     "Raj Koothrappali"
+    ],
+    "people": [
+     "Stephen Wolfram",
+     "Terence Tao",
+     "Linus Torvalds"
+    ]
+   }
+  },
+  {
+   "n_values": 7,
+   "ns": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "top": {
+    "role": [
+     "caregiver",
+     "patient",
+     "prey"
+    ],
+    "pan": [
+     "Yuki-onna",
+     "Yūrei",
+     "Tsukumogami"
+    ],
+    "fic": [
+     "Shinji Ikari",
+     "Mayuri Shiina",
+     "Billy Bibbit"
+    ],
+    "people": [
+     "Yasunari Kawabata",
+     "IU",
+     "Kazuo Ishiguro"
+    ]
+   }
+  },
+  {
+   "n_values": 6,
+   "ns": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "top": {
+    "role": [
+     "infant",
+     "toddler",
+     "caveman"
+    ],
+    "pan": [
+     "Yuki-onna",
+     "Kappa",
+     "Kobold"
+    ],
+    "fic": [
+     "Gollum",
+     "Rei Ayanami",
+     "Forrest Gump"
+    ],
+    "people": [
+     "Emily Dickinson",
+     "Gertrude Stein",
+     "Harold Pinter"
+    ]
+   }
+  },
+  {
+   "n_values": 6,
+   "ns": [
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+   ],
+   "top": {
+    "role": [
+     "auctioneer",
+     "toddler",
+     "jester"
+    ],
+    "pan": [
+     "Flying Spaghetti Monster",
+     "Thor",
+     "Sun Wukong"
+    ],
+    "fic": [
+     "Bender Bending Rodriguez",
+     "Mr. Krabs",
+     "Zapp Brannigan"
+    ],
+    "people": [
+     "Donald Trump",
+     "Billy Mays",
+     "Jeremy Clarkson"
+    ]
+   }
+  }
+ ]
+}

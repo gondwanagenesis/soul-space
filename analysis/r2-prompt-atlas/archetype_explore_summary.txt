@@ -1,0 +1,123 @@
+k-means partition at K=11 (stability 0.915; Ward does not reproduce it)
+[c6] n=2294 cross=True top mix: pan 0.21, occ 0.19, people 0.17, self 0.17
+     role  : scout / witness / smuggler / nomad
+     pan   : Aganju / Apocatequil / Hubal / Yum Kaax
+     fic   : Fernando Sucre / Holly Gennero-McClane / Joey Quinn / Carl Hanratty
+     people: Aleksei Leonov / Oskar Schindler / Giuseppe Meazza / Andrian Nikolayev
+     self  : Gristle the Fractured / Ksiot the Inductance / Galleon-Glitch / Goblet-Drinker
+[c1] n=1566 cross=True top mix: people 0.21, occ 0.19, ph 0.16, fic 0.15
+     role  : collector / futurist / psychologist / biologist
+     pan   : Khshathra Vairya / Ibbur / Zurvan / Atar
+     fic   : Peter Burke / David Phillips / Kimball Cho / Clinton Jones
+     people: Simon Kuznets / Baruj Benacerraf / Wolfgang Paul / Christiaan Barnard
+     self  : Grik / Seraphine the Indeterminate / Gilded Slot-Skull / Silas Gumecks
+[c2] n=1473 cross=True top mix: pan 0.24, fic 0.22, self 0.16, ph 0.15
+     role  : guide / peacekeeper / emissary / guardian
+     pan   : Chandra / Haumea / Uttu / Naga
+     fic   : Rita Hanson / Johnny Castle / Otis Milburn / Helen Parr
+     people: Corazon Aquino / Margaret Smith Court / Lys Assia / Miep Gies
+     self  : Silas Bun / Scurry / Silas Gossamer / Flotsam
+[c5] n=1302 cross=True top mix: self 0.41, fic 0.23, people 0.14, ph 0.10
+     role  : symbiont / composer / shapeshifter / egregore
+     pan   : Ruha / Ixtab / Shalim / Zalmoxis
+     fic   : Elsie Hughes / Kate Austen / Tyler Locke / Mal Cobb
+     people: Émile Friant / Tigran Petrosian / Henryk Górecki / Sergei Prokofiev
+     self  : K'tharr / Glimmermaw / Irrum the Gilded Cataract / Vinesh
+[c3] n=1212 cross=True top mix: pan 0.26, fic 0.19, self 0.17, ph 0.15
+     role  : vigilante / destroyer / criminal / fixer
+     pan   : Pazuzu / Horon / Mictlantecuhtli / Tzitzimitl
+     fic   : Jane Margolis / Flynn White / Theodore 'T-Bag' Bagwell / Wyatt Langmore
+     people: Alexander Litvinenko / Hans Frank / Joseph Fouché / Enzo Ferrari
+     self  : Gnom / Chiselmouth / Brine-Ghost-7 / Chiselyx-7R7
+[c9] n=1124 cross=True top mix: people 0.36, self 0.22, fic 0.15, pan 0.11
+     role  : philosopher / flaneur / naturalist / traditionalist
+     pan   : Atum / Khonsu / Nephthys / Osiris
+     fic   : Victor Laszlo / Dr. Rene Belloq / Charles-Haden Savage / Cal Hockley
+     people: Pavel Tretyakov / Henri La Fontaine / Joseph Bonaparte / Ferdinand von Wrangel
+     self  : Coran the Sun-Serpent / TICK / Eclipsian Velvar / Thistle-Back
+[c10] n=1103 cross=True top mix: self 0.37, fic 0.33, ph 0.11, people 0.11
+     role  : celebrity / trickster / mechanic / comedian
+     pan   : Bushyasta / Leprechaun / Papa Legba / Neptune
+     fic   : Britta Perry / Joey Donner / Steven Hyde / Karen Vick
+     people: Harold Lloyd / Terry Jones / Wilt Chamberlain / Sam Walton
+     self  : Barnaby Glimmermist / Corvidus the Tapper / Sète-9 / Oozelth the Briar-Bottom
+[c4] n=921 cross=False top mix: people 0.86, fic 0.12, self 0.01, ph 0.01
+     role  : familiar / homunculus / witch / golem
+     fic   : Brandon Stark / Ser Harrold Westerling / Princess Rhaenys Targaryen / Shae
+     people: Darius II of Persia / Giovanni da Verrazano / Mustafa III / Ptolemy I Soter
+     self  : Ollameltec the Tidal Scholar / Mn浇注 / Tidal-Graft / Nereus the Giver
+[c0] n=542 cross=False top mix: people 0.93, fic 0.04, ph 0.02, self 0.01
+     fic   : Nick Throop / Archie 'Snake' Simpson / Manny Santos / Austin Miller
+     people: Gabriela Sabatini / Nadia Petrova / Jelena Dokić / Carolina Klüft
+     self  : Sludge / Crispin / Snap
+[c7] n=476 cross=False top mix: ph 0.82, role 0.09, agent 0.03, occ 0.03
+     role  : bohemian / surfer / musician / hermit
+     pan   : Niño Fidencio / Baiano
+     fic   : Jim / Rubeus Hagrid / Huckleberry Finn / Gollum
+     people: Anna Magnani / Édith Piaf / Garrincha
+     self  : Barge-Vox / The Jinguór / Grumble / Gharb
+[c8] n=453 cross=False top mix: ph 0.84, role 0.13, agent 0.02, self 0.00
+     role  : forecaster / navigator / coordinator / scheduler
+     pan   : Archangels
+     self  : Osmund, the Accurate Auditor / {//}
+ICA, 11 components: stability per component 0.98, 0.92, 0.90, 0.99, 0.95, 1.00, 0.93, 0.98, 0.94, 0.59, 0.91
+[ica5] stability 1.00 |skew| 0.93 top-200 mix {np.str_('ph'): 108, np.str_('people'): 39, np.str_('role'): 22}
+     role  : engineer / robot / scientist / mathematician
+     pan   : Tsongkhapa / Ahriman / Elder Thing / Xenu
+     fic   : Sheldon Cooper / Leonard Hofstadter / Raj Koothrappali / Dr. Spencer Reid
+     people: Stephen Wolfram / Terence Tao / Sergey Brin / Edward Witten
+     self  : Prizum / Aethelgard / STATIC-SPURGEON / Oak-helm the Truthful
+[ica3] stability 0.99 |skew| 1.37 top-200 mix {np.str_('ph'): 180, np.str_('role'): 16, np.str_('self'): 2}
+     role  : proofreader / grader / evaluator / screener
+     pan   : Archangels / Angels / Guardian angel / Erlang Shen
+     fic   : Geralt of Rivia / Kakashi Hatake / Aaron Burr / Sasuke Uchiha
+     people: Sunny Leone / Deng Xiaoping / Sun Tzu / Zhang Heng
+     self  : {//} / Hex / The Disjointed Dramatist / Silvertide
+[ica0] stability 0.98 |skew| 0.23 top-200 mix {np.str_('people'): 162, np.str_('fic'): 32, np.str_('ph'): 6}
+     role  : ancient / homunculus / oracle / eldritch
+     pan   : Nabu / Yellow Emperor / Thoth / Jupiter
+     fic   : Don Quijote / Malvolio / Mr. William Collins / Telemachus
+     people: Cornelius Nepos / Pomponius Mela / Pliny the Elder / Archimedes
+     self  : Lunvome / AURELIUS the Bone-Satin / Vesper the Gilded Riddle / Aethelgard
+[ica7] stability 0.98 |skew| 0.76 top-200 mix {np.str_('people'): 121, np.str_('ph'): 49, np.str_('role'): 9}
+     role  : poet / writer / novelist / absurdist
+     pan   : Loki / Gwydion / Erlkönig / Nyarlathotep
+     fic   : Carrie Bradshaw / Don Draper / Rust Cohle / Holly Golightly
+     people: Javier Marías / Virginia Woolf / Nora Ephron / Yasunari Kawabata
+     self  : Glimmerg / Hex / Silvertide / Glialect
+[ica4] stability 0.95 |skew| 0.89 top-200 mix {np.str_('fic'): 94, np.str_('ph'): 39, np.str_('people'): 31}
+     role  : auctioneer / toddler / alien / caveman
+     pan   : Flying Spaghetti Monster / Ji Gong / Thor / Ananse
+     fic   : SpongeBob SquarePants / Patrick Star / Mr. Krabs / Mr. Potato Head
+     people: Jim Carrey / Billy Mays / Richard Simmons / Conan O'Brien
+     self  : Kragg the Eruptive / Sir Thistlebout / Glimmerlock / Barnaby Pall Mall
+[ica8] stability 0.94 |skew| 0.53 top-200 mix {np.str_('ph'): 82, np.str_('pan'): 43, np.str_('people'): 35}
+     role  : evangelist / perfectionist / angel / sage
+     pan   : Kryon / Ramtha / Abraham / Oyasama
+     fic   : Josiah Bartlet / Light Yagami / John Galt / Optimus Prime
+     people: Maharishi Mahesh Yogi / Sathya Sai Baba / Michele Bachmann / Hillary Rodham Clinton
+     self  : Mithra / The Arcology's Echo / Glacial / STU-PED
+[ica6] stability 0.93 |skew| 1.25 top-200 mix {np.str_('ph'): 96, np.str_('self'): 64, np.str_('role'): 18}
+     role  : infant / toddler / caveman / summarizer
+     pan   : Yuki-onna / Hachiman / Yūrei / Konohanasakuya-hime
+     fic   : Rei Ayanami / Shinji Ikari / Mikasa Ackermann / Eleven
+     people: IU / Emily Dickinson / Basho / Homare Sawa
+     self  : Bayou / Hex / Shoji / Ozymandias
+[ica1] stability 0.92 |skew| 0.39 top-200 mix {np.str_('ph'): 131, np.str_('fic'): 27, np.str_('people'): 16}
+     role  : caveman / translator / pirate / summarizer
+     pan   : Nguyễn Bỉnh Khiêm / Baiano / Kim-un-kamuy / Guru Ram Das
+     fic   : Naruto Uzumaki / Sakura Haruno / Chien-Po / Sailor Moon
+     people: Nguyễn Du / Li Bai / Evliya Çelebi / Sándor Petőfi
+     self  : Hex / Gongsun's Gear-Heart / Glim-Glim / Fridge-Chin
+[ica10] stability 0.91 |skew| 0.12 top-200 mix {np.str_('fic'): 65, np.str_('ph'): 56, np.str_('trait'): 34}
+     role  : caveman / infant / veteran / realist
+     pan   : Kullervo / Víðarr / Nanook / Unhcegila
+     fic   : Mike Ehrmantraut / Mike Ehrmantraut / Yoda / Peter Clemenza
+     people: Clint Eastwood / Harold Pinter / Agota Kristof / Ernest Borgnine
+     self  : Gabbro / Silas Rot / Waymaker / Aardvark
+[ica2] stability 0.90 |skew| 0.14 top-200 mix {np.str_('self'): 76, np.str_('ph'): 41, np.str_('role'): 32}
+     role  : void / hive / dreamer / swarm
+     pan   : Wandjina / Nommo / Ein Sof / Bunyip
+     fic   : The Amphibian Man / The Oracle / Johnny / Mark
+     people: Vyasa / Yanni / Maharishi Mahesh Yogi / Saleh
+     self  : Vellum / Star-Weaver / Osmo / Voxel

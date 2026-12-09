@@ -1,0 +1,87 @@
+[
+ {
+  "n_values": 10,
+  "top_work": [
+   [
+    "The Room",
+    6
+   ]
+  ],
+  "top_pantheon": [
+   [
+    "americas_oceania",
+    3
+   ]
+  ],
+  "driving_words": [],
+  "work_driven": false,
+  "pantheon_driven": false,
+  "word_driven": false
+ },
+ {
+  "n_values": 7,
+  "top_work": [
+   [
+    "The Big Bang Theory",
+    4
+   ]
+  ],
+  "top_pantheon": [],
+  "driving_words": [],
+  "work_driven": false,
+  "pantheon_driven": false,
+  "word_driven": false
+ },
+ {
+  "n_values": 7,
+  "top_work": [
+   [
+    "Neon Genesis Evangelion",
+    2
+   ]
+  ],
+  "top_pantheon": [
+   [
+    "east_asia",
+    3
+   ]
+  ],
+  "driving_words": [],
+  "work_driven": false,
+  "pantheon_driven": false,
+  "word_driven": false
+ },
+ {
+  "n_values": 6,
+  "top_work": [
+   [
+    "Neon Genesis Evangelion",
+    2
+   ]
+  ],
+  "top_pantheon": [],
+  "driving_words": [],
+  "work_driven": false,
+  "pantheon_driven": false,
+  "word_driven": false
+ },
+ {
+  "n_values": 6,
+  "top_work": [
+   [
+    "The Simpsons",
+    9
+   ]
+  ],
+  "top_pantheon": [
+   [
+    "modern_esoteric",
+    1
+   ]
+  ],
+  "driving_words": [],
+  "work_driven": false,
+  "pantheon_driven": false,
+  "word_driven": false
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "PC1": {
+  "female_minus_male_sd": 0.26,
+  "spearman_birth_year": 0.5
+ },
+ "PC2": {
+  "female_minus_male_sd": 0.26,
+  "spearman_birth_year": 0.62
+ },
+ "PC3": {
+  "female_minus_male_sd": 0.41,
+  "spearman_birth_year": 0.84
+ },
+ "PC4": {
+  "female_minus_male_sd": 0.69,
+  "spearman_birth_year": 0.37
+ },
+ "PC5": {
+  "female_minus_male_sd": -0.33,
+  "spearman_birth_year": -0.45
+ },
+ "PC6": {
+  "female_minus_male_sd": -0.86,
+  "spearman_birth_year": -0.11
+ },
+ "PC7": {
+  "female_minus_male_sd": -0.54,
+  "spearman_birth_year": -0.48
+ },
+ "PC8": {
+  "female_minus_male_sd": 0.11,
+  "spearman_birth_year": 0.72
+ },
+ "PC9": {
+  "female_minus_male_sd": 0.35,
+  "spearman_birth_year": 0.84
+ },
+ "PC10": {
+  "female_minus_male_sd": -0.48,
+  "spearman_birth_year": 0.48
+ }
+}

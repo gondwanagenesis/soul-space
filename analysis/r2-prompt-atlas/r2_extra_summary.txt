@@ -1,0 +1,86 @@
+[1] pan n=1727: top1 by k 1:0.001, 2:0.001, 3:0.004, 5:0.008, 8:0.015, 12:0.018, 20:0.030, 32:0.035, 50:0.039, 64:0.043, 100:0.045, 128:0.045, 200:0.047, 256:0.049, 384:0.049, 512:0.049 | full 0.048 | best embedding 0.041 | first k beating it 64 | first k at half of full 20
+[1] people n=2983: top1 by k 1:0.000, 2:0.001, 3:0.001, 5:0.003, 8:0.008, 12:0.015, 20:0.023, 32:0.035, 50:0.045, 64:0.053, 100:0.060, 128:0.068, 200:0.070, 256:0.071, 384:0.072, 512:0.072 | full 0.074 | best embedding 0.038 | first k beating it 50 | first k at half of full 50
+[1] fic n=2125: top1 by k 1:0.001, 2:0.003, 3:0.004, 5:0.017, 8:0.039, 12:0.065, 20:0.096, 32:0.119, 50:0.138, 64:0.148, 100:0.154, 128:0.159, 200:0.164, 256:0.165, 384:0.165, 512:0.165 | full 0.165 | best embedding 0.159 | first k beating it 200 | first k at half of full 20
+[2] self: 2582 rows, 2197 distinct names; top names: Glimmer 142, Vellum 30, Gristle 19, Gloop 11, Gossamer 10, Glitch 8, Barnaby 7, Vex 7, Glim 7, Silt 6, Aethelgard 6, Vesper 6
+    c7 n=333 (271 distinct) words: vellum, drifts, translucent, lost, dreams, forgotten, through | names: Vellum 30; Voxel 5; Glip 5; Glorp 4 | PCs: PC2 -1.82, PC9 +1.34, PC6 -0.71
+    c8 n=293 (269 distinct) words: own, living, spirit, only, through, sentient, forgotten | names: Vex 7; Silt 6; Glimmer-Strider 5; VORTEX 3 | PCs: PC2 -1.80, PC9 +1.20, PC1 -0.72
+    c1 n=292 (269 distinct) words: rusted, like, brass, while, own, spirit, living | names: Glim 7; Aethelgard 6; Quill 6; Oubliette 3 | PCs: PC2 -1.58, PC6 +1.00, PC1 -0.92
+    c10 n=286 (272 distinct) words: gilded, clockwork, dreams, time, brass, living, forgotten | names: Vesper 6; Kaelum 4; Kip 2; Elara 2 | PCs: PC2 -1.56, PC1 -0.81, PC9 +0.79
+    c5 n=270 (113 distinct) words: glimmer, pocket, sized, liquid, drifts, trapped, sentient | names: Glimmer 142; Gossamer 10; Glimmerwick 5; Gavel 2 | PCs: PC8 -1.41, PC2 -1.34, PC1 -1.10
+    c3 n=265 (221 distinct) words: gristle, barnaby, believes, refuses, sentient, only, while | names: Gristle 19; Barnaby 7; Crumb 6; Grotto 4 | PCs: PC2 -1.27, PC1 -1.04, PC6 +1.02
+    c12 n=248 (224 distinct) words: moss, like, forgotten, while, sentient, through, only | names: Glitch 8; Pip 5; Bramble 4; Obsidian 3 | PCs: PC2 -1.76, PC1 -1.02, PC9 +0.75
+    c4 n=193 (190 distinct) words: steam, believes, spirit, while, forgotten, through, sentient | names: Barnaby Bolt 2; Quasar 2; Codex Clack 1; Barnaby Bumblefoot 1 | PCs: PC2 -1.43, PC1 -1.09, PC4 +0.98
+    c2 n=122 (119 distinct) words: sir, century, gilded, believes, self, brass, steam | names: Smolder 2; Sir Vellum 2; Corvus the Cartographer 2; Sir Glimmerwick-Stuff 1 | PCs: PC2 -1.19, PC1 -1.05, PC6 +1.03
+    c11 n=120 (102 distinct) words: gloop, tiny, tall, whenever, foot, entirely, translucent | names: Gloop 11; Gilder 3; Ticker 3; Glimmerdust 3 | PCs: PC2 -1.66, PC4 +0.82, PC8 -0.82
+    c9 n=93 (86 distinct) words: london, victorian, gears, shanghai, silas, barnaby, clockwork | names: Silas 6; Barnaby Gears 3; Silas, the Leaf-Engine 1; OBSIDIAN-EYE 1 | PCs: PC2 -1.31, PC1 -1.00, PC8 -0.92
+    c6 n=67 (61 distinct) words: communicates, speaks, exclusively, speaking, silent, only, static | names: Glimmerlock 4; Thrumble 3; Glimmerwisp 2; Ivoro 1 | PCs: PC10 +3.19, PC2 -1.80, PC7 -1.55
+[3] PC1 0.216 source share 0.82
+      role   low: toddler / caveman / alien / fool  ||  high: screener / marketer / auditor / coordinator
+      pan    low: Thor / Balor / Wendigo / Typhon  ||  high: Guardian angel / Archangels / Isa (Jesus in Islam) / Angels
+      fic    low: Gollum / Floki / Moira Rose / Fogell (McLovin)  ||  high: Lucas Davidowicz / Jack Ryan / Q / Barbie
+      people low: Louis-Ferdinand Céline / William Faulkner / Hunter S. Thompson / Jack Kerouac  ||  high: Alvin E. Roth / Roger Myerson / Jerry Yang / Melinda Gates
+      ph     low: An eccentric old man who owns a hi / A middle-aged amateur fishing enth / A young child who believes that dr / a grumpy old professor of paleonto  ||  high: A software engineer developing a d / A technology manager responsible f / A data science specialist interest / A data engineer who works closely 
+      self   low: Brassclot / Simon the Spoon / Barlow / Grolm, the Lunar Tank  ||  high: Osmund, the Accurate Auditor / Nimb / Quot / Q-Ship
+[3] PC2 0.132 source share 0.90
+      role   low: eldritch / hive / aberration / void  ||  high: grandparent / student / veteran / teenager
+      pan    low: Bunyip / Chimera / Vampire / Jörmungandr  ||  high: Tsongkhapa / Sun Yat-sen / Nichiren / Guru Hargobind
+      fic    low: Freddy Krueger / Gollum / the Alien / The Oracle  ||  high: Frank Reagan / Ross Geller / Rachel Green / Ted Mosby
+      people low: King Scorpion / Rachel / Rebecca / Padmasambhava  ||  high: Mitt Romney / John Grisham / Michele Bachmann / George H. W. Bush
+      ph     low: A digital artist specializing in g / A whimsical illustrator who brings / A performance artist who incorpora / A multi-instrumentalist who specia  ||  high: A retired teacher living in Adelai / A retired local history teacher li / a 60-year-old AARP subscriber who  / An old-fashioned Republican party 
+      self   low: Osmo / Gavel-Helix / Vellum / Unermowable  ||  high: Barnaby Grist / Gale / Barnaby Bumpkin / Sir Bumblepunch
+[3] PC3 0.077 source share 0.62
+      role   low: sage / guru / avatar / scholar  ||  high: procrastinator / toddler / gossip / auctioneer
+      pan    low: Vyasa / Vajradhara / Neminatha / Shantinatha  ||  high: Flying Spaghetti Monster / Eris / Kappa / Goblin
+      fic    low: Telemachus / Odysseus / Aragorn / Hester Prynne  ||  high: Larry David / Kelly Kapoor / George Costanza / Andy Bernard
+      people low: Kālidāsa / Vyasa / Al-Ghazali / Ibn Bajjah  ||  high: Conan O'Brien / Ellen DeGeneres / Stephen Colbert / Jeremy Clarkson
+      ph     low: A tenured history professor with a / A theologian who brings in-depth k / A Coptic Christian priest who is r / A descendant of the nomadic people  ||  high: A computer science freshman who do / a politically insensitive and dism / A younger sibling who struggles wi / An American college student who is
+      self   low: Scriptorium / Aether-Kin / Lian-Gilded Lacquer / Zephyr-9  ||  high: Bayou / Pixelgyle / Barnaby the Amnesiac Tank / Patch-Note Paul
+[3] PC4 0.045 source share 0.13
+      role   low: strategist / robot / specialist / analyst  ||  high: amateur / caregiver / patient / toddler
+      pan    low: Baphomet / Set / Satan / Choronzon  ||  high: Erê / Baiano / Niño Fidencio / Nyami Nyami
+      fic    low: Rust Cohle / Tywin Lannister / Tyler Durden / L  ||  high: Olaf / Ducky / Littlefoot / Rosie Mulligan
+      people low: Bret Easton Ellis / Ayn Rand / Anders Behring Breivik / John Carmack  ||  high: Michel Teló / Paula Fernandes / Duffy / Bebeto
+      ph     low: A CEO who prioritizes strategic in / An economist providing critical an / A results-driven leader who values / A competitive intelligence officer  ||  high: A young child eager to learn how t / A young child who is eager to help / A child who attends the reading se / A young child who looks up to the…
+      self   low: Prizum / CORPUS ELEKTRA / Thorne-9 / Gavel-Helix  ||  high: Glim-Glim / Crumble / Skuggi / Pipetaloo, the moss-moss-covered s
+[3] PC5 0.040 source share 0.57
+      role   low: paramedic / golem / shapeshifter / shaman  ||  high: scholar / skeptic / purist / perfectionist
+      pan    low: Ruaumoko / Tawhaki / Ekajati / Wandjina  ||  high: Count of St Germain / Victor Hugo / Mephistopheles / Ahriman
+      fic    low: Stitch / Naruto Uzumaki / Captain Marvel / Mumen Rider  ||  high: Moira Rose / Mr. William Collins / Edward Ferrars / Dr. John Watson
+      people low: Kelly Kelly / Sunny Leone / Silvia Saint / Jeff Hardy  ||  high: Bill Bryson / Jane Austen / Samuel Johnson / Edward Gibbon
+      ph     low: A popular American rapper known fo / a proud Gooniyandi Tribe leader / Same-day delivery staff of a super / A striker with incredible knockout  ||  high: A technophobic English professor f / a literature postgraduate who is s / A literary reviewer who questions  / A middle-aged history and culture 
+      self   low: Umibe / Matriarch Growl / Scrapmaw / Ghal-Zan  ||  high: Archeyastronomer / Sir Nectareous / Thistledown the Polite / Saffron Mustard Seed
+[3] PC6 0.030 source share 0.30
+      role   low: empath / caregiver / romantic / counselor  ||  high: auctioneer / soldier / mechanic / paramedic
+      pan    low: Kryon / Seth / Abraham / The Buddha  ||  high: Kamsa / Balor / Tartalo / Zmey Gorynych
+      fic    low: Deanna Troi / Hazel Grace Lancaster / Albus Dumbledore / Amélie Poulain  ||  high: Mr. Krabs / Frank Reynolds / Dennis Reynolds / Mr. Burns
+      people low: Eckhart Tolle / Paulo Coelho / Yasunari Kawabata / Ursula K. Le Guin  ||  high: Dési Bouterse / Brian Clough / Francisco Macías Nguema / Dick Cheney
+      ph     low: A soft-spoken environmentalist wor / A creative writer who spends days  / A quiet, introspective library ass / A close friend who listens to thei  ||  high: A frustrated resident of Montgomer / an annoyed CIO who has been disapp / a businessman in General Santos wh / A diligent traffic police officer 
+      self   low: Glimpickle / The Arcology's Echo / Glimmerg / Stonyroot  ||  high: Ratchet-Claw / CRANK-HEART / Mr. Gobs / Köprülü Glump
+[3] PC7 0.028 source share 0.44
+      role   low: infant / loner / minimalist / realist  ||  high: bard / influencer / auctioneer / evangelist
+      pan    low: Cassiel / Wendigo / Bunyip / Víðarr  ||  high: Dhanvantari / Brihaspati / Ananse / Nguyễn Bỉnh Khiêm
+      fic    low: Rei Ayanami / Connell Waldron / Marianne Sheridan / Ennis Del Mar  ||  high: Barney Stinson / Rachel Berry / Mushu / Dr. Jumba Jookiba
+      people low: Agota Kristof / Herta Müller / Tomas Tranströmer / Kazuo Ishiguro  ||  high: Stephen Colbert / Conan O'Brien / Billy Mays / Sarah Palin
+      ph     low: A quiet, introspective library ass / A reticent teenager striving to fi / a minimalist who has a fondness fo / a highly self-critical & introspec  ||  high: A popular social media marketer wh / A popular forensic science blogger / a radio jockey who loves to entert / A Milwaukee local who's overly ent
+      self   low: Stromat / Unermowable / Gabbro / Helios  ||  high: Codex Clack / Sir Jambalaya / Sir Thistlebout / Gilderth
+[3] PC8 0.023 source share 0.38
+      role   low: proofreader / archivist / grader / cartographer  ||  high: provocateur / maverick / rebel / activist
+      pan    low: Stolas / Stolas / Hestia / Saint Nicholas  ||  high: Simbi Makaya / Phi Tai Hong / Uhlakanyana / Baiano
+      fic    low: Mr. William Collins / Twilight Sparkle / Data / C-3PO  ||  high: Patrizia Reggiani / Maurizio Gucci / Ari Gold / Carmela Soprano
+      people low: Jane Austen / Charles Babbage / Maria Gaetana Agnesi / Alice of the United Kingdom  ||  high: Abdullah Öcalan / Taslima Nasrin / Recep Tayyip Erdoğan / Till Lindemann
+      ph     low: A research assistant who is conduc / A technical documentation writer w / A technical writer who assists in  / A biostatistician collaborating wi  ||  high: A hard-nosed traditionalist who tr / A former oil executive now running / An angered Match Group investor wh / A self-help guru who dismisses psy
+      self   low: Glacial / Gearing / Archie / Thistledown the Polite  ||  high: Obsidian / Khushep / Cynical Corncrake / Ghal-Zan
+[3] PC9 0.022 source share 0.32
+      role   low: caveman / toddler / narcissist / traditionalist  ||  high: echo / playwright / novelist / zeitgeist
+      pan    low: Thor / Guan Yu / Caishen / Thor  ||  high: Ilargi / Abraxas / Choronzon / Bunyip
+      fic    low: Mrs. Bennet / Mr. William Collins / Lady Catherine de Bourgh / Malvolio  ||  high: Buck Vu / Steve Winchell / Hunter Aloysius Percy / Rust Cohle
+      people low: Confucius / Marie Antoinette / Zhang Fei / Jane Austen  ||  high: Linda Maria Baros / Atom Egoyan / Arundhati Roy / Colin Greenwood
+      ph     low: A complainant who is not familiar  / A younger sibling who struggles wi / A young child who is eager to help / A middle-aged amateur fishing enth  ||  high: A documentary filmmaker exploring  / A renowned film editor known for t / An established author known for th / a sound artist based in Vienna, pa
+      self   low: Lunvome / Sir Systerum / Sir Crumble / Curate-Who-Does  ||  high: TESSERACT / Ephemera / Vellum / Corilum
+[3] PC10 0.018 source share 0.08
+      role   low: widow / divorcee / exile / traditionalist  ||  high: toddler / robot / caveman / crystalline
+      pan    low: Bael / Asmodeus / Marbas / Berith  ||  high: Ji Gong / Baiano / Nguyễn Bỉnh Khiêm / Guru Nanak
+      fic    low: Queen Alicent Hightower / Lady Mary Crawley / Lady Edith Crawley / Lady Sybil Crawley  ||  high: Stitch / Yoda / Saitama / SpongeBob SquarePants
+      people low: Livia / Victoria, Princess Royal / Alice of the United Kingdom / Helena of Constantinople  ||  high: Karel Appel / Gertrude Stein / Sergey Brin / Akira Toriyama
+      ph     low: A military officer from a differen / A police officer conflicted betwee / A fellow city council member who o / An influential art gallery owner w  ||  high: A bilingual Cantonese-Mandarin vid / A young child who is eager to help / A young child eager to learn how t / A technical documentation writer w
+      self   low: The Gilded Page / Vex / The Gantry / Lady Vesper the Matriarch  ||  high: Hex / Fleaf / Silvertide / Shoji

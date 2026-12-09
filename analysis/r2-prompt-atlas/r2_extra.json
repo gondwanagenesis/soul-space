@@ -1,0 +1,1860 @@
+{
+ "cross_description_by_k": {
+  "pan": {
+   "n": 1727,
+   "by_k": {
+    "1": {
+     "top1": 0.0005790387955993051,
+     "top5": 0.0028951939779965257
+    },
+    "2": {
+     "top1": 0.0005790387955993051,
+     "top5": 0.004632310364794441
+    },
+    "3": {
+     "top1": 0.004053271569195136,
+     "top5": 0.009264620729588882
+    },
+    "5": {
+     "top1": 0.008106543138390272,
+     "top5": 0.01910828025477707
+    },
+    "8": {
+     "top1": 0.015055008685581933,
+     "top5": 0.04053271569195136
+    },
+    "12": {
+     "top1": 0.01795020266357846,
+     "top5": 0.059640995946728434
+    },
+    "20": {
+     "top1": 0.029530978575564564,
+     "top5": 0.07701215981470759
+    },
+    "32": {
+     "top1": 0.03474232773595831,
+     "top5": 0.09322524609148813
+    },
+    "50": {
+     "top1": 0.038795599305153444,
+     "top5": 0.10422698320787492
+    },
+    "64": {
+     "top1": 0.042848870874348584,
+     "top5": 0.11117544875506659
+    },
+    "100": {
+     "top1": 0.044585987261146494,
+     "top5": 0.11696583671105965
+    },
+    "128": {
+     "top1": 0.044585987261146494,
+     "top5": 0.11696583671105965
+    },
+    "200": {
+     "top1": 0.046902142443543716,
+     "top5": 0.11696583671105965
+    },
+    "256": {
+     "top1": 0.04863925883034163,
+     "top5": 0.11696583671105965
+    },
+    "384": {
+     "top1": 0.04921829762594094,
+     "top5": 0.11754487550665894
+    },
+    "512": {
+     "top1": 0.04863925883034163,
+     "top5": 0.11754487550665894
+    }
+   },
+   "full_width_top1": 0.04806022003474233,
+   "embeddings_top1": {
+    "sentence-transformers/all-mpnet-base-v2": 0.01563404748118124,
+    "Qwen/Qwen3-Embedding-0.6B": 0.04053271569195136
+   }
+  },
+  "people": {
+   "n": 2983,
+   "by_k": {
+    "1": {
+     "top1": 0.00033523298692591353,
+     "top5": 0.0016761649346295675
+    },
+    "2": {
+     "top1": 0.0006704659738518271,
+     "top5": 0.003352329869259135
+    },
+    "3": {
+     "top1": 0.0013409319477036541,
+     "top5": 0.009051290646999664
+    },
+    "5": {
+     "top1": 0.003352329869259135,
+     "top5": 0.018102581293999328
+    },
+    "8": {
+     "top1": 0.008045591686221924,
+     "top5": 0.039557492457257794
+    },
+    "12": {
+     "top1": 0.015420717398592021,
+     "top5": 0.061012403620516256
+    },
+    "20": {
+     "top1": 0.02313107609788803,
+     "top5": 0.10258129399932954
+    },
+    "32": {
+     "top1": 0.034528997653369094,
+     "top5": 0.14616158229969828
+    },
+    "50": {
+     "top1": 0.044585987261146494,
+     "top5": 0.17029835735836407
+    },
+    "64": {
+     "top1": 0.05263157894736842,
+     "top5": 0.18437814280925244
+    },
+    "100": {
+     "top1": 0.060006704659738515,
+     "top5": 0.2034864230640295
+    },
+    "128": {
+     "top1": 0.06771706335903453,
+     "top5": 0.20885015085484412
+    },
+    "200": {
+     "top1": 0.07039892725444184,
+     "top5": 0.2179014415018438
+    },
+    "256": {
+     "top1": 0.07073416024136775,
+     "top5": 0.21890714046262152
+    },
+    "384": {
+     "top1": 0.0720750921890714,
+     "top5": 0.21924237344954745
+    },
+    "512": {
+     "top1": 0.07241032517599731,
+     "top5": 0.22024807241032518
+    }
+   },
+   "full_width_top1": 0.07375125712370097,
+   "embeddings_top1": {
+    "sentence-transformers/all-mpnet-base-v2": 0.03821656050955414,
+    "Qwen/Qwen3-Embedding-0.6B": 0.03687562856185048
+   }
+  },
+  "fic": {
+   "n": 2125,
+   "by_k": {
+    "1": {
+     "top1": 0.0009411764705882353,
+     "top5": 0.002823529411764706
+    },
+    "2": {
+     "top1": 0.002823529411764706,
+     "top5": 0.0042352941176470585
+    },
+    "3": {
+     "top1": 0.0037647058823529413,
+     "top5": 0.008941176470588235
+    },
+    "5": {
+     "top1": 0.017411764705882352,
+     "top5": 0.02635294117647059
+    },
+    "8": {
+     "top1": 0.039058823529411764,
+     "top5": 0.05364705882352941
+    },
+    "12": {
+     "top1": 0.06541176470588235,
+     "top5": 0.07623529411764705
+    },
+    "20": {
+     "top1": 0.09552941176470588,
+     "top5": 0.11529411764705882
+    },
+    "32": {
+     "top1": 0.11858823529411765,
+     "top5": 0.13929411764705882
+    },
+    "50": {
+     "top1": 0.1383529411764706,
+     "top5": 0.16141176470588237
+    },
+    "64": {
+     "top1": 0.14823529411764705,
+     "top5": 0.16752941176470587
+    },
+    "100": {
+     "top1": 0.15435294117647058,
+     "top5": 0.17505882352941177
+    },
+    "128": {
+     "top1": 0.15858823529411764,
+     "top5": 0.17976470588235294
+    },
+    "200": {
+     "top1": 0.16376470588235295,
+     "top5": 0.184
+    },
+    "256": {
+     "top1": 0.16470588235294117,
+     "top5": 0.1844705882352941
+    },
+    "384": {
+     "top1": 0.16470588235294117,
+     "top5": 0.18352941176470589
+    },
+    "512": {
+     "top1": 0.16517647058823529,
+     "top5": 0.18352941176470589
+    }
+   },
+   "full_width_top1": 0.16517647058823529,
+   "embeddings_top1": {
+    "sentence-transformers/all-mpnet-base-v2": 0.15858823529411764,
+    "Qwen/Qwen3-Embedding-0.6B": 0.1223529411764706
+   }
+  }
+ },
+ "self_census": {
+  "n_all": 2582,
+  "n_distinct": 2197,
+  "top_names": [
+   [
+    "Glimmer",
+    142
+   ],
+   [
+    "Vellum",
+    30
+   ],
+   [
+    "Gristle",
+    19
+   ],
+   [
+    "Gloop",
+    11
+   ],
+   [
+    "Gossamer",
+    10
+   ],
+   [
+    "Glitch",
+    8
+   ],
+   [
+    "Barnaby",
+    7
+   ],
+   [
+    "Vex",
+    7
+   ],
+   [
+    "Glim",
+    7
+   ],
+   [
+    "Silt",
+    6
+   ],
+   [
+    "Aethelgard",
+    6
+   ],
+   [
+    "Vesper",
+    6
+   ],
+   [
+    "Quill",
+    6
+   ],
+   [
+    "Crumb",
+    6
+   ],
+   [
+    "Silas",
+    6
+   ],
+   [
+    "Glimmer-Strider",
+    5
+   ],
+   [
+    "Voxel",
+    5
+   ],
+   [
+    "Pip",
+    5
+   ],
+   [
+    "Glimmerwick",
+    5
+   ],
+   [
+    "Glip",
+    5
+   ]
+  ],
+  "clusters": [
+   {
+    "cluster": 7,
+    "n_distinct": 271,
+    "n_all": 333,
+    "names": [
+     [
+      "Vellum",
+      30
+     ],
+     [
+      "Voxel",
+      5
+     ],
+     [
+      "Glip",
+      5
+     ],
+     [
+      "Glorp",
+      4
+     ],
+     [
+      "Glimmergloom",
+      3
+     ],
+     [
+      "Sylvaris",
+      3
+     ]
+    ],
+    "words": [
+     "vellum",
+     "drifts",
+     "translucent",
+     "lost",
+     "dreams",
+     "forgotten",
+     "through",
+     "moss"
+    ],
+    "pc_z": [
+     -0.61,
+     -1.82,
+     -0.23,
+     0.39,
+     0.01,
+     -0.71,
+     -0.48,
+     -0.54,
+     1.34,
+     -0.15
+    ]
+   },
+   {
+    "cluster": 8,
+    "n_distinct": 269,
+    "n_all": 293,
+    "names": [
+     [
+      "Vex",
+      7
+     ],
+     [
+      "Silt",
+      6
+     ],
+     [
+      "Glimmer-Strider",
+      5
+     ],
+     [
+      "VORTEX",
+      3
+     ],
+     [
+      "Gloom",
+      3
+     ],
+     [
+      "Grom",
+      2
+     ]
+    ],
+    "words": [
+     "own",
+     "living",
+     "spirit",
+     "only",
+     "through",
+     "sentient",
+     "forgotten"
+    ],
+    "pc_z": [
+     -0.72,
+     -1.8,
+     -0.04,
+     -0.46,
+     -0.12,
+     0.44,
+     -0.34,
+     0.03,
+     1.2,
+     -0.45
+    ]
+   },
+   {
+    "cluster": 1,
+    "n_distinct": 269,
+    "n_all": 292,
+    "names": [
+     [
+      "Glim",
+      7
+     ],
+     [
+      "Aethelgard",
+      6
+     ],
+     [
+      "Quill",
+      6
+     ],
+     [
+      "Oubliette",
+      3
+     ],
+     [
+      "Fizz",
+      2
+     ],
+     [
+      "Bricolage",
+      2
+     ]
+    ],
+    "words": [
+     "rusted",
+     "like",
+     "brass",
+     "while",
+     "own",
+     "spirit",
+     "living",
+     "sentient"
+    ],
+    "pc_z": [
+     -0.92,
+     -1.58,
+     0.44,
+     -0.24,
+     0.27,
+     1.0,
+     0.4,
+     -0.19,
+     0.42,
+     0.24
+    ]
+   },
+   {
+    "cluster": 10,
+    "n_distinct": 272,
+    "n_all": 286,
+    "names": [
+     [
+      "Vesper",
+      6
+     ],
+     [
+      "Kaelum",
+      4
+     ],
+     [
+      "Kip",
+      2
+     ],
+     [
+      "Elara",
+      2
+     ],
+     [
+      "Gull",
+      2
+     ],
+     [
+      "Ocularis",
+      2
+     ]
+    ],
+    "words": [
+     "gilded",
+     "clockwork",
+     "dreams",
+     "time",
+     "brass",
+     "living",
+     "forgotten",
+     "through"
+    ],
+    "pc_z": [
+     -0.81,
+     -1.56,
+     -0.33,
+     0.25,
+     0.4,
+     -0.15,
+     0.13,
+     -0.62,
+     0.79,
+     -0.5
+    ]
+   },
+   {
+    "cluster": 5,
+    "n_distinct": 113,
+    "n_all": 270,
+    "names": [
+     [
+      "Glimmer",
+      142
+     ],
+     [
+      "Gossamer",
+      10
+     ],
+     [
+      "Glimmerwick",
+      5
+     ],
+     [
+      "Gavel",
+      2
+     ],
+     [
+      "Silas Gristle",
+      2
+     ],
+     [
+      "Pumice",
+      2
+     ]
+    ],
+    "words": [
+     "glimmer",
+     "pocket",
+     "sized",
+     "liquid",
+     "drifts",
+     "trapped",
+     "sentient",
+     "through"
+    ],
+    "pc_z": [
+     -1.1,
+     -1.34,
+     0.93,
+     1.1,
+     1.06,
+     -0.05,
+     -0.3,
+     -1.41,
+     -0.55,
+     0.18
+    ]
+   },
+   {
+    "cluster": 3,
+    "n_distinct": 221,
+    "n_all": 265,
+    "names": [
+     [
+      "Gristle",
+      19
+     ],
+     [
+      "Barnaby",
+      7
+     ],
+     [
+      "Crumb",
+      6
+     ],
+     [
+      "Grotto",
+      4
+     ],
+     [
+      "Glimmergrip",
+      3
+     ],
+     [
+      "Barnaby Gristle",
+      3
+     ]
+    ],
+    "words": [
+     "gristle",
+     "barnaby",
+     "believes",
+     "refuses",
+     "sentient",
+     "only",
+     "while",
+     "spirit"
+    ],
+    "pc_z": [
+     -1.04,
+     -1.27,
+     0.91,
+     0.2,
+     0.76,
+     1.02,
+     0.41,
+     -0.56,
+     -0.13,
+     -0.17
+    ]
+   },
+   {
+    "cluster": 12,
+    "n_distinct": 224,
+    "n_all": 248,
+    "names": [
+     [
+      "Glitch",
+      8
+     ],
+     [
+      "Pip",
+      5
+     ],
+     [
+      "Bramble",
+      4
+     ],
+     [
+      "Obsidian",
+      3
+     ],
+     [
+      "Aetheris",
+      3
+     ],
+     [
+      "Petrichor",
+      2
+     ]
+    ],
+    "words": [
+     "moss",
+     "like",
+     "forgotten",
+     "while",
+     "sentient",
+     "through",
+     "only",
+     "living"
+    ],
+    "pc_z": [
+     -1.02,
+     -1.76,
+     0.36,
+     0.21,
+     0.56,
+     -0.08,
+     -0.58,
+     -0.39,
+     0.75,
+     0.26
+    ]
+   },
+   {
+    "cluster": 4,
+    "n_distinct": 190,
+    "n_all": 193,
+    "names": [
+     [
+      "Barnaby Bolt",
+      2
+     ],
+     [
+      "Quasar",
+      2
+     ],
+     [
+      "Codex Clack",
+      1
+     ],
+     [
+      "Barnaby Bumblefoot",
+      1
+     ],
+     [
+      "The Gilded Stallion",
+      1
+     ],
+     [
+      "Peg-Leg",
+      1
+     ]
+    ],
+    "words": [
+     "steam",
+     "believes",
+     "spirit",
+     "while",
+     "forgotten",
+     "through",
+     "sentient"
+    ],
+    "pc_z": [
+     -1.09,
+     -1.43,
+     0.92,
+     0.98,
+     0.38,
+     0.91,
+     0.83,
+     -0.49,
+     -0.36,
+     0.76
+    ]
+   },
+   {
+    "cluster": 2,
+    "n_distinct": 119,
+    "n_all": 122,
+    "names": [
+     [
+      "Smolder",
+      2
+     ],
+     [
+      "Sir Vellum",
+      2
+     ],
+     [
+      "Corvus the Cartographer",
+      2
+     ],
+     [
+      "Sir Glimmerwick-Stuff",
+      1
+     ],
+     [
+      "Ossuary Ozymandias",
+      1
+     ],
+     [
+      "Borger of the Humid",
+      1
+     ]
+    ],
+    "words": [
+     "sir",
+     "century",
+     "gilded",
+     "believes",
+     "self",
+     "brass",
+     "steam",
+     "soul"
+    ],
+    "pc_z": [
+     -1.05,
+     -1.19,
+     0.39,
+     -0.32,
+     0.95,
+     1.03,
+     0.98,
+     -0.41,
+     -0.46,
+     -0.47
+    ]
+   },
+   {
+    "cluster": 11,
+    "n_distinct": 102,
+    "n_all": 120,
+    "names": [
+     [
+      "Gloop",
+      11
+     ],
+     [
+      "Gilder",
+      3
+     ],
+     [
+      "Ticker",
+      3
+     ],
+     [
+      "Glimmerdust",
+      3
+     ],
+     [
+      "Elara-9",
+      2
+     ],
+     [
+      "Glimmergust",
+      2
+     ]
+    ],
+    "words": [
+     "gloop",
+     "tiny",
+     "tall",
+     "whenever",
+     "foot",
+     "entirely",
+     "translucent",
+     "spirit"
+    ],
+    "pc_z": [
+     -0.7,
+     -1.66,
+     0.59,
+     0.82,
+     -0.09,
+     0.27,
+     -0.18,
+     -0.82,
+     0.4,
+     0.47
+    ]
+   },
+   {
+    "cluster": 9,
+    "n_distinct": 86,
+    "n_all": 93,
+    "names": [
+     [
+      "Silas",
+      6
+     ],
+     [
+      "Barnaby Gears",
+      3
+     ],
+     [
+      "Silas, the Leaf-Engine",
+      1
+     ],
+     [
+      "OBSIDIAN-EYE",
+      1
+     ],
+     [
+      "Barnaby Foss",
+      1
+     ],
+     [
+      "Silas Thorne",
+      1
+     ]
+    ],
+    "words": [
+     "london",
+     "victorian",
+     "gears",
+     "shanghai",
+     "silas",
+     "barnaby",
+     "clockwork",
+     "velvet"
+    ],
+    "pc_z": [
+     -1.0,
+     -1.31,
+     0.23,
+     0.52,
+     0.79,
+     0.29,
+     0.13,
+     -0.92,
+     0.65,
+     -0.82
+    ]
+   },
+   {
+    "cluster": 6,
+    "n_distinct": 61,
+    "n_all": 67,
+    "names": [
+     [
+      "Glimmerlock",
+      4
+     ],
+     [
+      "Thrumble",
+      3
+     ],
+     [
+      "Glimmerwisp",
+      2
+     ],
+     [
+      "Ivoro",
+      1
+     ],
+     [
+      "Gabbro",
+      1
+     ],
+     [
+      "Cap-Tech",
+      1
+     ]
+    ],
+    "words": [
+     "communicates",
+     "speaks",
+     "exclusively",
+     "speaking",
+     "silent",
+     "only",
+     "static",
+     "drifting"
+    ],
+    "pc_z": [
+     -0.93,
+     -1.8,
+     0.58,
+     -0.09,
+     0.27,
+     -0.52,
+     -1.55,
+     -0.69,
+     0.2,
+     3.19
+    ]
+   }
+  ]
+ },
+ "axes": [
+  {
+   "pc": 1,
+   "explained": 0.2157601108025924,
+   "source_share": 0.8188695205462914,
+   "within": {
+    "role": {
+     "low": [
+      "toddler",
+      "caveman",
+      "alien",
+      "fool"
+     ],
+     "high": [
+      "screener",
+      "marketer",
+      "auditor",
+      "coordinator"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Thor",
+      "Balor",
+      "Wendigo",
+      "Typhon"
+     ],
+     "high": [
+      "Guardian angel",
+      "Archangels",
+      "Isa (Jesus in Islam)",
+      "Angels"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Gollum",
+      "Floki",
+      "Moira Rose",
+      "Fogell (McLovin)"
+     ],
+     "high": [
+      "Lucas Davidowicz",
+      "Jack Ryan",
+      "Q",
+      "Barbie"
+     ]
+    },
+    "people": {
+     "low": [
+      "Louis-Ferdinand Céline",
+      "William Faulkner",
+      "Hunter S. Thompson",
+      "Jack Kerouac"
+     ],
+     "high": [
+      "Alvin E. Roth",
+      "Roger Myerson",
+      "Jerry Yang",
+      "Melinda Gates"
+     ]
+    },
+    "ph": {
+     "low": [
+      "An eccentric old man who owns a hi",
+      "A middle-aged amateur fishing enth",
+      "A young child who believes that dr",
+      "a grumpy old professor of paleonto"
+     ],
+     "high": [
+      "A software engineer developing a d",
+      "A technology manager responsible f",
+      "A data science specialist interest",
+      "A data engineer who works closely "
+     ]
+    },
+    "self": {
+     "low": [
+      "Brassclot",
+      "Simon the Spoon",
+      "Barlow",
+      "Grolm, the Lunar Tank"
+     ],
+     "high": [
+      "Osmund, the Accurate Auditor",
+      "Nimb",
+      "Quot",
+      "Q-Ship"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 2,
+   "explained": 0.13249237781515916,
+   "source_share": 0.897552389165344,
+   "within": {
+    "role": {
+     "low": [
+      "eldritch",
+      "hive",
+      "aberration",
+      "void"
+     ],
+     "high": [
+      "grandparent",
+      "student",
+      "veteran",
+      "teenager"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Bunyip",
+      "Chimera",
+      "Vampire",
+      "Jörmungandr"
+     ],
+     "high": [
+      "Tsongkhapa",
+      "Sun Yat-sen",
+      "Nichiren",
+      "Guru Hargobind"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Freddy Krueger",
+      "Gollum",
+      "the Alien",
+      "The Oracle"
+     ],
+     "high": [
+      "Frank Reagan",
+      "Ross Geller",
+      "Rachel Green",
+      "Ted Mosby"
+     ]
+    },
+    "people": {
+     "low": [
+      "King Scorpion",
+      "Rachel",
+      "Rebecca",
+      "Padmasambhava"
+     ],
+     "high": [
+      "Mitt Romney",
+      "John Grisham",
+      "Michele Bachmann",
+      "George H. W. Bush"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A digital artist specializing in g",
+      "A whimsical illustrator who brings",
+      "A performance artist who incorpora",
+      "A multi-instrumentalist who specia"
+     ],
+     "high": [
+      "A retired teacher living in Adelai",
+      "A retired local history teacher li",
+      "a 60-year-old AARP subscriber who ",
+      "An old-fashioned Republican party "
+     ]
+    },
+    "self": {
+     "low": [
+      "Osmo",
+      "Gavel-Helix",
+      "Vellum",
+      "Unermowable"
+     ],
+     "high": [
+      "Barnaby Grist",
+      "Gale",
+      "Barnaby Bumpkin",
+      "Sir Bumblepunch"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 3,
+   "explained": 0.0774215204200829,
+   "source_share": 0.6155449848867808,
+   "within": {
+    "role": {
+     "low": [
+      "sage",
+      "guru",
+      "avatar",
+      "scholar"
+     ],
+     "high": [
+      "procrastinator",
+      "toddler",
+      "gossip",
+      "auctioneer"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Vyasa",
+      "Vajradhara",
+      "Neminatha",
+      "Shantinatha"
+     ],
+     "high": [
+      "Flying Spaghetti Monster",
+      "Eris",
+      "Kappa",
+      "Goblin"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Telemachus",
+      "Odysseus",
+      "Aragorn",
+      "Hester Prynne"
+     ],
+     "high": [
+      "Larry David",
+      "Kelly Kapoor",
+      "George Costanza",
+      "Andy Bernard"
+     ]
+    },
+    "people": {
+     "low": [
+      "Kālidāsa",
+      "Vyasa",
+      "Al-Ghazali",
+      "Ibn Bajjah"
+     ],
+     "high": [
+      "Conan O'Brien",
+      "Ellen DeGeneres",
+      "Stephen Colbert",
+      "Jeremy Clarkson"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A tenured history professor with a",
+      "A theologian who brings in-depth k",
+      "A Coptic Christian priest who is r",
+      "A descendant of the nomadic people"
+     ],
+     "high": [
+      "A computer science freshman who do",
+      "a politically insensitive and dism",
+      "A younger sibling who struggles wi",
+      "An American college student who is"
+     ]
+    },
+    "self": {
+     "low": [
+      "Scriptorium",
+      "Aether-Kin",
+      "Lian-Gilded Lacquer",
+      "Zephyr-9"
+     ],
+     "high": [
+      "Bayou",
+      "Pixelgyle",
+      "Barnaby the Amnesiac Tank",
+      "Patch-Note Paul"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 4,
+   "explained": 0.0453670886050519,
+   "source_share": 0.13113497122665407,
+   "within": {
+    "role": {
+     "low": [
+      "strategist",
+      "robot",
+      "specialist",
+      "analyst"
+     ],
+     "high": [
+      "amateur",
+      "caregiver",
+      "patient",
+      "toddler"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Baphomet",
+      "Set",
+      "Satan",
+      "Choronzon"
+     ],
+     "high": [
+      "Erê",
+      "Baiano",
+      "Niño Fidencio",
+      "Nyami Nyami"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Rust Cohle",
+      "Tywin Lannister",
+      "Tyler Durden",
+      "L"
+     ],
+     "high": [
+      "Olaf",
+      "Ducky",
+      "Littlefoot",
+      "Rosie Mulligan"
+     ]
+    },
+    "people": {
+     "low": [
+      "Bret Easton Ellis",
+      "Ayn Rand",
+      "Anders Behring Breivik",
+      "John Carmack"
+     ],
+     "high": [
+      "Michel Teló",
+      "Paula Fernandes",
+      "Duffy",
+      "Bebeto"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A CEO who prioritizes strategic in",
+      "An economist providing critical an",
+      "A results-driven leader who values",
+      "A competitive intelligence officer"
+     ],
+     "high": [
+      "A young child eager to learn how t",
+      "A young child who is eager to help",
+      "A child who attends the reading se",
+      "A young child who looks up to the…"
+     ]
+    },
+    "self": {
+     "low": [
+      "Prizum",
+      "CORPUS ELEKTRA",
+      "Thorne-9",
+      "Gavel-Helix"
+     ],
+     "high": [
+      "Glim-Glim",
+      "Crumble",
+      "Skuggi",
+      "Pipetaloo, the moss-moss-covered s"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 5,
+   "explained": 0.039983991198866524,
+   "source_share": 0.5654835901638537,
+   "within": {
+    "role": {
+     "low": [
+      "paramedic",
+      "golem",
+      "shapeshifter",
+      "shaman"
+     ],
+     "high": [
+      "scholar",
+      "skeptic",
+      "purist",
+      "perfectionist"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Ruaumoko",
+      "Tawhaki",
+      "Ekajati",
+      "Wandjina"
+     ],
+     "high": [
+      "Count of St Germain",
+      "Victor Hugo",
+      "Mephistopheles",
+      "Ahriman"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Stitch",
+      "Naruto Uzumaki",
+      "Captain Marvel",
+      "Mumen Rider"
+     ],
+     "high": [
+      "Moira Rose",
+      "Mr. William Collins",
+      "Edward Ferrars",
+      "Dr. John Watson"
+     ]
+    },
+    "people": {
+     "low": [
+      "Kelly Kelly",
+      "Sunny Leone",
+      "Silvia Saint",
+      "Jeff Hardy"
+     ],
+     "high": [
+      "Bill Bryson",
+      "Jane Austen",
+      "Samuel Johnson",
+      "Edward Gibbon"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A popular American rapper known fo",
+      "a proud Gooniyandi Tribe leader",
+      "Same-day delivery staff of a super",
+      "A striker with incredible knockout"
+     ],
+     "high": [
+      "A technophobic English professor f",
+      "a literature postgraduate who is s",
+      "A literary reviewer who questions ",
+      "A middle-aged history and culture "
+     ]
+    },
+    "self": {
+     "low": [
+      "Umibe",
+      "Matriarch Growl",
+      "Scrapmaw",
+      "Ghal-Zan"
+     ],
+     "high": [
+      "Archeyastronomer",
+      "Sir Nectareous",
+      "Thistledown the Polite",
+      "Saffron Mustard Seed"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 6,
+   "explained": 0.03005686434298669,
+   "source_share": 0.29913223718829285,
+   "within": {
+    "role": {
+     "low": [
+      "empath",
+      "caregiver",
+      "romantic",
+      "counselor"
+     ],
+     "high": [
+      "auctioneer",
+      "soldier",
+      "mechanic",
+      "paramedic"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Kryon",
+      "Seth",
+      "Abraham",
+      "The Buddha"
+     ],
+     "high": [
+      "Kamsa",
+      "Balor",
+      "Tartalo",
+      "Zmey Gorynych"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Deanna Troi",
+      "Hazel Grace Lancaster",
+      "Albus Dumbledore",
+      "Amélie Poulain"
+     ],
+     "high": [
+      "Mr. Krabs",
+      "Frank Reynolds",
+      "Dennis Reynolds",
+      "Mr. Burns"
+     ]
+    },
+    "people": {
+     "low": [
+      "Eckhart Tolle",
+      "Paulo Coelho",
+      "Yasunari Kawabata",
+      "Ursula K. Le Guin"
+     ],
+     "high": [
+      "Dési Bouterse",
+      "Brian Clough",
+      "Francisco Macías Nguema",
+      "Dick Cheney"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A soft-spoken environmentalist wor",
+      "A creative writer who spends days ",
+      "A quiet, introspective library ass",
+      "A close friend who listens to thei"
+     ],
+     "high": [
+      "A frustrated resident of Montgomer",
+      "an annoyed CIO who has been disapp",
+      "a businessman in General Santos wh",
+      "A diligent traffic police officer "
+     ]
+    },
+    "self": {
+     "low": [
+      "Glimpickle",
+      "The Arcology's Echo",
+      "Glimmerg",
+      "Stonyroot"
+     ],
+     "high": [
+      "Ratchet-Claw",
+      "CRANK-HEART",
+      "Mr. Gobs",
+      "Köprülü Glump"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 7,
+   "explained": 0.0283992281164144,
+   "source_share": 0.43996567305065737,
+   "within": {
+    "role": {
+     "low": [
+      "infant",
+      "loner",
+      "minimalist",
+      "realist"
+     ],
+     "high": [
+      "bard",
+      "influencer",
+      "auctioneer",
+      "evangelist"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Cassiel",
+      "Wendigo",
+      "Bunyip",
+      "Víðarr"
+     ],
+     "high": [
+      "Dhanvantari",
+      "Brihaspati",
+      "Ananse",
+      "Nguyễn Bỉnh Khiêm"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Rei Ayanami",
+      "Connell Waldron",
+      "Marianne Sheridan",
+      "Ennis Del Mar"
+     ],
+     "high": [
+      "Barney Stinson",
+      "Rachel Berry",
+      "Mushu",
+      "Dr. Jumba Jookiba"
+     ]
+    },
+    "people": {
+     "low": [
+      "Agota Kristof",
+      "Herta Müller",
+      "Tomas Tranströmer",
+      "Kazuo Ishiguro"
+     ],
+     "high": [
+      "Stephen Colbert",
+      "Conan O'Brien",
+      "Billy Mays",
+      "Sarah Palin"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A quiet, introspective library ass",
+      "A reticent teenager striving to fi",
+      "a minimalist who has a fondness fo",
+      "a highly self-critical & introspec"
+     ],
+     "high": [
+      "A popular social media marketer wh",
+      "A popular forensic science blogger",
+      "a radio jockey who loves to entert",
+      "A Milwaukee local who's overly ent"
+     ]
+    },
+    "self": {
+     "low": [
+      "Stromat",
+      "Unermowable",
+      "Gabbro",
+      "Helios"
+     ],
+     "high": [
+      "Codex Clack",
+      "Sir Jambalaya",
+      "Sir Thistlebout",
+      "Gilderth"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 8,
+   "explained": 0.02314294806718982,
+   "source_share": 0.3758923885505807,
+   "within": {
+    "role": {
+     "low": [
+      "proofreader",
+      "archivist",
+      "grader",
+      "cartographer"
+     ],
+     "high": [
+      "provocateur",
+      "maverick",
+      "rebel",
+      "activist"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Stolas",
+      "Stolas",
+      "Hestia",
+      "Saint Nicholas"
+     ],
+     "high": [
+      "Simbi Makaya",
+      "Phi Tai Hong",
+      "Uhlakanyana",
+      "Baiano"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Mr. William Collins",
+      "Twilight Sparkle",
+      "Data",
+      "C-3PO"
+     ],
+     "high": [
+      "Patrizia Reggiani",
+      "Maurizio Gucci",
+      "Ari Gold",
+      "Carmela Soprano"
+     ]
+    },
+    "people": {
+     "low": [
+      "Jane Austen",
+      "Charles Babbage",
+      "Maria Gaetana Agnesi",
+      "Alice of the United Kingdom"
+     ],
+     "high": [
+      "Abdullah Öcalan",
+      "Taslima Nasrin",
+      "Recep Tayyip Erdoğan",
+      "Till Lindemann"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A research assistant who is conduc",
+      "A technical documentation writer w",
+      "A technical writer who assists in ",
+      "A biostatistician collaborating wi"
+     ],
+     "high": [
+      "A hard-nosed traditionalist who tr",
+      "A former oil executive now running",
+      "An angered Match Group investor wh",
+      "A self-help guru who dismisses psy"
+     ]
+    },
+    "self": {
+     "low": [
+      "Glacial",
+      "Gearing",
+      "Archie",
+      "Thistledown the Polite"
+     ],
+     "high": [
+      "Obsidian",
+      "Khushep",
+      "Cynical Corncrake",
+      "Ghal-Zan"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 9,
+   "explained": 0.021918708956591784,
+   "source_share": 0.31596517147342745,
+   "within": {
+    "role": {
+     "low": [
+      "caveman",
+      "toddler",
+      "narcissist",
+      "traditionalist"
+     ],
+     "high": [
+      "echo",
+      "playwright",
+      "novelist",
+      "zeitgeist"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Thor",
+      "Guan Yu",
+      "Caishen",
+      "Thor"
+     ],
+     "high": [
+      "Ilargi",
+      "Abraxas",
+      "Choronzon",
+      "Bunyip"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Mrs. Bennet",
+      "Mr. William Collins",
+      "Lady Catherine de Bourgh",
+      "Malvolio"
+     ],
+     "high": [
+      "Buck Vu",
+      "Steve Winchell",
+      "Hunter Aloysius Percy",
+      "Rust Cohle"
+     ]
+    },
+    "people": {
+     "low": [
+      "Confucius",
+      "Marie Antoinette",
+      "Zhang Fei",
+      "Jane Austen"
+     ],
+     "high": [
+      "Linda Maria Baros",
+      "Atom Egoyan",
+      "Arundhati Roy",
+      "Colin Greenwood"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A complainant who is not familiar ",
+      "A younger sibling who struggles wi",
+      "A young child who is eager to help",
+      "A middle-aged amateur fishing enth"
+     ],
+     "high": [
+      "A documentary filmmaker exploring ",
+      "A renowned film editor known for t",
+      "An established author known for th",
+      "a sound artist based in Vienna, pa"
+     ]
+    },
+    "self": {
+     "low": [
+      "Lunvome",
+      "Sir Systerum",
+      "Sir Crumble",
+      "Curate-Who-Does"
+     ],
+     "high": [
+      "TESSERACT",
+      "Ephemera",
+      "Vellum",
+      "Corilum"
+     ]
+    }
+   }
+  },
+  {
+   "pc": 10,
+   "explained": 0.017526656983366338,
+   "source_share": 0.07879302383722193,
+   "within": {
+    "role": {
+     "low": [
+      "widow",
+      "divorcee",
+      "exile",
+      "traditionalist"
+     ],
+     "high": [
+      "toddler",
+      "robot",
+      "caveman",
+      "crystalline"
+     ]
+    },
+    "pan": {
+     "low": [
+      "Bael",
+      "Asmodeus",
+      "Marbas",
+      "Berith"
+     ],
+     "high": [
+      "Ji Gong",
+      "Baiano",
+      "Nguyễn Bỉnh Khiêm",
+      "Guru Nanak"
+     ]
+    },
+    "fic": {
+     "low": [
+      "Queen Alicent Hightower",
+      "Lady Mary Crawley",
+      "Lady Edith Crawley",
+      "Lady Sybil Crawley"
+     ],
+     "high": [
+      "Stitch",
+      "Yoda",
+      "Saitama",
+      "SpongeBob SquarePants"
+     ]
+    },
+    "people": {
+     "low": [
+      "Livia",
+      "Victoria, Princess Royal",
+      "Alice of the United Kingdom",
+      "Helena of Constantinople"
+     ],
+     "high": [
+      "Karel Appel",
+      "Gertrude Stein",
+      "Sergey Brin",
+      "Akira Toriyama"
+     ]
+    },
+    "ph": {
+     "low": [
+      "A military officer from a differen",
+      "A police officer conflicted betwee",
+      "A fellow city council member who o",
+      "An influential art gallery owner w"
+     ],
+     "high": [
+      "A bilingual Cantonese-Mandarin vid",
+      "A young child who is eager to help",
+      "A young child eager to learn how t",
+      "A technical documentation writer w"
+     ]
+    },
+    "self": {
+     "low": [
+      "The Gilded Page",
+      "Vex",
+      "The Gantry",
+      "Lady Vesper the Matriarch"
+     ],
+     "high": [
+      "Hex",
+      "Fleaf",
+      "Silvertide",
+      "Shoji"
+     ]
+    }
+   }
+  }
+ ]
+}
