@@ -1,4 +1,4 @@
-# Soul space
+![Soul Space: What kinds of beings a language model can be, and how to call one up](.github/banner.svg)
 
 **What kinds of beings can a language model be, and can any one of them be called up on purpose?**
 
